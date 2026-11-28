@@ -86,6 +86,26 @@ class StateJsonTest {
     }
 
     @Test
+    fun parsesTheRoomRoute() {
+        val room = StateJson.parse(
+            JSONObject(
+                """{"rooms": [{"id": "r1", "route": {"id": "ab", "title": "Stelvio", "at": 1, "points": 9, "dist": 12345},
+                    "members": [{"hash": "bb", "takesRoute": true}, {"hash": "cc"}]},
+                    {"id": "r2", "route": null}]}"""
+            ),
+            PaddockState()
+        ).room("r1")!!
+        assertEquals(SharedRoute("ab", "Stelvio", 12345.0), room.route)
+        assertEquals(listOf(true, false), room.members.map { it.takesRoute })
+        val message = StateJson.chat(
+            JSONObject("""{"messages": [{"id": "ab", "kind": "route", "text": "Route: Stelvio", "dist": 12345, "current": true}]}""")
+        ).single()
+        assertEquals(ChatKind.ROUTE, message.kind)
+        assertEquals(12345.0, message.distanceMeters!!, 0.0)
+        assertTrue(message.current)
+    }
+
+    @Test
     fun noRoom() {
         val state = StateJson.parse(JSONObject("""{"me": {"hash": "aa"}, "riding": null, "rooms": []}"""), PaddockState())
         assertTrue(state.rooms.isEmpty())

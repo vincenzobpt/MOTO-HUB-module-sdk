@@ -45,6 +45,8 @@ restarts and module updates. **Positions go to one room at a time, only while ri
 | `send_quick(id, kind, lat, lon) -> json` | A quick message (`stop`, `fuel`, `slow`, `wait`, `photo`, `spot`, `emergency`); `lat`/`lon` NaN when unknown (`spot` and `emergency` carry them). |
 | `chat(id, before_ms, limit) -> json` | `{"messages": […]}` (§4b), newest last, at most `limit`, older than `before_ms` (0 = latest). |
 | `mark_read(id)` | Everything in that room so far is read (unread count 0). |
+| `share_route(id, title, geometry) -> json` | Leader only (§3d): the room's route, replacing the one before. `geometry` = `{"lat": [], "lon": [], "alt": []}`. |
+| `route(id) -> json` | The room's route with its points: `{"ok": true, "id", "title", "lat", "lon", "alt"}`. |
 | `set_node(host, port)`, `reset_identity()` | As v0.1; `reset_identity` leaves/deletes every room and every chat. |
 
 Rooms are never left by a module update or an app restart: only `leave_room`/`delete_room` do it.
@@ -140,6 +142,22 @@ MOTO-HUB `.mhb` backup copies module storage (identity key and room secrets incl
   every 5 min. Duplicates are harmless (dedup by sender + `i`); a delivery proof turns it `delivered`.
 - Rooms are not chat-only: positions keep their own path (§3). A `removed` rider drops the room.
 
+## 3d. The room's route (0.5.28)
+
+A room has at most one route, the leader's; sharing another replaces it. The message is `t` = `route`:
+`i`, `s` as in chat, `x` = title (≤ 80), `g` = zlib(msgpack `[dlat, dlon, dalt]`), deltas of 1e-5 degrees and of
+metres (`dalt` empty when unknown); at most 20000 points and 200 KB, so it fits one mailbox message. In a
+post-quantum room it is sealed like every other message. Accepted from the leader only; a copy older (`s`) than
+the route held never replaces it. Kept in `<storage>/routes/<room id>.json`.
+
+It is a chat message of kind `route` ("Route: <title>") with the same delivery states, mailbox, resend, wake and
+sync as any other; a replaced one is never sent again, and the current one is never trimmed from the chat. It goes
+only to riders whose profile says `v` ≥ 28 (an older Paddock would report it delivered and drop it). A rider who
+joins, rejoins or updates gets the current route.
+
+The app opens it through `ModuleRouteImport` (contract 52): saved among the NAV's routes under the room's id, so
+the next one replaces it there too. On an older MOTO-HUB the button says to update.
+
 ## 4. State JSON (`poll()`)
 
 ```json
@@ -151,11 +169,12 @@ MOTO-HUB `.mhb` backup copies module storage (identity key and room secrets incl
     "state": "joining" | "active", "iAmLeader": true, "leader": "<hash>",
     "createdAt": 1795254000, "lastActivity": 1795254296,
     "unread": 2,
-    "last": null | {"from": "<hash>", "name": "Luca", "kind": "text" | "quick", "text": "Fuel", "at": 1795254296000},
+    "last": null | {"from": "<hash>", "name": "Luca", "kind": "text" | "quick" | "route", "text": "Fuel", "at": 1795254296000},
+    "route": null | {"id": "<i>", "title": "Stelvio", "at": 1795254296000, "points": 4200, "dist": 182000},
     "members": [{"hash": "…", "name": "Alex", "color": "#FF7A1A", "bike": "Tracer 9",
                  "isMe": false, "isLeader": true,
                  "lat": 45.1, "lon": 9.2, "speed": 12.5, "bearing": 270.0, "fixAt": 1795254295,
-                 "heardAt": 1795254296}]
+                 "heardAt": 1795254296, "takesRoute": true}]
   }],
   "events": [{"type": "room_joined" | "member_joined" | "member_left" | "room_closed" |
               "join_failed" | "room_renamed" | "error", "room": "<id>", "text": "…"}]
@@ -168,7 +187,7 @@ MOTO-HUB `.mhb` backup copies module storage (identity key and room secrets incl
 
 ```json
 {"messages": [{"id": "<i>", "from": "<hash>", "name": "Marco", "color": "#33C7FF", "mine": false,
-  "kind": "text" | "quick" | "event", "text": "Coffee at the pass?", "quick": null | "fuel",
+  "kind": "text" | "quick" | "route" | "event", "dist": null | 182000, "current": false, "text": "Coffee at the pass?", "quick": null | "fuel",
   "lat": null, "lon": null, "at": 1795254296000,
   "delivery": null | {"total": 3, "delivered": 1, "mailbox": 1, "waiting": 1, "failed": 0}}]}
 ```

@@ -64,6 +64,7 @@ internal fun RoomScreen(
     slot: BackSlot,
     onInvite: () -> Unit,
     onChat: () -> Unit,
+    onShareRoute: () -> Unit,
     onToast: (ToastMessage) -> Unit,
     onBack: () -> Unit
 ) {
@@ -112,6 +113,7 @@ internal fun RoomScreen(
                 onStop = { pendingRide = false; controller.stopRide() },
                 onLeave = { asking = true },
                 chat = { ChatCard(room, myHash, onChat) },
+                route = { RouteSection(controller, room, onShareRoute) },
                 onQuick = sendQuick,
                 onMore = { quickOpen = true },
                 onRemove = { removing = it },
@@ -212,6 +214,7 @@ private fun ActiveRoom(
     onStop: () -> Unit,
     onLeave: () -> Unit,
     chat: @Composable @ComposableTarget(ModuleUi.UI_APPLIER) () -> Unit,
+    route: @Composable @ComposableTarget(ModuleUi.UI_APPLIER) () -> Unit,
     onQuick: (QuickKind) -> Unit,
     onMore: () -> Unit,
     onRemove: (Member) -> Unit,
@@ -293,6 +296,8 @@ private fun ActiveRoom(
         QuickShortcut(PI.DOTS, P.text2, "More", Modifier.weight(1f), onMore)
     }
     Spacer(Modifier.height(S.section))
+
+    route()
 
     if (!codeFirst) {
         Card {

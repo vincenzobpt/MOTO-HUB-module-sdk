@@ -14,3 +14,7 @@ Lio/motohub/android/module/ModuleStatusLevel;READY:Lio/motohub/android/module/Mo
 # Contract 51. pushToken only inside `catch (_: LinkageError)` in engine/Push.token; ModulePushReceiver
 # only in engine/PushReceiver, built when the app asks for it by class name (an app at 51 or later).
 Lio/motohub/android/module/MotoHubModuleHost;pushToken()Ljava/lang/String;
+
+# Contract 52. Only in engine/RouteLink.Importer, reached once RouteLink.supported found the
+# interface by name on the app's host: an older app never loads it.
+Lio/motohub/android/module/ModuleRouteImport;openRoute(Ljava/lang/String;Ljava/lang/String;[D[D[D)Z

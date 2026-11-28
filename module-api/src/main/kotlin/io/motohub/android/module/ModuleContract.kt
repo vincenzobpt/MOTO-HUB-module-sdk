@@ -231,8 +231,12 @@ object MotoHubModuleContract {
      *    of a push sent to that token with "m" = the module's id and shows the notification. An
      *    append on the app's side (an older app answers pushToken with AbstractMethodError: catch
      *    LinkageError) and a new type; the minimum stays at 3.
+     * 52: a route handed to the rider. ModuleRouteImport, an optional interface the app's host
+     *    implements and a module reaches with `as?` - or by name first, to keep loading into older
+     *    apps: a line saved among the rider's routes, with turns from its shape, and previewed in
+     *    the NAV (Paddock: the track a room's leader shares). New type only; the minimum stays at 3.
      */
-    const val CONTRACT_VERSION = 51
+    const val CONTRACT_VERSION = 52
 
     /**
      * The oldest contract this app can still run.

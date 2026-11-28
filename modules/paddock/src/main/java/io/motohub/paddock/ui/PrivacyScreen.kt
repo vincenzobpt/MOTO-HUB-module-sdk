@@ -58,7 +58,8 @@ internal fun PrivacyScreen(onBack: () -> Unit) {
         InfoBlock(
             PI.MAILBOX, P.ok, P.okSoft, "Messages for riders who are offline",
             "A chat message a rider could not receive straight away waits on a public propagation node, encrypted so " +
-                "that only that rider can read it. The node sees who it is for, its size and when it arrived, not the text."
+                "that only that rider can read it. The node sees who it is for, its size and when it arrived, not the text. " +
+                "A route the leader shares from the NAV travels the same way."
         )
         InfoBlock(
             PI.QR, P.accent, P.accentSoft, "Who can join",

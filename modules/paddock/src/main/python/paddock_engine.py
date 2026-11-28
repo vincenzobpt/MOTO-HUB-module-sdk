@@ -22,6 +22,7 @@ import sys
 import threading
 import time
 import urllib.parse
+import zlib
 
 _lock = threading.RLock()
 _g = {"started": False, "events": [], "rooms": {}, "riding": None, "profile": None,
@@ -69,7 +70,13 @@ HOLD_FOR_OUTBOX_S = 600
 # Room mailbox: the leader's propagation node, shared in the roster ("p", the last ROOM_PNS_MAX, newest
 # first), so a sender leaves a message where its recipient looks. "v" in a rider's profile entry says
 # their Paddock understands it; an older rider gets mailbox copies on the sender's own node as before.
-PADDOCK_LEVEL, ROOM_PNS_MAX, PN_SHARE_GAP_S = 22, 3, 300
+MAILBOX_LEVEL, ROOM_PNS_MAX, PN_SHARE_GAP_S = 22, 3, 300
+# What my profile says my Paddock understands ("v"): the highest of the *_LEVEL features.
+ROUTE_LEVEL = 28
+PADDOCK_LEVEL = ROUTE_LEVEL
+# The room's route (DESIGN.md 3d): one per room, the leader's; a new one replaces it. Points as the app
+# thins them, packed to a few KB per thousand; the limits keep it inside one mailbox message.
+ROUTE_MAX_POINTS, ROUTE_MAX_BYTES, ROUTE_MAX_RAW = 20000, 200 * 1024, 1024 * 1024
 # One node at a time: LXMF has a single outbound node, and changing it drops a transfer in progress.
 # A job switches, sends or fetches, waits for the outcome this long at most, then the next job runs.
 PN_SEND_WAIT_S, PN_FETCH_WAIT_S, FETCH_PNS_MAX = 60, 40, 4
@@ -372,6 +379,10 @@ def _drop_room(room):
         pass
     try:
         os.remove(_chat_file(room["id"]))
+    except OSError:
+        pass
+    try:
+        os.remove(_route_file(room["id"]))
     except OSError:
         pass
     if _g["riding"] == room["id"]:
@@ -825,7 +836,7 @@ def join_room(link):
         if pn:
             # Only a leader whose Paddock reads room nodes puts one in the link.
             room["pns"] = [pn]
-            room["members"][d]["v"] = PADDOCK_LEVEL
+            room["members"][d]["v"] = MAILBOX_LEVEL
         room["members"][d]["pt"] = pt
         _ensure_relays(shared)
         _send_join(room)
@@ -1123,7 +1134,10 @@ def _sync_pending(identity_hex, rid):
         out = []
         for e in room["chat"]:
             if e["mine"] and e.get("rc") and e["rc"].get(h) in ("pending", "waiting", "mailbox", "failed"):
-                kind, d = _chat_body(e)
+                body = _chat_body(room, e)
+                if body is None:
+                    continue
+                kind, d = body
                 # "i" stays outside: paddock_sync marks the ids it handed over as delivered.
                 out.append({"i": d["i"], "e": _seal(room, dict(d, t=kind))} if room.get("pq") else dict(d, t=kind))
         return out[-RESEND_MAX:]
@@ -1154,6 +1168,8 @@ def _sync_ingest(key_hex, rid, entries):
                 e = _open(room, e["e"]) if isinstance(e, dict) and isinstance(e.get("e"), (bytes, bytearray)) else None
             if isinstance(e, dict) and e.get("t") in ("msg", "quick"):
                 _on_chat(room, sender, src, e["t"], e)
+            elif isinstance(e, dict) and e.get("t") == "route":
+                _on_route(room, sender, src, e)
 
 
 def woke():
@@ -1228,6 +1244,7 @@ def reset_identity():
                 pass
         shutil.rmtree(os.path.join(base, "rooms"), ignore_errors=True)
         shutil.rmtree(os.path.join(base, "chat"), ignore_errors=True)
+        shutil.rmtree(os.path.join(base, "routes"), ignore_errors=True)
         shutil.rmtree(os.path.join(base, "lxmf"), ignore_errors=True)
         # Reticulum's own store keeps the room-mates' public keys and paths: gone too.
         shutil.rmtree(os.path.join(base, "rns", "storage"), ignore_errors=True)
@@ -1249,11 +1266,13 @@ def _room_json(r):
                         "bike": m["bike"], "isMe": m["hash"] == _g["my_hash"],
                         "isLeader": m["hash"] == r["leader"], "lat": m["lat"], "lon": m["lon"],
                         "speed": m["speed"], "bearing": m["bearing"], "fixAt": m["fixAt"],
-                        "heardAt": m["heardAt"]})
+                        "heardAt": m["heardAt"], "takesRoute": m.get("v", 0) >= ROUTE_LEVEL})
+    route = r.get("route")
     return {"id": r["id"], "name": r["name"], "link": _room_link(r), "state": r["state"],
             "iAmLeader": r["iAmLeader"], "leader": r["leader"], "createdAt": r["createdAt"],
             "lastActivity": r["lastActivity"], "unread": _unread(r), "last": _last(r),
-            "pq": bool(r.get("pq")), "members": members}
+            "pq": bool(r.get("pq")), "members": members,
+            "route": {k: route[k] for k in ("id", "title", "at", "points", "dist")} if route else None}
 
 
 def _rooms_json():
@@ -1366,6 +1385,7 @@ def _load_room(d):
             return None
         room["pq"] = d["pq"]
     _chat_load(room)
+    _route_load(room)
     return room
 
 
@@ -1457,6 +1477,7 @@ def _handle(message):
                       color=_color(body.get("color")), bike=_clean(body.get("bike"), 60),
                       pt=_pt(body.get("pt")) or sender.get("pt", ""), v=_lvl(body.get("v")))
         _broadcast_roster(room)
+        _route_catch_up(room, src)
         _save_room(room)
     elif kind == "leave" and room["iAmLeader"]:
         del room["members"][src]
@@ -1469,6 +1490,8 @@ def _handle(message):
             room["lastActivity"] = now
     elif kind in ("msg", "quick"):
         _on_chat(room, sender, src, kind, body)
+    elif kind == "route":
+        _on_route(room, sender, src, body)
     elif kind == "removed" and src == room["leader"] and not room["iAmLeader"]:
         _event("room_closed", "You were removed from %s." % room["name"], room)
         _drop_room(room)
@@ -1496,6 +1519,7 @@ def _on_join(room, src, body, message):
         _touch(room)
     room["members"][src]["heardAt"] = _now()
     _broadcast_roster(room)
+    _route_catch_up(room, src, again=not known)
     _save_room(room)
 
 
@@ -1596,7 +1620,7 @@ def _chat_load(room):
     for ln in lines:
         try:
             e = json.loads(ln)
-            if not (isinstance(e, dict) and isinstance(e["id"], str) and e["kind"] in ("text", "quick", "event")
+            if not (isinstance(e, dict) and isinstance(e["id"], str) and e["kind"] in ("text", "quick", "route", "event")
                     and isinstance(e["at"], int) and isinstance(e["rx"], int)):
                 continue
             room["chat"].append(e)
@@ -1634,7 +1658,8 @@ def _chat_add(room, e):
     room["idx"][e["from"] + ":" + e["id"]] = e
     appended = i == len(c) - 1
     if len(c) > CHAT_KEEP:
-        old = c.pop(0)
+        # Never the room's route: late joiners get it from this entry.
+        old = c.pop(1 if c[0]["id"] == (room.get("route") or {}).get("id") else 0)
         room["idx"].pop(old["from"] + ":" + old["id"], None)
         appended = False
     if appended:
@@ -1700,10 +1725,17 @@ def _chat_json(room, e):
                           "state": v} for h, v in rc.items()]} if e["mine"] and rc is not None else None)
     return {"id": e["id"], "from": e["from"], "name": name, "color": color, "mine": e["mine"],
             "kind": e["kind"], "text": e["text"], "quick": e["quick"], "lat": e["lat"], "lon": e["lon"],
-            "at": e["at"], "delivery": delivery}
+            "at": e["at"], "delivery": delivery,
+            "dist": e.get("dist"), "current": e["kind"] == "route" and (room.get("route") or {}).get("id") == e["id"]}
 
 
-def _chat_body(e):
+def _chat_body(room, e):
+    """(message kind, data) of one of my chat entries, or None: a route a newer one has replaced."""
+    if e["kind"] == "route":
+        route = room.get("route")
+        if not route or route["id"] != e["id"]:
+            return None
+        return "route", {"i": e["id"], "s": e["at"], "x": route["title"], "g": route["g"]}
     if e["kind"] == "text":
         return "msg", {"i": e["id"], "s": e["at"], "x": e["text"]}
     d = {"i": e["id"], "s": e["at"], "q": e["quick"]}
@@ -1715,17 +1747,19 @@ def _chat_body(e):
 def _chat_out(rid, e, hashes, via):
     """Thread body: one LXMF message per recipient. Holds no lock while LXMF works."""
     LXMF = _g["LXMF"]
-    kind, data = _chat_body(e)
     method = LXMF.LXMessage.PROPAGATED if via == "prop" else LXMF.LXMessage.DIRECT
     for h in hashes:
         with _lock:
             room = _g["rooms"].get(rid)
             m = room["members"].get(h) if room else None
+            body = _chat_body(room, e) if room else None
+        if room and body is None:
+            return
         track = (rid, e["id"], h, via)
         if m is None:
             _g["dlq"].append(track + ("failed",))
             continue
-        _send(room, h, m["key"], kind, data, content=e["text"], method=method, track=track)
+        _send(room, h, m["key"], body[0], body[1], content=e["text"], method=method, track=track)
 
 
 def _dl_note(track, lxm, failed=False):
@@ -1931,6 +1965,188 @@ def _on_chat(room, sender, src, kind, body):
     _save_room(room)
 
 
+# ---------------------------------------------------------------- the room's route (DESIGN.md 3d)
+# The leader's track, kept apart from the chat in routes/<room>.json. Its chat entry (kind "route", id =
+# the route's id) carries the delivery states, so it travels, waits, rings and resends as a message does.
+
+def _route_file(rid):
+    return _path("routes/%s.json" % rid)
+
+
+def _pack_route(lat, lon, alt):
+    """Packed geometry: deltas of 1e-5 degrees (about a metre) and of whole metres, deflated."""
+    def deltas(values):
+        out, last = [], 0
+        for v in values:
+            out.append(v - last)
+            last = v
+        return out
+    return zlib.compress(_msgpack().packb([deltas([int(round(v * 1e5)) for v in lat]),
+                                           deltas([int(round(v * 1e5)) for v in lon]),
+                                           deltas([int(round(v)) for v in alt])]), 9)
+
+
+def _unpack_route(blob):
+    """(lat, lon, alt) of a packed route, or None: damaged, too big, or not on this planet."""
+    try:
+        if not isinstance(blob, (bytes, bytearray)) or len(blob) > ROUTE_MAX_BYTES:
+            return None
+        z = zlib.decompressobj()
+        raw = z.decompress(bytes(blob), ROUTE_MAX_RAW)
+        if z.unconsumed_tail or not z.eof:
+            return None
+        columns = _msgpack().unpackb(raw)
+        out = []
+        for column, scale in zip(columns, (1e5, 1e5, 1)):
+            total, values = 0, []
+            for d in column:
+                if not isinstance(d, int):
+                    return None
+                total += d
+                values.append(total / scale)
+            out.append(values)
+        lat, lon, alt = out
+        if not 2 <= len(lat) <= ROUTE_MAX_POINTS or len(lon) != len(lat) or len(alt) not in (0, len(lat)):
+            return None
+        if not all(-90 <= v <= 90 for v in lat) or not all(-180 <= v <= 180 for v in lon):
+            return None
+        return lat, lon, alt
+    except Exception:
+        return None
+
+
+def _route_meters(lat, lon):
+    total = 0.0
+    for i in range(1, len(lat)):
+        a, b = math.radians(lat[i - 1]), math.radians(lat[i])
+        h = math.sin((b - a) / 2) ** 2 + math.cos(a) * math.cos(b) * math.sin(math.radians(lon[i] - lon[i - 1]) / 2) ** 2
+        total += 12742000 * math.asin(math.sqrt(min(1.0, h)))
+    return int(total)
+
+
+def _set_route(room, rid_, title, at, blob, line):
+    room["route"] = {"id": rid_, "title": title, "at": at, "g": bytes(blob), "points": len(line[0]),
+                     "dist": _route_meters(line[0], line[1])}
+    try:
+        os.makedirs(_path("routes"), exist_ok=True)
+        p = _route_file(room["id"])
+        with open(p + ".tmp", "w") as f:
+            json.dump({"id": rid_, "title": title, "at": at, "g": base64.b64encode(bytes(blob)).decode()}, f)
+        os.replace(p + ".tmp", p)
+    except OSError as e:
+        print("route write failed: %r" % (e,))
+
+
+def _route_load(room):
+    try:
+        with open(_route_file(room["id"])) as f:
+            d = json.load(f)
+        blob = base64.b64decode(d["g"])
+        line = _unpack_route(blob)
+        if line and _hexs(d["id"], 16) and isinstance(d["at"], int):
+            room["route"] = {"id": d["id"], "title": _clean(d["title"], 80, "Route"), "at": d["at"], "g": blob,
+                             "points": len(line[0]), "dist": _route_meters(line[0], line[1])}
+    except OSError:
+        pass
+    except Exception as e:
+        print("route unreadable, ignored: %r" % (e,))
+
+
+def _route_entry(room):
+    """The chat entry of the current route (None: no route, or the chat has dropped it)."""
+    route = room.get("route")
+    return room["idx"].get(room["leader"] + ":" + route["id"]) if route else None
+
+
+def _route_catch_up(room, h, again=False):
+    """Leader, under _lock: a rider who joined, or whose Paddock now takes routes, gets the current one.
+    again: they joined anew, so whatever they had of it is gone."""
+    e, m = _route_entry(room), room["members"].get(h)
+    if not e or e.get("rc") is None or not m or m.get("v", 0) < ROUTE_LEVEL or (h in e["rc"] and not again):
+        return
+    e["rc"][h] = "pending"
+    _g["pend"][(room["id"], e["id"], h)] = time.time()
+    _chat_rewrite(room)
+    threading.Thread(target=_chat_out, args=(room["id"], dict(e), [h], "direct"), daemon=True).start()
+
+
+def share_route(room_id, title, geometry):
+    """The leader's route for the room. geometry: JSON {"lat": [], "lon": [], "alt": []} (alt may be empty
+    or hold nulls: then none is sent)."""
+    try:
+        g = json.loads(geometry)
+        lat, lon, alt = g["lat"], g["lon"], g.get("alt") or []
+        if len(alt) != len(lat) or any(v is None for v in alt):
+            alt = []
+        blob = _pack_route(lat, lon, alt)
+        line = _unpack_route(blob) if len(lat) == len(lon) else None
+    except Exception:
+        line = None
+    if line is None:
+        return json.dumps({"ok": False, "error": "This route cannot be shared: it is empty, damaged or too long."})
+    with _lock:
+        room = _g["rooms"].get(room_id)
+        if not _g["started"] or not room or room["state"] != "active":
+            return json.dumps({"ok": False, "error": "This room is not ready yet."})
+        if not room["iAmLeader"]:
+            return json.dumps({"ok": False, "error": "Only the leader can share a route."})
+        old = _route_entry(room)
+        if old:
+            old["rc"] = None  # replaced: never sent again
+            _chat_rewrite(room)
+        me = room["members"][_g["my_hash"]]
+        title = _clean(title, 80, "Route")
+        i, at = os.urandom(8).hex(), _ms()
+        _set_route(room, i, title, at, blob, line)
+        # Only riders whose Paddock takes routes: an older one would report it delivered and drop it.
+        others = [m["hash"] for m in _others(room) if m.get("v", 0) >= ROUTE_LEVEL]
+        e = {"id": i, "from": me["hash"], "name": me["name"], "color": me["color"], "kind": "route",
+             "text": "Route: " + title, "quick": None, "lat": None, "lon": None, "at": at, "rx": _next_rx(room),
+             "mine": True, "rc": {h: "pending" for h in others}, "dist": room["route"]["dist"]}
+        _chat_add(room, e)
+        _touch(room)
+        _save_room(room)
+        t = time.time()
+        for h in others:
+            _g["pend"][(room_id, i, h)] = t
+        threading.Thread(target=_chat_out, args=(room_id, dict(e), others, "direct"), daemon=True).start()
+        return json.dumps({"ok": True})
+
+
+def route(room_id):
+    """The room's current route with its points, for the app to open."""
+    with _lock:
+        room = _g["rooms"].get(room_id)
+        r = room.get("route") if room else None
+        line = _unpack_route(r["g"]) if r else None
+    if line is None:
+        return json.dumps({"ok": False, "error": "This room has no route."})
+    return json.dumps({"ok": True, "id": r["id"], "title": r["title"], "lat": line[0], "lon": line[1], "alt": line[2]})
+
+
+def _on_route(room, sender, src, body):
+    if src != room["leader"] or room["iAmLeader"]:
+        return  # only the leader's route is the room's route
+    i = _hexs(body.get("i"), 16)
+    if not i or (src + ":" + i) in room["idx"]:
+        return
+    line = _unpack_route(body.get("g"))
+    if line is None:
+        return
+    now = _ms()
+    s = body.get("s")
+    at = int(s) if isinstance(s, (int, float)) and not isinstance(s, bool) and 0 < s <= now + 60000 else now
+    title = _clean(body.get("x"), 80, "Route")
+    # A mailbox copy of an older route may arrive after the newer one: it never takes its place.
+    if not room.get("route") or at >= room["route"]["at"]:
+        _set_route(room, i, title, at, body["g"], line)
+    _chat_add(room, {"id": i, "from": src, "name": sender["name"], "color": sender["color"], "kind": "route",
+                     "text": "Route: " + title, "quick": None, "lat": None, "lon": None, "at": at,
+                     "rx": _next_rx(room), "mine": False, "rc": None, "dist": _route_meters(line[0], line[1])})
+    _touch(room)
+    _save_room(room)
+
+
 # ---------------------------------------------------------------- propagation node (mailbox)
 
 class _PNHandler:
@@ -2006,7 +2222,7 @@ def _target_pn(rid, dest_hex):
     """Where a mailbox copy for dest_hex goes: the room's node if they understand room nodes."""
     room = _g["rooms"].get(rid)
     m = room["members"].get(dest_hex) if room else None
-    if room and room.get("pns") and m and m.get("v", 0) >= PADDOCK_LEVEL:
+    if room and room.get("pns") and m and m.get("v", 0) >= MAILBOX_LEVEL:
         return room["pns"][0]
     return _g.get("home_pn") or _preferred_pn()
 

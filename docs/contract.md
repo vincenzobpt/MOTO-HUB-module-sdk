@@ -196,5 +196,6 @@ the KDoc of `MotoHubModuleContract`.
 | 49 | `ModuleDashboardFrames` (a dashboard listener that also counts the video frames its encoder produced, so the app can tell a picture that reaches the screen from one that does not, and rebuild the scene; new type only, implement it only when the class resolves) | 0.1.76 |
 | 50 | `ModuleStatus`, `ModuleStatusState`, `ModuleStatusLevel` (how a module is doing, drawn on its card in Settings ▸ Modules all the time: a level that picks the colour, a label and an optional detail line; new type only) | 0.1.77 |
 | 51 | `MotoHubModuleHost.pushToken`, `ModulePushReceiver` (a doorbell: this install's Firebase Cloud Messaging token for the module to share, and the data of a push sent to it with `"m"` = the module's id, for the module to show as a notification; an append on the app's side, catch `LinkageError` on an older app, and a new type) | 0.1.77 |
+| 52 | `ModuleRouteImport` (a route handed to the rider: a line saved among their NAV routes, with turns from its shape, and previewed; a second call with the same key replaces it. An optional interface of the app's host: reach it with `as?`, by name first to keep loading into older apps) | 0.1.80 |
 
 This repository tags every contract release as `contract-<n>`.

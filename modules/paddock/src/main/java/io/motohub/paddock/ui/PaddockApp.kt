@@ -40,6 +40,7 @@ private sealed interface Screen {
     data object CreateRoom : Screen
     data class Invite(val id: String) : Screen
     data class Chat(val id: String) : Screen
+    data class ShareRoute(val id: String) : Screen
     data class Join(val paste: Boolean) : Screen
     data object Privacy : Screen
     data object Settings : Screen
@@ -92,7 +93,7 @@ fun PaddockApp(
         val kept = ArrayList<Screen>(stack.size)
         for (s in stack) {
             val gone = (s is Screen.Room && state.room(s.id) == null) || (s is Screen.Invite && state.room(s.id) == null) ||
-                (s is Screen.Chat && state.room(s.id) == null)
+                (s is Screen.Chat && state.room(s.id) == null) || (s is Screen.ShareRoute && state.room(s.id) == null)
             if (!gone) kept.add(s)
         }
         if (kept.size != stack.size) stack = kept
@@ -158,6 +159,7 @@ fun PaddockApp(
                                 controller, r, state.riding, state.myHash, slot,
                                 onInvite = { push(Screen.Invite(top.id)) },
                                 onChat = { push(Screen.Chat(top.id)) },
+                                onShareRoute = { push(Screen.ShareRoute(top.id)) },
                                 onToast = showToast,
                                 onBack = back
                             )
@@ -165,6 +167,11 @@ fun PaddockApp(
                         is Screen.Chat -> {
                             val r = state.room(top.id)
                             if (r != null) ChatScreen(controller, r, slot, showToast, back)
+                        }
+                        is Screen.ShareRoute -> {
+                            val r = state.room(top.id)
+                            // Not back(): with the confirmation open it would only close that.
+                            if (r != null) ShareRouteScreen(controller, r, slot, { stack = stack.dropLast(1) }, back)
                         }
                         is Screen.EditProfile -> ProfileScreen(
                             if (top.firstTime) null else p,
