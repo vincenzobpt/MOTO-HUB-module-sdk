@@ -68,8 +68,9 @@ class ModuleFeature(
 | `ROUTE_ACTION` | On a route's preview, as an action on that route (contract 14). |
 | `TRIPS_HEADER` | A key with your `title` at the top of Trips (contract 14): the way in to what your module **made from the rides**, its own list of them. Not a status light and not a way to your settings: use [`ModuleLiveStatus`](#something-live-modulelivestatus) and `MODULES` for those. |
 | `NAV_PANEL` | A key with your `title` on the NAV map (contract 32) that opens a panel over the bottom of the map, the map still alive above. The app draws the key and the panel's frame; your `screen` fills it and its `onBack` closes it. For something glanced at while the map is open. Phone only. |
+| `DASHBOARD_EDITOR` | The dashboard editor (contract 53): **New dash** and **Edit in Dash** on the app's Dashboards page and in the community open your `screen` full-screen. One editor at a time: the first module that declares it. See [`ModuleDashboards`](#editing-dashboards-moduledashboards). |
 
-For the last three, `host.openedFor()` says which ride or route; see
+For `RIDE_ACTION` and `ROUTE_ACTION`, `host.openedFor()` says which ride or route; see
 [rides-and-scene.md](rides-and-scene.md#actions-on-one-ride-or-route).
 
 `features()` is called again after every install, so the list can depend on state. It must be
@@ -557,6 +558,31 @@ fix, at most ten seconds old, for one that follows the rider. These need ADV-SOL
 
 ---
 
+## A route for the rider: `ModuleRouteImport`
+
+Contract 52: a track from your module (the one a group follows, say) saved among the rider's own
+routes, with turn instructions from its shape as for an imported GPX file, and previewed in the
+NAV. The rider starts it from there. The app's host implements it:
+
+```kotlin
+interface ModuleRouteImport {
+    fun openRoute(
+        key: String, title: String,
+        latitudes: DoubleArray, longitudes: DoubleArray, altitudesMeters: DoubleArray
+    ): Boolean                                     // call it from the rider's tap, on any thread
+}
+
+val routes = host as? ModuleRouteImport            // null: no such door on this app
+```
+
+A second call with the same `key` replaces the route saved before. `altitudesMeters` is empty when
+unknown, otherwise one per point. `false`, and nothing saved, when the line is not a route: fewer
+than two points, arrays that do not pair up, more than `MAX_POINTS` (50 000), or a position that
+does not exist. A module that calls it declares contract **52** (ADV-SOLO 0.1.80 or later); to keep
+loading on an older app, look the class name up (`Class.forName`) before naming the type.
+
+---
+
 ## The rider's Mapbox account: `ModuleMapboxAccount`
 
 Contract 36 lets a module hand the app the rider's own Mapbox token. With one, the 3D POV (the trip
@@ -577,6 +603,35 @@ answer from memory, never from the network. Only `pk.` tokens reach the page, an
 them in its logs. If Mapbox GL JS cannot be reached or the style fails, the page falls back on the
 app's own map. The [MapOpt module](../modules/mapopt) is the complete reference: token check,
 sealed storage, an on/off switch and a monthly meter. Needs ADV-SOLO 0.1.48 or later.
+---
+
+## Editing dashboards: `ModuleDashboards`
+
+Contract 53: for a module that **is** a dashboard editor. The module's dashboards are the ones the
+app lists, selects and draws on the motorcycle: one list, no copy to keep in step. A dashboard
+crosses as its `.mhd` file, and every install passes the same checks as a file the rider imports.
+Declare a feature with `ModuleFeaturePlacement.DASHBOARD_EDITOR` and reach the interface from the
+host:
+
+```kotlin
+val dashboards = host as? ModuleDashboards         // null: no such door on this app
+```
+
+| `ModuleDashboards` | |
+|---|---|
+| `list()` | The dashboards the rider added, newest first. `madeInDash`: it carries a `look.json`. |
+| `read(id)` | The stored `.mhd`, never with the rider's photos laid over it. |
+| `install(bytes, replacing)` | Validates and keeps it, without selecting it. `replacing` is the id before a rename: for the rider's own Dash file their choices move to the new id; a community or built-in dashboard is kept and the edit becomes a copy. |
+| `delete(id)` | Removes a dashboard the rider added. |
+| `version()` | Changes whenever the list does. |
+| `motorcycleScreen()` | Size and shape (`RECT`, `ROUND`, `ROUNDED`) of the motorcycle's screen, or null when never learned. |
+| `previewOnMotorcycle(bytes)` | A draft on the motorcycle's screen, gone after 45 seconds unless sent again. Null when shown, otherwise why not. It waits for the screen: call it off the main thread. |
+| `stopPreview()` | Back to the rider's dashboard. The app also does this when the editor closes. |
+| `phoneApps()` | The apps a dock button can open, as JSON. |
+| `opened()` | What the rider opened the editor on: their own dashboard (id), a community one (bytes) or a new one. Read it when your screen opens. |
+
+A module that declares the editor declares contract **53** and needs ADV-SOLO 0.1.80 or later.
+
 ---
 
 ## Adding to another module: `ModuleExtensions` and `ModuleBridge`
