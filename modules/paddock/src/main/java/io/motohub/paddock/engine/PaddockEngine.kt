@@ -202,6 +202,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
                 relaysOn = wanted
                 log(if (wanted) "relays connected" else "relays dropped until needed")
             }
+            json.optJSONArray("notes")?.let { notes -> for (i in 0 until notes.length()) log(notes.optString(i)) }
             if (inFront && !wasInFront) module.callAttr("woke")
             holdOutbox(json.optBoolean("holding"), inFront)
             // Contract 51: my token to the rooms, their wakes to the push service, and "I am here" to

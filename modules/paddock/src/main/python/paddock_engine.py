@@ -36,7 +36,9 @@ _g = {"started": False, "events": [], "rooms": {}, "riding": None, "profile": No
       "net_on": True, "parked": [],
       # Push doorbell (MOTO-HUB contract 51): my FCM token, wakes for Kotlin to send, and the riders
       # I rang (hash -> (room id, time)) so their return is noticed at once.
-      "push_token": "", "wakes": collections.deque(), "rung": {}, "woke_at": {}}
+      "push_token": "", "wakes": collections.deque(), "rung": {}, "woke_at": {},
+      # Lines for logcat (python.log is unreadable on release builds): poll() hands them to Kotlin.
+      "notes": collections.deque(maxlen=50)}
 # Announce-handler threads touch only the propagation-node list, under this small lock (never _lock).
 _pn_lock = threading.Lock()
 # Mailbox jobs (see _pn_job): the only code that changes LXMF's outbound node after start.
@@ -609,8 +611,11 @@ def start(storage, node_host, node_port, name, color, bike):
         RNS.Transport.STAMP_PRS = False
         RNS.Transport.STAMP_LRS = False
         # On Android RNS computes stamps with multiprocessing "fork": forking MOTO-HUB's own process.
-        # Should a stamp ever be needed anyway, compute it on this thread instead.
-        RNS.Stamps.job_android = RNS.Stamps.job_simple
+        # Should a stamp ever be needed anyway, compute it on this thread instead, on a leash
+        # (paddock_stamps: mailbox stamps kept a core busy all night).
+        import paddock_stamps
+        RNS.Stamps.job_android = paddock_stamps.guard(
+            RNS.Stamps.job_simple, RNS.Stamps.cancel_work, lambda: _g["net_on"], _note)
         RNS.Reticulum(configdir=_path("rns"), logdest=RNS.LOG_FILE)
 
         idp = _path("identity")
@@ -930,11 +935,20 @@ def poll():
         wakes = []
         while _g["wakes"]:
             wakes.append(_g["wakes"].popleft())
+        notes = []
+        while _g["notes"]:
+            notes.append(_g["notes"].popleft())
         call, call_events = _g["voice"].state()
         return json.dumps({"me": {"hash": _g["my_hash"], "online": _online(), "node": _g["node"],
                                   "since": _g["since"]},
                            "riding": _g["riding"], "rooms": _rooms_json(), "events": events + call_events,
-                           "call": call, "wakes": wakes, "holding": _holding()})
+                           "call": call, "wakes": wakes, "holding": _holding(), "notes": notes})
+
+
+def _note(text):
+    """A line for logcat, from any thread; also in python.log."""
+    print(text)
+    _g["notes"].append(text)
 
 
 # ---------------------------------------------------------------- voice (paddock_voice.py)
@@ -1049,6 +1063,10 @@ def set_online(on):
     for name, h, p, room in parked:
         threading.Thread(target=_add_relay, args=(name, h, p, room), daemon=True).start()
     print("relays back: %d" % len(parked))
+    with _pn_cv:
+        held, _g["held_sends"] = _g.get("held_sends", []), []
+    for job in held:
+        _pn_job(*job)
 
 
 def _holding():
@@ -2272,6 +2290,12 @@ def _pn_worker():
                 _apply_pn()
                 _pn_cv.wait()
             kind, pn, arg = _pn_jobs.popleft()
+            if kind == "send" and not _g["net_on"]:
+                # Relays parked: it could not leave, and its stamp would burn a core for minutes.
+                # set_online(True) queues it again.
+                _g.setdefault("held_sends", []).append((kind, pn, arg))
+                _note("mailbox copy held until the relays are back")
+                continue
             _g["pn_busy"] = True
         try:
             node = bytes.fromhex(pn)
