@@ -235,8 +235,13 @@ object MotoHubModuleContract {
      *    implements and a module reaches with `as?` - or by name first, to keep loading into older
      *    apps: a line saved among the rider's routes, with turns from its shape, and previewed in
      *    the NAV (Paddock: the track a room's leader shares). New type only; the minimum stays at 3.
+     * 53: the rider's dashboards, for an editor. ModuleDashboards, an optional interface the host implements
+     *    (reached with `as?`): list, read without the rider's photos, install (a rename moves the rider's
+     *    choices to the new id), delete, the motorcycle's screen, a live draft on it, the phone's apps, and
+     *    what the editor was opened on; ModuleFeaturePlacement.DASHBOARD_EDITOR, where the app opens it
+     *    (Dashboards: New dash, Edit in Dash). New types and an enum entry; the minimum stays at 3.
      */
-    const val CONTRACT_VERSION = 52
+    const val CONTRACT_VERSION = 53
 
     /**
      * The oldest contract this app can still run.

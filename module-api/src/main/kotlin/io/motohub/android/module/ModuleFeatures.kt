@@ -81,7 +81,14 @@ enum class ModuleFeaturePlacement {
      * [ModuleFeature.description]. A tap opens [ModuleFeature.screen] full-screen, as a feature
      * opened from Modules, and its onBack returns to the NAV.
      */
-    NAV_MENU
+    NAV_MENU,
+
+    /**
+     * The dashboard editor (contract 53): the app offers "New dash" on its Dashboards page and "Edit in Dash" on a
+     * dashboard made in Dash, there and in the community, and opens [ModuleFeature.screen] full-screen.
+     * [ModuleDashboards.opened] says on what. One editor at a time: the first module that declares it.
+     */
+    DASHBOARD_EDITOR
 }
 
 /**
