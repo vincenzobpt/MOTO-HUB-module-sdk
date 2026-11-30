@@ -154,8 +154,12 @@ internal class PushReceiver(private val storage: File, private val notifier: Not
         val room = runCatching { JSONObject(File(storage, "rooms/$roomId.json").readText()) }.getOrNull() ?: return false
         val roomName = room.optString("name").ifBlank { "Paddock" }
         val members = room.optJSONArray("members")
-        val name = (0 until (members?.length() ?: 0)).map { members!!.getJSONObject(it) }
-            .firstOrNull { it.optString("hash").startsWith(from) }?.optString("name")?.ifBlank { null } ?: "A rider"
+        val sender = (0 until (members?.length() ?: 0)).map { members!!.getJSONObject(it) }
+            .firstOrNull { it.optString("hash").startsWith(from) }
+        val name = sender?.optString("name")?.ifBlank { null } ?: "A rider"
+        // Messages and calls come only from members. A rider removed from the room still knows its id and
+        // the tokens: ignored, with a silent note (a push that shows nothing makes Android delay the next).
+        if ((kind == "msg" || kind == "call") && sender == null) return notifier.postIgnored(roomName)
         Push.attach(storage)
         val now = System.currentTimeMillis()
         // The link carries the leader's token: anyone holding it could ring "join" again and again.
@@ -164,7 +168,9 @@ internal class PushReceiver(private val storage: File, private val notifier: Not
         Push.remember(Push.Wake(roomId, from, kind, now, name))
         return when (kind) {
             "msg" -> notifier.postWakeMessage(roomId, roomName, name)
-            "call" -> notifier.postWakeCall(roomId, roomName, name)
+            // A ring still on screen is not started over (pushes in a row would ring for ever); once it is
+            // tapped, answered or timed out, the next call rings again.
+            "call" -> notifier.callShown() || notifier.postWakeCall(roomId, roomName, name)
             // Not a member yet, so no name: opening the room reconnects Paddock and lets them in.
             "join" -> {
                 if (joinAlreadyRung) return true

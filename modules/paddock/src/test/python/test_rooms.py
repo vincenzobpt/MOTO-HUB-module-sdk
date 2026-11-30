@@ -93,4 +93,73 @@ assert [e["text"] for e in room["chat"]] == ["late from the mailbox", "read befo
 got = json.loads(E.newest_unread(room["id"]))["messages"]
 assert [m["text"] for m in got] == ["late from the mailbox"], got
 
+
+def entry(who, name):
+    return {"d": dest(who), "k": who.get_public_key().hex(), "name": name}
+
+
+# 7. An older roster that waited in a mailbox never puts back a rider removed since; also after a restart.
+r = E._new_room(os.urandom(16).hex(), "Order", dest(boss), boss.get_public_key().hex(), "paddock://join?v=2", False)
+older = {"n": "Order", "l": dest(boss), "s": 1000, "m": [entry(boss, "Boss"), entry(me, "Me"), entry(ex, "Ex")]}
+newer = dict(older, s=2000, m=[entry(boss, "Boss"), entry(me, "Me")])
+E._on_roster(r, newer)
+E._on_roster(r, older)
+assert dest(ex) not in r["members"], "an old roster put a removed rider back"
+with open(E._room_file(r["id"])) as f:
+    assert E._load_room(json.load(f))["roster_s"] == 2000
+
+# 7b. The leader's clock set back: its next roster is still newer than the last one.
+lead = E._new_room(os.urandom(16).hex(), "Clock", dest(me), E._g["key"], "paddock://join?v=2", True)
+lead["roster_s"] = E._ms() + 3600 * 1000  # written while the clock was an hour ahead
+first = E._roster_payload(lead)["s"]
+assert E._roster_payload(lead)["s"] > first, "a roster after a clock change looks older than the last"
+
+# 8. A late leave does not take out a rider who joined again; a late join does not bring back one who left.
+room = E._new_room(os.urandom(16).hex(), "Order2", dest(me), E._g["key"], "paddock://join?v=2", True)
+
+
+def join_at(who, s):
+    E._handle(Msg(who, {"t": "join", "r": room["id"], "k": who.get_public_key().hex(), "name": "F", "s": s}))
+
+
+join_at(friend, 1000)
+E._handle(Msg(friend, {"t": "leave", "r": room["id"], "s": 2000}))
+assert dest(friend) not in room["members"]
+join_at(friend, 1500)
+assert dest(friend) not in room["members"], "a join older than the leave brought the rider back"
+join_at(friend, 3000)
+E._handle(Msg(friend, {"t": "leave", "r": room["id"], "s": 2500}))
+assert dest(friend) in room["members"], "a leave older than the new join took the rider out"
+with open(E._room_file(room["id"])) as f:
+    saved = E._load_room(json.load(f))
+assert saved["left"] == {dest(friend): 2000} and saved["members"][dest(friend)]["in"] == 3000, saved
+
+# 9. A hello that changes nothing (every member at every start) answers only its sender, and DIRECT:
+# mailbox copies cost a proof-of-work stamp each. A changed profile goes to everyone, still DIRECT.
+join_at(boss, 3000)
+sent.clear()
+E._handle(Msg(friend, {"t": "hello", "r": room["id"], "name": "F"}))
+assert sent == [(dest(friend), "roster", False)], sent
+sent.clear()
+E._handle(Msg(friend, {"t": "hello", "r": room["id"], "name": "F2"}))
+assert sorted(sent) == sorted([(dest(friend), "roster", False), (dest(boss), "roster", False)]), sent
+
+# 10. My push token comes back from the room files: set_push_token at start has nothing new to send.
+E._g["push_token"] = "t" * 30
+tok_room = E._new_room(os.urandom(16).hex(), "Token", dest(me), E._g["key"], "paddock://join?v=2", True)
+E._save_room(tok_room)
+E._g["push_token"] = ""
+with open(E._room_file(tok_room["id"])) as f:
+    E._load_room(json.load(f))
+assert E._g["push_token"] == "t" * 30, E._g["push_token"]
+sent.clear()
+E.set_push_token("t" * 30)
+assert sent == [], "an unchanged token was sent to the rooms again: " + repr(sent)
+
+# 11. A relay a link names may not point into the rider's own network, however it is written.
+for host in ("127.1", "2130706433", "localhost.", "10.0.0.1"):
+    assert not E._resolves_public(host, 4242), host
+# Without a network the name cannot be looked up: the relay is kept (connected when the network is back).
+assert E._resolves_public("no-such-relay.invalid", 4242)
+
 print("rooms self-check: ok")

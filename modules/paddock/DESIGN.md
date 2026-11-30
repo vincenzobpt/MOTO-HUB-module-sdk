@@ -78,6 +78,7 @@ Possessing the link = invited. Show it only to people you ride with.
 | `hello` | member → leader | profile changed: `name, color, bike` | DIRECT |
 | `leave` | member → leader | — | DIRECT, then mailbox |
 | `close` | leader → every member | — | DIRECT, then mailbox |
+| — | — | `join`, `roster`, `leave` also carry `s` (epoch ms when written): a copy that waited in a mailbox and is older than the last roster, or than the rider's last leave/join, is ignored. Older Paddocks send none: accepted as before. | — |
 | `pos` | member → every other member | `FIELD_TELEMETRY (0x02)` = Sideband Telemeter (time + location), packed exactly like Columba's `TelemeterCodec.kt` / Sideband's `sense.py` | OPPORTUNISTIC |
 
 - Before the first message to someone: `RNS.Identity.remember(...)` their public key (we have it

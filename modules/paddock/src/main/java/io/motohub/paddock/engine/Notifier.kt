@@ -172,6 +172,37 @@ internal class Notifier(private val context: Context) {
         }.getOrDefault(false)
     }
 
+    /** A call notification is on screen: a push's ring, or VoiceCall's own (same id: ringing or in a call). */
+    fun callShown(): Boolean =
+        runCatching { manager?.activeNotifications?.any { it.id == WAKE_CALL_ID } == true }.getOrDefault(false)
+
+    /**
+     * A push from someone who is not in [roomName] (a removed rider): no sound, no screen, one notification
+     * replaced by the next, so the push still shows something and nobody can ring this phone with it.
+     */
+    fun postIgnored(roomName: String): Boolean {
+        val manager = manager ?: return false
+        return runCatching {
+            manager.createNotificationChannel(
+                NotificationChannel(QUIET_CHANNEL, "Paddock ignored rings", NotificationManager.IMPORTANCE_MIN)
+                    .apply { description = "Rings from riders who are no longer in your rooms" }
+            )
+            val icon = context.resources.getIdentifier("ic_notification", "drawable", context.packageName)
+                .takeIf { it != 0 } ?: android.R.drawable.stat_notify_chat
+            manager.notify(
+                IGNORED_ID,
+                Notification.Builder(context, QUIET_CHANNEL)
+                    .setSmallIcon(icon)
+                    .setContentTitle(roomName)
+                    .setContentText("Someone who is not in this room tried to ring you. Paddock ignored it.")
+                    .setAutoCancel(true)
+                    .setTimeoutAfter(IGNORED_SHOWN_MILLIS)
+                    .build()
+            )
+            true
+        }.getOrDefault(false)
+    }
+
     private var messagesCreated = false
 
     private fun messageId(roomId: String) = MESSAGES_BASE_ID + (roomId.hashCode() and 0x3FF)
@@ -189,5 +220,8 @@ internal class Notifier(private val context: Context) {
         const val WAKE_CALL_ID = 47_090
         // The caller keeps dialling 90 s (paddock_voice.WOKEN_RING_S).
         const val WAKE_CALL_MILLIS = 90_000L
+        const val QUIET_CHANNEL = "paddock_ignored"
+        const val IGNORED_ID = 47_095
+        const val IGNORED_SHOWN_MILLIS = 10 * 60_000L
     }
 }

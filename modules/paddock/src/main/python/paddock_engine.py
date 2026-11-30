@@ -24,6 +24,8 @@ import time
 import urllib.parse
 import zlib
 
+import paddock_stamps
+
 _lock = threading.RLock()
 _g = {"started": False, "events": [], "rooms": {}, "riding": None, "profile": None,
       "dlq": collections.deque(), "pns": [], "last_fetch": 0, "last_pn_eval": 0,
@@ -237,7 +239,9 @@ def _save_room(room):
             "lastActivity": room["lastActivity"], "readRx": room["readRx"],
             "relays": [list(r) for r in room.get("relays", [])], "pns": room.get("pns", []),
             "pq": room.get("pq", ""), "banned": room.get("banned", []),
-            "members": [dict({k: m.get(k, "") for k in ("hash", "key", "name", "color", "bike", "pt")}, v=m.get("v", 0))
+            "rosterS": room.get("roster_s", 0), "left": room.get("left", {}),
+            "members": [dict({k: m.get(k, "") for k in ("hash", "key", "name", "color", "bike", "pt")},
+                             v=m.get("v", 0), **{"in": m.get("in", 0)})
                         for m in room["members"].values()]}
     os.makedirs(_path("rooms"), exist_ok=True)
     p = _room_file(room["id"])
@@ -290,9 +294,11 @@ def _send(room, dest_hex, key_hex, kind, data=None, extra=None, opportunistic=Fa
         msg = LXMF.LXMessage(dest, _g["dest"], content, fields=fields,
                              desired_method=method or (LXMF.LXMessage.OPPORTUNISTIC if opportunistic
                                                        else LXMF.LXMessage.DIRECT))
+        # LXMF keeps one failed callback per message: every reaction to a failure goes in this list.
+        # They run inside the router's outbound lock: only start threads or append to deques there.
+        on_fail = []
         if mailbox and msg.desired_method == LXMF.LXMessage.DIRECT:
-            # Runs inside the router's outbound lock: only start a thread there.
-            msg.register_failed_callback(lambda m: threading.Thread(
+            on_fail.append(lambda m: threading.Thread(
                 target=_send, args=(room, dest_hex, key_hex, kind, data, extra),
                 kwargs={"method": LXMF.LXMessage.PROPAGATED}, daemon=True).start()
                 if _mailbox_known() else None)
@@ -308,16 +314,20 @@ def _send(room, dest_hex, key_hex, kind, data=None, extra=None, opportunistic=Fa
             if not target:
                 return failed()
             if chain:
+                # This node did not take it: the next one does, and only the last one's failure counts.
                 rest = list(chain)
-                msg.register_failed_callback(lambda m: threading.Thread(
+                on_fail.append(lambda m: threading.Thread(
                     target=_send, args=(room, dest_hex, key_hex, kind, data, extra),
                     kwargs={"content": content, "method": LXMF.LXMessage.PROPAGATED, "track": track,
                             "pn": rest[0], "chain": rest[1:]},
                     daemon=True).start())
         if track:
-            # Both callbacks run inside the router's outbound lock: never take _lock there.
+            # Runs inside the router's outbound lock: never take _lock there.
             msg.register_delivery_callback(lambda m: _dl_note(track, m))
-            msg.register_failed_callback(lambda m: _dl_note(track, m, True))
+            if not (msg.desired_method == LXMF.LXMessage.PROPAGATED and chain):
+                on_fail.append(lambda m: _dl_note(track, m, True))
+        if on_fail:
+            msg.register_failed_callback(lambda m: [f(m) for f in on_fail])
         if msg.desired_method == LXMF.LXMessage.PROPAGATED:
             _pn_job("send", target, msg)
         else:
@@ -332,21 +342,65 @@ def _others(room):
 
 
 def _roster_payload(room):
+    # "s": when the leader wrote it. A copy that waited in a mailbox may arrive after a newer roster:
+    # the member keeps the newest, so a removed rider is never put back by an old one. Always above the
+    # last one (saved with the room): a phone clock set back must not make every new roster look old.
+    room["roster_s"] = max(_ms(), room.get("roster_s", 0) + 1)
     return {"n": room["name"], "l": room["leader"], "x": _fmt_relays(room.get("relays") or _live_relays()),
-            "p": room.get("pns", []),
+            "p": room.get("pns", []), "s": room["roster_s"],
             "m": [{"d": m["hash"], "k": m["key"], "name": m["name"], "color": m["color"],
                    "bike": m["bike"], "pt": m.get("pt", ""), "v": m.get("v", 0)} for m in room["members"].values()]}
 
 
-def _broadcast_roster(room):
+def _broadcast_roster(room, mailbox=True, only=None):
+    """The roster to every other member (or to [only]). mailbox: a member offline now gets it from the
+    mailbox, which costs a proof-of-work stamp per copy (paddock_stamps): only for a change of who is in
+    the room. Profiles, relays and nodes reach the others DIRECT; a member coming back says hello and
+    gets the current roster then."""
+    payload = _roster_payload(room)
     for m in _others(room):
-        _send(room, m["hash"], m["key"], "roster", _roster_payload(room), mailbox=True)
+        if only is None or m["hash"] == only:
+            _send(room, m["hash"], m["key"], "roster", payload, mailbox=mailbox)
+
+
+PROFILE_KEYS = ("name", "color", "bike", "pt", "v")
+
+
+def _profile_of(m):
+    return tuple(m.get(k) for k in PROFILE_KEYS)
 
 
 def _send_join(room, method=None):
     leader = room["members"][room["leader"]]
-    _send(room, leader["hash"], leader["key"], "join", dict(_profile_entry(), k=_g["key"]), method=method)
+    # "s": a copy of this join that waited in a mailbox must not bring me back after I left.
+    _send(room, leader["hash"], leader["key"], "join", dict(_profile_entry(), k=_g["key"], s=_mono_ms()), method=method)
     room["last_try"] = _now()
+
+
+def _mono_ms():
+    """Epoch ms for a join or leave, never below the last one sent (kept on disk: a leave forgets its room).
+    The leader orders a rider's join and leave by it, so a clock set back must not make a new join look
+    older than the leave before it."""
+    p = _path("last_s")
+    try:
+        with open(p) as f:
+            last = int(f.read())
+    except (OSError, ValueError):
+        last = 0
+    s = max(_ms(), last + 1)
+    try:
+        with open(p + ".tmp", "w") as f:
+            f.write(str(s))
+        os.replace(p + ".tmp", p)
+    except OSError:
+        pass
+    return s
+
+
+def _stamp(body):
+    """The sender's "s" (epoch ms), or None from an older Paddock."""
+    s = body.get("s")
+    return s if isinstance(s, int) and not isinstance(s, bool) and s > 0 else None
 
 
 def _mail_join(room):
@@ -463,8 +517,24 @@ def _public_host(h):
     try:
         a = ipaddress.ip_address(h)
     except ValueError:
-        return h.lower() != "localhost" and not h.lower().endswith((".local", ".lan", ".home", ".localhost"))
+        h = h.lower().rstrip(".")
+        return h != "localhost" and not h.endswith((".local", ".lan", ".home", ".localhost"))
     return a.is_global
+
+
+def _resolves_public(host, port):
+    """False when the name resolves to an address that is not public. _public_host only reads the text:
+    "127.1", "2130706433" or a name pointing at 192.168.x pass it. A lookup that fails (no network yet,
+    in a tunnel) is no refusal: the interface resolves the name itself when the network is back, and the
+    room must keep its relays. Numeric forms resolve offline, so they stay refused. Blocks: never under _lock."""
+    try:
+        infos = socket.getaddrinfo(host, port, type=socket.SOCK_STREAM)
+    except OSError:
+        return True
+    try:
+        return all(ipaddress.ip_address(i[4][0].split("%")[0]).is_global for i in infos)
+    except ValueError:
+        return False
 
 
 def _valid_relays(items):
@@ -518,6 +588,10 @@ def _add_relay(name, host, port, room=False):
             return False
         _g["adding"].add((host, port))
     try:
+        if room and not _resolves_public(host, port):
+            # A room relay comes from a link or a roster: it may not point into the rider's own network.
+            print("room relay %s:%d refused: not a public address" % (host, port))
+            return False
         iface = TCPInterface.TCPClientInterface(RNS.Transport, {"name": name, "target_host": host, "target_port": port})
         iface.paddock_room = room
         RNS.Reticulum.get_instance()._add_interface(iface)
@@ -613,16 +687,26 @@ def start(storage, node_host, node_port, name, color, bike):
         # On Android RNS computes stamps with multiprocessing "fork": forking MOTO-HUB's own process.
         # Should a stamp ever be needed anyway, compute it on this thread instead, on a leash
         # (paddock_stamps: mailbox stamps kept a core busy all night).
-        import paddock_stamps
         RNS.Stamps.job_android = paddock_stamps.guard(
             RNS.Stamps.job_simple, RNS.Stamps.cancel_work, lambda: _g["net_on"], _note)
-        RNS.Reticulum(configdir=_path("rns"), logdest=RNS.LOG_FILE)
 
+        # Before Reticulum starts: a damaged key stops here, and nothing went out under another ID.
         idp = _path("identity")
-        ident = RNS.Identity.from_file(idp) if os.path.isfile(idp) else None
-        if ident is None:
+        if os.path.isfile(idp):
+            ident = RNS.Identity.from_file(idp)
+            if ident is None:
+                # Never silently a new one over it: the rider is told once, with the chance to restore the
+                # backup first. Set aside (kept, not deleted), so the next start can make a new ID: without
+                # a backup there would be no way out ("Forget my rider ID" needs a running engine).
+                os.replace(idp, idp + ".damaged")
+                raise ValueError("Your rider ID on this phone is damaged. If you saved it, restore it now "
+                                 "(Settings, Restore a rider ID). Then close MOTO-HUB completely and open it again: "
+                                 "without a restore, Paddock makes a new rider ID.")
+        else:
             ident = RNS.Identity()
-            ident.to_file(idp)
+            ident.to_file(idp + ".tmp")
+            os.replace(idp + ".tmp", idp)
+        RNS.Reticulum(configdir=_path("rns"), logdest=RNS.LOG_FILE)
         router = LXMF.LXMRouter(identity=ident, storagepath=_path("lxmf"), autopeer=False)
         dest = router.register_delivery_identity(ident)  # no display_name: nothing public
         router.register_delivery_callback(_on_message)
@@ -731,7 +815,7 @@ def _tell_rooms_about_me():
         if me:
             me.update(_profile_entry())
         if room["iAmLeader"]:
-            _broadcast_roster(room)
+            _broadcast_roster(room, mailbox=False)
         elif room["state"] == "active":
             leader = room["members"][room["leader"]]
             _send(room, leader["hash"], leader["key"], "hello", _profile_entry())
@@ -871,7 +955,8 @@ def leave_room(room_id):
             return delete_room(room_id)
         leader = room["members"][room["leader"]]
         # Mailbox too: a leader away now would otherwise keep me in the room for good.
-        _send(room, leader["hash"], leader["key"], "leave", mailbox=True)
+        # "s": a late copy must not take me out again if I join anew meanwhile.
+        _send(room, leader["hash"], leader["key"], "leave", {"s": _mono_ms()}, mailbox=True)
         _drop_room(room)
 
 
@@ -1358,8 +1443,8 @@ def _tick():
             # may still wait there.
             room["p_at"] = now
             room["pns"] = ([home] + [x for x in pns if x != home])[:ROOM_PNS_MAX]
+            _broadcast_roster(room, mailbox=False)
             _save_room(room)
-            _broadcast_roster(room)
     _apply_pn()
     live = _live_relays()
     for room in _g["rooms"].values():
@@ -1370,8 +1455,8 @@ def _tick():
                 and now - room.get("x_at", 0) >= 300):
             room["x_at"] = now
             room["relays"] = _valid_relays(live + old)[:ROOM_RELAYS_MAX]
+            _broadcast_roster(room, mailbox=False)
             _save_room(room)
-            _broadcast_roster(room)
     if now - _g.get("last_announce", 0) >= ANNOUNCE_EVERY_S:
         _announce()
 
@@ -1384,11 +1469,16 @@ def _load_room(d):
             members[m["hash"]] = _member(m["hash"], m["key"], m["name"], m["color"], m["bike"])
             members[m["hash"]]["pt"] = _pt(m.get("pt"))
             members[m["hash"]]["v"] = _lvl(m.get("v"))
+            members[m["hash"]]["in"] = _stamp({"s": m.get("in")}) or 0
     i_am_leader = bool(d["iAmLeader"])
     if (_g["my_hash"] not in members or d["leader"] not in members or not _hexs(d["id"], 32)
             or i_am_leader != (d["leader"] == _g["my_hash"]) or d["state"] not in ("joining", "active")):
         return None
     now = _now()
+    if not _g["push_token"]:
+        # The token the rooms already have: set_push_token at start then finds nothing new to tell them
+        # (a roster to every room at every start used to burn the hourly stamp budget).
+        _g["push_token"] = members[_g["my_hash"]]["pt"]
     members[_g["my_hash"]].update(_profile_entry())
     room = {"id": d["id"], "name": _clean(d["name"], 64, "Paddock"), "link": d["link"],
             "leader": d["leader"], "iAmLeader": i_am_leader, "state": d["state"],
@@ -1396,7 +1486,9 @@ def _load_room(d):
             "createdAt": int(d.get("createdAt") or now), "lastActivity": int(d.get("lastActivity") or now),
             "readRx": int(d.get("readRx") or 0), "rx": 0, "chat": [], "idx": {},
             "relays": _valid_relays(d.get("relays")), "pns": _valid_pns(d.get("pns")),
-            "banned": [h for h in d.get("banned") or [] if _hexs(h, 32)][-MAX_BANNED:]}
+            "banned": [h for h in d.get("banned") or [] if _hexs(h, 32)][-MAX_BANNED:],
+            "roster_s": _stamp({"s": d.get("rosterS")}) or 0,
+            "left": {h: s for h, s in (d.get("left") or {}).items() if _hexs(h, 32) and _stamp({"s": s})}}
     if d.get("pq"):
         # A post-quantum room never falls back to plain messages: a damaged secret drops the room.
         if not _hexs(d["pq"], 64) or _rid_of_secret(d["pq"]) != room["id"]:
@@ -1491,14 +1583,24 @@ def _handle(message):
         _event("room_closed", "The room was closed by %s." % sender["name"], room)
         _drop_room(room)
     elif kind == "hello" and room["iAmLeader"]:
+        before = _profile_of(sender)
         sender.update(name=_clean(body.get("name"), 40, sender["name"]),
                       color=_color(body.get("color")), bike=_clean(body.get("bike"), 60),
                       pt=_pt(body.get("pt")) or sender.get("pt", ""), v=_lvl(body.get("v")))
-        _broadcast_roster(room)
+        # Every member says hello at each start: the roster goes back to them, and to the others only
+        # when their profile changed.
+        _broadcast_roster(room, mailbox=False, only=None if _profile_of(sender) != before else src)
         _route_catch_up(room, src)
         _save_room(room)
     elif kind == "leave" and room["iAmLeader"]:
+        s = _stamp(body)
+        if s is not None and s < sender.get("in", 0):
+            return  # a late copy, written before this rider joined again
         del room["members"][src]
+        if s is not None:
+            left = {h: t for h, t in room.get("left", {}).items() if h != src}
+            left[src] = s
+            room["left"] = dict(list(left.items())[-MAX_BANNED:])
         _event("member_left", "%s left the room." % sender["name"], room)
         _touch(room)
         _broadcast_roster(room)
@@ -1523,20 +1625,35 @@ def _on_join(room, src, body, message):
         return  # a removed rider keeps the link: their ID may not come back with it
     if message.unverified_reason == _g["LXMF"].LXMessage.SIGNATURE_INVALID:
         return
+    s = _stamp(body)
+    if s is not None and s <= room.get("left", {}).get(src, 0):
+        return  # a copy that waited in a mailbox, older than this rider's leave
     known = src in room["members"]
     if not known and len(room["members"]) >= MAX_MEMBERS:
         return
     m = _member(src, key, body.get("name"), body.get("color"), body.get("bike"))
     m["pt"], m["v"] = _pt(body.get("pt")), _lvl(body.get("v"))
+    changed = not known
     if known:
         old = room["members"][src]
+        before = _profile_of(old)
         old.update(name=m["name"], color=m["color"], bike=m["bike"], pt=m["pt"] or old.get("pt", ""), v=m["v"])
+        changed = _profile_of(old) != before
     else:
         room["members"][src] = m
         _event("member_joined", "%s joined the room." % m["name"], room)
         _touch(room)
-    room["members"][src]["heardAt"] = _now()
-    _broadcast_roster(room)
+    joined = room["members"][src]
+    joined["heardAt"] = _now()
+    if s is not None:
+        joined["in"] = max(joined.get("in", 0), s)
+    if not known:
+        _broadcast_roster(room)  # who is in the room changed: everyone, mailbox too
+    else:
+        # A member asking again (a retry, a scan): the roster to them; the others only for a new profile.
+        _broadcast_roster(room, only=src)
+        if changed:
+            _broadcast_roster(room, mailbox=False)
     _route_catch_up(room, src, again=not known)
     _save_room(room)
 
@@ -1557,6 +1674,11 @@ def _on_roster(room, body):
         new[h]["pt"], new[h]["v"] = _pt(e.get("pt")), _lvl(e.get("v"))
     if _g["my_hash"] not in new or room["leader"] not in new:
         return
+    s = _stamp(body)
+    if s is not None:
+        if s < room.get("roster_s", 0):
+            return  # an older roster that waited in a mailbox: it may name a rider removed since
+        room["roster_s"] = s
     old = room["members"]
     for h, m in new.items():  # keep positions we already have
         if h in old:
@@ -2297,25 +2419,49 @@ def _pn_worker():
                 _note("mailbox copy held until the relays are back")
                 continue
             _g["pn_busy"] = True
+
+        def fetch(node_hex):
+            router.propagation_transfer_state = R.PR_IDLE
+            router.request_messages_from_propagation_node(_g["ident"])
+            time.sleep(0.3)
+            end = time.time() + PN_FETCH_WAIT_S
+            while time.time() < end and router.propagation_transfer_state in busy_fetch[1:]:
+                time.sleep(0.3)
+            print("mailbox %s: state %s" % (node_hex[:8], router.propagation_transfer_state))
+
         try:
             node = bytes.fromhex(pn)
             if RNS.Identity.recall(node) is None:
                 RNS.Transport.request_path(node)  # LXMF waits for the path itself (attempts, then fails)
             router.set_outbound_propagation_node(node)
-            until = time.time() + (PN_SEND_WAIT_S if kind == "send" else PN_FETCH_WAIT_S)
             if kind == "send":
                 router.handle_outbound(arg)
-                while time.time() < until and arg.state in busy_send:
+                # LXMF sends a copy to the node selected when its stamp is done, and a stamp takes
+                # minutes here: while it is made the node stays, and the wait counts from its end.
+                until = time.time() + PN_SEND_WAIT_S
+                hard = time.time() + paddock_stamps.MAX_JOB_S + 2 * PN_SEND_WAIT_S
+                while time.time() < min(until, hard) and arg.state in busy_send:
+                    if getattr(arg, "defer_propagation_stamp", False):
+                        # Meanwhile the mail waiting on this same node is read: no switch needed, and a
+                        # rider opening MOTO-HUB does not wait minutes for it.
+                        if _pn_take_fetch(pn):
+                            fetch(pn)
+                        until = time.time() + PN_SEND_WAIT_S
                     time.sleep(0.3)
             else:
-                router.propagation_transfer_state = R.PR_IDLE
-                router.request_messages_from_propagation_node(_g["ident"])
-                time.sleep(0.3)
-                while time.time() < until and router.propagation_transfer_state in busy_fetch[1:]:
-                    time.sleep(0.3)
-                print("mailbox %s: state %s" % (pn[:8], router.propagation_transfer_state))
+                fetch(pn)
         except Exception as e:
             print("mailbox job %s failed: %r" % (kind, e))
+
+
+def _pn_take_fetch(pn):
+    """Takes a queued read of node pn off the queue (True), or finds none."""
+    with _pn_cv:
+        for job in _pn_jobs:
+            if job[0] == "fetch" and job[1] == pn:
+                _pn_jobs.remove(job)
+                return True
+    return False
 
 
 def _pick_pn():

@@ -235,7 +235,9 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
             }
             if (riding) sendPositionIfDue(module)
             notifyNewMessages(module, next, inFront)
-            chatRoom?.let { room -> refreshChat(module, room, (next.room(room)?.unread ?: 0) > 0) }
+            // Read only while the rider can see it: a chat left open in the background keeps its unread,
+            // so the Ride page's badge and quick-message alert still say what came.
+            chatRoom?.let { room -> refreshChat(module, room, inFront && (next.room(room)?.unread ?: 0) > 0) }
             updateGroupRide(module, next)
         } catch (t: Throwable) {
             log("poll failed: ${t.javaClass.simpleName}")
@@ -774,6 +776,9 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
             // The rooms belong to the old ID: they are only removed from this phone (writeIdentity).
             // Leaving them would close the ones it leads for everyone.
             runCatching { engine?.callAttr("stop_ride") }
+            // Polling stops below, and with it the host's say on the relays: drop them now, or they stay
+            // connected (battery, and the old ID still answering) until MOTO-HUB restarts.
+            runCatching { engine?.callAttr("set_online", false) }
             writeIdentity(key)
             // Reticulum holds the old key in memory: nothing may go out until MOTO-HUB restarts.
             engine = null
@@ -809,7 +814,9 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
         runCatching { locations?.removeUpdates(locationListener) }
         runCatching { keepAlive?.close() }
         keepAlive = null
-        // Python itself cannot be stopped; it stays idle until the app's process ends.
+        // Python itself cannot be stopped; it stays idle until the app's process ends. Its relays can:
+        // without polling nobody would park them again. Queued before shutdown, so it still runs.
+        py.execute { runCatching { engine?.callAttr("set_online", false) } }
         py.shutdown()
     }
 

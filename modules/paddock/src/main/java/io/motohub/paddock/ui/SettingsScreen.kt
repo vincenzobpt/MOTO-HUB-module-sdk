@@ -161,8 +161,9 @@ internal fun SettingsScreen(
         ConfirmSheet(
             forgetting, slot, PI.TRASH, danger = true,
             title = "Forget your rider ID?",
-            body = "Paddock deletes your keys, your profile and your rooms from this phone. Rooms you lead are deleted " +
-                "for everyone; you leave the others. This cannot be undone. Then close MOTO-HUB completely and open it again to make a new rider ID.",
+            body = "Paddock deletes your keys, your profile and your rooms from this phone. It tells the riders: rooms you " +
+                "lead close for them, and you leave the others. Riders it cannot reach before you close MOTO-HUB keep " +
+                "the room. This cannot be undone. Then close MOTO-HUB completely and open it again to make a new rider ID.",
             confirm = "Forget rider ID",
             onDismiss = { forgetting = false },
             onConfirm = { forgetting = false; controller.resetEverything() }
