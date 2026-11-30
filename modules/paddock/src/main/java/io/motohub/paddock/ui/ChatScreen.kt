@@ -267,6 +267,7 @@ private fun MessageRow(controller: PaddockController, room: Room, m: ChatMessage
             Txt(m.text, Ty.SMALL, P.dim, align = TextAlign.Center)
         }
         m.kind == ChatKind.QUICK && m.quick != null -> QuickMessage(controller, room, m, m.quick)
+        m.kind == ChatKind.ROUTE -> RouteMessage(controller, room, m)
         m.mine -> Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.End, verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Box(
                 Modifier.widthIn(max = 280.dp).clip(RoundedCornerShape(18.dp, 18.dp, 6.dp, 18.dp)).background(P.accent)
@@ -280,6 +281,32 @@ private fun MessageRow(controller: PaddockController, room: Room, m: ChatMessage
                     .padding(horizontal = 14.dp, vertical = 10.dp)
             ) { Txt(m.text, Ty.BODY, P.text) }
         }
+    }
+}
+
+/** The leader's route: what it is, and opening it in the NAV while it is still the room's route. */
+@Composable
+@ComposableTarget(ModuleUi.UI_APPLIER)
+private fun RouteMessage(controller: PaddockController, room: Room, m: ChatMessage) {
+    val card: @Composable @ComposableTarget(ModuleUi.UI_APPLIER) () -> Unit = {
+        Column(
+            Modifier.widthIn(max = 300.dp).clip(RoundedCornerShape(18.dp)).background(P.surfaceHi)
+                .padding(horizontal = 14.dp, vertical = 12.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            Txt(m.text, Ty.BODY_STRONG, P.text)
+            val length = m.distanceMeters?.let { distanceText(it) }.orEmpty()
+            Txt(if (m.current) length else "$length · replaced by a newer route", Ty.SMALL, P.dim)
+            if (m.current && !m.mine) OpenRoute(controller, room.id)
+        }
+    }
+    if (m.mine) {
+        Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.End, verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            card()
+            DeliveryLine(m)
+        }
+    } else {
+        Incoming(m, "", card)
     }
 }
 
@@ -364,7 +391,10 @@ private fun DeliveryLine(m: ChatMessage) {
             Txt(clockTime(m.atMillis), Ty.SMALL, P.dim)
             when {
                 d == null -> {}
-                d.total == 0 -> Txt("No other rider in the room yet", Ty.SMALL, P.dim, align = TextAlign.End)
+                d.total == 0 -> Txt(
+                    if (m.kind == ChatKind.ROUTE) "No rider can receive it yet" else "No other rider in the room yet",
+                    Ty.SMALL, P.dim, align = TextAlign.End
+                )
                 d.delivered >= d.total -> {
                     PIcon(PI.DOUBLE_CHECK, P.ok, 16.dp)
                     Txt(if (d.total == 1) "Delivered" else "Delivered to everyone", Ty.SMALL, P.ok, align = TextAlign.End)

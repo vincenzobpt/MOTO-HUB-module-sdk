@@ -17,12 +17,14 @@ import android.os.Handler
 import android.os.Looper
 import com.chaquo.python.PyObject
 import com.chaquo.python.Python
+import io.motohub.android.module.ModuleRideEntry
 import io.motohub.android.module.MotoHubModuleHost
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.StateFlow
 import org.json.JSONObject
+import kotlin.concurrent.thread
 import java.io.File
 import java.util.concurrent.Executors
 import java.util.concurrent.TimeUnit
@@ -200,6 +202,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
                 relaysOn = wanted
                 log(if (wanted) "relays connected" else "relays dropped until needed")
             }
+            json.optJSONArray("notes")?.let { notes -> for (i in 0 until notes.length()) log(notes.optString(i)) }
             if (inFront && !wasInFront) module.callAttr("woke")
             holdOutbox(json.optBoolean("holding"), inFront)
             // Contract 51: my token to the rooms, their wakes to the push service, and "I am here" to
@@ -485,6 +488,49 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
     }
 
     override fun setSpeaker(on: Boolean) = voice.setSpeaker(on)
+
+    override fun routeChoices(): List<ModuleRideEntry> = runCatching {
+        listOfNotNull(host.rides.activeRoute()) + host.rides.savedRoutes(MAX_ROUTE_CHOICES)
+    }.getOrElse {
+        log("routes unreadable: ${it.javaClass.simpleName}")
+        emptyList()
+    }
+
+    private val _sharingRoute = MutableStateFlow<String?>(null)
+    override val sharingRoute: StateFlow<String?> = _sharingRoute
+
+    override fun shareRoute(roomId: String, entry: ModuleRideEntry) {
+        _sharingRoute.value = roomId
+        val done = { _sharingRoute.value = null }
+        // Off the Python thread: reading a route may ask the network for its heights, up to 20 s.
+        thread(name = "paddock-route", isDaemon = true) {
+            val geometry = runCatching {
+                host.rides.track(entry, RouteLink.MAX_POINTS)?.let(RouteLink::geometry)
+            }.getOrNull()
+            if (geometry == null) {
+                _events.tryEmit(PaddockEvent.Error("This route is no longer in the NAV."))
+                done()
+                return@thread
+            }
+            call(onFail = done) { module ->
+                answered(module.callAttr("share_route", roomId, entry.title, geometry), "The route could not be shared.")
+                done()
+            }
+        }
+    }
+
+    override val canOpenRoute: Boolean by lazy { RouteLink.supported(host) }
+
+    override fun openRoute(roomId: String) {
+        if (!canOpenRoute) return
+        call { module ->
+            val answer = module.callAttr("route", roomId)
+            if (!answered(answer, "The route could not be opened.")) return@call
+            if (!RouteLink.open(host, roomId, JSONObject(answer.toString()))) {
+                _events.tryEmit(PaddockEvent.Error("MOTO-HUB could not open this route."))
+            }
+        }
+    }
 
     override fun startRide(roomId: String) {
         holdRide(true)
@@ -828,6 +874,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
         const val GROUP_CHAT_LIMIT = 8L
         const val GROUP_CHAT_MILLIS = 2_000L
         const val GROUP_RELAYS_MILLIS = 10_000L
+        const val MAX_ROUTE_CHOICES = 100
         const val MAX_TEXT = 2000
         const val LOCATION_MILLIS = 5_000L
         /** An older fix is not sent: the room would see a rider standing still who is not. */

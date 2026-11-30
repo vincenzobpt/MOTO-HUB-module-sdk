@@ -57,6 +57,9 @@ internal object StateJson {
             lastActivity = o.longOrNull("lastActivity") ?: 0,
             riding = id == ridingId,
             pq = o.optBoolean("pq", false),
+            route = o.optJSONObject("route")?.let { r ->
+                SharedRoute(r.optString("id"), r.optString("title").ifEmpty { "Route" }, r.optDouble("dist", 0.0))
+            },
             unread = o.optInt("unread", 0).coerceAtLeast(0),
             last = o.optJSONObject("last")?.let { l ->
                 LastMessage(
@@ -86,7 +89,8 @@ internal object StateJson {
             speed = o.doubleOrNull("speed"),
             bearing = o.doubleOrNull("bearing"),
             fixAt = o.longOrNull("fixAt"),
-            heardAt = o.longOrNull("heardAt")
+            heardAt = o.longOrNull("heardAt"),
+            takesRoute = o.optBoolean("takesRoute", false)
         )
     }
 
@@ -118,6 +122,7 @@ internal object StateJson {
             val o = list.optJSONObject(i) ?: return@mapNotNull null
             val kind = when (o.optString("kind")) {
                 "quick" -> ChatKind.QUICK
+                "route" -> ChatKind.ROUTE
                 "event" -> ChatKind.EVENT
                 else -> ChatKind.TEXT
             }
@@ -143,7 +148,9 @@ internal object StateJson {
                             who?.optJSONObject(j)?.let { w -> w.optString("name").ifEmpty { "Rider" } to w.optString("state") }
                         }
                     )
-                }
+                },
+                distanceMeters = o.doubleOrNull("dist"),
+                current = o.optBoolean("current", false)
             )
         }
     }

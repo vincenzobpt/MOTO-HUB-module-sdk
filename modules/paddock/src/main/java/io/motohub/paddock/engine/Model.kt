@@ -4,6 +4,7 @@
 // of the MPL was not distributed with this file, you can obtain one at https://mozilla.org/MPL/2.0/.
 package io.motohub.paddock.engine
 
+import io.motohub.android.module.ModuleRideEntry
 import kotlinx.coroutines.flow.StateFlow
 
 /** What the rider chose on the profile screen. Kept on the phone only. */
@@ -49,7 +50,9 @@ data class Member(
     /** Epoch seconds of the GPS fix, null until one arrives. */
     val fixAt: Long?,
     /** Epoch seconds we last heard from them. */
-    val heardAt: Long?
+    val heardAt: Long?,
+    /** Their Paddock takes the room's route (0.5.28 and later). */
+    val takesRoute: Boolean = false
 ) {
     /** ≤ 60 s fresh, ≤ 10 min stale, otherwise none (not drawn on the map). */
     fun freshness(nowSeconds: Long): Freshness {
@@ -83,8 +86,13 @@ data class Room(
     /** The latest chat message, for the rooms list; null before the first. */
     val last: LastMessage? = null,
     /** Post-quantum room: every message is sealed with the room key from its link (v3). */
-    val pq: Boolean = false
+    val pq: Boolean = false,
+    /** The leader's route for the room; null before one is shared. */
+    val route: SharedRoute? = null
 )
+
+/** The room's route as its page shows it; its points stay in the engine. */
+data class SharedRoute(val id: String, val title: String, val distanceMeters: Double)
 
 data class LastMessage(val fromHash: String, val name: String, val quick: Boolean, val text: String, val atMillis: Long)
 
@@ -103,7 +111,7 @@ enum class QuickKind(val wire: String, val label: String) {
     }
 }
 
-enum class ChatKind { TEXT, QUICK, EVENT }
+enum class ChatKind { TEXT, QUICK, ROUTE, EVENT }
 
 /**
  * How one of my messages fared, per recipient: delivered, held in a mailbox, waiting (their phone
@@ -130,7 +138,11 @@ data class ChatMessage(
     val lon: Double?,
     val atMillis: Long,
     /** Only on my own messages. */
-    val delivery: Delivery?
+    val delivery: Delivery?,
+    /** On a route: its length. */
+    val distanceMeters: Double? = null,
+    /** On a route: it is still the room's route, not replaced by a newer one. */
+    val current: Boolean = false
 )
 
 /** The chat of the room open on screen; [messages] newest last. */
@@ -271,6 +283,17 @@ interface PaddockController {
     fun distanceTo(member: Member): Double?
     /** The NAV map centred on a point a message carried (SPOT, EMERGENCY). */
     fun showPoint(lat: Double, lon: Double, label: String)
+
+    /** The NAV's routes the leader can share, the one being navigated first. Reads storage: not on the main thread. */
+    fun routeChoices(): List<ModuleRideEntry>
+    /** Leader only: [entry] becomes the room's route, replacing the one before. [sharingRoute] meanwhile. */
+    fun shareRoute(roomId: String, entry: ModuleRideEntry)
+    /** The room whose route is being read from the NAV and sent; null otherwise. */
+    val sharingRoute: StateFlow<String?>
+    /** Whether this MOTO-HUB can take a route from a module (contract 52). */
+    val canOpenRoute: Boolean
+    /** The room's route saved among the NAV's routes (replacing the room's previous one) and previewed there. */
+    fun openRoute(roomId: String)
 
     /** My position goes to this room's members (only this room) until [stopRide]. */
     fun startRide(roomId: String)
