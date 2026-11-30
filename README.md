@@ -4,6 +4,7 @@ Everything you need to write a **module** for [MOTO-HUB ADV-SOLO](https://github
 a phone to a motorcycle's TFT dashboard.
 
 [![Discord](https://img.shields.io/badge/Discord-module%20ideas%20%26%20help-5865F2?logo=discord&logoColor=white)](https://discord.gg/FzhXZtPhC8)
+[![Facebook](https://img.shields.io/badge/Facebook-follow%20the%20page-1877F2?logo=facebook&logoColor=white)](https://www.facebook.com/motohub.techub.eu/)
 [![Website](https://img.shields.io/badge/website-motohub.techub.eu-111111)](https://motohub.techub.eu)
 [![Module catalogue](https://img.shields.io/badge/catalogue-MOTO--HUB--modules-e10600)](https://github.com/vincenzobpt/MOTO-HUB-modules)
 
