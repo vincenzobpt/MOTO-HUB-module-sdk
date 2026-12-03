@@ -240,6 +240,8 @@ def _save_room(room):
             "relays": [list(r) for r in room.get("relays", [])], "pns": room.get("pns", []),
             "pq": room.get("pq", ""), "banned": room.get("banned", []),
             "rosterS": room.get("roster_s", 0), "left": room.get("left", {}),
+            # For Kotlin's PushReceiver, which reads this file without Python: a push "from" me is not a rider's.
+            "me": _g["my_hash"],
             "members": [dict({k: m.get(k, "") for k in ("hash", "key", "name", "color", "bike", "pt")},
                              v=m.get("v", 0), **{"in": m.get("in", 0)})
                         for m in room["members"].values()]}
@@ -1509,11 +1511,14 @@ def _restore_rooms():
             continue
         try:
             with open(_path("rooms/" + fn)) as f:
-                room = _load_room(json.load(f))
+                saved = json.load(f)
+            room = _load_room(saved)
             if room is None or fn != room["id"] + ".json":
                 print("rooms/%s invalid, ignored" % fn)
                 continue
             _g["rooms"][room["id"]] = room
+            if saved.get("me") != _g["my_hash"]:
+                _save_room(room)  # a file written before "me" was kept
         except Exception as e:
             print("rooms/%s unreadable, ignored: %r" % (fn, e))
     try:

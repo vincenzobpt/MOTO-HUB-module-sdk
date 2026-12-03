@@ -213,13 +213,19 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
                 sharedToken = token
             }
             Push.send(json.optJSONArray("wakes"), ::log) { member -> call { it.callAttr("push_gone", member) } }
-            if (wanted) Push.takeRecent(System.currentTimeMillis()).forEach { wake ->
-                // A call tapped while the caller still dials (90 s): call them back, which is the
-                // answer. Anything else, or a call too old: tell them I am here, so what waits comes.
-                if (wake.kind == "call" && System.currentTimeMillis() - wake.at < CALLBACK_WITHIN_MILLIS && voice.micAllowed()) {
+            var calledBack = false
+            if (wanted) Push.takeRecent(System.currentTimeMillis(), CALLBACK_WITHIN_MILLIS).forEach { wake ->
+                // A call whose ring the rider tapped while the caller still dials (90 s): call them
+                // back, which is the answer. Never without that tap (it opens the microphone), never
+                // over another call, one at a time. Anything else, or a call too old: tell them I am
+                // here, so what waits comes.
+                if (wake.kind == "call" && wake.tapped && !calledBack && next.call == null &&
+                    System.currentTimeMillis() - wake.at < CALLBACK_WITHIN_MILLIS && voice.micAllowed()
+                ) {
+                    calledBack = true
                     main.post { holdCall(true) }
                     if (!answered(module.callAttr("voice_callback", wake.roomId, wake.from), "The call could not be answered.")) {
-                        main.post { holdCall(false) }
+                        dropCallHoldIfIdle()
                     }
                 } else {
                     module.callAttr("here", wake.roomId, wake.from)
@@ -466,8 +472,8 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
             return
         }
         main.post { holdCall(true) }
-        call({ main.post { holdCall(false) } }) { module ->
-            if (!answered(module.callAttr("voice_call", roomId, memberHash), "The call could not start.")) main.post { holdCall(false) }
+        call({ dropCallHoldIfIdle() }) { module ->
+            if (!answered(module.callAttr("voice_call", roomId, memberHash), "The call could not start.")) dropCallHoldIfIdle()
         }
     }
 
@@ -610,6 +616,9 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
 
     /** Held for the length of a call, from the tap that starts or answers it. Main thread. */
     private var callKeepAlive: AutoCloseable? = null
+
+    /** A call that could not start gives its keep-alive back, unless another call is on: that one holds it. */
+    private fun dropCallHoldIfIdle() = main.post { if (_state.value.call == null) holdCall(false) }
 
     private fun holdCall(on: Boolean) {
         if (on && callKeepAlive == null) {

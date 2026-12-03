@@ -68,11 +68,14 @@ internal object Push {
         /** "I am here" or the call-back already done. */
         val said: Boolean = false,
         /** The message came: the chat no longer says it is fetching it. */
-        val fetchedIt: Boolean = false
+        val fetchedIt: Boolean = false,
+        /** A call whose ring the rider tapped: only that one is called back, which opens the microphone. */
+        val tapped: Boolean = false
     )
 
     private var file: File? = null
     private val wakes = ArrayList<Wake>()
+    private val tappedCalls = HashSet<Pair<String, Long>>()
 
     /**
      * Rooms whose chat a push said has a new message not fetched yet: room id -> (sender's name, when).
@@ -91,7 +94,7 @@ internal object Push {
             for (i in 0 until a.length()) {
                 val o = a.getJSONObject(i)
                 wakes.add(Wake(o.getString("r"), o.getString("f"), o.getString("k"), o.getLong("at"),
-                    o.optString("n", "A rider"), o.optBoolean("said"), o.optBoolean("got")))
+                    o.optString("n", "A rider"), o.optBoolean("said"), o.optBoolean("got"), o.optBoolean("tap")))
             }
         }
         changed()
@@ -106,7 +109,7 @@ internal object Push {
                 val a = JSONArray()
                 wakes.forEach {
                     a.put(JSONObject().put("r", it.roomId).put("f", it.from).put("k", it.kind).put("at", it.at)
-                        .put("n", it.name).put("said", it.said).put("got", it.fetchedIt))
+                        .put("n", it.name).put("said", it.said).put("got", it.fetchedIt).put("tap", it.tapped))
                 }
                 File(f.path + ".tmp").apply { writeText(a.toString()) }.renameTo(f)
             }
@@ -120,7 +123,8 @@ internal object Push {
     }
 
     fun remember(wake: Wake) = synchronized(wakes) {
-        wakes.removeAll { it.roomId == wake.roomId && it.from == wake.from }
+        // Of the same kind only: a message after a call must not take away the call its ring opens.
+        wakes.removeAll { it.roomId == wake.roomId && it.from == wake.from && it.kind == wake.kind }
         wakes.add(wake)
         changed()
     }
@@ -131,11 +135,42 @@ internal object Push {
         changed()
     }
 
-    /** The wakes not acted on yet (last 15 minutes), once. */
-    fun takeRecent(now: Long): List<Wake> = synchronized(wakes) {
-        val todo = wakes.filter { !it.said && now - it.at < KEEP_MILLIS }
+    /** When the call of [from] in [roomId] that still waits for its tap woke this phone, or null. */
+    fun callWaiting(roomId: String, from: String): Long? = synchronized(wakes) {
+        wakes.firstOrNull { it.kind == "call" && it.roomId == roomId && it.from == from && !it.said }?.at
+    }
+
+    /**
+     * The calls a ring can open, as (room id, when its push came): PaddockEntry makes a page of each and
+     * the ring's tap opens the page of its own call. A tapped one stays for as long as MOTO-HUB runs:
+     * the page must not go away under the rider when the wake gets old.
+     */
+    fun callPages(): Set<Pair<String, Long>> = synchronized(wakes) {
+        tappedCalls + wakes.filter { it.kind == "call" }.map { it.roomId to it.at }
+    }
+
+    /**
+     * The rider tapped the ring of the call whose push came at [at]. Only that wake: its page shown
+     * again without a tap (a rotation, MOTO-HUB restored) finds it used and answers no later call.
+     */
+    fun tapped(roomId: String, at: Long): Unit = synchronized(wakes) {
+        tappedCalls.add(roomId to at)
+        val i = wakes.indexOfFirst { it.kind == "call" && it.roomId == roomId && it.at == at && !it.said && !it.tapped }
+        if (i < 0) return
+        wakes[i] = wakes[i].copy(tapped = true)
+        changed()
+    }
+
+    /**
+     * The wakes to act on now (last 15 minutes), once. A call younger than [callbackWithin] waits for
+     * the tap on its ring: calling back opens the microphone, so it takes the rider's own tap. Older,
+     * it comes out like any other wake, to say "I am here".
+     */
+    fun takeRecent(now: Long, callbackWithin: Long): List<Wake> = synchronized(wakes) {
+        fun due(w: Wake) = !w.said && (w.kind != "call" || w.tapped || now - w.at >= callbackWithin)
+        val todo = wakes.filter { due(it) && now - it.at < KEEP_MILLIS }
         if (todo.isEmpty()) return emptyList()
-        for (i in wakes.indices) if (!wakes[i].said) wakes[i] = wakes[i].copy(said = true)
+        for (i in wakes.indices) if (due(wakes[i])) wakes[i] = wakes[i].copy(said = true)
         changed()
         todo
     }
@@ -145,32 +180,46 @@ internal object Push {
  * The app's side of a push for Paddock: reads the room from its file (no Python, no network: the
  * process may have just started for this) and shows the notification. A tap opens that room's chat,
  * or the room for a call, where Paddock reconnects and the message or the call comes in.
+ *
+ * Anyone who holds a rider's push token and a room id can send a push: whatever is not from a rider
+ * of a room on this phone gets the silent note, never a sound.
  */
 internal class PushReceiver(private val storage: File, private val notifier: Notifier) : ModulePushReceiver {
     override fun onPush(data: Map<String, String>): Boolean {
         val roomId = data["r"]?.takeIf { ROOM.matches(it) } ?: return false
         val from = data["f"]?.takeIf { FROM.matches(it) } ?: return false
         val kind = data["k"] ?: return false
-        val room = runCatching { JSONObject(File(storage, "rooms/$roomId.json").readText()) }.getOrNull() ?: return false
+        // Not a room on this phone (left, or made up): false here would make the app ring its own notification.
+        val room = runCatching { JSONObject(File(storage, "rooms/$roomId.json").readText()) }.getOrNull()
+            ?: return notifier.postIgnored("Paddock", "A ring for a room that is not on this phone. Paddock ignored it.")
         val roomName = room.optString("name").ifBlank { "Paddock" }
+        // My own id is in the members too, and no rider's push comes from me. A file written before "me"
+        // was kept names me only where I lead.
+        val me = room.optString("me").ifBlank { if (room.optBoolean("iAmLeader")) room.optString("leader") else "" }
         val members = room.optJSONArray("members")
         val sender = (0 until (members?.length() ?: 0)).map { members!!.getJSONObject(it) }
-            .firstOrNull { it.optString("hash").startsWith(from) }
+            .firstOrNull { it.optString("hash").startsWith(from) && it.optString("hash") != me }
         val name = sender?.optString("name")?.ifBlank { null } ?: "A rider"
         // Messages and calls come only from members. A rider removed from the room still knows its id and
         // the tokens: ignored, with a silent note (a push that shows nothing makes Android delay the next).
         if ((kind == "msg" || kind == "call") && sender == null) return notifier.postIgnored(roomName)
+        // Only the leader lets riders in, and only the leader's token is in the link.
+        if (kind == "join" && !room.optBoolean("iAmLeader")) return notifier.postIgnored(roomName)
         Push.attach(storage)
         val now = System.currentTimeMillis()
         // The link carries the leader's token: anyone holding it could ring "join" again and again.
         // One loud notification per room every JOIN_GAP_MILLIS is enough to bring the leader in.
         val joinAlreadyRung = kind == "join" && Push.rangRecently(roomId, "join", now, JOIN_GAP_MILLIS)
-        Push.remember(Push.Wake(roomId, from, kind, now, name))
+        // A ring on screen opens the call it was posted for (Push.tapped): a second push of the same
+        // caller, which does not ring again, leaves that wake as it is.
+        if (!(kind == "call" && notifier.callShown() && Push.callWaiting(roomId, from) != null)) {
+            Push.remember(Push.Wake(roomId, from, kind, now, name))
+        }
         return when (kind) {
             "msg" -> notifier.postWakeMessage(roomId, roomName, name)
             // A ring still on screen is not started over (pushes in a row would ring for ever); once it is
             // tapped, answered or timed out, the next call rings again.
-            "call" -> notifier.callShown() || notifier.postWakeCall(roomId, roomName, name)
+            "call" -> notifier.callShown() || notifier.postWakeCall(roomId, roomName, name, now)
             // Not a member yet, so no name: opening the room reconnects Paddock and lets them in.
             "join" -> {
                 if (joinAlreadyRung) return true

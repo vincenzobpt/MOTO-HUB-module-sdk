@@ -124,8 +124,12 @@ internal class Notifier(private val context: Context) {
      * A push said [name] is calling from [roomId]: it rings like a call and opens the room, where
      * Paddock reconnects and the caller, still dialling, gets through; the real ringing notification
      * then takes this one's place (same id as VoiceCall's). Gone by itself when the caller gives up.
+     *
+     * Only a tap on it answers: the tap opens the page of this one call ([at], when its push came; see
+     * Push.tapped), and Paddock calls back. Shown over the lock screen it opens the plain room, where
+     * the call rings and waits for the rider.
      */
-    fun postWakeCall(roomId: String, roomName: String, name: String): Boolean {
+    fun postWakeCall(roomId: String, roomName: String, name: String, at: Long): Boolean {
         val manager = manager ?: return false
         return runCatching {
             // Its own channel, with the phone's ringtone: woken by a push, Paddock cannot play a ringtone
@@ -148,7 +152,8 @@ internal class Notifier(private val context: Context) {
             val icon = context.resources.getIdentifier("ic_notification", "drawable", context.packageName)
                 .takeIf { it != 0 } ?: android.R.drawable.sym_call_incoming
             fun page(code: Int, overLock: Boolean) = context.packageManager.getLaunchIntentForPackage(context.packageName)?.let {
-                it.putExtra(EXTRA_MODULE_ID, "paddock").putExtra(EXTRA_FEATURE_ID, "room:$roomId")
+                it.putExtra(EXTRA_MODULE_ID, "paddock")
+                    .putExtra(EXTRA_FEATURE_ID, if (overLock) "room:$roomId" else "call:$roomId:$at")
                     .putExtra(EXTRA_SHOW_WHEN_LOCKED, overLock)
                     .addFlags(android.content.Intent.FLAG_ACTIVITY_SINGLE_TOP)
                 PendingIntent.getActivity(context, code, it, PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
@@ -180,7 +185,10 @@ internal class Notifier(private val context: Context) {
      * A push from someone who is not in [roomName] (a removed rider): no sound, no screen, one notification
      * replaced by the next, so the push still shows something and nobody can ring this phone with it.
      */
-    fun postIgnored(roomName: String): Boolean {
+    fun postIgnored(
+        roomName: String,
+        text: String = "Someone who is not in this room tried to ring you. Paddock ignored it."
+    ): Boolean {
         val manager = manager ?: return false
         return runCatching {
             manager.createNotificationChannel(
@@ -194,7 +202,7 @@ internal class Notifier(private val context: Context) {
                 Notification.Builder(context, QUIET_CHANNEL)
                     .setSmallIcon(icon)
                     .setContentTitle(roomName)
-                    .setContentText("Someone who is not in this room tried to ring you. Paddock ignored it.")
+                    .setContentText(text)
                     .setAutoCancel(true)
                     .setTimeoutAfter(IGNORED_SHOWN_MILLIS)
                     .build()

@@ -148,15 +148,15 @@ def _dial(c, ident):
         # until the end of the ring to come back online.
         asked = 0
         while not RNS.Transport.has_path(dest_hash) and time.time() < c["started"] + max(PATH_WAIT_S, _ring_limit(c)):
-            if c["state"] == "ended":
-                return
+            if c["state"] != "calling":
+                return  # ended, or answered meanwhile by the callee's own link (_identified)
             _maybe_wake(c)
             if time.time() - asked >= PATH_ASK_EVERY_S:
                 RNS.Transport.request_path(dest_hash)
                 asked = time.time()
             time.sleep(0.2)
     with _clock:
-        if c["state"] == "ended":
+        if c["state"] != "calling":
             return
         if not RNS.Transport.has_path(dest_hash):
             _end(c, "%s cannot be reached: MOTO-HUB may be closed on their phone." % c["name"], tell=False)

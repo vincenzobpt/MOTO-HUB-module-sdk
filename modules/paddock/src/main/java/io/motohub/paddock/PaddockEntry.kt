@@ -4,6 +4,7 @@
 // of the MPL was not distributed with this file, you can obtain one at https://mozilla.org/MPL/2.0/.
 package io.motohub.paddock
 
+import androidx.compose.runtime.LaunchedEffect
 import io.motohub.android.module.ModuleFeature
 import io.motohub.android.module.ModuleFeaturePlacement
 import io.motohub.android.module.ModuleFeatures
@@ -13,6 +14,7 @@ import io.motohub.android.module.MotoHubModule
 import io.motohub.android.module.MotoHubModuleEntry
 import io.motohub.android.module.MotoHubModuleHost
 import io.motohub.paddock.engine.PaddockEngine
+import io.motohub.paddock.engine.Push
 import io.motohub.paddock.map.RidersLayer
 import io.motohub.paddock.ui.PaddockApp
 
@@ -80,6 +82,21 @@ private class PaddockModule(private val host: MotoHubModuleHost) : MotoHubModule
                     screen = { onBack -> PaddockApp(engine, host, onBack, startRoom = roomId, startChat = true) }
                 )
             }.toTypedArray(),
+            // And one per call that woke this phone, opened only by a tap on that call's ring: showing
+            // it tells Push the rider answered that one call, and Paddock calls back.
+            *Push.callPages().map { (roomId, at) ->
+                ModuleFeature(
+                    id = "$CALL_FEATURE_PREFIX$roomId:$at",
+                    title = "Paddock call",
+                    description = "A call in a Paddock room",
+                    placement = ModuleFeaturePlacement.NONE,
+                    screen = { onBack ->
+                        // Keyed: the app shows the page of a later call in the place of this one.
+                        LaunchedEffect(roomId, at) { Push.tapped(roomId, at) }
+                        PaddockApp(engine, host, onBack, startRoom = roomId)
+                    }
+                )
+            }.toTypedArray(),
             navMenu?.let {
                 ModuleFeature(
                     id = NAV_FEATURE,
@@ -99,7 +116,7 @@ private class PaddockModule(private val host: MotoHubModuleHost) : MotoHubModule
     init {
         host.log.log("PADDOCK loaded")
         // Pushes that woke this phone before Android ended MOTO-HUB (what the chat shows, who to answer).
-        io.motohub.paddock.engine.Push.attach(host.storage)
+        Push.attach(host.storage)
         // A rider in any room is reachable as soon as MOTO-HUB opens: joins, chat and the mailbox
         // arrive without opening Paddock. With no room, nothing connects anywhere.
         val rooms = java.io.File(host.storage, "rooms").listFiles { f -> f.name.endsWith(".json") }.orEmpty()
@@ -135,6 +152,8 @@ private class PaddockModule(private val host: MotoHubModuleHost) : MotoHubModule
         /** Followed by a room id; Notifier builds the same ids. */
         const val ROOM_FEATURE_PREFIX = "room:"
         const val CHAT_FEATURE_PREFIX = "chat:"
+        /** Followed by a room id, a colon and when the call's push came. */
+        const val CALL_FEATURE_PREFIX = "call:"
         const val STATUS = "io.motohub.android.module.ModuleStatus"
         const val GROUP_RIDE = "io.motohub.android.module.ModuleGroupRide"
         const val PUSH_RECEIVER = "io.motohub.android.module.ModulePushReceiver"
