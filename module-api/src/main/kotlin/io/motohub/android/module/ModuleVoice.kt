@@ -43,6 +43,13 @@ interface ModuleVoiceBrain {
      * language's plain "done" or "failed".
      */
     fun afterAction(languageId: String, action: ModuleVoiceAction, outcome: String): String?
+
+    /**
+     * Runs one of the module's own actions - an id starting with [ModuleVoiceActions.BRAIN_PREFIX],
+     * which the app never runs itself - once the rider has confirmed it, and says what to answer.
+     * May take a while (several AI calls): the app calls it off its main thread (contract 55).
+     */
+    fun carryOut(languageId: String, action: ModuleVoiceAction, host: ModuleVoiceHost): String? = null
 }
 
 /**
@@ -171,6 +178,12 @@ object ModuleVoiceActions {
 
     /** Marks the request before this one as wrong in the app's voice journal (contract 41). */
     const val VOICE_MARK_WRONG = "voice.markWrong"
+
+    /** Args "id" (a [ModuleVoiceMessage.id]) and "text": sent as the reply to that message (contract 55). */
+    const val MESSAGE_REPLY = "message.reply"
+
+    /** Ids the module runs itself through [ModuleVoiceBrain.carryOut] (contract 55). */
+    const val BRAIN_PREFIX = "brain."
 }
 
 /** What [ModuleVoiceHost.run] reports. */
@@ -246,7 +259,31 @@ interface ModuleVoiceHost {
 
     /** MOTO-HUB's own screens [ModuleVoiceActions.PAGE_OPEN] can open, available ones only (contract 41). */
     fun pages(): List<ModuleVoicePage> = emptyList()
+
+    /**
+     * The weather at [place] - "here", "destination" (where the route ends) or a name found as [find]
+     * finds it - now, the next hours and the next days, as plain English facts; null when there is
+     * no such place or no forecast (contract 55).
+     */
+    fun weather(place: String): String? = null
+
+    /**
+     * The rider's latest messages, newest first, from the notifications of messaging apps while
+     * voice control is on (kept in memory only); null when the app may not read notifications
+     * (contract 55).
+     */
+    fun messages(): List<ModuleVoiceMessage>? = null
 }
+
+/** One message: [id] for [ModuleVoiceActions.MESSAGE_REPLY]; [canReply] when its app takes a reply from the notification. */
+class ModuleVoiceMessage(
+    val id: String,
+    val app: String,
+    val sender: String,
+    val text: String,
+    val minutesAgo: Int,
+    val canReply: Boolean
+)
 
 class ModuleVoiceScreen(
     val packageName: String,

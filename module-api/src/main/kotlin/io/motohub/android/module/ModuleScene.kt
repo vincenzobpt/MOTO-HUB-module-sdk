@@ -620,7 +620,7 @@ class ModuleRenderSettings @JvmOverloads constructor(
     val fogHeight: Float = 250f,
     /** 0..1: how far the cloud base comes down onto the ridges, 0 where the weather puts it. */
     val lowClouds: Float = 0f,
-    /** One of [SEASON_AUTO], [SEASON_SPRING], [SEASON_SUMMER], [SEASON_AUTUMN]: the colour of meadows and leaves. */
+    /** One of [SEASON_AUTO] (the season of the day where the scene is), [SEASON_SPRING], [SEASON_SUMMER], [SEASON_AUTUMN], [SEASON_WINTER]: the colour of meadows and leaves. */
     val season: Int = SEASON_AUTO,
     /** Tall, dense grass near the camera, where the land is meadow. */
     val lushGrass: Boolean = false,
@@ -643,11 +643,12 @@ class ModuleRenderSettings @JvmOverloads constructor(
         const val REFLECTION_QUARTER = 0
         const val REFLECTION_HALF = 1
         const val REFLECTION_FULL = 2
-        /** The season of the ride's own date and place. */
+        /** The season of today's date where the scene is. */
         const val SEASON_AUTO = 0
         const val SEASON_SPRING = 1
         const val SEASON_SUMMER = 2
         const val SEASON_AUTUMN = 3
+        const val SEASON_WINTER = 4
         const val GRADE_NEUTRAL = 0
         /** Cool shadows, saturated greens, strong local contrast: an alpine valley after the rain. */
         const val GRADE_ALPINE_WET = 1

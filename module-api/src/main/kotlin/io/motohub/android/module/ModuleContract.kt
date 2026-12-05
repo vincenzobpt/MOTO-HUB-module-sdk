@@ -240,8 +240,16 @@ object MotoHubModuleContract {
      *    choices to the new id), delete, the motorcycle's screen, a live draft on it, the phone's apps, and
      *    what the editor was opened on; ModuleFeaturePlacement.DASHBOARD_EDITOR, where the app opens it
      *    (Dashboards: New dash, Edit in Dash). New types and an enum entry; the minimum stays at 3.
+     * 54: AI on the phone. ModuleAiProvider, a new capability: a language model a module runs on the
+     *    phone, which the rider can pick in the app's AI settings to answer in place of an online
+     *    provider (MotoHub AI). New type only; the minimum stays at 3.
+     * 55: voice control does more. ModuleVoiceHost.weather (the forecast at a place) and messages (the
+     *    rider's latest messages, from the notification access) with ModuleVoiceActions.MESSAGE_REPLY;
+     *    ModuleVoiceBrain.carryOut, which runs the module's own actions (ModuleVoiceActions.BRAIN_PREFIX:
+     *    a few steps in the apps, one confirmation); ModuleAiProvider.warmUp, called when the rider says
+     *    "Hey Motohub". Calls with defaults only; the minimum stays at 3.
      */
-    const val CONTRACT_VERSION = 53
+    const val CONTRACT_VERSION = 55
 
     /**
      * The oldest contract this app can still run.

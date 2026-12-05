@@ -132,7 +132,7 @@ These all come from real failures on real motorcycles.
 
 ## Versioning
 
-`MotoHubModuleContract.CONTRACT_VERSION` (currently **53**) is bumped whenever anything in
+`MotoHubModuleContract.CONTRACT_VERSION` (currently **55**) is bumped whenever anything in
 `io.motohub.android.module` changes shape. The contract **only grows by appending**: new
 capabilities, and new members on interfaces the *app* implements. An older module simply does
 not answer a capability it predates, and never calls a host member it does not know.
@@ -198,5 +198,7 @@ the KDoc of `MotoHubModuleContract`.
 | 51 | `MotoHubModuleHost.pushToken`, `ModulePushReceiver` (a doorbell: this install's Firebase Cloud Messaging token for the module to share, and the data of a push sent to it with `"m"` = the module's id, for the module to show as a notification; an append on the app's side, catch `LinkageError` on an older app, and a new type) | 0.1.77 |
 | 52 | `ModuleRouteImport` (a line saved among the rider's own routes, with turns from its shape, and previewed in the NAV; new type only, reach it from the host with `as?`) | 0.1.80 |
 | 53 | `ModuleDashboards`, `ModuleDashboardFile`, `ModuleDashboardInstall`, `ModuleMotorcycleScreen`, `ModuleDashboardOpening` (the rider's dashboards for an editor module: list, read, install, delete, a draft on the motorcycle's screen); `ModuleFeaturePlacement.DASHBOARD_EDITOR` (where the app opens the editor); new types and an enum entry | 0.1.80 |
+| 54 | `ModuleAiProvider` (a language model a module runs on the phone, which the rider can pick in the app's AI settings to answer in place of an online provider); new type only | 0.1.84 |
+| 55 | `ModuleVoiceHost.weather` and `messages`, `ModuleVoiceActions.MESSAGE_REPLY`, `ModuleVoiceBrain.carryOut` with `ModuleVoiceActions.BRAIN_PREFIX`, `ModuleAiProvider.warmUp` (voice control does more: the forecast at a place, the rider's latest messages, a module's own actions in a few steps); calls with defaults only | 0.1.84 |
 
 This repository tags every contract release as `contract-<n>`.

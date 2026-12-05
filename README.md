@@ -70,7 +70,7 @@ The full walk-through, including how to start your own module, is in
 
 ## Status
 
-The contract is at **version 53**. It only grows by appending, and the app still loads modules
+The contract is at **version 55**. It only grows by appending, and the app still loads modules
 built against contract 3 or later. Contracts 11 to 14 (rides, the 3D scene, ride and route
 actions, the rider's AI) need ADV-SOLO 0.1.29, contract 15 (draft, real-time and H.265 video
 exports) ADV-SOLO 0.1.30, contract 16 (credits in the film's credit roll) ADV-SOLO 0.1.31,
@@ -101,8 +101,9 @@ ADV-SOLO 0.1.74, and contracts 48 (`ModuleGroupRide`, a group ride on the rider'
 (`ModuleStatus`, how a module is doing, on its card in Settings ▸ Modules) ADV-SOLO 0.1.77, contract 51
 (`pushToken` and `ModulePushReceiver`, a push doorbell for a rider whose MOTO-HUB is in the background)
 ADV-SOLO 0.1.77, contract 52 (`ModuleRouteImport`, a route handed to the rider and previewed in
-the NAV) ADV-SOLO 0.1.80, and contract 53 (`ModuleDashboards`, a dashboard editor in a module)
-ADV-SOLO 0.1.80.
+the NAV) ADV-SOLO 0.1.80, contract 53 (`ModuleDashboards`, a dashboard editor in a module)
+ADV-SOLO 0.1.80, and contracts 54 and 55 (`ModuleAiProvider`, a language model on the phone, and voice
+control that reads the weather and messages and runs a module's own actions) ADV-SOLO 0.1.84.
 This SDK builds with Kotlin 2.4, so a module built here declares **37 or later**; a
 module built with Kotlin 2.0 that uses none of the newer calls can keep declaring 10 and run on
 0.1.25 and later. See [docs/contract.md](docs/contract.md#versioning).
