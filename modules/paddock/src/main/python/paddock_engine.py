@@ -1142,8 +1142,12 @@ def set_online(on):
                     parked.append((str(i.name),) + _ep(i) + (bool(getattr(i, "paddock_room", False)),))
                 R.get_instance()._detach_interface(i.name, internal_forced=True, interface_instance=i)
             _g["parked"] = parked
+            # Reticulum's own loop turns four times a second for as long as the process lives; with no
+            # relay it has nothing to carry, so it turns slowly until they are back.
+            _g["RNS"].Transport.job_interval = 5.0
             print("relays parked: %d" % len(parked))
             return
+        _g["RNS"].Transport.job_interval = 0.250
         R._Reticulum__autoconnect_discovered_interfaces = _g.get("autoconnect_max", 0)
         parked, _g["parked"] = _g["parked"], []
         _g["last_topup"] = 0

@@ -73,6 +73,10 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
     private var relaysOn: Boolean? = null
     /** elapsedRealtime when MOTO-HUB was last seen on screen. Python thread only. */
     private var lastInFrontAt = 0L
+    /** Ticks let go by without asking Python, while parked behind another app. Python thread only. */
+    private var idleTicks = 0
+    /** Something was asked of Python: the next tick reads the state whatever the standby. */
+    @Volatile private var pollNow = false
     private val _alwaysOn = MutableStateFlow(File(storage, ALWAYS_ON).isFile)
     override val alwaysOn: StateFlow<Boolean> = _alwaysOn
 
@@ -171,6 +175,11 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
     /** Once a second on the Python thread: read the state, and send my position every 10 s. */
     private fun tick() {
         val module = engine ?: return
+        // Parked behind another app nothing can arrive (no relay), so Python is asked once in a while only:
+        // a poll a second, all day, is what a phone's battery manager flags (TCL, 06/12).
+        if (relaysOn == false && !pollNow && !inForeground() && ++idleTicks < STANDBY_TICKS) return
+        idleTicks = 0
+        pollNow = false
         try {
             val json = JSONObject(module.callAttr("poll").toString())
             val parsed = StateJson.parse(json, _state.value)
@@ -830,6 +839,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
     }
 
     private fun call(onFail: () -> Unit = {}, block: (PyObject) -> Unit) {
+        pollNow = true
         py.execute {
             val module = engine
             if (module == null) {
@@ -883,6 +893,8 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
         /** After leaving MOTO-HUB, the relays stay this long: a quick look at another app keeps them. */
         const val OFFLINE_AFTER_MILLIS = 60_000L
         const val POLL_MILLIS = 1000L
+        /** Parked and behind another app: Python is polled every this many ticks. */
+        const val STANDBY_TICKS = 15
         /** The caller dials 90 s after ringing this phone (paddock_voice.WOKEN_RING_S), less what it took to get here. */
         const val CALLBACK_WITHIN_MILLIS = 80_000L
         const val POSITION_MILLIS = 10_000L
