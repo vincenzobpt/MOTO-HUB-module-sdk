@@ -119,6 +119,7 @@ internal class PhoneVideoEncoder(
     private fun drain(encoder: MediaCodec) {
         val info = MediaCodec.BufferInfo()
         var configSent = false
+        var syncRequested = false
         try {
             while (running) {
                 val index = encoder.dequeueOutputBuffer(info, DEQUEUE_TIMEOUT_US)
@@ -139,6 +140,23 @@ internal class PhoneVideoEncoder(
                             buffer.get(bytes)
                             if (info.flags and MediaCodec.BUFFER_FLAG_CODEC_CONFIG != 0) {
                                 if (!configSent) { onCodecConfig(bytes); configSent = true }
+                            } else if (!configSent) {
+                                // MediaTek (c2.mtk.avc.encoder, TCL T952K) gives neither a config
+                                // buffer nor csd-0/1, and its first IDR has no SPS/PPS: they come
+                                // only on the next sync frame. A unit that never got the config
+                                // message acks every frame and shows black, so take SPS/PPS from
+                                // the stream and hold frames until then.
+                                val config = parameterSets(bytes)
+                                if (config != null) {
+                                    log("Codec configuration taken from a sync frame (encoder sent none).")
+                                    onCodecConfig(config)
+                                    configSent = true
+                                    onFrame(bytes, info.presentationTimeUs, info.flags and MediaCodec.BUFFER_FLAG_KEY_FRAME != 0)
+                                } else if (!syncRequested) {
+                                    log("Encoder gave a frame before any SPS/PPS; holding frames until a sync frame carries them.")
+                                    requestSyncFrame()
+                                    syncRequested = true
+                                }
                             } else {
                                 onFrame(bytes, info.presentationTimeUs, info.flags and MediaCodec.BUFFER_FLAG_KEY_FRAME != 0)
                             }
@@ -178,5 +196,30 @@ internal class PhoneVideoEncoder(
         private const val I_FRAME_INTERVAL_S = 1
         private const val REPEAT_AFTER_US = 100_000L
         private const val DEQUEUE_TIMEOUT_US = 100_000L
+
+        /** The SPS and PPS NAL units of an Annex-B access unit, start codes kept; null unless both are there. */
+        internal fun parameterSets(au: ByteArray): ByteArray? {
+            val starts = ArrayList<Int>() // index of each start code
+            var i = 0
+            while (i + 3 <= au.size) {
+                if (au[i] == 0.toByte() && au[i + 1] == 0.toByte() && au[i + 2] == 1.toByte()) {
+                    starts += if (i > 0 && au[i - 1] == 0.toByte()) i - 1 else i
+                    i += 3
+                } else i++
+            }
+            val out = ByteArrayOutputStream()
+            var sps = false
+            var pps = false
+            for ((n, start) in starts.withIndex()) {
+                val header = start + if (au[start + 2] == 1.toByte()) 3 else 4
+                if (header >= au.size) continue
+                val type = au[header].toInt() and 0x1f
+                if (type != 7 && type != 8) continue
+                val end = if (n + 1 < starts.size) starts[n + 1] else au.size
+                out.write(au, start, end - start)
+                if (type == 7) sps = true else pps = true
+            }
+            return if (sps && pps) out.toByteArray() else null
+        }
     }
 }
