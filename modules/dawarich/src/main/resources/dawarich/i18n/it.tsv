@@ -1,0 +1,110 @@
+# Dawarich module, it: English<TAB>translation, one per line
+Recording started	Registrazione avviata
+Recording stopped	Registrazione fermata
+Upload started	Caricamento avviato
+Asked: start…	Richiesto: avvio…
+Asked: stop…	Richiesto: arresto…
+Asked: upload…	Richiesto: caricamento…
+Could not open the Dawarich app: %1$s	Impossibile aprire l'app Dawarich: %1$s
+The Dawarich app refused the command: %1$s	L'app Dawarich ha rifiutato il comando: %1$s
+Could not reach the Dawarich app. Is it installed?	Impossibile raggiungere l'app Dawarich. È installata?
+The Dawarich app has no location permission: open it and allow location all the time.	L'app Dawarich non ha il permesso di posizione: aprila e consenti la posizione sempre.
+Android did not let the Dawarich app start recording in the background: open it once.	Android non ha lasciato avviare all'app Dawarich la registrazione in background: aprila una volta.
+Automation is off in the Dawarich app: turn it on in its Settings > Android automation.	L'automazione è disattivata nell'app Dawarich: attivala in Settings > Android automation.
+The Dawarich app did not say why it refused.	L'app Dawarich non ha detto perché ha rifiutato.
+The Dawarich app answered with error %1$s.	L'app Dawarich ha risposto con l'errore %1$s.
+Records your rides to your own Dawarich server	Registra i tuoi giri sul tuo server Dawarich
+Server settings	Impostazioni server
+Address, API key, connection test	Indirizzo, chiave API, prova di connessione
+Status	Stato
+What is waiting, what was sent, permissions	Cosa è in attesa, cosa è stato inviato, permessi
+Send to Dawarich	Invia a Dawarich
+Sends this ride's track to your Dawarich server	Invia la traccia di questo giro al tuo server Dawarich
+Open this from a recorded ride.	Aprilo da un giro registrato.
+Ride	Giro
+Distance	Distanza
+ALREADY SENT	GIÀ INVIATO
+Sent on	Inviato il
+Points	Punti
+To	A
+This ride is already on your server. Send it again only if you deleted it there: points the server already has are ignored.	Questo giro è già sul tuo server. Invialo di nuovo solo se lo hai eliminato lì: i punti che il server ha già vengono ignorati.
+It went to a different server than the one set now. Send it again to put it on this one too.	È andato a un server diverso da quello impostato ora. Invialo di nuovo per metterlo anche su questo.
+ALREADY ON YOUR SERVER	GIÀ SUL TUO SERVER
+Points in this ride's time	Punti nell'orario di questo giro
+Your server already has points from this ride, sent earlier or by live tracking. Send it again only to fill gaps: points the server already has are ignored.	Il tuo server ha già punti di questo giro, inviati prima o dal tracciamento live. Invialo di nuovo solo per riempire i vuoti: i punti che il server ha già vengono ignorati.
+Fills any gap live tracking left. Points the server already has are ignored, so sending a ride twice is harmless.	Riempie i vuoti lasciati dal tracciamento live. I punti che il server ha già vengono ignorati, quindi inviare un giro due volte non fa danni.
+Server	Server
+Checking whether it has this ride…	Verifico se ha questo giro…
+Set the server address and API key on the Dawarich page first.	Prima imposta l'indirizzo del server e la chiave API nella pagina Dawarich.
+Send this ride again?	Inviare di nuovo questo giro?
+Sending…	Invio…
+Send	Invia
+Yes, send it again	Sì, invialo di nuovo
+Send again…	Invia di nuovo…
+Reading the ride…	Lettura del giro…
+This ride no longer exists.	Questo giro non esiste più.
+Sent %1$s of %2$s	Inviati %1$s di %2$s
+Failed: %1$s	Non riuscito: %1$s
+Recording	In registrazione
+Not recording	Non in registrazione
+With the Dawarich app · %1$s	Con l'app Dawarich · %1$s
+Nothing sent yet	Ancora niente inviato
+With MOTO-HUB · %1$s points sent	Con MOTO-HUB · %1$s punti inviati
+Set your server first: Server settings, below	Prima imposta il server: Impostazioni server, qui sotto
+With MOTO-HUB	Con MOTO-HUB
+Stop recording	Ferma la registrazione
+Start recording	Avvia la registrazione
+WHO RECORDS	CHI REGISTRA
+Follows the GPS itself and sends it to your server	Segue il GPS da solo e lo invia al tuo server
+The Dawarich app	L'app Dawarich
+MOTO-HUB starts and stops the Dawarich app	MOTO-HUB avvia e ferma l'app Dawarich
+Install the Dawarich app to choose it	Installa l'app Dawarich per sceglierla
+Allow MOTO-HUB in the Dawarich app	Consenti MOTO-HUB nell'app Dawarich
+Once: turn on Android automation there	Una volta: attiva lì l'automazione Android
+AUTOMATIC	AUTOMATICO
+Start with the ride: on	Avvio con il giro: attivo
+Start with the ride: off	Avvio con il giro: disattivo
+Records whenever MOTO-HUB is connected to the motorcycle	Registra ogni volta che MOTO-HUB è connesso alla moto
+MORE	ALTRO
+Your own Dawarich server. MOTO-HUB sends rides here, and its own recording when it records.	Il tuo server Dawarich. MOTO-HUB invia qui i giri, e la propria registrazione quando registra.
+Address (https://…)	Indirizzo (https://…)
+API key	Chiave API
+Test connection	Prova connessione
+Asks the server whether it accepts this key	Chiede al server se accetta questa chiave
+Testing…	Prova in corso…
+Connection	Connessione
+WHEN MOTO-HUB RECORDS	QUANDO REGISTRA MOTO-HUB
+Send each point at once: on	Invia ogni punto subito: attivo
+Send each point at once: off	Invia ogni punto subito: disattivo
+Each point goes out the moment it arrives	Ogni punto parte appena arriva
+Points go out together every 20 seconds	I punti partono insieme ogni 20 secondi
+Dawarich app	App Dawarich
+Following the GPS	Segue il GPS
+yes	sì
+no	no
+Location permission	Permesso di posizione
+granted	concesso
+missing: grant it to MOTO-HUB in Android settings	mancante: concedilo a MOTO-HUB nelle impostazioni di Android
+Waiting to send	In attesa di invio
+Sent	Inviati
+Last upload	Ultimo invio
+shown	visibile
+hidden	nascosta
+Hide the key	Nascondi la chiave
+Show the key	Mostra la chiave
+The key has characters a key cannot have.	La chiave contiene caratteri che una chiave non può avere.
+Enter the address and the API key first.	Inserisci prima l'indirizzo e la chiave API.
+The server address must start with https://	L'indirizzo del server deve iniziare con https://
+Connected: the server accepts this key.	Connesso: il server accetta questa chiave.
+The server refused the API key (%1$s).	Il server ha rifiutato la chiave API (%1$s).
+The server answers 404: check the address, or this version cannot check the key.	Il server risponde 404: controlla l'indirizzo, oppure questa versione non può verificare la chiave.
+The server answered %1$s.	Il server ha risposto %1$s.
+Cannot reach the server: %1$s	Impossibile raggiungere il server: %1$s
+Stopped after %1$s of %2$s points: %3$s	Fermato dopo %1$s di %2$s punti: %3$s
+Sent %1$s points; the server refused %2$s.	Inviati %1$s punti; il server ne ha rifiutati %2$s.
+Sent %1$s points.	Inviati %1$s punti.
+Sent at %1$s	Inviato alle %1$s
+Server refused the API key (%1$s)	Il server ha rifiutato la chiave API (%1$s)
+Server rejected a batch (%1$s), dropped it	Il server ha respinto un blocco (%1$s), scartato
+Server answered %1$s, will retry	Il server ha risposto %1$s, nuovo tentativo più tardi
+No connection, will retry	Nessuna connessione, nuovo tentativo più tardi

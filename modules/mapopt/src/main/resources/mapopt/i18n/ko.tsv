@@ -1,0 +1,28 @@
+# MapOpt, ko-KR: English<TAB>translation, one per line
+With your own Mapbox token the 3D POV - in the ride replay and on the Ride Dashboard - is drawn by Mapbox with its Standard map: terrain, trees, landmarks and light. Without one, or switched off, it keeps the app's own map.	내 Mapbox 토큰이 있으면 3D 시점은 - 주행 다시 보기와 라이드 대시보드에서 - Mapbox의 Standard 지도로 그려집니다: 지형, 나무, 랜드마크, 조명. 토큰이 없거나 꺼져 있으면 앱 자체 지도를 사용합니다.
+Mapbox in the 3D POV: ON	3D 시점의 Mapbox: 켜짐
+Mapbox in the 3D POV: OFF	3D 시점의 Mapbox: 꺼짐
+Token	토큰
+Style	스타일
+This month	이번 달
+Remove the token	토큰 제거
+The 3D POV goes back to the app's own map	3D 시점이 앱 자체 지도로 돌아갑니다
+Opens with the next 3D POV. Map data © Mapbox © OpenStreetMap.	다음에 3D 시점을 열 때 적용됩니다. 지도 데이터 © Mapbox © OpenStreetMap.
+Your Mapbox token	내 Mapbox 토큰
+Public token (pk.…)	공개 토큰 (pk.…)
+Checking…	확인 중…
+Check and save	확인 후 저장
+Get a token	토큰 받기
+Free at mapbox.com: Account, Tokens, the default public token	mapbox.com에서 무료: Account, Tokens, 기본 공개 토큰
+Not made by or affiliated with Mapbox. Your token, your Mapbox account and its terms.	Mapbox가 만들거나 Mapbox와 제휴한 것이 아닙니다. 토큰과 Mapbox 계정, 그 약관은 모두 사용자의 것입니다.
+Every 3D POV opened with Mapbox is one map load. Counted on this phone; your Mapbox account page has the exact numbers.	Mapbox로 연 3D 시점 하나가 지도 로드 1회입니다. 이 휴대폰에서 센 값이며, 정확한 수치는 Mapbox 계정 페이지에 있습니다.
+Your Mapbox token for the 3D POV	3D 시점용 Mapbox 토큰
+Mapbox does not know this token.	Mapbox가 이 토큰을 알지 못합니다.
+Mapbox refused this token. If it has URL restrictions, remove them: an app has no URL.	Mapbox가 이 토큰을 거부했습니다. URL 제한이 있으면 없애 주세요: 앱에는 URL이 없습니다.
+Mapbox answered %1$s. Try again in a moment.	Mapbox 응답: %1$s. 잠시 후 다시 시도하세요.
+Mapbox could not be reached. Are you online?	Mapbox에 연결할 수 없습니다. 온라인 상태인가요?
+Paste your Mapbox token first.	먼저 Mapbox 토큰을 붙여넣으세요.
+That is a secret token. Use a public one: it starts with pk.	비밀 토큰입니다. pk.로 시작하는 공개 토큰을 사용하세요.
+A Mapbox public token starts with pk.	Mapbox 공개 토큰은 pk.로 시작합니다.
+The token has characters a token cannot have.	토큰에 들어갈 수 없는 문자가 있습니다.
+3D POV map loads	3D 시점 지도 로드

@@ -1,0 +1,117 @@
+# Immich module, zh-CN: English<TAB>translation, one per line
+Normal	正常
+Upside down	上下颠倒
+Turned right	向右旋转
+Turned left	向左旋转
+Mirrored (%1$s)	镜像 (%1$s)
+Immich photos	Immich 照片
+Your Immich server and its photos on the NAV map	你的 Immich 服务器及其照片显示在 NAV 地图上
+Photo	照片
+A photo from Immich	来自 Immich 的照片
+Enter the address and the API key first.	请先输入地址和 API 密钥。
+The address must start with https://	地址必须以 https:// 开头
+No answer.	无应答。
+This address answers, but not as an Immich server.	此地址有应答，但不是 Immich 服务器。
+Not an Immich album.	不是 Immich 相册。
+Not an Immich photo.	不是 Immich 照片。
+Could not save %1$s.	无法保存 %1$s。
+The key has characters a key cannot have.	密钥中含有密钥不能包含的字符。
+Immich did not answer in time.	Immich 未及时应答。
+Immich is not reachable at %1$s.	无法通过 %1$s 访问 Immich。
+Immich refused the key.	Immich 拒绝了该密钥。
+The key is not allowed to do this; give it the permission in Immich.	该密钥无权执行此操作；请在 Immich 中为其授予权限。
+Immich does not know this address. Is it the one of the web page?	Immich 不认识此地址。这是网页的地址吗？
+Immich answered %1$s.	Immich 应答 %1$s。
+Asking Immich…	正在询问 Immich…
+Navigate here	导航到这里
+Preparing…	正在准备…
+Share	分享
+Open in Immich	在 Immich 中打开
+Video	视频
+Favourite	收藏
+Live photo	实况照片
+Panorama	全景
+Edited	已编辑
+Archived	已归档
+In the trash	在回收站中
+Where	拍摄地点
+Place	地点
+Coordinates	坐标
+Position	位置
+The photo carries none	照片不含位置
+Aperture	光圈
+Shutter	快门
+Focal length	焦距
+Camera	相机
+People	人物
+Albums	相册
+Tags	标签
+File	文件
+Name	名称
+Resolution	分辨率
+Size	大小
+Format	格式
+Orientation	方向
+Taken	拍摄时间
+Uploaded	上传时间
+File changed	文件修改时间
+Owner	所有者
+Visibility	可见性
+On the server	服务器路径
+Id	ID
+The map is not available	地图不可用
+Untitled	无标题
+Immich did not list the albums.	Immich 未列出相册。
+Favourites only	仅收藏
+The photos with a heart in Immich	在 Immich 中标记为收藏的照片
+When	时间
+Any time	任何时间
+Last 12 months	最近 12 个月
+Album	相册
+Any album	任意相册
+Close	关闭
+Choose	选择
+Asking Immich for the albums…	正在向 Immich 请求相册…
+Server	服务器
+Address	地址
+API key	API 密钥
+Paste the key made in Immich	粘贴在 Immich 中创建的密钥
+Testing…	正在测试…
+Test connection	测试连接
+The server accepts this key.	服务器接受此密钥。
+Photos on the map	地图上的照片
+Every photo that carries a position becomes a pin on the NAV map; new ones come in by themselves. Switch them on or off there: Layers, Immich photos.	每张带有位置的照片都会成为 NAV 地图上的图钉；新照片会自动加入。在地图上开启或关闭它们：图层，Immich 照片。
+Downloading…	正在下载…
+Download the photos	下载照片
+Update the photos	更新照片
+What the map shows	地图显示内容
+On this phone	在此手机上
+Saved images	已保存的图片
+%1$s of %2$s kept so photos open at once; the oldest go first	已保留 %1$s / %2$s，以便照片立即打开；最旧的会先被删除
+Clear	清除
+The key	密钥
+CONNECTED	已连接
+NOT CHECKED YET	尚未检查
+NOT CONNECTED	未连接
+Your Immich	你的 Immich
+Enter the address and the key below	在下方输入地址和密钥
+photos on the map	张照片在地图上
+of %1$s	共 %1$s 张
+updated %1$s	更新于 %1$s
+Make it in Immich: Account settings, API keys, New API key. Give it these permissions:	在 Immich 中创建：账户设置、API 密钥、新建 API 密钥。并授予以下权限：
+MOTO-HUB only reads: it never changes your library. The key stays on this phone, sealed.	MOTO-HUB 只读取：绝不更改你的图库。密钥加密保存在此手机上。
+Hide	隐藏
+Show	显示
+Immich did not send the photo.	Immich 未发送照片。
+Check the address in the module's settings.	请在模块设置中检查地址。
+This phone has nothing to share with.	此手机没有可用于分享的应用。
+This video could not be played.	无法播放此视频。
+The key may not play videos: give it asset.view in Immich.	该密钥不能播放视频：请在 Immich 中授予 asset.view。
+Check the address and the key in the module's settings.	请在模块设置中检查地址和密钥。
+Sound	声音
+Mute	静音
+Tap a photo on the NAV map to open it here.	点按 NAV 地图上的照片即可在此打开。
+Immich did not answer.	Immich 未应答。
+Photos here	此处的照片
+%1$s photos taken here	在此拍摄的 %1$s 张照片
+Loading…	正在加载…

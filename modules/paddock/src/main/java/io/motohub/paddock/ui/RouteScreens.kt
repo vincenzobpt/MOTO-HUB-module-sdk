@@ -39,14 +39,14 @@ internal fun RouteSection(controller: PaddockController, room: Room, onShare: ()
     val sharing by controller.sharingRoute.collectAsState()
     val route = room.route
     if (route == null && !room.iAmLeader) return
-    SectionLabel("Route")
+    SectionLabel(tr("Route"))
     if (sharing == room.id) {
-        WaitingRow("Sending the route…", "Reading it from the NAV and sending it to the room.")
+        WaitingRow(tr("Sending the route…"), tr("Reading it from the NAV and sending it to the room."))
     } else {
         if (route != null) {
             Txt(route.title, Ty.BODY_STRONG, P.text)
             Txt(
-                distanceText(route.distanceMeters) + if (room.iAmLeader) " · shared with the room" else " · from the leader",
+                distanceText(route.distanceMeters) + " · " + if (room.iAmLeader) tr("shared with the room") else tr("from the leader"),
                 Ty.SMALL, P.dim
             )
             Spacer(Modifier.height(12.dp))
@@ -54,8 +54,8 @@ internal fun RouteSection(controller: PaddockController, room: Room, onShare: ()
         }
         if (room.iAmLeader) {
             Card {
-                if (route == null) NavRow(PI.MAP, "Share a route", "Send one of your NAV routes to every rider", onShare)
-                else NavRow(PI.MAP, "Share another route", "It replaces this one on every rider's phone", onShare)
+                if (route == null) NavRow(PI.MAP, tr("Share a route"), tr("Send one of your NAV routes to every rider"), onShare)
+                else NavRow(PI.MAP, tr("Share another route"), tr("It replaces this one on every rider's phone"), onShare)
             }
         }
     }
@@ -63,7 +63,7 @@ internal fun RouteSection(controller: PaddockController, room: Room, onShare: ()
         val behind = room.members.filter { !it.isMe && !it.takesRoute }.map { it.name }
         if (behind.isNotEmpty()) {
             Spacer(Modifier.height(8.dp))
-            Txt("Needs a newer Paddock to receive routes: ${behind.joinToString(", ")}", Ty.SMALL, P.warn)
+            Txt(tr("Needs a newer Paddock to receive routes: %1\$s", behind.joinToString(", ")), Ty.SMALL, P.warn)
         }
     }
     Spacer(Modifier.height(S.section))
@@ -74,13 +74,13 @@ internal fun RouteSection(controller: PaddockController, room: Room, onShare: ()
 @ComposableTarget(ModuleUi.UI_APPLIER)
 internal fun OpenRoute(controller: PaddockController, roomId: String) {
     if (!controller.canOpenRoute) {
-        Notice(PI.WARNING, P.warn, P.warnSoft, "Update MOTO-HUB SOLO to open this route in the NAV.")
+        Notice(PI.WARNING, P.warn, P.warnSoft, tr("Update MOTO-HUB SOLO to open this route in the NAV."))
         return
     }
     Column {
-        SecondaryButton("Open in NAV", PI.MAP) { controller.openRoute(roomId) }
+        SecondaryButton(tr("Open in NAV"), PI.MAP) { controller.openRoute(roomId) }
         Spacer(Modifier.height(6.dp))
-        Txt("Saved in your NAV routes in place of this room's earlier one. Start it from the NAV.", Ty.SMALL, P.dim)
+        Txt(tr("Saved in your NAV routes in place of this room's earlier one. Start it from the NAV."), Ty.SMALL, P.dim)
     }
 }
 
@@ -98,12 +98,12 @@ internal fun ShareRouteScreen(
     var picked by remember { mutableStateOf<ModuleRideEntry?>(null) }
     LaunchedEffect(Unit) { choices = withContext(Dispatchers.IO) { controller.routeChoices() } }
     Box(Modifier.fillMaxSize()) {
-        Page("Share a route", onBack) {
+        Page(tr("Share a route"), onBack) {
             val list = choices
             when {
-                list == null -> WaitingRow("Reading your NAV routes…", null)
+                list == null -> WaitingRow(tr("Reading your NAV routes…"), null)
                 list.isEmpty() -> Txt(
-                    "No routes in the NAV yet. Plan one or import a GPX file in the NAV, then come back.",
+                    tr("No routes in the NAV yet. Plan one or import a GPX file in the NAV, then come back."),
                     Ty.BODY, P.dim
                 )
                 else -> Card {
@@ -117,10 +117,10 @@ internal fun ShareRouteScreen(
         val entry = picked
         ConfirmSheet(
             entry != null, slot, PI.MAP, danger = false,
-            title = "Share with ${room.name}?",
-            body = "Every rider in the room gets \"${entry?.title.orEmpty()}\"." +
-                (room.route?.let { " It replaces \"${it.title}\"." } ?: ""),
-            confirm = "Share route",
+            title = tr("Share with %1\$s?", room.name),
+            body = tr("Every rider in the room gets \"%1\$s\".", entry?.title.orEmpty()) +
+                (room.route?.let { " " + tr("It replaces \"%1\$s\".", it.title) } ?: ""),
+            confirm = tr("Share route"),
             onDismiss = { picked = null },
             onConfirm = {
                 if (entry != null) {
@@ -135,6 +135,6 @@ internal fun ShareRouteScreen(
 
 private fun routeDetail(r: ModuleRideEntry): String {
     val length = distanceText(r.distanceMeters)
-    return if (r.kind == ModuleRideEntry.KIND_ACTIVE_ROUTE) "The route on the NAV now · $length"
-    else "$length · saved ${SimpleDateFormat("d MMM yyyy", Locale.ENGLISH).format(Date(r.dateMillis))}"
+    return if (r.kind == ModuleRideEntry.KIND_ACTIVE_ROUTE) tr("The route on the NAV now") + " · $length"
+    else "$length · " + tr("saved %1\$s", SimpleDateFormat("d MMM yyyy", Locale.getDefault()).format(Date(r.dateMillis)))
 }

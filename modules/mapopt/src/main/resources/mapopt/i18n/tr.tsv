@@ -1,0 +1,28 @@
+# MapOpt, tr-TR: English<TAB>translation, one per line
+With your own Mapbox token the 3D POV - in the ride replay and on the Ride Dashboard - is drawn by Mapbox with its Standard map: terrain, trees, landmarks and light. Without one, or switched off, it keeps the app's own map.	Kendi Mapbox token'ınızla 3D POV - sürüş tekrarında ve Ride Dashboard'da - Mapbox tarafından Standard haritasıyla çizilir: arazi, ağaçlar, simge yapılar ve ışık. Token yoksa veya kapalıysa uygulamanın kendi haritası kalır.
+Mapbox in the 3D POV: ON	3D POV'da Mapbox: AÇIK
+Mapbox in the 3D POV: OFF	3D POV'da Mapbox: KAPALI
+Token	Token
+Style	Stil
+This month	Bu ay
+Remove the token	Token'ı kaldır
+The 3D POV goes back to the app's own map	3D POV uygulamanın kendi haritasına döner
+Opens with the next 3D POV. Map data © Mapbox © OpenStreetMap.	3D POV bir sonraki açılışında geçerli olur. Harita verileri © Mapbox © OpenStreetMap.
+Your Mapbox token	Mapbox token'ınız
+Public token (pk.…)	Genel token (pk.…)
+Checking…	Kontrol ediliyor…
+Check and save	Kontrol et ve kaydet
+Get a token	Token alın
+Free at mapbox.com: Account, Tokens, the default public token	mapbox.com'da ücretsiz: Account, Tokens, varsayılan genel token
+Not made by or affiliated with Mapbox. Your token, your Mapbox account and its terms.	Mapbox tarafından yapılmamıştır ve Mapbox ile bağlantılı değildir. Token sizin, Mapbox hesabı ve koşulları da sizin.
+Every 3D POV opened with Mapbox is one map load. Counted on this phone; your Mapbox account page has the exact numbers.	Mapbox ile açılan her 3D POV bir harita yüklemesidir. Bu telefonda sayılır; kesin rakamlar Mapbox hesap sayfanızdadır.
+Your Mapbox token for the 3D POV	3D POV için Mapbox token'ınız
+Mapbox does not know this token.	Mapbox bu token'ı tanımıyor.
+Mapbox refused this token. If it has URL restrictions, remove them: an app has no URL.	Mapbox bu token'ı reddetti. URL kısıtlamaları varsa kaldırın: bir uygulamanın URL'si yoktur.
+Mapbox answered %1$s. Try again in a moment.	Mapbox %1$s yanıtını verdi. Biraz sonra yeniden deneyin.
+Mapbox could not be reached. Are you online?	Mapbox'a ulaşılamadı. Çevrimiçi misiniz?
+Paste your Mapbox token first.	Önce Mapbox token'ınızı yapıştırın.
+That is a secret token. Use a public one: it starts with pk.	Bu gizli bir token. Genel bir token kullanın: pk. ile başlar.
+A Mapbox public token starts with pk.	Mapbox genel token'ı pk. ile başlar.
+The token has characters a token cannot have.	Token'da bir token'ın içeremeyeceği karakterler var.
+3D POV map loads	3D POV harita yüklemeleri

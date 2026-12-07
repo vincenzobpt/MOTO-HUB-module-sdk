@@ -1,0 +1,117 @@
+# Immich module, th-TH: English<TAB>translation, one per line
+Normal	ปกติ
+Upside down	กลับหัว
+Turned right	หมุนไปทางขวา
+Turned left	หมุนไปทางซ้าย
+Mirrored (%1$s)	กลับด้าน (%1$s)
+Immich photos	รูปภาพ Immich
+Your Immich server and its photos on the NAV map	เซิร์ฟเวอร์ Immich ของคุณและรูปภาพบนแผนที่ NAV
+Photo	รูปภาพ
+A photo from Immich	รูปภาพจาก Immich
+Enter the address and the API key first.	ป้อนที่อยู่และคีย์ API ก่อน
+The address must start with https://	ที่อยู่ต้องขึ้นต้นด้วย https://
+No answer.	ไม่มีการตอบกลับ
+This address answers, but not as an Immich server.	ที่อยู่นี้ตอบกลับ แต่ไม่ใช่เซิร์ฟเวอร์ Immich
+Not an Immich album.	ไม่ใช่อัลบั้ม Immich
+Not an Immich photo.	ไม่ใช่รูปภาพ Immich
+Could not save %1$s.	บันทึก %1$s ไม่ได้
+The key has characters a key cannot have.	คีย์มีอักขระที่คีย์ไม่สามารถมีได้
+Immich did not answer in time.	Immich ไม่ตอบกลับภายในเวลาที่กำหนด
+Immich is not reachable at %1$s.	ไม่สามารถเข้าถึง Immich ที่ %1$s
+Immich refused the key.	Immich ปฏิเสธคีย์
+The key is not allowed to do this; give it the permission in Immich.	คีย์ไม่มีสิทธิ์ทำสิ่งนี้ ให้สิทธิ์ใน Immich
+Immich does not know this address. Is it the one of the web page?	Immich ไม่รู้จักที่อยู่นี้ เป็นที่อยู่ของหน้าเว็บหรือไม่
+Immich answered %1$s.	Immich ตอบกลับ %1$s
+Asking Immich…	กำลังถาม Immich…
+Navigate here	นำทางมาที่นี่
+Preparing…	กำลังเตรียม…
+Share	แชร์
+Open in Immich	เปิดใน Immich
+Video	วิดีโอ
+Favourite	รายการโปรด
+Live photo	Live Photo
+Panorama	พาโนรามา
+Edited	แก้ไขแล้ว
+Archived	เก็บถาวรแล้ว
+In the trash	อยู่ในถังขยะ
+Where	ที่ไหน
+Place	สถานที่
+Coordinates	พิกัด
+Position	ตำแหน่ง
+The photo carries none	รูปภาพนี้ไม่มีตำแหน่ง
+Aperture	รูรับแสง
+Shutter	ชัตเตอร์
+Focal length	ทางยาวโฟกัส
+Camera	กล้อง
+People	บุคคล
+Albums	อัลบั้ม
+Tags	แท็ก
+File	ไฟล์
+Name	ชื่อ
+Resolution	ความละเอียด
+Size	ขนาด
+Format	รูปแบบ
+Orientation	การวางแนว
+Taken	ถ่ายเมื่อ
+Uploaded	อัปโหลดเมื่อ
+File changed	ไฟล์เปลี่ยนเมื่อ
+Owner	เจ้าของ
+Visibility	การมองเห็น
+On the server	บนเซิร์ฟเวอร์
+Id	ID
+The map is not available	แผนที่ไม่พร้อมใช้งาน
+Untitled	ไม่มีชื่อ
+Immich did not list the albums.	Immich ไม่ได้แสดงรายการอัลบั้ม
+Favourites only	เฉพาะรายการโปรด
+The photos with a heart in Immich	รูปภาพที่กดหัวใจไว้ใน Immich
+When	เมื่อไร
+Any time	ทุกช่วงเวลา
+Last 12 months	12 เดือนที่ผ่านมา
+Album	อัลบั้ม
+Any album	อัลบั้มใดก็ได้
+Close	ปิด
+Choose	เลือก
+Asking Immich for the albums…	กำลังขออัลบั้มจาก Immich…
+Server	เซิร์ฟเวอร์
+Address	ที่อยู่
+API key	คีย์ API
+Paste the key made in Immich	วางคีย์ที่สร้างใน Immich
+Testing…	กำลังทดสอบ…
+Test connection	ทดสอบการเชื่อมต่อ
+The server accepts this key.	เซิร์ฟเวอร์ยอมรับคีย์นี้
+Photos on the map	รูปภาพบนแผนที่
+Every photo that carries a position becomes a pin on the NAV map; new ones come in by themselves. Switch them on or off there: Layers, Immich photos.	รูปภาพทุกรูปที่มีตำแหน่งจะกลายเป็นหมุดบนแผนที่ NAV รูปใหม่จะเข้ามาเอง เปิดหรือปิดได้ที่นั่น: เลเยอร์, รูปภาพ Immich
+Downloading…	กำลังดาวน์โหลด…
+Download the photos	ดาวน์โหลดรูปภาพ
+Update the photos	อัปเดตรูปภาพ
+What the map shows	สิ่งที่แผนที่แสดง
+On this phone	ในโทรศัพท์เครื่องนี้
+Saved images	รูปภาพที่บันทึกไว้
+%1$s of %2$s kept so photos open at once; the oldest go first	เก็บไว้ %1$s จาก %2$s เพื่อให้เปิดรูปได้ทันที รูปที่เก่าที่สุดจะถูกลบก่อน
+Clear	ล้าง
+The key	คีย์
+CONNECTED	เชื่อมต่อแล้ว
+NOT CHECKED YET	ยังไม่ได้ตรวจสอบ
+NOT CONNECTED	ไม่ได้เชื่อมต่อ
+Your Immich	Immich ของคุณ
+Enter the address and the key below	ป้อนที่อยู่และคีย์ด้านล่าง
+photos on the map	รูปภาพบนแผนที่
+of %1$s	จาก %1$s
+updated %1$s	อัปเดต %1$s
+Make it in Immich: Account settings, API keys, New API key. Give it these permissions:	สร้างใน Immich: การตั้งค่าบัญชี, คีย์ API, คีย์ API ใหม่ แล้วให้สิทธิ์เหล่านี้:
+MOTO-HUB only reads: it never changes your library. The key stays on this phone, sealed.	MOTO-HUB อ่านอย่างเดียว ไม่เปลี่ยนแปลงคลังของคุณ คีย์จะอยู่ในโทรศัพท์เครื่องนี้แบบเข้ารหัส
+Hide	ซ่อน
+Show	แสดง
+Immich did not send the photo.	Immich ไม่ได้ส่งรูปภาพมา
+Check the address in the module's settings.	ตรวจสอบที่อยู่ในการตั้งค่าของโมดูล
+This phone has nothing to share with.	โทรศัพท์เครื่องนี้ไม่มีแอปสำหรับแชร์
+This video could not be played.	เล่นวิดีโอนี้ไม่ได้
+The key may not play videos: give it asset.view in Immich.	คีย์ไม่มีสิทธิ์เล่นวิดีโอ ให้สิทธิ์ asset.view ใน Immich
+Check the address and the key in the module's settings.	ตรวจสอบที่อยู่และคีย์ในการตั้งค่าของโมดูล
+Sound	เสียง
+Mute	ปิดเสียง
+Tap a photo on the NAV map to open it here.	แตะรูปภาพบนแผนที่ NAV เพื่อเปิดที่นี่
+Immich did not answer.	Immich ไม่ตอบกลับ
+Photos here	รูปภาพที่นี่
+%1$s photos taken here	รูปภาพที่ถ่ายที่นี่ %1$s รูป
+Loading…	กำลังโหลด…

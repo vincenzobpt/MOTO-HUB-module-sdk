@@ -73,75 +73,75 @@ internal fun RelaysScreen(controller: PaddockController, state: PaddockState, on
     var custom by remember { mutableStateOf("") }
     var saved by remember { mutableStateOf<String?>(null) }
     val me = remember { controller.myLocation() }
-    Page("Relays", onBack) {
+    Page(tr("Relays"), onBack) {
         val up = view.connected.filter { it.online }
         val down = view.connected.filter { !it.online }
         Txt(
-            "Paddock reaches the other riders through public relays: computers on the internet that pass on " +
-                "messages they cannot read. " + (if (view.auto) "It picks the fastest ones by itself." else "You chose one relay below.") +
-                " Riders of a room also connect to the relays its leader shares in the room's code.",
+            tr("Paddock reaches the other riders through public relays: computers on the internet that pass on " +
+                "messages they cannot read.") + " " + (if (view.auto) tr("It picks the fastest ones by itself.") else tr("You chose one relay below.")) +
+                " " + tr("Riders of a room also connect to the relays its leader shares in the room's code."),
             Ty.SMALL, P.text2
         )
         Spacer(Modifier.height(16.dp))
         RelayMap(me, view.connected, view.discovered)
         Txt("Map © OpenStreetMap contributors", Ty.SMALL, P.faint, Modifier.fillMaxWidth().padding(top = 4.dp), align = TextAlign.End)
         Row(Modifier.fillMaxWidth().padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-            Legend(P.ok, "Connected"); Legend(P.accent, "Other relays"); if (me != null) Legend(Color(0xFF3B82F6), "You")
+            Legend(P.ok, tr("Connected")); Legend(P.accent, tr("Other relays")); if (me != null) Legend(Color(0xFF3B82F6), tr("You"))
         }
 
         Spacer(Modifier.height(S.section))
-        SectionLabel("Connected · ${up.size}")
-        if (up.isEmpty()) Txt(if (view.loading) "Connecting…" else "Not connected to any relay yet.", Ty.SMALL, P.warn)
+        SectionLabel(tr("Connected · %1\$s", up.size))
+        if (up.isEmpty()) Txt(if (view.loading) tr("Connecting…") else tr("Not connected to any relay yet."), Ty.SMALL, P.warn)
         else Card {
             up.forEachIndexed { i, r ->
                 if (i > 0) Hairline(start = 38.dp)
                 RelayRow(r, me, when {
-                    r.room -> "Connected · shared by your room's leader"
-                    r.found -> "Connected · found on the network"
-                    else -> "Connected · one of the fastest from here"
+                    r.room -> tr("Connected · shared by your room's leader")
+                    r.found -> tr("Connected · found on the network")
+                    else -> tr("Connected · one of the fastest from here")
                 })
             }
         }
         if (down.isNotEmpty()) Txt(
-            down.joinToString(", ") { it.name } + (if (down.size == 1) " does" else " do") + " not answer now. Paddock keeps trying.",
+            down.joinToString(", ") { it.name }.let { if (down.size == 1) tr("%1\$s does not answer now. Paddock keeps trying.", it) else tr("%1\$s do not answer now. Paddock keeps trying.", it) },
             Ty.SMALL, P.dim, Modifier.padding(start = 4.dp, top = 6.dp)
         )
 
         Spacer(Modifier.height(S.section))
         val others = view.discovered.filter { d -> view.connected.none { it.host == d.host && it.port == d.port } }
-        SectionLabel("Other relays · ${others.size}")
+        SectionLabel(tr("Other relays · %1\$s", others.size))
         if (others.isEmpty()) Txt(
-            "Relays tell the network about themselves now and then. They appear here, and on the map, as Paddock hears of them.",
+            tr("Relays tell the network about themselves now and then. They appear here, and on the map, as Paddock hears of them."),
             Ty.SMALL, P.dim
         ) else {
-            Txt("Paddock can switch to these by itself if the connected ones stop answering.", Ty.SMALL, P.dim, Modifier.padding(start = 4.dp, bottom = 8.dp))
+            Txt(tr("Paddock can switch to these by itself if the connected ones stop answering."), Ty.SMALL, P.dim, Modifier.padding(start = 4.dp, bottom = 8.dp))
             Card {
                 others.sortedBy { km(me, it) ?: Double.MAX_VALUE }.take(30).forEachIndexed { i, r ->
                     if (i > 0) Hairline(start = 38.dp)
-                    RelayRow(r, me, if (r.status == "available") "Heard of recently" else "Not heard of for a day or more")
+                    RelayRow(r, me, if (r.status == "available") tr("Heard of recently") else tr("Not heard of for a day or more"))
                 }
             }
         }
 
         Spacer(Modifier.height(S.section))
-        SectionLabel("Use one relay of your own")
-        Field("Relay (host:port)", custom, { custom = it; saved = null }, "rns.example.org:4242", 120)
+        SectionLabel(tr("Use one relay of your own"))
+        Field(tr("Relay (host:port)"), custom, { custom = it; saved = null }, "rns.example.org:4242", 120)
         val parsed = custom.trim().let { t ->
             val host = t.substringBeforeLast(':', "")
             val port = t.substringAfterLast(':', "").toIntOrNull()
             if (host.isNotEmpty() && port != null && port in 1..65535) host to port else null
         }
         Spacer(Modifier.height(12.dp))
-        SecondaryButton("Use only this relay", PI.CHECK, enabled = parsed != null && saved == null) {
+        SecondaryButton(tr("Use only this relay"), PI.CHECK, enabled = parsed != null && saved == null) {
             if (parsed != null) { controller.setRelay(parsed.first, parsed.second); saved = "${parsed.first}:${parsed.second}" }
         }
         if (!view.auto) {
             Spacer(Modifier.height(8.dp))
-            SecondaryButton("Back to automatic", PI.RELAY, enabled = saved != "auto") { controller.setAutoRelay(); saved = "auto" }
+            SecondaryButton(tr("Back to automatic"), PI.RELAY, enabled = saved != "auto") { controller.setAutoRelay(); saved = "auto" }
         }
         saved?.let {
             Txt(
-                (if (it == "auto") "Automatic" else it) + " from the next start of MOTO-HUB.",
+                tr("%1\$s from the next start of MOTO-HUB.", if (it == "auto") tr("Automatic") else it),
                 Ty.SMALL, P.ok, Modifier.padding(start = 4.dp, top = 8.dp)
             )
         }
@@ -169,7 +169,7 @@ private fun RelayRow(r: Relay, me: Pair<Double, Double>?, about: String) {
             Txt(r.name, Ty.BODY_STRONG, P.text, maxLines = 1)
             Txt(about, Ty.SMALL, P.dim, maxLines = 1)
         }
-        km(me, r)?.let { Txt(if (it < 10) "near you" else "${it.toInt()} km", Ty.SMALL_STRONG, P.text2, maxLines = 1) }
+        km(me, r)?.let { Txt(if (it < 10) tr("near you") else "${it.toInt()} km", Ty.SMALL_STRONG, P.text2, maxLines = 1) }
     }
 }
 

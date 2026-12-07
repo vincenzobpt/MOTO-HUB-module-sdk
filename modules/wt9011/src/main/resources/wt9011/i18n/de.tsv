@@ -1,0 +1,128 @@
+# WT9011 IMU, de-DE: English<TAB>translation, one per line
+Lean, g-forces and heading from a WitMotion WT9011DCL over Bluetooth LE.	Schräglage, G-Kräfte und Kurs von einem WitMotion WT9011DCL über Bluetooth LE.
+Lean %1$s° right · %2$s g	Schräglage %1$s° rechts · %2$s g
+Lean %1$s° left · %2$s g	Schräglage %1$s° links · %2$s g
+Lean %1$s°	Schräglage %1$s°
+Reconnecting to the sensor…	Verbinde erneut mit dem Sensor…
+Looking for a WT sensor…	Suche nach einem WT-Sensor…
+Mount changed to %1$s, on edge.	Montage geändert: %1$s, hochkant.
+Mount changed to %1$s, label up.	Montage geändert: %1$s, Etikett oben.
+The old zero was cleared.	Der alte Nullpunkt wurde gelöscht.
+Switching the sensor to the vertical installation direction…	Sensor wird auf die vertikale Einbaurichtung umgestellt…
+The installation direction is written on the next connection.	Die Einbaurichtung wird bei der nächsten Verbindung geschrieben.
+Tap ZERO with the bike upright once it streams again.	Tippe auf NULLEN, mit dem Motorrad aufrecht, sobald wieder Daten kommen.
+Ride	Fahrt
+Heading	Kurs
+Forward	Längs
+Lateral	Quer
+Vertical	Vertikal
+Link	Verbindung
+Status	Status
+Sensor	Sensor
+Frames	Frames
+%1$s per second	%1$s pro Sekunde
+Last frame	Letzter Frame
+Frames received	Empfangene Frames
+Reconnect	Neu verbinden
+Connect	Verbinden
+Drop the link and look for the sensor again.	Trenne die Verbindung und suche den Sensor erneut.
+Look for a WT sensor and subscribe.	Suche einen WT-Sensor und abonniere seine Daten.
+Reconnecting…	Verbinde erneut…
+Disconnect	Trennen
+Stop the link; nothing reconnects until Connect.	Beendet die Verbindung; nichts verbindet sich neu bis Verbinden.
+Disconnected.	Getrennt.
+Forget this sensor	Diesen Sensor vergessen
+Only %1$s is used. Tap to forget it, then tap Connect for the new sensor.	Nur %1$s wird verwendet. Tippe, um ihn zu vergessen, dann auf Verbinden für den neuen Sensor.
+Zero and set-up	Nullpunkt und Einrichtung
+Clear zero	Nullpunkt löschen
+Throw the captured attitude away.	Verwirft die erfasste Lage.
+Send set-up	Einrichtung senden
+Rewrite rate, bandwidth, 9-axis and installation direction.	Schreibt Rate, Bandbreite, 9-Achsen und Einbaurichtung neu.
+Write the set-up block now instead of waiting for the next connection.	Schreibt den Einrichtungsblock jetzt, statt auf die nächste Verbindung zu warten.
+Power and health	Strom und Zustand
+Battery	Akku
+Battery raw	Akku roh
+Temperature	Temperatur
+Auto-connect	Automatisch verbinden
+on	an
+off	aus
+Recent	Zuletzt
+Nothing yet.	Noch nichts.
+CONNECT	VERBINDEN
+ZERO	NULLEN
+No sensor	Kein Sensor
+Not zeroed — tap ZERO with the bike upright.	Nicht genullt — tippe auf NULLEN, mit dem Motorrad aufrecht.
+Zeroed at lean %1$s°, pitch %2$s°.	Genullt bei Schräglage %1$s°, Nickwinkel %2$s°.
+MAX L	MAX L
+PITCH	NICKEN
+MAX R	MAX R
+R	R
+L	L
+ACCEL	BESCHL.
+BRAKE	BREMSEN
+RESET PEAKS	SPITZEN ZURÜCKSETZEN
+MOUNTING	MONTAGE
+Flat · label up	Flach · Etikett oben
+On edge · label face (+Y up, USB down)	Hochkant · Etikettseite (+Y oben, USB unten)
+Advanced	Erweitert
+%1$s° magnetic	%1$s° magnetisch
+%1$s ms ago	vor %1$s ms
+%1$s s ago	vor %1$s s
+Front	Vorne
+Right	Rechts
+Back	Hinten
+Left	Links
+%1$s · on edge	%1$s · hochkant
+%1$s · Label up	%1$s · Etikett oben
+%1$s · Label down	%1$s · Etikett unten
+Idle	Inaktiv
+Turn the sensor on, then tap Connect.	Schalte den Sensor ein und tippe dann auf Verbinden.
+Disconnected. Tap Connect to use the sensor.	Getrennt. Tippe auf Verbinden, um den Sensor zu nutzen.
+Sensor forgotten. Turn the new one on, then tap Connect.	Sensor vergessen. Schalte den neuen ein und tippe dann auf Verbinden.
+Sensor forgotten and zero cleared. Turn the new sensor on, then tap Connect.	Sensor vergessen und Nullpunkt gelöscht. Schalte den neuen Sensor ein und tippe dann auf Verbinden.
+Disconnected	Getrennt
+No link - connect the sensor first.	Keine Verbindung - verbinde zuerst den Sensor.
+No sample yet - is the sensor streaming?	Noch kein Messwert - sendet der Sensor?
+No fresh sample - wait for the sensor to stream before zeroing.	Kein aktueller Messwert - warte vor dem Nullen, bis der Sensor sendet.
+That sample cannot be a zero - try again when the bike is still.	Dieser Messwert taugt nicht als Nullpunkt - versuche es erneut, wenn das Motorrad stillsteht.
+Zero cleared - readings are the sensor's own again.	Nullpunkt gelöscht - die Werte sind wieder die des Sensors.
+Peaks reset.	Spitzen zurückgesetzt.
+Connect first - configuration needs a live link.	Erst verbinden - die Einrichtung braucht eine aktive Verbindung.
+Set-up sent. The sensor stops streaming for about a second.	Einrichtung gesendet. Der Sensor sendet etwa eine Sekunde lang nicht.
+This phone reports no Bluetooth adapter.	Dieses Telefon meldet keinen Bluetooth-Adapter.
+Bluetooth permission is not granted to MOTO-HUB.	MOTO-HUB hat keine Bluetooth-Berechtigung.
+Bluetooth is off.	Bluetooth ist aus.
+This phone has no BLE scanner.	Dieses Telefon hat keinen BLE-Scanner.
+Bluetooth permission was refused.	Die Bluetooth-Berechtigung wurde verweigert.
+Searching for the sensor (attempt %1$s of %2$s)…	Suche den Sensor (Versuch %1$s von %2$s)…
+Searching for a WT sensor (attempt %1$s of %2$s)…	Suche einen WT-Sensor (Versuch %1$s von %2$s)…
+Searching for the sensor…	Suche den Sensor…
+No WT sensor answered.	Kein WT-Sensor hat geantwortet.
+Sensor not in range. Looking again every %1$s s.	Sensor außer Reichweite. Neue Suche alle %1$s s.
+No WT sensor found. Turn it on, then tap Connect.	Kein WT-Sensor gefunden. Schalte ihn ein und tippe dann auf Verbinden.
+the sensor	der Sensor
+Scan failed (code %1$s).	Suche fehlgeschlagen (Code %1$s).
+Connecting to %1$s…	Verbinde mit %1$s…
+Connecting to the sensor…	Verbinde mit dem Sensor…
+Could not open the Bluetooth link.	Die Bluetooth-Verbindung konnte nicht geöffnet werden.
+Connecting timed out.	Zeitüberschreitung beim Verbinden.
+Discovering services…	Dienste werden gesucht…
+Service discovery would not start.	Die Dienstsuche ist nicht gestartet.
+Service discovery failed (status %1$s).	Dienstsuche fehlgeschlagen (Status %1$s).
+That device has no WT sensor service - it is not the IMU.	Dieses Gerät hat keinen WT-Sensordienst - es ist nicht die IMU.
+The WT service is missing its data or command characteristic.	Dem WT-Dienst fehlt die Daten- oder Befehlscharakteristik.
+The data characteristic has no notification descriptor.	Die Datencharakteristik hat keinen Benachrichtigungsdeskriptor.
+Could not subscribe to the data characteristic.	Abonnieren der Datencharakteristik fehlgeschlagen.
+Subscribing…	Abonniere…
+The sensor refused the notification subscription (%1$s).	Der Sensor hat das Abonnement der Benachrichtigungen abgelehnt (%1$s).
+Listening	Empfange
+Link lost (status %1$s).	Verbindung verloren (Status %1$s).
+Could not connect.	Verbindung fehlgeschlagen.
+No data for %1$s s.	Seit %1$s s keine Daten.
+Hold the bike still: gravity reads %1$s g, expected 1.00 g	Halte das Motorrad still: Die Schwerkraft zeigt %1$s g, erwartet 1.00 g
+Sensor is not upright: vertical axis reads %1$s g (bench test T1)	Der Sensor steht nicht aufrecht: Die Hochachse zeigt %1$s g (Prüfstandtest T1)
+battery %1$s%%	Akku %1$s%%
+Connected	Verbunden
+Waiting for data	Warte auf Daten
+Not connected	Nicht verbunden
+Last sensor: %1$s	Letzter Sensor: %1$s

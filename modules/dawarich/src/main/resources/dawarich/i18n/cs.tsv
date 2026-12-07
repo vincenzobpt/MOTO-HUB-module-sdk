@@ -1,0 +1,110 @@
+# Dawarich module, cs: English<TAB>translation, one per line
+Recording started	Nahrávání spuštěno
+Recording stopped	Nahrávání zastaveno
+Upload started	Odesílání spuštěno
+Asked: start…	Požádáno: spustit…
+Asked: stop…	Požádáno: zastavit…
+Asked: upload…	Požádáno: odeslat…
+Could not open the Dawarich app: %1$s	Aplikaci Dawarich nelze otevřít: %1$s
+The Dawarich app refused the command: %1$s	Aplikace Dawarich odmítla příkaz: %1$s
+Could not reach the Dawarich app. Is it installed?	Aplikace Dawarich není dostupná. Je nainstalovaná?
+The Dawarich app has no location permission: open it and allow location all the time.	Aplikace Dawarich nemá oprávnění k poloze: otevřete ji a povolte polohu vždy.
+Android did not let the Dawarich app start recording in the background: open it once.	Android nedovolil aplikaci Dawarich spustit nahrávání na pozadí: jednou ji otevřete.
+Automation is off in the Dawarich app: turn it on in its Settings > Android automation.	Automatizace je v aplikaci Dawarich vypnutá: zapněte ji v Settings > Android automation.
+The Dawarich app did not say why it refused.	Aplikace Dawarich neuvedla, proč odmítla.
+The Dawarich app answered with error %1$s.	Aplikace Dawarich odpověděla chybou %1$s.
+Records your rides to your own Dawarich server	Nahrává vaše jízdy na váš vlastní server Dawarich
+Server settings	Nastavení serveru
+Address, API key, connection test	Adresa, klíč API, test připojení
+Status	Stav
+What is waiting, what was sent, permissions	Co čeká, co bylo odesláno, oprávnění
+Send to Dawarich	Odeslat do Dawarich
+Sends this ride's track to your Dawarich server	Odešle trasu této jízdy na váš server Dawarich
+Open this from a recorded ride.	Otevřete to z nahrané jízdy.
+Ride	Jízda
+Distance	Vzdálenost
+ALREADY SENT	UŽ ODESLÁNO
+Sent on	Odesláno
+Points	Body
+To	Kam
+This ride is already on your server. Send it again only if you deleted it there: points the server already has are ignored.	Tato jízda už je na vašem serveru. Odešlete ji znovu, jen pokud jste ji tam smazali: body, které server už má, se ignorují.
+It went to a different server than the one set now. Send it again to put it on this one too.	Šla na jiný server, než je nastaven teď. Odešlete ji znovu, aby byla i na tomto.
+ALREADY ON YOUR SERVER	UŽ NA VAŠEM SERVERU
+Points in this ride's time	Body v čase této jízdy
+Your server already has points from this ride, sent earlier or by live tracking. Send it again only to fill gaps: points the server already has are ignored.	Váš server už má body z této jízdy, odeslané dříve nebo živým sledováním. Odešlete ji znovu, jen abyste doplnili mezery: body, které server už má, se ignorují.
+Fills any gap live tracking left. Points the server already has are ignored, so sending a ride twice is harmless.	Doplní mezery, které zanechalo živé sledování. Body, které server už má, se ignorují, takže dvojí odeslání jízdy neuškodí.
+Server	Server
+Checking whether it has this ride…	Ověřuji, zda tuto jízdu má…
+Set the server address and API key on the Dawarich page first.	Nejdřív nastavte adresu serveru a klíč API na stránce Dawarich.
+Send this ride again?	Odeslat tuto jízdu znovu?
+Sending…	Odesílání…
+Send	Odeslat
+Yes, send it again	Ano, odeslat znovu
+Send again…	Odeslat znovu…
+Reading the ride…	Načítání jízdy…
+This ride no longer exists.	Tato jízda už neexistuje.
+Sent %1$s of %2$s	Odesláno %1$s z %2$s
+Failed: %1$s	Selhalo: %1$s
+Recording	Nahrává se
+Not recording	Nenahrává se
+With the Dawarich app · %1$s	S aplikací Dawarich · %1$s
+Nothing sent yet	Zatím nic neodesláno
+With MOTO-HUB · %1$s points sent	S MOTO-HUB · odeslané body: %1$s
+Set your server first: Server settings, below	Nejdřív nastavte server: Nastavení serveru, níže
+With MOTO-HUB	S MOTO-HUB
+Stop recording	Zastavit nahrávání
+Start recording	Spustit nahrávání
+WHO RECORDS	KDO NAHRÁVÁ
+Follows the GPS itself and sends it to your server	Sám sleduje GPS a posílá ho na váš server
+The Dawarich app	Aplikace Dawarich
+MOTO-HUB starts and stops the Dawarich app	MOTO-HUB spouští a zastavuje aplikaci Dawarich
+Install the Dawarich app to choose it	Nainstalujte aplikaci Dawarich, abyste ji mohli zvolit
+Allow MOTO-HUB in the Dawarich app	Povolit MOTO-HUB v aplikaci Dawarich
+Once: turn on Android automation there	Jednou: zapněte tam automatizaci Androidu
+AUTOMATIC	AUTOMATICKY
+Start with the ride: on	Spustit s jízdou: zapnuto
+Start with the ride: off	Spustit s jízdou: vypnuto
+Records whenever MOTO-HUB is connected to the motorcycle	Nahrává, kdykoli je MOTO-HUB připojen k motocyklu
+MORE	DALŠÍ
+Your own Dawarich server. MOTO-HUB sends rides here, and its own recording when it records.	Váš vlastní server Dawarich. MOTO-HUB sem posílá jízdy, a své vlastní nahrávání, když nahrává.
+Address (https://…)	Adresa (https://…)
+API key	Klíč API
+Test connection	Otestovat připojení
+Asks the server whether it accepts this key	Zeptá se serveru, zda tento klíč přijímá
+Testing…	Testování…
+Connection	Připojení
+WHEN MOTO-HUB RECORDS	KDYŽ NAHRÁVÁ MOTO-HUB
+Send each point at once: on	Posílat každý bod hned: zapnuto
+Send each point at once: off	Posílat každý bod hned: vypnuto
+Each point goes out the moment it arrives	Každý bod odchází, jakmile přijde
+Points go out together every 20 seconds	Body odcházejí společně každých 20 sekund
+Dawarich app	Aplikace Dawarich
+Following the GPS	Sledování GPS
+yes	ano
+no	ne
+Location permission	Oprávnění k poloze
+granted	uděleno
+missing: grant it to MOTO-HUB in Android settings	chybí: udělte ho MOTO-HUB v nastavení Androidu
+Waiting to send	Čeká na odeslání
+Sent	Odesláno
+Last upload	Poslední odeslání
+shown	zobrazen
+hidden	skryt
+Hide the key	Skrýt klíč
+Show the key	Zobrazit klíč
+The key has characters a key cannot have.	Klíč obsahuje znaky, které klíč mít nemůže.
+Enter the address and the API key first.	Nejdřív zadejte adresu a klíč API.
+The server address must start with https://	Adresa serveru musí začínat https://
+Connected: the server accepts this key.	Připojeno: server tento klíč přijímá.
+The server refused the API key (%1$s).	Server odmítl klíč API (%1$s).
+The server answers 404: check the address, or this version cannot check the key.	Server odpovídá 404: zkontrolujte adresu, nebo tato verze nemůže klíč ověřit.
+The server answered %1$s.	Server odpověděl %1$s.
+Cannot reach the server: %1$s	Server není dostupný: %1$s
+Stopped after %1$s of %2$s points: %3$s	Zastaveno (odeslané body: %1$s z %2$s): %3$s
+Sent %1$s points; the server refused %2$s.	Odeslané body: %1$s; server odmítl: %2$s.
+Sent %1$s points.	Odeslané body: %1$s.
+Sent at %1$s	Odesláno v %1$s
+Server refused the API key (%1$s)	Server odmítl klíč API (%1$s)
+Server rejected a batch (%1$s), dropped it	Server odmítl dávku (%1$s), zahozena
+Server answered %1$s, will retry	Server odpověděl %1$s, zkusí se znovu
+No connection, will retry	Bez připojení, zkusí se znovu

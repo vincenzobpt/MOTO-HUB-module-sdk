@@ -88,28 +88,28 @@ private class DawarichFeatures(private val host: MotoHubModuleHost, private val 
         ModuleFeature(
             id = "dawarich-settings",
             title = "Dawarich",
-            description = "Records your rides to your own Dawarich server",
+            description = tr("Records your rides to your own Dawarich server"),
             placement = ModuleFeaturePlacement.MODULES,
             screen = { onBack -> Page(onBack) }
         ),
         ModuleFeature(
             id = SERVER_FEATURE,
-            title = "Server settings",
-            description = "Address, API key, connection test",
+            title = tr("Server settings"),
+            description = tr("Address, API key, connection test"),
             placement = ModuleFeaturePlacement.NONE,
             screen = { onBack -> ServerPage(onBack) }
         ),
         ModuleFeature(
             id = STATUS_FEATURE,
-            title = "Status",
-            description = "What is waiting, what was sent, permissions",
+            title = tr("Status"),
+            description = tr("What is waiting, what was sent, permissions"),
             placement = ModuleFeaturePlacement.NONE,
             screen = { onBack -> StatusPage(onBack) }
         ),
         ModuleFeature(
             id = "dawarich-send-ride",
-            title = "Send to Dawarich",
-            description = "Sends this ride's track to your Dawarich server",
+            title = tr("Send to Dawarich"),
+            description = tr("Sends this ride's track to your Dawarich server"),
             placement = ModuleFeaturePlacement.RIDE_ACTION,
             screen = { onBack -> SendRide(onBack) }
         )
@@ -133,50 +133,56 @@ private class DawarichFeatures(private val host: MotoHubModuleHost, private val 
             }
             checking = false
         }
-        host.ui.Screen("Send to Dawarich", onBack) {
+        host.ui.Screen(tr("Send to Dawarich"), onBack) {
             if (entry == null) {
-                host.ui.Paragraph("Open this from a recorded ride.")
+                host.ui.Paragraph(tr("Open this from a recorded ride."))
                 return@Screen
             }
-            host.ui.Fact("Ride", entry.title, false)
-            host.ui.Fact("Distance", String.format("%.1f km", entry.distanceMeters / 1000.0), false)
+            host.ui.Fact(tr("Ride"), entry.title, false)
+            host.ui.Fact(tr("Distance"), String.format("%.1f km", entry.distanceMeters / 1000.0), false)
             val previous = sentBefore
             if (previous != null) {
-                host.ui.SectionLabel("ALREADY SENT")
-                host.ui.Fact("Sent on", dateTime(previous.atMillis), false)
-                host.ui.Fact("Points", previous.points.toString(), false)
-                host.ui.Fact("To", previous.server, false)
+                host.ui.SectionLabel(tr("ALREADY SENT"))
+                host.ui.Fact(tr("Sent on"), dateTime(previous.atMillis), false)
+                host.ui.Fact(tr("Points"), previous.points.toString(), false)
+                host.ui.Fact(tr("To"), previous.server, false)
                 host.ui.Paragraph(
                     if (previous.server == tracker.serverUrl.trim()) {
-                        "This ride is already on your server. Send it again only if you deleted it there: " +
-                            "points the server already has are ignored."
+                        tr(
+                            "This ride is already on your server. Send it again only if you deleted it there: " +
+                                "points the server already has are ignored."
+                        )
                     } else {
-                        "It went to a different server than the one set now. Send it again to put it on this one too."
+                        tr("It went to a different server than the one set now. Send it again to put it on this one too.")
                     }
                 )
             } else if ((onServer ?: 0) > 0) {
-                host.ui.SectionLabel("ALREADY ON YOUR SERVER")
-                host.ui.Fact("Points in this ride's time", onServer.toString(), false)
+                host.ui.SectionLabel(tr("ALREADY ON YOUR SERVER"))
+                host.ui.Fact(tr("Points in this ride's time"), onServer.toString(), false)
                 host.ui.Paragraph(
-                    "Your server already has points from this ride, sent earlier or by live tracking. " +
-                        "Send it again only to fill gaps: points the server already has are ignored."
+                    tr(
+                        "Your server already has points from this ride, sent earlier or by live tracking. " +
+                            "Send it again only to fill gaps: points the server already has are ignored."
+                    )
                 )
             } else {
                 host.ui.Paragraph(
-                    "Fills any gap live tracking left. Points the server already has are ignored, " +
-                        "so sending a ride twice is harmless."
+                    tr(
+                        "Fills any gap live tracking left. Points the server already has are ignored, " +
+                            "so sending a ride twice is harmless."
+                    )
                 )
             }
-            if (checking) host.ui.Fact("Server", "Checking whether it has this ride…", false)
-            if (!tracker.configured) host.ui.Paragraph("Set the server address and API key on the Dawarich page first.")
-            if (status.isNotEmpty()) host.ui.Fact("Status", status, false)
-            if (confirming) host.ui.Paragraph("Send this ride again?")
+            if (checking) host.ui.Fact(tr("Server"), tr("Checking whether it has this ride…"), false)
+            if (!tracker.configured) host.ui.Paragraph(tr("Set the server address and API key on the Dawarich page first."))
+            if (status.isNotEmpty()) host.ui.Fact(tr("Status"), status, false)
+            if (confirming) host.ui.Paragraph(tr("Send this ride again?"))
             val askFirst = previous != null || (onServer ?: 0) > 0
             val label = when {
-                busy -> "Sending…"
-                !askFirst -> "Send"
-                confirming -> "Yes, send it again"
-                else -> "Send again…"
+                busy -> tr("Sending…")
+                !askFirst -> tr("Send")
+                confirming -> tr("Yes, send it again")
+                else -> tr("Send again…")
             }
             host.ui.PrimaryButton(label, !busy && !checking && tracker.configured) {
                 if (askFirst && !confirming) {
@@ -185,15 +191,15 @@ private class DawarichFeatures(private val host: MotoHubModuleHost, private val 
                 }
                 confirming = false
                 busy = true
-                status = "Reading the ride…"
+                status = tr("Reading the ride…")
                 Thread {
                     try {
                         val track = host.rides.track(entry, MAX_POINTS)
                         if (track == null) {
-                            status = "This ride no longer exists."
+                            status = tr("This ride no longer exists.")
                         } else {
                             val fixes = fixesOf(entry.dateMillis, track)
-                            val result = tracker.sendTrack(fixes) { status = "Sent $it of ${fixes.size}" }
+                            val result = tracker.sendTrack(fixes) { status = tr("Sent %1\$s of %2\$s", it, fixes.size) }
                             status = result.message
                             if (result.complete) {
                                 val sent = SentRide(System.currentTimeMillis(), fixes.size, tracker.serverUrl.trim())
@@ -202,7 +208,7 @@ private class DawarichFeatures(private val host: MotoHubModuleHost, private val 
                             }
                         }
                     } catch (e: Exception) {
-                        status = "Failed: ${e.message}"
+                        status = tr("Failed: %1\$s", e.message)
                     } finally {
                         busy = false
                     }
@@ -255,26 +261,26 @@ private class DawarichFeatures(private val host: MotoHubModuleHost, private val 
             val recording = tracker.recording
             StatusCard(
                 recording = recording,
-                title = if (recording) "Recording" else "Not recording",
+                title = if (recording) tr("Recording") else tr("Not recording"),
                 detail = when {
-                    useApp -> "With the Dawarich app · " + tracker.app.lastResult
-                    recording -> "With MOTO-HUB · ${tracker.sent} points sent"
-                    !tracker.configured -> "Set your server first: Server settings, below"
-                    else -> "With MOTO-HUB"
+                    useApp -> tr("With the Dawarich app · %1\$s", tracker.app.lastResult.ifEmpty { tr("Nothing sent yet") })
+                    recording -> tr("With MOTO-HUB · %1\$s points sent", tracker.sent)
+                    !tracker.configured -> tr("Set your server first: Server settings, below")
+                    else -> tr("With MOTO-HUB")
                 }
             )
-            host.ui.PrimaryButton(if (recording) "Stop recording" else "Start recording", useApp || tracker.configured) {
+            host.ui.PrimaryButton(if (recording) tr("Stop recording") else tr("Start recording"), useApp || tracker.configured) {
                 if (recording) tracker.stopNow() else tracker.startNow()
             }
 
-            host.ui.SectionLabel("WHO RECORDS")
-            ChoiceCard("MOTO-HUB", "Follows the GPS itself and sends it to your server", !useApp) {
+            host.ui.SectionLabel(tr("WHO RECORDS"))
+            ChoiceCard("MOTO-HUB", tr("Follows the GPS itself and sends it to your server"), !useApp) {
                 choose(false)
                 useApp = false
             }
             ChoiceCard(
-                "The Dawarich app",
-                if (appInstalled) "MOTO-HUB starts and stops the Dawarich app" else "Install the Dawarich app to choose it",
+                tr("The Dawarich app"),
+                if (appInstalled) tr("MOTO-HUB starts and stops the Dawarich app") else tr("Install the Dawarich app to choose it"),
                 useApp
             ) {
                 if (appInstalled) {
@@ -283,21 +289,21 @@ private class DawarichFeatures(private val host: MotoHubModuleHost, private val 
                 }
             }
             if (useApp) {
-                host.ui.ActionRow("Allow MOTO-HUB in the Dawarich app", "Once: turn on Android automation there") {
+                host.ui.ActionRow(tr("Allow MOTO-HUB in the Dawarich app"), tr("Once: turn on Android automation there")) {
                     tracker.app.openAutomationSettings()
                     tracker.retryApp()
                 }
             }
 
-            host.ui.SectionLabel("AUTOMATIC")
+            host.ui.SectionLabel(tr("AUTOMATIC"))
             host.ui.ActionRow(
-                "Start with the ride: " + if (auto) "on" else "off",
-                "Records whenever MOTO-HUB is connected to the motorcycle"
+                if (auto) tr("Start with the ride: on") else tr("Start with the ride: off"),
+                tr("Records whenever MOTO-HUB is connected to the motorcycle")
             ) { auto = !auto; tracker.autoTrack = auto; tracker.save() }
 
-            host.ui.SectionLabel("MORE")
-            host.ui.ActionRow("Server settings", "Address, API key, connection test") { host.openFeature(SERVER_FEATURE) }
-            host.ui.ActionRow("Status", "What is waiting, what was sent, permissions") { host.openFeature(STATUS_FEATURE) }
+            host.ui.SectionLabel(tr("MORE"))
+            host.ui.ActionRow(tr("Server settings"), tr("Address, API key, connection test")) { host.openFeature(SERVER_FEATURE) }
+            host.ui.ActionRow(tr("Status"), tr("What is waiting, what was sent, permissions")) { host.openFeature(STATUS_FEATURE) }
         }
     }
 
@@ -313,19 +319,19 @@ private class DawarichFeatures(private val host: MotoHubModuleHost, private val 
         var key by remember { mutableStateOf(tracker.apiKey) }
         var live by remember { mutableStateOf(tracker.live) }
         var test by remember { mutableStateOf("") }
-        host.ui.Screen("Server settings", onBack) {
-            host.ui.Paragraph("Your own Dawarich server. MOTO-HUB sends rides here, and its own recording when it records.")
-            Field("Address (https://…)", url, false) { url = it; tracker.serverUrl = it; tracker.save() }
-            Field("API key", key, true) { key = it; tracker.apiKey = it; tracker.save() }
-            host.ui.ActionRow("Test connection", "Asks the server whether it accepts this key") {
-                test = "Testing…"
+        host.ui.Screen(tr("Server settings"), onBack) {
+            host.ui.Paragraph(tr("Your own Dawarich server. MOTO-HUB sends rides here, and its own recording when it records."))
+            Field(tr("Address (https://…)"), url, false) { url = it; tracker.serverUrl = it; tracker.save() }
+            Field(tr("API key"), key, true) { key = it; tracker.apiKey = it; tracker.save() }
+            host.ui.ActionRow(tr("Test connection"), tr("Asks the server whether it accepts this key")) {
+                test = tr("Testing…")
                 Thread { test = tracker.check() }.start()
             }
-            if (test.isNotEmpty()) host.ui.Fact("Connection", test, false)
-            host.ui.SectionLabel("WHEN MOTO-HUB RECORDS")
+            if (test.isNotEmpty()) host.ui.Fact(tr("Connection"), test, false)
+            host.ui.SectionLabel(tr("WHEN MOTO-HUB RECORDS"))
             host.ui.ActionRow(
-                "Send each point at once: " + if (live) "on" else "off",
-                if (live) "Each point goes out the moment it arrives" else "Points go out together every 20 seconds"
+                if (live) tr("Send each point at once: on") else tr("Send each point at once: off"),
+                if (live) tr("Each point goes out the moment it arrives") else tr("Points go out together every 20 seconds")
             ) { live = !live; tracker.live = live; tracker.save() }
         }
     }
@@ -333,20 +339,20 @@ private class DawarichFeatures(private val host: MotoHubModuleHost, private val 
     @Composable
     private fun StatusPage(onBack: () -> Unit) {
         ticking().let { }
-        host.ui.Screen("Status", onBack) {
+        host.ui.Screen(tr("Status"), onBack) {
             if (tracker.useApp) {
-                host.ui.Fact("Dawarich app", tracker.app.lastResult, false)
+                host.ui.Fact(tr("Dawarich app"), tracker.app.lastResult.ifEmpty { tr("Nothing sent yet") }, false)
             } else {
-                host.ui.Fact("Following the GPS", if (tracker.tracking) "yes" else "no", false)
+                host.ui.Fact(tr("Following the GPS"), if (tracker.tracking) tr("yes") else tr("no"), false)
                 host.ui.Fact(
-                    "Location permission",
-                    if (tracker.hasPermission) "granted" else "missing: grant it to MOTO-HUB in Android settings",
+                    tr("Location permission"),
+                    if (tracker.hasPermission) tr("granted") else tr("missing: grant it to MOTO-HUB in Android settings"),
                     false
                 )
             }
-            host.ui.Fact("Waiting to send", tracker.queued().toString(), false)
-            host.ui.Fact("Sent", tracker.sent.toString(), false)
-            host.ui.Fact("Last upload", tracker.lastUpload, false)
+            host.ui.Fact(tr("Waiting to send"), tracker.queued().toString(), false)
+            host.ui.Fact(tr("Sent"), tracker.sent.toString(), false)
+            host.ui.Fact(tr("Last upload"), tracker.lastUpload.ifEmpty { tr("Nothing sent yet") }, false)
         }
     }
 
@@ -396,7 +402,7 @@ private class DawarichFeatures(private val host: MotoHubModuleHost, private val 
     @ComposableTarget(ModuleUi.UI_APPLIER)
     private fun Field(label: String, value: String, secret: Boolean, onChange: (String) -> Unit) {
         var shown by remember { mutableStateOf(!secret) }
-        host.ui.Fact(label, if (secret) (if (shown) "shown" else "hidden") else "", false)
+        host.ui.Fact(label, if (secret) (if (shown) tr("shown") else tr("hidden")) else "", false)
         Box(
             Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp))
                 .border(1.dp, Color(0x80808080), RoundedCornerShape(12.dp)).padding(14.dp)
@@ -411,7 +417,7 @@ private class DawarichFeatures(private val host: MotoHubModuleHost, private val 
                 modifier = Modifier.fillMaxWidth()
             )
         }
-        if (secret) host.ui.ActionRow(if (shown) "Hide the key" else "Show the key", "") { shown = !shown }
+        if (secret) host.ui.ActionRow(if (shown) tr("Hide the key") else tr("Show the key"), "") { shown = !shown }
     }
 }
 

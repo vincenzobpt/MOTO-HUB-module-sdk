@@ -17,6 +17,7 @@ import io.motohub.paddock.engine.PaddockEngine
 import io.motohub.paddock.engine.Push
 import io.motohub.paddock.map.RidersLayer
 import io.motohub.paddock.ui.PaddockApp
+import io.motohub.paddock.ui.tr
 
 class PaddockEntry : MotoHubModuleEntry {
     override fun create(host: MotoHubModuleHost): MotoHubModule = PaddockModule(host)
@@ -54,7 +55,7 @@ private class PaddockModule(private val host: MotoHubModuleHost) : MotoHubModule
             ModuleFeature(
                 id = FEATURE,
                 title = "Paddock",
-                description = "Ride together, privately",
+                description = tr("Ride together, privately"),
                 placement = ModuleFeaturePlacement.MODULES,
                 screen = { onBack -> PaddockApp(engine, host, onBack) }
             ),
@@ -66,8 +67,8 @@ private class PaddockModule(private val host: MotoHubModuleHost) : MotoHubModule
             *roomIds().map { roomId ->
                 ModuleFeature(
                     id = ROOM_FEATURE_PREFIX + roomId,
-                    title = "Paddock room",
-                    description = "A room in Paddock",
+                    title = tr("Paddock room"),
+                    description = tr("A room in Paddock"),
                     placement = ModuleFeaturePlacement.NONE,
                     screen = { onBack -> PaddockApp(engine, host, onBack, startRoom = roomId) }
                 )
@@ -76,8 +77,8 @@ private class PaddockModule(private val host: MotoHubModuleHost) : MotoHubModule
             *roomIds().map { roomId ->
                 ModuleFeature(
                     id = CHAT_FEATURE_PREFIX + roomId,
-                    title = "Paddock chat",
-                    description = "A room's chat in Paddock",
+                    title = tr("Paddock chat"),
+                    description = tr("A room's chat in Paddock"),
                     placement = ModuleFeaturePlacement.NONE,
                     screen = { onBack -> PaddockApp(engine, host, onBack, startRoom = roomId, startChat = true) }
                 )
@@ -87,8 +88,8 @@ private class PaddockModule(private val host: MotoHubModuleHost) : MotoHubModule
             *Push.callPages().map { (roomId, at) ->
                 ModuleFeature(
                     id = "$CALL_FEATURE_PREFIX$roomId:$at",
-                    title = "Paddock call",
-                    description = "A call in a Paddock room",
+                    title = tr("Paddock call"),
+                    description = tr("A call in a Paddock room"),
                     placement = ModuleFeaturePlacement.NONE,
                     screen = { onBack ->
                         // Keyed: the app shows the page of a later call in the place of this one.
@@ -100,8 +101,8 @@ private class PaddockModule(private val host: MotoHubModuleHost) : MotoHubModule
             navMenu?.let {
                 ModuleFeature(
                     id = NAV_FEATURE,
-                    title = "Open Paddock",
-                    description = "Your room, its QR code and the riders",
+                    title = tr("Open Paddock"),
+                    description = tr("Your room, its QR code and the riders"),
                     placement = it,
                     screen = { onBack -> PaddockApp(engine, host, onBack) }
                 )

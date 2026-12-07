@@ -12,6 +12,7 @@ import java.util.Properties
 /**
  * What Mapbox bills this module's use by, with the free monthly allowance (Mapbox's pricing page,
  * October 2026). With Mapbox GL JS the tiles a map draws are part of its map load.
+ * [label] is the English source, translated by tr() where it is drawn.
  */
 internal enum class Billed(val label: String, val allowance: Int) {
     MAP_LOADS("3D POV map loads", 50_000)

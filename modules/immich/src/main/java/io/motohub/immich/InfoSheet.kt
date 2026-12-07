@@ -84,7 +84,7 @@ internal fun InfoSheet(
                 Header(d, onClose)
                 when {
                     d == null && problem != null -> Txt(problem, 15.sp, Ink.Bad, FontWeight.Medium, Modifier.padding(top = 12.dp), 4)
-                    d == null -> Txt("Asking Immich…", 15.sp, Ink.Muted, FontWeight.Medium, Modifier.padding(top = 12.dp), 1)
+                    d == null -> Txt(tr("Asking Immich…"), 15.sp, Ink.Muted, FontWeight.Medium, Modifier.padding(top = 12.dp), 1)
                 }
                 if (d != null) Body(host, d)
                 Spacer(Modifier.height(20.dp))
@@ -92,15 +92,15 @@ internal fun InfoSheet(
                 val lon = d?.longitude
                 if (lat != null && lon != null) {
                     // The app's own route preview: the rider still chooses to start, as for any destination.
-                    MainButton("Navigate here", true, Modifier.fillMaxWidth()) {
-                        runCatching { host.navigateTo(lat, lon, d.place ?: d.fileName ?: "Photo") }
+                    MainButton(tr("Navigate here"), true, Modifier.fillMaxWidth()) {
+                        runCatching { host.navigateTo(lat, lon, d.place ?: d.fileName ?: tr("Photo")) }
                     }
                     Spacer(Modifier.height(10.dp))
                 }
                 server.webUrl(id)?.let { link ->
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                        SideButton(if (sharing) "Preparing…" else "Share", !sharing, Modifier.weight(1f), onShare)
-                        SideButton("Open in Immich", true, Modifier.weight(1f)) {
+                        SideButton(if (sharing) tr("Preparing…") else tr("Share"), !sharing, Modifier.weight(1f), onShare)
+                        SideButton(tr("Open in Immich"), true, Modifier.weight(1f)) {
                             runCatching {
                                 host.context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(link)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
                             }
@@ -117,7 +117,7 @@ internal fun InfoSheet(
 private fun Header(d: PhotoDetails?, onClose: () -> Unit) {
     Row(Modifier.fillMaxWidth().padding(top = 6.dp), verticalAlignment = Alignment.Top) {
         Column(Modifier.weight(1f)) {
-            Txt(d?.takenAt?.let { Words.day(it) } ?: "Photo", 22.sp, Ink.Text, FontWeight.Bold, Modifier, 2)
+            Txt(d?.takenAt?.let { Words.day(it) } ?: tr("Photo"), 22.sp, Ink.Text, FontWeight.Bold, Modifier, 2)
             val time = listOfNotNull(d?.takenAt?.let { Words.time(it) }, d?.timeZone).joinToString("  ·  ")
             if (time.isNotEmpty()) Txt(time, 15.sp, Ink.Muted, FontWeight.Medium, Modifier.padding(top = 2.dp), 1)
             d?.place?.let { Txt(it, 15.sp, Ink.Accent, FontWeight.SemiBold, Modifier.padding(top = 4.dp), 2) }
@@ -126,14 +126,14 @@ private fun Header(d: PhotoDetails?, onClose: () -> Unit) {
     }
     if (d == null) return
     val badges = listOfNotNull(
-        if (d.video) "▶ Video" + (d.duration?.let { " · ${Words.duration(it)}" } ?: "") else null,
-        "♥ Favourite".takeIf { d.favorite },
+        if (d.video) "▶ " + tr("Video") + (d.duration?.let { " · ${Words.duration(it)}" } ?: "") else null,
+        ("♥ " + tr("Favourite")).takeIf { d.favorite },
         d.rating?.let { "★".repeat(it) + "☆".repeat(5 - it) },
-        "Live photo".takeIf { d.livePhoto },
-        "Panorama".takeIf { d.panorama },
-        "Edited".takeIf { d.edited },
-        "Archived".takeIf { d.archived },
-        "In the trash".takeIf { d.trashed }
+        tr("Live photo").takeIf { d.livePhoto },
+        tr("Panorama").takeIf { d.panorama },
+        tr("Edited").takeIf { d.edited },
+        tr("Archived").takeIf { d.archived },
+        tr("In the trash").takeIf { d.trashed }
     )
     if (badges.isNotEmpty()) {
         Flow(Modifier.padding(top = 12.dp)) {
@@ -150,26 +150,26 @@ private fun Header(d: PhotoDetails?, onClose: () -> Unit) {
 private fun Body(host: MotoHubModuleHost, d: PhotoDetails) {
     val lat = d.latitude
     val lon = d.longitude
-    Eyebrow("Where", Modifier)
+    Eyebrow(tr("Where"), Modifier)
     if (lat != null && lon != null) {
         PlaceMap(host, lat, lon)
         Spacer(Modifier.height(10.dp))
         LinesCard {
-            InfoLine("Place", d.place)
-            InfoLine("Coordinates", String.format(Locale.ROOT, "%.6f, %.6f", lat, lon))
+            InfoLine(tr("Place"), d.place)
+            InfoLine(tr("Coordinates"), String.format(Locale.ROOT, "%.6f, %.6f", lat, lon))
         }
     } else {
-        LinesCard { InfoLine("Position", "The photo carries none") }
+        LinesCard { InfoLine(tr("Position"), tr("The photo carries none")) }
     }
 
     val settings = listOfNotNull(
-        d.fNumber?.let { "ƒ/" + Words.trim(it) to "Aperture" },
-        d.exposure?.let { Words.exposure(it) to "Shutter" },
+        d.fNumber?.let { "ƒ/" + Words.trim(it) to tr("Aperture") },
+        d.exposure?.let { Words.exposure(it) to tr("Shutter") },
         d.iso?.let { it.toString() to "ISO" },
-        d.focalLength?.let { Words.trim(it) + " mm" to "Focal length" }
+        d.focalLength?.let { Words.trim(it) + " mm" to tr("Focal length") }
     )
     if (d.camera != null || d.lens != null || settings.isNotEmpty()) {
-        Eyebrow("Camera", Modifier)
+        Eyebrow(tr("Camera"), Modifier)
         Column(Modifier.fillMaxWidth().card().padding(16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
             d.camera?.let { Txt(it, 18.sp, Ink.Text, FontWeight.Bold, Modifier, 2) }
             d.lens?.let { Txt(it, 14.sp, Ink.Muted, FontWeight.Medium, Modifier, 2) }
@@ -189,33 +189,33 @@ private fun Body(host: MotoHubModuleHost, d: PhotoDetails) {
         }
     }
 
-    if (d.people.isNotEmpty()) Chips("People", d.people)
-    if (d.albums.isNotEmpty()) Chips("Albums", d.albums.map { (name, count) -> count?.let { "$name · $it" } ?: name })
-    if (d.tags.isNotEmpty()) Chips("Tags", d.tags.map { "#$it" })
+    if (d.people.isNotEmpty()) Chips(tr("People"), d.people)
+    if (d.albums.isNotEmpty()) Chips(tr("Albums"), d.albums.map { (name, count) -> count?.let { "$name · $it" } ?: name })
+    if (d.tags.isNotEmpty()) Chips(tr("Tags"), d.tags.map { "#$it" })
 
-    Eyebrow("File", Modifier)
+    Eyebrow(tr("File"), Modifier)
     LinesCard {
-        InfoLine("Name", d.fileName)
+        InfoLine(tr("Name"), d.fileName)
         InfoLine(
-            "Resolution",
+            tr("Resolution"),
             if (d.width != null && d.height != null) {
                 "${d.width} × ${d.height}  ·  " + String.format(Locale.ROOT, "%.1f MP", d.width.toLong() * d.height / 1_000_000.0)
             } else null
         )
-        InfoLine("Size", d.fileSize?.let { Words.bytes(it) })
-        InfoLine("Format", d.mimeType)
-        InfoLine("Orientation", d.orientation?.let { Words.orientation(it) })
-        InfoLine("Taken", d.takenAt?.let { Words.moment(it) })
-        InfoLine("Uploaded", d.uploadedAt?.let { Words.moment(it) })
-        InfoLine("File changed", d.fileModifiedAt?.let { Words.moment(it) })
+        InfoLine(tr("Size"), d.fileSize?.let { Words.bytes(it) })
+        InfoLine(tr("Format"), d.mimeType)
+        InfoLine(tr("Orientation"), d.orientation?.let { Words.orientation(it) })
+        InfoLine(tr("Taken"), d.takenAt?.let { Words.moment(it) })
+        InfoLine(tr("Uploaded"), d.uploadedAt?.let { Words.moment(it) })
+        InfoLine(tr("File changed"), d.fileModifiedAt?.let { Words.moment(it) })
     }
 
     Eyebrow("Immich", Modifier)
     LinesCard {
-        InfoLine("Owner", d.owner)
-        InfoLine("Visibility", d.visibility?.lowercase()?.replaceFirstChar { it.uppercase() })
-        InfoLine("On the server", d.originalPath)
-        InfoLine("Id", d.id)
+        InfoLine(tr("Owner"), d.owner)
+        InfoLine(tr("Visibility"), d.visibility?.lowercase()?.replaceFirstChar { it.uppercase() })
+        InfoLine(tr("On the server"), d.originalPath)
+        InfoLine(tr("Id"), d.id)
     }
 }
 
@@ -243,6 +243,6 @@ private fun PlaceMap(host: MotoHubModuleHost, lat: Double, lon: Double) {
         }
     }
     Box(Modifier.fillMaxWidth().height(230.dp).card(radius = 20.dp), contentAlignment = Alignment.Center) {
-        if (map != null) map.Surface() else Txt("The map is not available", 14.sp, Ink.Faint, FontWeight.Medium, Modifier, 1)
+        if (map != null) map.Surface() else Txt(tr("The map is not available"), 14.sp, Ink.Faint, FontWeight.Medium, Modifier, 1)
     }
 }

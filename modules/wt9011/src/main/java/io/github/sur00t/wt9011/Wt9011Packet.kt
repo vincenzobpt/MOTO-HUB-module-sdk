@@ -510,17 +510,15 @@ class Zero(
 fun zeroRefusal(packet: Packet): String? {
     val total = Zero.totalG(packet)
     if (total < Zero.MIN_TOTAL_G || total > Zero.MAX_TOTAL_G) {
-        return String.format(
-            Locale.ROOT,
-            "Hold the bike still: gravity reads %.2f g, expected 1.00 g",
-            total
+        return tr(
+            "Hold the bike still: gravity reads %1\$s g, expected 1.00 g",
+            String.format(Locale.ROOT, "%.2f", total)
         )
     }
     if (abs(packet.vertG) < Zero.MIN_UPRIGHT_G) {
-        return String.format(
-            Locale.ROOT,
-            "Sensor is not upright: vertical axis reads %+.2f g (bench test T1)",
-            packet.vertG
+        return tr(
+            "Sensor is not upright: vertical axis reads %1\$s g (bench test T1)",
+            String.format(Locale.ROOT, "%+.2f", packet.vertG)
         )
     }
     return null

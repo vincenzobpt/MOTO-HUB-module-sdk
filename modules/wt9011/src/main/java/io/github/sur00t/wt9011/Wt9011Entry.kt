@@ -162,7 +162,7 @@ private class Wt9011Module(private val host: MotoHubModuleHost) :
         ModuleFeature(
             id = FEATURE_DIAGNOSTICS,
             title = "WT9011 IMU",
-            description = "Lean, g-forces and heading from a WitMotion WT9011DCL over Bluetooth LE.",
+            description = tr("Lean, g-forces and heading from a WitMotion WT9011DCL over Bluetooth LE."),
             placement = ModuleFeaturePlacement.MODULES,
             screen = { onBack -> DiagnosticsScreen(onBack) }
         )
@@ -190,19 +190,14 @@ private class Wt9011Module(private val host: MotoHubModuleHost) :
         val ride = snapshot.ride
         val fresh = snapshot.connected && snapshot.frameAgeMs in 0..PILL_STALE_MS
         val label: String? = if (fresh && ride != null) {
-            val side = if (ride.leanDeg >= 0f) "right" else "left"
-            String.format(
-                Locale.ROOT,
-                "Lean %.0f° %s · %.2f g",
-                abs(ride.leanDeg),
-                side,
-                ride.longG
-            )
+            val degrees = String.format(Locale.ROOT, "%.0f", abs(ride.leanDeg))
+            val g = String.format(Locale.ROOT, "%.2f", ride.longG)
+            if (ride.leanDeg >= 0f) tr("Lean %1\$s° right · %2\$s g", degrees, g) else tr("Lean %1\$s° left · %2\$s g", degrees, g)
         } else {
             null
         }
         if (cardStatus.isInitialized()) {
-            cardStatus.value.publish(snapshot, fresh, ride?.let { String.format(Locale.ROOT, "Lean %.0f°", abs(it.leanDeg)) })
+            cardStatus.value.publish(snapshot, fresh, ride?.let { tr("Lean %1\$s°", String.format(Locale.ROOT, "%.0f", abs(it.leanDeg))) })
         }
         if (label != lastPillLabel) {
             lastPillLabel = label
@@ -246,9 +241,9 @@ private class Wt9011Module(private val host: MotoHubModuleHost) :
                     onConnect = {
                         if (snapshot.connected) link.reconnect() else link.connect()
                         message = if (snapshot.connected) {
-                            "Reconnecting to the sensor…"
+                            tr("Reconnecting to the sensor…")
                         } else {
-                            "Looking for a WT sensor…"
+                            tr("Looking for a WT sensor…")
                         }
                     },
                     onZero = {
@@ -287,20 +282,22 @@ private class Wt9011Module(private val host: MotoHubModuleHost) :
                         onSelect = { position ->
                             val change = link.setMountPosition(position)
                             val parts = mutableListOf(
-                                "Mount changed to ${position.yaw.label.lowercase(Locale.ROOT)}" +
-                                    if (position.plane == MountPlane.VERTICAL) ", on edge."
-                                    else ", label up."
+                                if (position.plane == MountPlane.VERTICAL) {
+                                    tr("Mount changed to %1\$s, on edge.", position.yaw.shown().lowercase(Locale.ROOT))
+                                } else {
+                                    tr("Mount changed to %1\$s, label up.", position.yaw.shown().lowercase(Locale.ROOT))
+                                }
                             )
-                            if (change.zeroCleared) parts += "The old zero was cleared."
+                            if (change.zeroCleared) parts += tr("The old zero was cleared.")
                             if (change.directionChanged) {
                                 parts += if (snapshot.connected) {
-                                    "Switching the sensor to the vertical installation direction…"
+                                    tr("Switching the sensor to the vertical installation direction…")
                                 } else {
-                                    "The installation direction is written on the next connection."
+                                    tr("The installation direction is written on the next connection.")
                                 }
                             }
                             if (change.zeroCleared || change.directionChanged) {
-                                parts += "Tap ZERO with the bike upright once it streams again."
+                                parts += tr("Tap ZERO with the bike upright once it streams again.")
                             }
                             message = parts.joinToString(" ")
                         }
@@ -333,76 +330,76 @@ private class Wt9011Module(private val host: MotoHubModuleHost) :
                 .border(1.dp, CardBorder, RoundedCornerShape(16.dp))
                 .padding(12.dp)
         ) {
-            AdvancedLabel("Ride")
-            DarkFact("Heading", snapshot.ride?.let { heading(it.yawDeg) } ?: "—")
-            DarkFact("Forward", snapshot.ride?.let { gForces(it.longG) } ?: "—")
-            DarkFact("Lateral", snapshot.ride?.let { gForces(it.latG) } ?: "—")
-            DarkFact("Vertical", snapshot.ride?.let { gForces(it.vertG) } ?: "—")
+            AdvancedLabel(tr("Ride"))
+            DarkFact(tr("Heading"), snapshot.ride?.let { heading(it.yawDeg) } ?: "—")
+            DarkFact(tr("Forward"), snapshot.ride?.let { gForces(it.longG) } ?: "—")
+            DarkFact(tr("Lateral"), snapshot.ride?.let { gForces(it.latG) } ?: "—")
+            DarkFact(tr("Vertical"), snapshot.ride?.let { gForces(it.vertG) } ?: "—")
 
-            AdvancedLabel("Link")
-            DarkFact("Status", snapshot.status)
-            DarkFact("Sensor", snapshot.deviceLabel ?: "—")
+            AdvancedLabel(tr("Link"))
+            DarkFact(tr("Status"), snapshot.status)
+            DarkFact(tr("Sensor"), snapshot.deviceLabel ?: "—")
             DarkFact(
-                "Frames",
-                if (snapshot.connected) "${snapshot.packetsPerSecond} per second" else "—"
+                tr("Frames"),
+                if (snapshot.connected) tr("%1\$s per second", snapshot.packetsPerSecond) else "—"
             )
-            DarkFact("Last frame", ageText(snapshot.frameAgeMs))
-            DarkFact("Frames received", snapshot.received.toString())
+            DarkFact(tr("Last frame"), ageText(snapshot.frameAgeMs))
+            DarkFact(tr("Frames received"), snapshot.received.toString())
             Spacer(Modifier.height(6.dp))
             DarkAction(
-                title = if (snapshot.connected) "Reconnect" else "Connect",
+                title = if (snapshot.connected) tr("Reconnect") else tr("Connect"),
                 description = if (snapshot.connected) {
-                    "Drop the link and look for the sensor again."
+                    tr("Drop the link and look for the sensor again.")
                 } else {
-                    "Look for a WT sensor and subscribe."
+                    tr("Look for a WT sensor and subscribe.")
                 }
             ) {
                 if (snapshot.connected) link.reconnect() else link.connect()
-                onMessage(if (snapshot.connected) "Reconnecting…" else "Looking for a WT sensor…")
+                onMessage(if (snapshot.connected) tr("Reconnecting…") else tr("Looking for a WT sensor…"))
             }
             Spacer(Modifier.height(6.dp))
-            DarkAction("Disconnect", "Stop the link; nothing reconnects until Connect.") {
+            DarkAction(tr("Disconnect"), tr("Stop the link; nothing reconnects until Connect.")) {
                 link.disconnect()
-                onMessage("Disconnected.")
+                onMessage(tr("Disconnected."))
             }
             snapshot.pinnedAddress?.let { address ->
                 Spacer(Modifier.height(6.dp))
-                DarkAction("Forget this sensor", "Only $address is used. Tap to forget it, then tap Connect for the new sensor.") {
+                DarkAction(tr("Forget this sensor"), tr("Only %1\$s is used. Tap to forget it, then tap Connect for the new sensor.", address)) {
                     onMessage(link.forgetSensor())
                 }
             }
 
-            AdvancedLabel("Zero and set-up")
-            DarkAction("Clear zero", "Throw the captured attitude away.") {
+            AdvancedLabel(tr("Zero and set-up"))
+            DarkAction(tr("Clear zero"), tr("Throw the captured attitude away.")) {
                 onMessage(link.clearZero())
             }
             Spacer(Modifier.height(6.dp))
             DarkAction(
-                "Send set-up",
+                tr("Send set-up"),
                 if (snapshot.configured) {
-                    "Rewrite rate, bandwidth, 9-axis and installation direction."
+                    tr("Rewrite rate, bandwidth, 9-axis and installation direction.")
                 } else {
-                    "Write the set-up block now instead of waiting for the next connection."
+                    tr("Write the set-up block now instead of waiting for the next connection.")
                 }
             ) {
                 onMessage(link.configureSensor())
             }
 
-            AdvancedLabel("Power and health")
+            AdvancedLabel(tr("Power and health"))
             DarkFact(
-                "Battery",
+                tr("Battery"),
                 snapshot.batteryPercent?.let { String.format(Locale.ROOT, "%d %%", it) } ?: "—"
             )
-            DarkFact("Battery raw", snapshot.batteryRaw?.toString() ?: "—")
+            DarkFact(tr("Battery raw"), snapshot.batteryRaw?.toString() ?: "—")
             DarkFact(
-                "Temperature",
+                tr("Temperature"),
                 snapshot.temperatureC?.let { String.format(Locale.ROOT, "%.1f °C", it) } ?: "—"
             )
-            DarkFact("Auto-connect", if (snapshot.autoConnect) "on" else "off")
+            DarkFact(tr("Auto-connect"), if (snapshot.autoConnect) tr("on") else tr("off"))
 
-            AdvancedLabel("Recent")
+            AdvancedLabel(tr("Recent"))
             Text(
-                text = snapshot.recent.joinToString("\n").ifEmpty { "Nothing yet." },
+                text = snapshot.recent.joinToString("\n").ifEmpty { tr("Nothing yet.") },
                 color = MutedText,
                 fontSize = 9.sp,
                 lineHeight = 13.sp
@@ -500,8 +497,8 @@ private fun HeaderStrip(
             }
             Spacer(Modifier.width(8.dp))
             Row(horizontalArrangement = Arrangement.spacedBy(7.dp)) {
-                HeaderButton("CONNECT", ConnectText, ConnectBorder, ConnectFill, onConnect)
-                HeaderButton("ZERO", ZeroText, ZeroBorder, ZeroFill, onZero)
+                HeaderButton(tr("CONNECT"), ConnectText, ConnectBorder, ConnectFill, onConnect)
+                HeaderButton(tr("ZERO"), ZeroText, ZeroBorder, ZeroFill, onZero)
             }
         }
         Text(
@@ -514,19 +511,18 @@ private fun HeaderStrip(
 }
 
 private fun sensorLine(snapshot: Wt9011Snapshot): String {
-    val name = snapshot.deviceLabel ?: "No sensor"
+    val name = snapshot.deviceLabel ?: tr("No sensor")
     val hz = if (snapshot.connected) "${snapshot.packetsPerSecond}Hz" else "—Hz"
     val ms = if (snapshot.frameAgeMs >= 0L) "${snapshot.frameAgeMs}ms" else "—ms"
     return "$name | $hz • $ms"
 }
 
 private fun calibrationLine(snapshot: Wt9011Snapshot): String {
-    val zero = snapshot.zero ?: return "Not zeroed — tap ZERO with the bike upright."
-    return String.format(
-        Locale.ROOT,
-        "Zeroed at lean %.1f°, pitch %.1f°.",
-        zero.leanDeg,
-        zero.pitchDeg
+    val zero = snapshot.zero ?: return tr("Not zeroed — tap ZERO with the bike upright.")
+    return tr(
+        "Zeroed at lean %1\$s°, pitch %2\$s°.",
+        String.format(Locale.ROOT, "%.1f", zero.leanDeg),
+        String.format(Locale.ROOT, "%.1f", zero.pitchDeg)
     )
 }
 
@@ -752,12 +748,12 @@ private fun LeanCard(ride: Packet?, peaks: Peaks) {
                 .padding(top = 4.dp),
             horizontalArrangement = Arrangement.SpaceEvenly
         ) {
-            Metric("MAX L", String.format(Locale.ROOT, "%.0f°", peaks.maxLeftLean))
+            Metric(tr("MAX L"), String.format(Locale.ROOT, "%.0f°", peaks.maxLeftLean))
             Metric(
-                "PITCH",
+                tr("PITCH"),
                 if (ride != null) String.format(Locale.ROOT, "%+.1f°", nose) else "—"
             )
-            Metric("MAX R", String.format(Locale.ROOT, "%.0f°", peaks.maxRightLean))
+            Metric(tr("MAX R"), String.format(Locale.ROOT, "%.0f°", peaks.maxRightLean))
         }
     }
 }
@@ -765,7 +761,7 @@ private fun LeanCard(ride: Packet?, peaks: Peaks) {
 private fun leanText(lean: Float, hasRide: Boolean): String {
     if (!hasRide) return "—"
     if (abs(lean) < 0.05f) return "0.0°"
-    val side = if (lean > 0f) "R" else "L"
+    val side = if (lean > 0f) tr("R") else tr("L")
     return String.format(Locale.ROOT, "%.1f° %s", abs(lean), side)
 }
 
@@ -928,13 +924,13 @@ private fun GForceCard(
                 .padding(start = 8.dp)
         ) {
             Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                PeakCell("MAX L", peaks.maxLeftG, Modifier.weight(1f))
-                PeakCell("MAX R", peaks.maxRightG, Modifier.weight(1f))
+                PeakCell(tr("MAX L"), peaks.maxLeftG, Modifier.weight(1f))
+                PeakCell(tr("MAX R"), peaks.maxRightG, Modifier.weight(1f))
             }
             Spacer(Modifier.height(8.dp))
             Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                PeakCell("ACCEL", peaks.maxAccel, Modifier.weight(1f))
-                PeakCell("BRAKE", peaks.maxBrake, Modifier.weight(1f))
+                PeakCell(tr("ACCEL"), peaks.maxAccel, Modifier.weight(1f))
+                PeakCell(tr("BRAKE"), peaks.maxBrake, Modifier.weight(1f))
             }
             Spacer(Modifier.height(10.dp))
             ResetPeaksButton(onResetPeaks)
@@ -975,7 +971,7 @@ private fun ResetPeaksButton(onClick: () -> Unit) {
         contentAlignment = Alignment.Center
     ) {
         Text(
-            text = "RESET PEAKS",
+            text = tr("RESET PEAKS"),
             color = ResetText,
             fontSize = 9.sp,
             fontWeight = FontWeight.Bold,
@@ -992,21 +988,21 @@ private fun MountSection(mount: MountPosition, onSelect: (MountPosition) -> Unit
             .padding(12.dp)
     ) {
         Text(
-            text = "MOUNTING",
+            text = tr("MOUNTING"),
             color = MutedText,
             fontSize = 10.sp,
             fontWeight = FontWeight.Bold,
             letterSpacing = 1.sp
         )
         Text(
-            text = mount.label,
+            text = mount.shown(),
             color = WhiteText,
             fontSize = 13.sp,
             fontWeight = FontWeight.SemiBold,
             modifier = Modifier.padding(top = 2.dp, bottom = 8.dp)
         )
         Text(
-            text = "Flat · label up",
+            text = tr("Flat · label up"),
             color = MutedText,
             fontSize = 10.sp
         )
@@ -1027,7 +1023,7 @@ private fun MountSection(mount: MountPosition, onSelect: (MountPosition) -> Unit
             }
         }
         Text(
-            text = "On edge · label face (+Y up, USB down)",
+            text = tr("On edge · label face (+Y up, USB down)"),
             color = MutedText,
             fontSize = 10.sp,
             modifier = Modifier.padding(top = 8.dp)
@@ -1079,7 +1075,7 @@ private fun MountTile(
         ) {
             MountGlyph(position)
             Text(
-                text = position.yaw.label,
+                text = position.yaw.shown(),
                 color = if (selected) ZeroText else SublineText,
                 fontSize = 10.sp,
                 maxLines = 1
@@ -1186,7 +1182,7 @@ private fun AdvancedHeader(open: Boolean, onClick: () -> Unit) {
         verticalAlignment = Alignment.CenterVertically
     ) {
         Text(
-            text = "Advanced",
+            text = tr("Advanced"),
             color = WhiteText,
             fontSize = 13.sp,
             fontWeight = FontWeight.SemiBold
@@ -1258,10 +1254,25 @@ private fun DrawScope.drawInstrumentLabel(
 }
 /** The bearing as a rider reads a compass, 0…360, said out loud as magnetic. */
 private fun heading(yawDeg: Float): String =
-    String.format(Locale.ROOT, "%.0f° magnetic", bearingDeg(yawDeg))
+    tr("%1\$s° magnetic", String.format(Locale.ROOT, "%.0f", bearingDeg(yawDeg)))
 
 private fun ageText(ageMs: Long): String = when {
     ageMs < 0L -> "—"
-    ageMs < 1000L -> String.format(Locale.ROOT, "%d ms ago", ageMs)
-    else -> String.format(Locale.ROOT, "%.1f s ago", ageMs / 1000f)
+    ageMs < 1000L -> tr("%1\$s ms ago", ageMs)
+    else -> tr("%1\$s s ago", String.format(Locale.ROOT, "%.1f", ageMs / 1000f))
+}
+
+/** [MountYaw.label] in the app's language; the enum keeps English for the log and the stored files. */
+private fun MountYaw.shown(): String = when (this) {
+    MountYaw.FRONT -> tr("Front")
+    MountYaw.RIGHT -> tr("Right")
+    MountYaw.BACK -> tr("Back")
+    MountYaw.LEFT -> tr("Left")
+}
+
+/** [MountPosition.label] in the app's language: "Front · Label up" or "Right · on edge". */
+private fun MountPosition.shown(): String = when {
+    plane == MountPlane.VERTICAL -> tr("%1\$s · on edge", yaw.shown())
+    face == MountFace.UP -> tr("%1\$s · Label up", yaw.shown())
+    else -> tr("%1\$s · Label down", yaw.shown())
 }

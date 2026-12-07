@@ -1,0 +1,117 @@
+# Immich module, cs-CZ: English<TAB>translation, one per line
+Normal	Normální
+Upside down	Vzhůru nohama
+Turned right	Otočená doprava
+Turned left	Otočená doleva
+Mirrored (%1$s)	Zrcadlená (%1$s)
+Immich photos	Fotky z Immich
+Your Immich server and its photos on the NAV map	Váš server Immich a jeho fotky na mapě NAV
+Photo	Fotka
+A photo from Immich	Fotka z Immich
+Enter the address and the API key first.	Nejprve zadejte adresu a klíč API.
+The address must start with https://	Adresa musí začínat https://
+No answer.	Žádná odpověď.
+This address answers, but not as an Immich server.	Tato adresa odpovídá, ale ne jako server Immich.
+Not an Immich album.	Toto není album Immich.
+Not an Immich photo.	Toto není fotka Immich.
+Could not save %1$s.	%1$s se nepodařilo uložit.
+The key has characters a key cannot have.	Klíč obsahuje znaky, které klíč mít nemůže.
+Immich did not answer in time.	Immich neodpověděl včas.
+Immich is not reachable at %1$s.	Immich není dostupný na %1$s.
+Immich refused the key.	Immich klíč odmítl.
+The key is not allowed to do this; give it the permission in Immich.	Klíč k tomu nemá oprávnění; udělte mu ho v Immich.
+Immich does not know this address. Is it the one of the web page?	Immich tuto adresu nezná. Je to adresa webové stránky?
+Immich answered %1$s.	Immich odpověděl %1$s.
+Asking Immich…	Dotaz na Immich…
+Navigate here	Navigovat sem
+Preparing…	Příprava…
+Share	Sdílet
+Open in Immich	Otevřít v Immich
+Video	Video
+Favourite	Oblíbená
+Live photo	Live Photo
+Panorama	Panorama
+Edited	Upravená
+Archived	Archivovaná
+In the trash	V koši
+Where	Kde
+Place	Místo
+Coordinates	Souřadnice
+Position	Poloha
+The photo carries none	Fotka žádnou nemá
+Aperture	Clona
+Shutter	Závěrka
+Focal length	Ohnisková vzdálenost
+Camera	Fotoaparát
+People	Lidé
+Albums	Alba
+Tags	Štítky
+File	Soubor
+Name	Název
+Resolution	Rozlišení
+Size	Velikost
+Format	Formát
+Orientation	Orientace
+Taken	Pořízeno
+Uploaded	Nahráno
+File changed	Soubor změněn
+Owner	Vlastník
+Visibility	Viditelnost
+On the server	Na serveru
+Id	ID
+The map is not available	Mapa není k dispozici
+Untitled	Bez názvu
+Immich did not list the albums.	Immich nevypsal alba.
+Favourites only	Jen oblíbené
+The photos with a heart in Immich	Fotky se srdíčkem v Immich
+When	Kdy
+Any time	Kdykoli
+Last 12 months	Posledních 12 měsíců
+Album	Album
+Any album	Jakékoli album
+Close	Zavřít
+Choose	Vybrat
+Asking Immich for the albums…	Dotaz na alba v Immich…
+Server	Server
+Address	Adresa
+API key	Klíč API
+Paste the key made in Immich	Vložte klíč vytvořený v Immich
+Testing…	Testování…
+Test connection	Otestovat připojení
+The server accepts this key.	Server tento klíč přijímá.
+Photos on the map	Fotky na mapě
+Every photo that carries a position becomes a pin on the NAV map; new ones come in by themselves. Switch them on or off there: Layers, Immich photos.	Každá fotka s polohou se stane špendlíkem na mapě NAV; nové přibývají samy. Zapněte nebo vypněte je tam: Vrstvy, Fotky z Immich.
+Downloading…	Stahování…
+Download the photos	Stáhnout fotky
+Update the photos	Aktualizovat fotky
+What the map shows	Co mapa zobrazuje
+On this phone	V tomto telefonu
+Saved images	Uložené obrázky
+%1$s of %2$s kept so photos open at once; the oldest go first	Uloženo %1$s z %2$s, aby se fotky otevřely hned; nejstarší jdou pryč jako první
+Clear	Vymazat
+The key	Klíč
+CONNECTED	PŘIPOJENO
+NOT CHECKED YET	ZATÍM NEOVĚŘENO
+NOT CONNECTED	NEPŘIPOJENO
+Your Immich	Váš Immich
+Enter the address and the key below	Níže zadejte adresu a klíč
+photos on the map	fotky na mapě
+of %1$s	z %1$s
+updated %1$s	aktualizováno %1$s
+Make it in Immich: Account settings, API keys, New API key. Give it these permissions:	Vytvořte ho v Immich: Nastavení účtu, Klíče API, Nový klíč API. Udělte mu tato oprávnění:
+MOTO-HUB only reads: it never changes your library. The key stays on this phone, sealed.	MOTO-HUB pouze čte: nikdy nemění vaši knihovnu. Klíč zůstává v tomto telefonu, zašifrovaný.
+Hide	Skrýt
+Show	Zobrazit
+Immich did not send the photo.	Immich fotku neposlal.
+Check the address in the module's settings.	Zkontrolujte adresu v nastavení modulu.
+This phone has nothing to share with.	Tento telefon nemá nic, čím by sdílel.
+This video could not be played.	Toto video nelze přehrát.
+The key may not play videos: give it asset.view in Immich.	Klíč nesmí přehrávat videa: udělte mu v Immich asset.view.
+Check the address and the key in the module's settings.	Zkontrolujte adresu a klíč v nastavení modulu.
+Sound	Zvuk
+Mute	Ztlumit
+Tap a photo on the NAV map to open it here.	Klepnutím na fotku na mapě NAV ji otevřete zde.
+Immich did not answer.	Immich neodpověděl.
+Photos here	Fotky zde
+%1$s photos taken here	Fotky pořízené zde: %1$s
+Loading…	Načítání…

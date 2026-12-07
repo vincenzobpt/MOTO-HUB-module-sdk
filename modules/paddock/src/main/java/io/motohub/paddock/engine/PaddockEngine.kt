@@ -19,6 +19,8 @@ import com.chaquo.python.PyObject
 import com.chaquo.python.Python
 import io.motohub.android.module.ModuleRideEntry
 import io.motohub.android.module.MotoHubModuleHost
+import io.motohub.paddock.ui.tr
+import io.motohub.paddock.ui.trEngine
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharedFlow
@@ -233,7 +235,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
                 ) {
                     calledBack = true
                     main.post { holdCall(true) }
-                    if (!answered(module.callAttr("voice_callback", wake.roomId, wake.from), "The call could not be answered.")) {
+                    if (!answered(module.callAttr("voice_callback", wake.roomId, wake.from), tr("The call could not be answered."))) {
                         dropCallHoldIfIdle()
                     }
                 } else {
@@ -304,10 +306,10 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
 
     /** A dashboard button's quick message to the room I ride with; null when it went, else why not. */
     internal fun sendQuickToRiding(kind: String): String? {
-        val quick = QuickKind.of(kind) ?: return "Unknown message."
+        val quick = QuickKind.of(kind) ?: return tr("Unknown message.")
         val state = _state.value
-        if (state.stage != EngineStage.RUNNING) return "Paddock is not running."
-        val room = state.riding ?: return "Start a ride with a room in Paddock first."
+        if (state.stage != EngineStage.RUNNING) return tr("Paddock is not running.")
+        val room = state.riding ?: return tr("Start a ride with a room in Paddock first.")
         sendQuick(room.id, quick)
         return null
     }
@@ -332,7 +334,8 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
                 StateJson.chat(JSONObject(module.callAttr("newest_unread", room.id).toString()))
             }.getOrDefault(emptyList()).firstOrNull() ?: continue
             val body = when (latest.kind) {
-                ChatKind.QUICK -> latest.quick?.label ?: latest.text
+                ChatKind.QUICK -> tr(latest.quick?.label ?: latest.text)
+                ChatKind.ROUTE -> trEngine(latest.text)
                 else -> latest.text
             }
             notifier.postMessages(
@@ -346,8 +349,8 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
     private fun notify(event: PaddockEvent) {
         val name = event.roomId?.let { _state.value.room(it)?.name } ?: "Paddock"
         when (event) {
-            is PaddockEvent.MemberJoined -> notifier.post(name, event.text, event.roomId)
-            is PaddockEvent.RoomJoined -> notifier.post(name, event.text, event.roomId)
+            is PaddockEvent.MemberJoined -> notifier.post(name, trEngine(event.text), event.roomId)
+            is PaddockEvent.RoomJoined -> notifier.post(name, trEngine(event.text), event.roomId)
             else -> Unit
         }
     }
@@ -374,7 +377,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
     }
 
     override fun createRoom(name: String, classic: Boolean) {
-        call { module -> answered(module.callAttr("create_room", name.trim().ifEmpty { "Ride" }.take(40), classic), "The room could not be created.") }
+        call { module -> answered(module.callAttr("create_room", name.trim().ifEmpty { "Ride" }.take(40), classic), tr("The room could not be created.")) }
     }
 
     override fun joinRoom(link: String): Boolean {
@@ -383,7 +386,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
         call { module ->
             val answer = JSONObject(module.callAttr("join_room", text).toString())
             if (!answer.optBoolean("ok", true)) {
-                _events.tryEmit(PaddockEvent.JoinFailed(answer.optString("error", "That room code is not valid.")))
+                _events.tryEmit(PaddockEvent.JoinFailed(answer.optString("error", tr("That room code is not valid."))))
             }
         }
         return true
@@ -392,7 +395,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
     override fun renameRoom(roomId: String, name: String) {
         val clean = name.trim().take(40)
         if (clean.isEmpty()) return
-        call { module -> answered(module.callAttr("rename_room", roomId, clean), "The room could not be renamed.") }
+        call { module -> answered(module.callAttr("rename_room", roomId, clean), tr("The room could not be renamed.")) }
     }
 
     override fun leaveRoom(roomId: String) {
@@ -400,7 +403,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
     }
 
     override fun removeMember(roomId: String, memberHash: String) {
-        call { module -> answered(module.callAttr("remove_member", roomId, memberHash), "The rider could not be removed.") }
+        call { module -> answered(module.callAttr("remove_member", roomId, memberHash), tr("The rider could not be removed.")) }
     }
 
     override fun openChat(roomId: String) {
@@ -434,7 +437,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
         val clean = text.trim().take(MAX_TEXT)
         if (clean.isEmpty()) return
         call { module ->
-            answered(module.callAttr("send_text", roomId, clean), "The message could not be sent.")
+            answered(module.callAttr("send_text", roomId, clean), tr("The message could not be sent."))
             refreshChat(module, roomId, markRead = false)
         }
     }
@@ -444,7 +447,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
         call { module ->
             answered(
                 module.callAttr("send_quick", roomId, kind.wire, here?.first ?: Double.NaN, here?.second ?: Double.NaN),
-                "The message could not be sent."
+                tr("The message could not be sent.")
             )
             refreshChat(module, roomId, markRead = false)
         }
@@ -477,18 +480,18 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
 
     override fun callRider(roomId: String, memberHash: String) {
         if (!voice.micAllowed()) {
-            _events.tryEmit(PaddockEvent.Error("MOTO-HUB may not use the microphone. Allow it to call."))
+            _events.tryEmit(PaddockEvent.Error(tr("MOTO-HUB may not use the microphone. Allow it to call.")))
             return
         }
         main.post { holdCall(true) }
         call({ dropCallHoldIfIdle() }) { module ->
-            if (!answered(module.callAttr("voice_call", roomId, memberHash), "The call could not start.")) dropCallHoldIfIdle()
+            if (!answered(module.callAttr("voice_call", roomId, memberHash), tr("The call could not start."))) dropCallHoldIfIdle()
         }
     }
 
     override fun answerCall() {
         main.post { holdCall(true) }
-        call { module -> answered(module.callAttr("voice_answer"), "The call could not be answered.") }
+        call { module -> answered(module.callAttr("voice_answer"), tr("The call could not be answered.")) }
     }
 
     override fun declineCall() {
@@ -525,12 +528,12 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
                 host.rides.track(entry, RouteLink.MAX_POINTS)?.let(RouteLink::geometry)
             }.getOrNull()
             if (geometry == null) {
-                _events.tryEmit(PaddockEvent.Error("This route is no longer in the NAV."))
+                _events.tryEmit(PaddockEvent.Error(tr("This route is no longer in the NAV.")))
                 done()
                 return@thread
             }
             call(onFail = done) { module ->
-                answered(module.callAttr("share_route", roomId, entry.title, geometry), "The route could not be shared.")
+                answered(module.callAttr("share_route", roomId, entry.title, geometry), tr("The route could not be shared."))
                 done()
             }
         }
@@ -542,9 +545,9 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
         if (!canOpenRoute) return
         call { module ->
             val answer = module.callAttr("route", roomId)
-            if (!answered(answer, "The route could not be opened.")) return@call
+            if (!answered(answer, tr("The route could not be opened."))) return@call
             if (!RouteLink.open(host, roomId, JSONObject(answer.toString()))) {
-                _events.tryEmit(PaddockEvent.Error("MOTO-HUB could not open this route."))
+                _events.tryEmit(PaddockEvent.Error(tr("MOTO-HUB could not open this route.")))
             }
         }
     }
@@ -552,7 +555,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
     override fun startRide(roomId: String) {
         holdRide(true)
         call(onFail = ::releaseUnlessRiding) { module ->
-            if (!answered(module.callAttr("start_ride", roomId), "The ride could not start.")) releaseUnlessRiding()
+            if (!answered(module.callAttr("start_ride", roomId), tr("The ride could not start."))) releaseUnlessRiding()
             else lastPositionAt = 0 // the first position goes out at once
         }
     }
@@ -577,7 +580,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
     private fun holdRide(on: Boolean) {
         if (on && keepAlive == null) {
             keepAliveFromBackground = !inForeground()
-            keepAlive = runCatching { hostKeepAlive("Paddock: riding with your room") }
+            keepAlive = runCatching { hostKeepAlive(tr("Paddock: riding with your room")) }
                 .onFailure { log("keepAlive refused: ${it.javaClass.simpleName}") }.getOrNull()
         } else if (!on) {
             runCatching { keepAlive?.close() }
@@ -612,7 +615,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
     private fun holdOutbox(on: Boolean, inFront: Boolean) {
         if (on && outboxKeepAlive == null && inFront) {
             main.post {
-                if (outboxKeepAlive == null) outboxKeepAlive = runCatching { host.keepAlive("Paddock: delivering your message") }
+                if (outboxKeepAlive == null) outboxKeepAlive = runCatching { host.keepAlive(tr("Paddock: delivering your message")) }
                     .onFailure { log("outbox keepAlive refused: ${it.javaClass.simpleName}") }.getOrNull()
             }
         } else if (!on && outboxKeepAlive != null) {
@@ -631,7 +634,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
 
     private fun holdCall(on: Boolean) {
         if (on && callKeepAlive == null) {
-            callKeepAlive = runCatching { hostKeepAlive("Paddock: call in progress") }
+            callKeepAlive = runCatching { hostKeepAlive(tr("Paddock: call in progress")) }
                 .onFailure { log("call keepAlive refused: ${it.javaClass.simpleName}") }.getOrNull()
         } else if (!on) {
             runCatching { callKeepAlive?.close() }
@@ -665,7 +668,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
             return
         }
         if (host.context.checkSelfPermission(Manifest.permission.ACCESS_FINE_LOCATION) != PackageManager.PERMISSION_GRANTED) {
-            _events.tryEmit(PaddockEvent.Warning("MOTO-HUB may not use your location, so your position cannot be shared. Allow precise location for MOTO-HUB in Android settings."))
+            _events.tryEmit(PaddockEvent.Warning(tr("MOTO-HUB may not use your location, so your position cannot be shared. Allow precise location for MOTO-HUB in Android settings.")))
             return
         }
         val provider = if (manager.hasProvider(LocationManager.FUSED_PROVIDER)) LocationManager.FUSED_PROVIDER else LocationManager.GPS_PROVIDER
@@ -678,13 +681,13 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
         val room = _state.value.room(roomId) ?: return
         val send = Intent(Intent.ACTION_SEND).apply {
             type = "text/plain"
-            putExtra(Intent.EXTRA_SUBJECT, "Paddock room: ${room.name}")
+            putExtra(Intent.EXTRA_SUBJECT, tr("Paddock room: %1\$s", room.name))
             putExtra(
                 Intent.EXTRA_TEXT,
-                "Join my Paddock room \"${room.name}\" in MOTO-HUB. Open Paddock, tap Join and paste this link:\n${room.link}"
+                tr("Join my Paddock room \"%1\$s\" in MOTO-HUB. Open Paddock, tap Join and paste this link:\n%2\$s", room.name, room.link)
             )
         }
-        val chooser = Intent.createChooser(send, "Share the room link")
+        val chooser = Intent.createChooser(send, tr("Share the room link"))
         if (context !is android.app.Activity) chooser.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         runCatching { context.startActivity(chooser) }.onFailure { log("share failed: ${it.javaClass.simpleName}") }
     }
@@ -695,7 +698,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
         val lat = target?.lat
         val lon = target?.lon
         if (target == null || lat == null || lon == null) {
-            _events.tryEmit(PaddockEvent.Warning("No rider has shared a position yet. They appear on the NAV map as soon as they do."))
+            _events.tryEmit(PaddockEvent.Warning(tr("No rider has shared a position yet. They appear on the NAV map as soon as they do.")))
             return
         }
         try {
@@ -744,7 +747,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
 
     override fun setRelay(host: String, port: Int) {
         if (!host.trim().matches(Regex("[A-Za-z0-9.\\-]{1,253}")) || port !in 1..65535) {
-            _events.tryEmit(PaddockEvent.Error("That relay address is not valid."))
+            _events.tryEmit(PaddockEvent.Error(tr("That relay address is not valid.")))
             return
         }
         File(storage, RELAY).writeText("${host.trim()}:$port")
@@ -782,7 +785,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
 
     override fun importIdentity(text: String): String? {
         val key = IdentityBackup.parse(text)
-            ?: return "That is not a rider ID. Paste the whole text you saved, nothing more."
+            ?: return tr("That is not a rider ID. Paste the whole text you saved, nothing more.")
         val running = engine != null || _state.value.stage == EngineStage.STARTING
         if (!running) {
             writeIdentity(key)
@@ -843,7 +846,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
         py.execute {
             val module = engine
             if (module == null) {
-                _events.tryEmit(PaddockEvent.Error("Paddock is still starting. Try again in a moment."))
+                _events.tryEmit(PaddockEvent.Error(tr("Paddock is still starting. Try again in a moment.")))
                 onFail()
                 return@execute
             }
@@ -854,7 +857,7 @@ internal class PaddockEngine(private val host: MotoHubModuleHost) : PaddockContr
                 // Only the type: the app's log goes into diagnostics reports, and Python's message
                 // may carry a name or a room link.
                 log("call failed: ${t.javaClass.simpleName}")
-                _events.tryEmit(PaddockEvent.Error("Something went wrong: ${t.message ?: t.javaClass.simpleName}"))
+                _events.tryEmit(PaddockEvent.Error(tr("Something went wrong: %1\$s", t.message ?: t.javaClass.simpleName)))
             }
         }
     }

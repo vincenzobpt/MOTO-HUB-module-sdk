@@ -133,15 +133,15 @@ internal fun RoadPanel(host: MotoHubModuleHost, service: TomTomService, onBack: 
 
     val c = center
     when {
-        !service.ready || !service.isOn(Feature.ROAD) -> Calm(ink, if (service.ready) "Road info is switched off" else "Set up TomTom first") {
-            SideButton("Open TomTom", true, Modifier) {
+        !service.ready || !service.isOn(Feature.ROAD) -> Calm(ink, if (service.ready) tr("Road info is switched off") else tr("Set up TomTom first")) {
+            SideButton(tr("Open TomTom"), true, Modifier) {
                 host.openFeature(HOME_FEATURE)
                 onBack()
             }
         }
-        exhausted -> Calm(ink, "This month's road info is used up — back on the 1st.", null)
-        c == null -> Calm(ink, "Open the NAV map to look at a road.", null)
-        c[2] < RoadLookout.MIN_ZOOM -> Calm(ink, "Zoom in and put the ring on a road.", null)
+        exhausted -> Calm(ink, tr("This month's road info is used up — back on the 1st."), null)
+        c == null -> Calm(ink, tr("Open the NAV map to look at a road."), null)
+        c[2] < RoadLookout.MIN_ZOOM -> Calm(ink, tr("Zoom in and put the ring on a road."), null)
         else -> Content(ink, road, status, busy, problem)
     }
 }
@@ -164,9 +164,9 @@ private fun Calm(ink: SheetInk, line: String, button: (@Composable @ComposableTa
 @ComposableTarget(ModuleUi.UI_APPLIER)
 private fun Content(ink: SheetInk, road: Road?, status: Int, busy: Boolean, problem: String?) {
     val name = road?.name ?: road?.ref ?: when {
-        busy || status == 0 -> "Looking up the road…"
-        status == 2 -> "TomTom did not answer"
-        else -> "No road under the ring"
+        busy || status == 0 -> tr("Looking up the road…")
+        status == 2 -> tr("TomTom did not answer")
+        else -> tr("No road under the ring")
     }
     // The host's sheet already keeps 20 dp from the edges; only air above and below here.
     Column(Modifier.fillMaxWidth().padding(vertical = 14.dp)) {
@@ -180,15 +180,15 @@ private fun Content(ink: SheetInk, road: Road?, status: Int, busy: Boolean, prob
                 Txt(
                     when {
                         road == null && status == 2 && problem != null -> problem
-                        road == null -> "Move the map: the ring at its centre is the point looked at."
-                        road.limitKmh == null -> "No posted limit known here."
-                        else -> "Posted limit ${road.limitKmh} km/h"
+                        road == null -> tr("Move the map: the ring at its centre is the point looked at.")
+                        road.limitKmh == null -> tr("No posted limit known here.")
+                        else -> tr("Posted limit %1\$s km/h", road.limitKmh)
                     },
                     14.sp, ink.muted, FontWeight.Normal, Modifier, 2
                 )
             }
         }
-        Txt("At the centre of the map · Road data © TomTom", 12.sp, ink.faint, FontWeight.Normal, Modifier.fillMaxWidth().padding(top = 12.dp), 1)
+        Txt(tr("At the centre of the map · Road data © TomTom"), 12.sp, ink.faint, FontWeight.Normal, Modifier.fillMaxWidth().padding(top = 12.dp), 1)
     }
 }
 

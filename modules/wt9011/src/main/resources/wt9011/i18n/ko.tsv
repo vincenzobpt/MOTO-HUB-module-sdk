@@ -1,0 +1,128 @@
+# WT9011 IMU, ko-KR: English<TAB>translation, one per line
+Lean, g-forces and heading from a WitMotion WT9011DCL over Bluetooth LE.	Bluetooth LE로 WitMotion WT9011DCL에서 받는 기울기, g포스, 방위.
+Lean %1$s° right · %2$s g	기울기 %1$s° 오른쪽 · %2$s g
+Lean %1$s° left · %2$s g	기울기 %1$s° 왼쪽 · %2$s g
+Lean %1$s°	기울기 %1$s°
+Reconnecting to the sensor…	센서에 다시 연결하는 중…
+Looking for a WT sensor…	WT 센서를 찾는 중…
+Mount changed to %1$s, on edge.	장착 변경: %1$s, 세워서.
+Mount changed to %1$s, label up.	장착 변경: %1$s, 라벨 위.
+The old zero was cleared.	이전 영점이 삭제되었습니다.
+Switching the sensor to the vertical installation direction…	센서를 세로 장착 방향으로 전환하는 중…
+The installation direction is written on the next connection.	장착 방향은 다음 연결 때 기록됩니다.
+Tap ZERO with the bike upright once it streams again.	데이터가 다시 들어오면 바이크를 똑바로 세우고 영점을 누르세요.
+Ride	주행
+Heading	방위
+Forward	전후
+Lateral	좌우
+Vertical	상하
+Link	연결
+Status	상태
+Sensor	센서
+Frames	프레임
+%1$s per second	초당 %1$s
+Last frame	마지막 프레임
+Frames received	받은 프레임
+Reconnect	다시 연결
+Connect	연결
+Drop the link and look for the sensor again.	연결을 끊고 센서를 다시 찾습니다.
+Look for a WT sensor and subscribe.	WT 센서를 찾아 데이터를 구독합니다.
+Reconnecting…	다시 연결하는 중…
+Disconnect	연결 끊기
+Stop the link; nothing reconnects until Connect.	연결을 멈춥니다. 연결을 누를 때까지 다시 연결되지 않습니다.
+Disconnected.	연결이 끊겼습니다.
+Forget this sensor	이 센서 지우기
+Only %1$s is used. Tap to forget it, then tap Connect for the new sensor.	%1$s만 사용됩니다. 눌러서 지운 다음 새 센서에 대해 연결을 누르세요.
+Zero and set-up	영점 및 설정
+Clear zero	영점 삭제
+Throw the captured attitude away.	저장된 자세를 버립니다.
+Send set-up	설정 보내기
+Rewrite rate, bandwidth, 9-axis and installation direction.	속도, 대역폭, 9축, 장착 방향을 다시 씁니다.
+Write the set-up block now instead of waiting for the next connection.	다음 연결을 기다리지 않고 지금 설정 블록을 씁니다.
+Power and health	전원 및 상태
+Battery	배터리
+Battery raw	배터리 원시값
+Temperature	온도
+Auto-connect	자동 연결
+on	켬
+off	끔
+Recent	최근
+Nothing yet.	아직 없습니다.
+CONNECT	연결
+ZERO	영점
+No sensor	센서 없음
+Not zeroed — tap ZERO with the bike upright.	영점 없음 — 바이크를 똑바로 세우고 영점을 누르세요.
+Zeroed at lean %1$s°, pitch %2$s°.	기울기 %1$s°, 피치 %2$s°에서 영점을 잡았습니다.
+MAX L	최대 좌
+PITCH	피치
+MAX R	최대 우
+R	우
+L	좌
+ACCEL	가속
+BRAKE	제동
+RESET PEAKS	최고값 초기화
+MOUNTING	장착
+Flat · label up	평평하게 · 라벨 위
+On edge · label face (+Y up, USB down)	세워서 · 라벨 면 (+Y 위, USB 아래)
+Advanced	고급
+%1$s° magnetic	자북 %1$s°
+%1$s ms ago	%1$s ms 전
+%1$s s ago	%1$s초 전
+Front	앞
+Right	오른쪽
+Back	뒤
+Left	왼쪽
+%1$s · on edge	%1$s · 세워서
+%1$s · Label up	%1$s · 라벨 위
+%1$s · Label down	%1$s · 라벨 아래
+Idle	대기
+Turn the sensor on, then tap Connect.	센서를 켠 다음 연결을 누르세요.
+Disconnected. Tap Connect to use the sensor.	연결이 끊겼습니다. 센서를 사용하려면 연결을 누르세요.
+Sensor forgotten. Turn the new one on, then tap Connect.	센서를 지웠습니다. 새 센서를 켠 다음 연결을 누르세요.
+Sensor forgotten and zero cleared. Turn the new sensor on, then tap Connect.	센서를 지우고 영점을 삭제했습니다. 새 센서를 켠 다음 연결을 누르세요.
+Disconnected	연결 끊김
+No link - connect the sensor first.	연결 없음 - 먼저 센서를 연결하세요.
+No sample yet - is the sensor streaming?	아직 샘플이 없습니다 - 센서가 데이터를 보내고 있나요?
+No fresh sample - wait for the sensor to stream before zeroing.	최근 샘플이 없습니다 - 영점을 잡기 전에 센서가 데이터를 보낼 때까지 기다리세요.
+That sample cannot be a zero - try again when the bike is still.	이 샘플은 영점이 될 수 없습니다 - 바이크가 멈춰 있을 때 다시 시도하세요.
+Zero cleared - readings are the sensor's own again.	영점 삭제됨 - 값이 다시 센서 자체 값입니다.
+Peaks reset.	최고값을 초기화했습니다.
+Connect first - configuration needs a live link.	먼저 연결하세요 - 설정에는 활성 연결이 필요합니다.
+Set-up sent. The sensor stops streaming for about a second.	설정을 보냈습니다. 센서가 약 1초 동안 데이터를 보내지 않습니다.
+This phone reports no Bluetooth adapter.	이 휴대폰에는 Bluetooth 어댑터가 없습니다.
+Bluetooth permission is not granted to MOTO-HUB.	MOTO-HUB에 Bluetooth 권한이 없습니다.
+Bluetooth is off.	Bluetooth가 꺼져 있습니다.
+This phone has no BLE scanner.	이 휴대폰에는 BLE 스캐너가 없습니다.
+Bluetooth permission was refused.	Bluetooth 권한이 거부되었습니다.
+Searching for the sensor (attempt %1$s of %2$s)…	센서를 찾는 중 (시도 %1$s/%2$s)…
+Searching for a WT sensor (attempt %1$s of %2$s)…	WT 센서를 찾는 중 (시도 %1$s/%2$s)…
+Searching for the sensor…	센서를 찾는 중…
+No WT sensor answered.	응답한 WT 센서가 없습니다.
+Sensor not in range. Looking again every %1$s s.	센서가 범위 밖에 있습니다. %1$s초마다 다시 찾습니다.
+No WT sensor found. Turn it on, then tap Connect.	WT 센서를 찾지 못했습니다. 센서를 켠 다음 연결을 누르세요.
+the sensor	센서
+Scan failed (code %1$s).	검색 실패 (코드 %1$s).
+Connecting to %1$s…	%1$s에 연결하는 중…
+Connecting to the sensor…	센서에 연결하는 중…
+Could not open the Bluetooth link.	Bluetooth 연결을 열 수 없습니다.
+Connecting timed out.	연결 시간이 초과되었습니다.
+Discovering services…	서비스를 찾는 중…
+Service discovery would not start.	서비스 검색이 시작되지 않았습니다.
+Service discovery failed (status %1$s).	서비스 검색 실패 (상태 %1$s).
+That device has no WT sensor service - it is not the IMU.	이 기기에는 WT 센서 서비스가 없습니다 - IMU가 아닙니다.
+The WT service is missing its data or command characteristic.	WT 서비스에 데이터 또는 명령 특성이 없습니다.
+The data characteristic has no notification descriptor.	데이터 특성에 알림 디스크립터가 없습니다.
+Could not subscribe to the data characteristic.	데이터 특성을 구독할 수 없습니다.
+Subscribing…	구독하는 중…
+The sensor refused the notification subscription (%1$s).	센서가 알림 구독을 거부했습니다 (%1$s).
+Listening	수신 중
+Link lost (status %1$s).	연결 끊김 (상태 %1$s).
+Could not connect.	연결할 수 없습니다.
+No data for %1$s s.	%1$s초 동안 데이터 없음.
+Hold the bike still: gravity reads %1$s g, expected 1.00 g	바이크를 움직이지 마세요: 중력이 %1$s g입니다. 1.00 g이어야 합니다
+Sensor is not upright: vertical axis reads %1$s g (bench test T1)	센서가 똑바로 서 있지 않습니다: 수직축이 %1$s g입니다 (벤치 테스트 T1)
+battery %1$s%%	배터리 %1$s%%
+Connected	연결됨
+Waiting for data	데이터 대기 중
+Not connected	연결 안 됨
+Last sensor: %1$s	마지막 센서: %1$s

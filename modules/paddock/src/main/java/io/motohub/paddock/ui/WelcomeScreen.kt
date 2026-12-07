@@ -36,33 +36,33 @@ internal fun WelcomeScreen(onMakeId: () -> Unit, onRestore: () -> Unit, onHowItW
             Box(Modifier.fillMaxWidth().height(300.dp)) {
                 HeroRoad(Modifier.fillMaxSize())
                 Box(Modifier.statusBarsPadding().padding(12.dp)) {
-                    RoundIconButton(PI.BACK, "Back", onBack, bg = P.glass, outlined = false)
+                    RoundIconButton(PI.BACK, tr("Back"), onBack, bg = P.glass, outlined = false)
                 }
             }
             Column(Modifier.widthIn(max = MAX_W).fillMaxWidth().padding(horizontal = S.gutter)) {
                 Txt("PADDOCK", Ty.LABEL, P.accent)
                 Spacer(Modifier.height(8.dp))
-                Txt("Ride together, privately.", Ty.DISPLAY, P.text)
+                Txt(tr("Ride together, privately."), Ty.DISPLAY, P.text)
                 Spacer(Modifier.height(10.dp))
-                Txt("Keep a room for each group you ride with, and see each other on the NAV map while you ride.", Ty.BODY, P.text2)
+                Txt(tr("Keep a room for each group you ride with, and see each other on the NAV map while you ride."), Ty.BODY, P.text2)
                 Spacer(Modifier.height(S.section))
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     InfoBlock(
-                        PI.NO_ACCOUNT, P.ok, P.okSoft, "No account",
-                        "No email, no phone number, no password. Your rider ID is made on this phone."
+                        PI.NO_ACCOUNT, P.ok, P.okSoft, tr("No account"),
+                        tr("No email, no phone number, no password. Your rider ID is made on this phone.")
                     )
                     InfoBlock(
-                        PI.PHONES, P.ok, P.okSoft, "Phones talk to each other",
-                        "Messages go from phone to phone, encrypted. MOTO-HUB only rings a rider's phone when their app is asleep, " +
-                            "and never sees names, messages or positions."
+                        PI.PHONES, P.ok, P.okSoft, tr("Phones talk to each other"),
+                        tr("Messages go from phone to phone, encrypted. MOTO-HUB only rings a rider's phone when their app is asleep, " +
+                            "and never sees names, messages or positions.")
                     )
                     InfoBlock(
-                        PI.LOCK, P.ok, P.okSoft, "End-to-end encrypted",
-                        "Only the riders of your rooms can read your name and bike, and only the room you ride with sees where you are."
+                        PI.LOCK, P.ok, P.okSoft, tr("End-to-end encrypted"),
+                        tr("Only the riders of your rooms can read your name and bike, and only the room you ride with sees where you are.")
                     )
                     InfoBlock(
-                        PI.RELAY, P.ok, P.okSoft, "A public community network",
-                        "Messages travel over Reticulum, an open network. Its relays pass on encrypted data they cannot read."
+                        PI.RELAY, P.ok, P.okSoft, tr("A public community network"),
+                        tr("Messages travel over Reticulum, an open network. Its relays pass on encrypted data they cannot read.")
                     )
                 }
                 Spacer(Modifier.height(16.dp))
@@ -73,10 +73,10 @@ internal fun WelcomeScreen(onMakeId: () -> Unit, onRestore: () -> Unit, onHowItW
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(2.dp)
         ) {
-            PrimaryButton("Make my rider ID", PI.KEY, true, onClick = onMakeId)
+            PrimaryButton(tr("Make my rider ID"), PI.KEY, true, onClick = onMakeId)
             Spacer(Modifier.height(2.dp))
-            TextLink("I already have a rider ID", onClick = onRestore)
-            TextLink("How it works", onClick = onHowItWorks)
+            TextLink(tr("I already have a rider ID"), onClick = onRestore)
+            TextLink(tr("How it works"), onClick = onHowItWorks)
         }
     }
 }

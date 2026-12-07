@@ -1,0 +1,67 @@
+# Motion sensor, es-ES: English<TAB>translation, one per line
+Motion sensor	Sensor de movimiento
+Live values from the sensor and its commands	Valores en directo del sensor y sus comandos
+SENSOR	SENSOR
+Status	Estado
+Device	Dispositivo
+MOTO-HUB needs the Nearby devices permission to find the sensor.	MOTO-HUB necesita el permiso Dispositivos cercanos para encontrar el sensor.
+Open MOTO-HUB's app settings	Abrir los ajustes de la app MOTO-HUB
+Permissions ▸ Nearby devices ▸ Allow	Permisos ▸ Dispositivos cercanos ▸ Permitir
+The sensor only shows itself while nothing else is connected to it. Close nRF Connect (or tap Disconnect there), make sure the ESP32 is powered, then tap Connect.	El sensor solo se muestra cuando no hay nada más conectado a él. Cierra nRF Connect (o toca Disconnect allí), asegúrate de que el ESP32 tiene alimentación y luego toca Conectar.
+Disconnect	Desconectar
+Connect	Conectar
+LIVE	EN DIRECTO
+Lean	Inclinación
+Pitch	Cabeceo
+Acceleration / braking	Aceleración / frenada
+Sideways	Lateral
+Vertical	Vertical
+Heading	Rumbo
+LINK	ENLACE
+Packets per second	Paquetes por segundo
+Received / lost	Recibidos / perdidos
+Sensor	Sensor
+No data from the sensor	Sin datos del sensor
+Fall alert	Alerta de caída
+ALERT	ALERTA
+Watching	Vigilando
+No	No
+Packet version	Versión del paquete
+Sensor clock	Reloj del sensor
+COMMANDS	COMANDOS
+Calibrate	Calibrar
+Bike upright and still. Zeroes lean, pitch and g-forces; also resets the statistics. %1$s	Moto recta y quieta. Pone a cero la inclinación, el cabeceo y las fuerzas g; también reinicia las estadísticas. %1$s
+Last: %1$s	Última: %1$s
+Not calibrated yet: sideways g includes the box's tilt.	Aún sin calibrar: la g lateral incluye la inclinación de la caja.
+Cancel the fall alert	Cancelar la alerta de caída
+Tells the sensor the rider is fine	Le dice al sensor que el piloto está bien
+Reset the statistics	Reiniciar las estadísticas
+Maximum lean and alert count back to zero	Inclinación máxima y número de alertas vuelven a cero
+Read the statistics	Leer las estadísticas
+Maximum lean each side, alerts, time on	Inclinación máxima por lado, alertas, tiempo encendido
+RECENT EVENTS	EVENTOS RECIENTES
+Nothing yet.	Nada todavía.
+Everything above is also in MOTO-HUB's diagnostics report.	Todo lo anterior también está en el informe de diagnóstico de MOTO-HUB.
+MOUNTING	MONTAJE
+If tilting the nose up shows "nose down", or leaning right shows "left", switch the matching row on.	Si al levantar el morro aparece "morro abajo", o al inclinar a la derecha aparece "izquierda", activa la fila correspondiente.
+Nose up reads as down	Morro arriba se lee como abajo
+On: pitch and acceleration are flipped	Activado: cabeceo y aceleración invertidos
+Off	Desactivado
+Right reads as left	Derecha se lee como izquierda
+On: lean and sideways are flipped	Activado: inclinación y lateral invertidos
+%1$s° right	%1$s° derecha
+%1$s° left	%1$s° izquierda
+%1$s° nose up	%1$s° morro arriba
+%1$s° nose down	%1$s° morro abajo
+Bluetooth scan failed (%1$s)	Ha fallado la búsqueda Bluetooth (%1$s)
+Disconnected (status %1$s)	Desconectado (estado %1$s)
+Not connected	No conectado
+Nearby devices permission missing	Falta el permiso Dispositivos cercanos
+Bluetooth is off	El Bluetooth está apagado
+Looking for the sensor…	Buscando el sensor…
+Calibrating: keep the bike upright and still…	Calibrando: mantén la moto recta y quieta…
+Connected	Conectado
+Sensor not found	Sensor no encontrado
+Connecting…	Conectando…
+Reading the sensor's services…	Leyendo los servicios del sensor…
+Connected, but no packet characteristic: the firmware is older than V6	Conectado, pero sin la característica de paquetes: el firmware es anterior a la V6

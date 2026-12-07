@@ -1,0 +1,110 @@
+# Dawarich module, pt: English<TAB>translation, one per line
+Recording started	Gravação iniciada
+Recording stopped	Gravação parada
+Upload started	Envio iniciado
+Asked: start…	Pedido: iniciar…
+Asked: stop…	Pedido: parar…
+Asked: upload…	Pedido: enviar…
+Could not open the Dawarich app: %1$s	Não foi possível abrir a app Dawarich: %1$s
+The Dawarich app refused the command: %1$s	A app Dawarich recusou o comando: %1$s
+Could not reach the Dawarich app. Is it installed?	Não foi possível contactar a app Dawarich. Está instalada?
+The Dawarich app has no location permission: open it and allow location all the time.	A app Dawarich não tem permissão de localização: abra-a e permita a localização sempre.
+Android did not let the Dawarich app start recording in the background: open it once.	O Android não deixou a app Dawarich iniciar a gravação em segundo plano: abra-a uma vez.
+Automation is off in the Dawarich app: turn it on in its Settings > Android automation.	A automação está desligada na app Dawarich: ligue-a em Settings > Android automation.
+The Dawarich app did not say why it refused.	A app Dawarich não disse porque recusou.
+The Dawarich app answered with error %1$s.	A app Dawarich respondeu com o erro %1$s.
+Records your rides to your own Dawarich server	Grava as suas voltas no seu próprio servidor Dawarich
+Server settings	Definições do servidor
+Address, API key, connection test	Endereço, chave API, teste de ligação
+Status	Estado
+What is waiting, what was sent, permissions	O que está em espera, o que foi enviado, permissões
+Send to Dawarich	Enviar para o Dawarich
+Sends this ride's track to your Dawarich server	Envia o trajeto desta volta para o seu servidor Dawarich
+Open this from a recorded ride.	Abra isto a partir de uma volta gravada.
+Ride	Volta
+Distance	Distância
+ALREADY SENT	JÁ ENVIADA
+Sent on	Enviada em
+Points	Pontos
+To	Para
+This ride is already on your server. Send it again only if you deleted it there: points the server already has are ignored.	Esta volta já está no seu servidor. Envie-a de novo só se a apagou lá: os pontos que o servidor já tem são ignorados.
+It went to a different server than the one set now. Send it again to put it on this one too.	Foi para um servidor diferente do definido agora. Envie-a de novo para a pôr também neste.
+ALREADY ON YOUR SERVER	JÁ NO SEU SERVIDOR
+Points in this ride's time	Pontos no horário desta volta
+Your server already has points from this ride, sent earlier or by live tracking. Send it again only to fill gaps: points the server already has are ignored.	O seu servidor já tem pontos desta volta, enviados antes ou pelo seguimento em direto. Envie-a de novo só para preencher falhas: os pontos que o servidor já tem são ignorados.
+Fills any gap live tracking left. Points the server already has are ignored, so sending a ride twice is harmless.	Preenche as falhas deixadas pelo seguimento em direto. Os pontos que o servidor já tem são ignorados, por isso enviar uma volta duas vezes não faz mal.
+Server	Servidor
+Checking whether it has this ride…	A verificar se tem esta volta…
+Set the server address and API key on the Dawarich page first.	Defina primeiro o endereço do servidor e a chave API na página Dawarich.
+Send this ride again?	Enviar esta volta de novo?
+Sending…	A enviar…
+Send	Enviar
+Yes, send it again	Sim, enviar de novo
+Send again…	Enviar de novo…
+Reading the ride…	A ler a volta…
+This ride no longer exists.	Esta volta já não existe.
+Sent %1$s of %2$s	Enviados %1$s de %2$s
+Failed: %1$s	Falhou: %1$s
+Recording	A gravar
+Not recording	Sem gravar
+With the Dawarich app · %1$s	Com a app Dawarich · %1$s
+Nothing sent yet	Ainda nada enviado
+With MOTO-HUB · %1$s points sent	Com o MOTO-HUB · %1$s pontos enviados
+Set your server first: Server settings, below	Defina primeiro o seu servidor: Definições do servidor, abaixo
+With MOTO-HUB	Com o MOTO-HUB
+Stop recording	Parar gravação
+Start recording	Iniciar gravação
+WHO RECORDS	QUEM GRAVA
+Follows the GPS itself and sends it to your server	Segue o GPS sozinho e envia-o para o seu servidor
+The Dawarich app	A app Dawarich
+MOTO-HUB starts and stops the Dawarich app	O MOTO-HUB inicia e para a app Dawarich
+Install the Dawarich app to choose it	Instale a app Dawarich para a escolher
+Allow MOTO-HUB in the Dawarich app	Permitir o MOTO-HUB na app Dawarich
+Once: turn on Android automation there	Uma vez: ligue lá a automação Android
+AUTOMATIC	AUTOMÁTICO
+Start with the ride: on	Iniciar com a volta: ligado
+Start with the ride: off	Iniciar com a volta: desligado
+Records whenever MOTO-HUB is connected to the motorcycle	Grava sempre que o MOTO-HUB está ligado à mota
+MORE	MAIS
+Your own Dawarich server. MOTO-HUB sends rides here, and its own recording when it records.	O seu próprio servidor Dawarich. O MOTO-HUB envia para aqui as voltas, e a sua própria gravação quando grava.
+Address (https://…)	Endereço (https://…)
+API key	Chave API
+Test connection	Testar ligação
+Asks the server whether it accepts this key	Pergunta ao servidor se aceita esta chave
+Testing…	A testar…
+Connection	Ligação
+WHEN MOTO-HUB RECORDS	QUANDO O MOTO-HUB GRAVA
+Send each point at once: on	Enviar cada ponto de imediato: ligado
+Send each point at once: off	Enviar cada ponto de imediato: desligado
+Each point goes out the moment it arrives	Cada ponto sai assim que chega
+Points go out together every 20 seconds	Os pontos saem juntos a cada 20 segundos
+Dawarich app	App Dawarich
+Following the GPS	A seguir o GPS
+yes	sim
+no	não
+Location permission	Permissão de localização
+granted	concedida
+missing: grant it to MOTO-HUB in Android settings	em falta: conceda-a ao MOTO-HUB nas definições do Android
+Waiting to send	À espera de envio
+Sent	Enviados
+Last upload	Último envio
+shown	visível
+hidden	oculta
+Hide the key	Ocultar a chave
+Show the key	Mostrar a chave
+The key has characters a key cannot have.	A chave tem caracteres que uma chave não pode ter.
+Enter the address and the API key first.	Introduza primeiro o endereço e a chave API.
+The server address must start with https://	O endereço do servidor tem de começar por https://
+Connected: the server accepts this key.	Ligado: o servidor aceita esta chave.
+The server refused the API key (%1$s).	O servidor recusou a chave API (%1$s).
+The server answers 404: check the address, or this version cannot check the key.	O servidor responde 404: verifique o endereço, ou esta versão não consegue verificar a chave.
+The server answered %1$s.	O servidor respondeu %1$s.
+Cannot reach the server: %1$s	Não é possível contactar o servidor: %1$s
+Stopped after %1$s of %2$s points: %3$s	Parado após %1$s de %2$s pontos: %3$s
+Sent %1$s points; the server refused %2$s.	Enviados %1$s pontos; o servidor recusou %2$s.
+Sent %1$s points.	Enviados %1$s pontos.
+Sent at %1$s	Enviado às %1$s
+Server refused the API key (%1$s)	O servidor recusou a chave API (%1$s)
+Server rejected a batch (%1$s), dropped it	O servidor rejeitou um lote (%1$s), descartado
+Server answered %1$s, will retry	O servidor respondeu %1$s, nova tentativa depois
+No connection, will retry	Sem ligação, nova tentativa depois

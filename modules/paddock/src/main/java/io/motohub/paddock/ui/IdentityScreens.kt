@@ -53,32 +53,32 @@ internal fun BackupScreen(controller: PaddockController, onToast: (ToastMessage)
     var shown by remember { mutableStateOf(false) }
     val key = remember(shown) { if (shown) controller.exportIdentity() else null }
 
-    Page("Back up my rider ID", onBack) {
+    Page(tr("Back up my rider ID"), onBack) {
         IconTile(PI.KEY, P.ok, P.okSoft)
         Spacer(Modifier.height(16.dp))
-        Txt("This text is your rider ID", Ty.TITLE, P.text)
+        Txt(tr("This text is your rider ID"), Ty.TITLE, P.text)
         Spacer(Modifier.height(16.dp))
         InfoBlock(
-            PI.PHONES, P.ok, P.okSoft, "Move it, or get it back",
-            "With it you can use your rider ID on a new phone, or get it back after a reset."
+            PI.PHONES, P.ok, P.okSoft, tr("Move it, or get it back"),
+            tr("With it you can use your rider ID on a new phone, or get it back after a reset.")
         )
         InfoBlock(
-            PI.LOCK, P.warn, P.warnSoft, "Keep it like a password",
-            "Anyone who has this text can act as you in Paddock. Keep it in a password manager, and never post it."
+            PI.LOCK, P.warn, P.warnSoft, tr("Keep it like a password"),
+            tr("Anyone who has this text can act as you in Paddock. Keep it in a password manager, and never post it.")
         )
         InfoBlock(
-            PI.SHIELD, P.ok, P.okSoft, "Already in MOTO-HUB's backup",
-            "MOTO-HUB's own backup file (.mhb) contains your rider ID too."
+            PI.SHIELD, P.ok, P.okSoft, tr("Already in MOTO-HUB's backup"),
+            tr("MOTO-HUB's own backup file (.mhb) contains your rider ID too.")
         )
         Spacer(Modifier.height(S.section))
         when {
-            !shown -> PrimaryButton("Show my rider ID", PI.KEY, true) { shown = true }
+            !shown -> PrimaryButton(tr("Show my rider ID"), PI.KEY, true) { shown = true }
             key == null -> Notice(
                 PI.WARNING, P.warn, P.warnSoft,
-                "There is no rider ID on this phone yet. Paddock makes it the first time it starts."
+                tr("There is no rider ID on this phone yet. Paddock makes it the first time it starts.")
             )
             else -> {
-                SectionLabel("Your rider ID")
+                SectionLabel(tr("Your rider ID"))
                 Box(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(P.surface).padding(16.dp)) {
                     // Read-only text, so the rider can also select part of it by hand.
                     BasicTextField(
@@ -91,17 +91,17 @@ internal fun BackupScreen(controller: PaddockController, onToast: (ToastMessage)
                     )
                 }
                 Txt(
-                    "The spaces are only there to make it easier to read: Paddock ignores them when you restore.",
+                    tr("The spaces are only there to make it easier to read: Paddock ignores them when you restore."),
                     Ty.SMALL, P.dim, Modifier.padding(start = 4.dp, top = 8.dp)
                 )
                 Spacer(Modifier.height(16.dp))
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    SecondaryButton("Copy", PI.PASTE, modifier = Modifier.weight(1f)) {
+                    SecondaryButton(tr("Copy"), PI.PASTE, modifier = Modifier.weight(1f)) {
                         if (copySensitive(context, key)) {
-                            onToast(ToastMessage("Copied. Paste it somewhere safe, then clear your clipboard.", PI.CHECK, P.ok))
+                            onToast(ToastMessage(tr("Copied. Paste it somewhere safe, then clear your clipboard."), PI.CHECK, P.ok))
                         }
                     }
-                    SecondaryButton("Share", PI.SHARE, modifier = Modifier.weight(1f)) { shareKey(context, key) }
+                    SecondaryButton(tr("Share"), PI.SHARE, modifier = Modifier.weight(1f)) { shareKey(context, key) }
                 }
             }
         }
@@ -126,9 +126,9 @@ internal fun RestoreScreen(controller: PaddockController, slot: BackSlot, replac
 
     Box(Modifier.fillMaxSize()) {
         Page(
-            "Restore a rider ID", onBack,
+            tr("Restore a rider ID"), onBack,
             bottom = {
-                PrimaryButton("Restore", PI.KEY, text.isNotBlank()) {
+                PrimaryButton(tr("Restore"), PI.KEY, text.isNotBlank()) {
                     error = null
                     if (replacing) asking = true else restore()
                 }
@@ -136,23 +136,23 @@ internal fun RestoreScreen(controller: PaddockController, slot: BackSlot, replac
         ) {
             IconTile(PI.KEY, P.ok, P.okSoft)
             Spacer(Modifier.height(16.dp))
-            Txt("Bring back a saved rider ID", Ty.TITLE, P.text)
+            Txt(tr("Bring back a saved rider ID"), Ty.TITLE, P.text)
             Spacer(Modifier.height(8.dp))
             Txt(
-                "Paste the text you saved with Back up my rider ID. Paddock reads it on this phone and sends it nowhere.",
+                tr("Paste the text you saved with Back up my rider ID. Paddock reads it on this phone and sends it nowhere."),
                 Ty.BODY, P.text2
             )
             if (replacing) {
                 Spacer(Modifier.height(16.dp))
                 Notice(
                     PI.WARNING, P.warn, P.warnSoft,
-                    "This replaces the rider ID on this phone, and removes from it the rooms of the old ID. The rooms themselves stay as they are for their other riders."
+                    tr("This replaces the rider ID on this phone, and removes from it the rooms of the old ID. The rooms themselves stay as they are for their other riders.")
                 )
             }
             Spacer(Modifier.height(20.dp))
-            Field("Rider ID", text, { text = it; error = null }, "Paste the rider ID text", 400)
+            Field(tr("Rider ID"), text, { text = it; error = null }, tr("Paste the rider ID text"), 400)
             Spacer(Modifier.height(10.dp))
-            SecondaryButton("Paste", PI.PASTE) { text = clipboardText(context); error = null }
+            SecondaryButton(tr("Paste"), PI.PASTE) { text = clipboardText(context); error = null }
             val shownError = error
             if (shownError != null) {
                 Spacer(Modifier.height(12.dp))
@@ -160,17 +160,17 @@ internal fun RestoreScreen(controller: PaddockController, slot: BackSlot, replac
             }
             Spacer(Modifier.height(16.dp))
             Txt(
-                if (replacing) "Then close MOTO-HUB completely and open it again: Paddock starts with the restored rider ID."
-                else "Next, you choose the name, colour and bike that riders see: they are not part of the rider ID.",
+                if (replacing) tr("Then close MOTO-HUB completely and open it again: Paddock starts with the restored rider ID.")
+                else tr("Next, you choose the name, colour and bike that riders see: they are not part of the rider ID."),
                 Ty.SMALL, P.dim
             )
         }
         if (replacing) ConfirmSheet(
             asking, slot, PI.KEY, danger = true,
-            title = "Replace your rider ID?",
-            body = "The rider ID on this phone is replaced by the one you pasted. Without a backup, the current one " +
-                "cannot be brought back, and you leave your rooms.",
-            confirm = "Replace",
+            title = tr("Replace your rider ID?"),
+            body = tr("The rider ID on this phone is replaced by the one you pasted. Without a backup, the current one " +
+                "cannot be brought back, and you leave your rooms."),
+            confirm = tr("Replace"),
             onDismiss = { asking = false },
             onConfirm = { asking = false; restore() }
         )
@@ -209,10 +209,10 @@ private fun copySensitive(context: Context, text: String): Boolean = try {
 private fun shareKey(context: Context, text: String) {
     val send = Intent(Intent.ACTION_SEND).apply {
         type = "text/plain"
-        putExtra(Intent.EXTRA_SUBJECT, "My Paddock rider ID")
+        putExtra(Intent.EXTRA_SUBJECT, tr("My Paddock rider ID"))
         putExtra(Intent.EXTRA_TEXT, text)
     }
-    val chooser = Intent.createChooser(send, "Save your rider ID")
+    val chooser = Intent.createChooser(send, tr("Save your rider ID"))
     if (context !is Activity) chooser.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
     try {
         context.startActivity(chooser)

@@ -54,7 +54,7 @@ internal fun MapFilterCard(server: ImmichServer, onChange: () -> Unit) {
             withContext(Dispatchers.IO) {
                 runCatching { server.albums() }
                     .onSuccess { albums = it; albumProblem = null }
-                    .onFailure { albumProblem = it.message ?: "Immich did not list the albums." }
+                    .onFailure { albumProblem = it.message ?: tr("Immich did not list the albums.") }
             }
         }
     }
@@ -69,8 +69,8 @@ internal fun MapFilterCard(server: ImmichServer, onChange: () -> Unit) {
     Column(Modifier.fillMaxWidth().card().padding(18.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
         Row(Modifier.fillMaxWidth().clickable { choose(f.copy(favourites = !f.favourites)) }, verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
-                Txt("Favourites only", 16.sp, Ink.Text, FontWeight.SemiBold, Modifier, 1)
-                Txt("The photos with a heart in Immich", 13.sp, Ink.Muted, FontWeight.Normal, Modifier, 2)
+                Txt(tr("Favourites only"), 16.sp, Ink.Text, FontWeight.SemiBold, Modifier, 1)
+                Txt(tr("The photos with a heart in Immich"), 13.sp, Ink.Muted, FontWeight.Normal, Modifier, 2)
             }
             Spacer(Modifier.width(12.dp))
             Toggle(f.favourites)
@@ -78,10 +78,10 @@ internal fun MapFilterCard(server: ImmichServer, onChange: () -> Unit) {
 
         Rule()
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            Txt("When", 16.sp, Ink.Text, FontWeight.SemiBold, Modifier, 1)
+            Txt(tr("When"), 16.sp, Ink.Text, FontWeight.SemiBold, Modifier, 1)
             Flow {
-                Pick("Any time", f.period == MapFilter.ANY_TIME) { choose(f.copy(period = MapFilter.ANY_TIME)) }
-                Pick("Last 12 months", f.period == MapFilter.RECENT) { choose(f.copy(period = MapFilter.RECENT)) }
+                Pick(tr("Any time"), f.period == MapFilter.ANY_TIME) { choose(f.copy(period = MapFilter.ANY_TIME)) }
+                Pick(tr("Last 12 months"), f.period == MapFilter.RECENT) { choose(f.copy(period = MapFilter.RECENT)) }
                 years.forEach { y -> Pick(y.toString(), f.period == y.toString()) { choose(f.copy(period = y.toString())) } }
             }
         }
@@ -89,19 +89,19 @@ internal fun MapFilterCard(server: ImmichServer, onChange: () -> Unit) {
         Rule()
         Row(Modifier.fillMaxWidth().clickable { picking = !picking }, verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
-                Txt("Album", 16.sp, Ink.Text, FontWeight.SemiBold, Modifier, 1)
-                Txt(f.albumName ?: "Any album", 13.sp, Ink.Muted, FontWeight.Normal, Modifier, 2)
+                Txt(tr("Album"), 16.sp, Ink.Text, FontWeight.SemiBold, Modifier, 1)
+                Txt(f.albumName ?: tr("Any album"), 13.sp, Ink.Muted, FontWeight.Normal, Modifier, 2)
             }
             Spacer(Modifier.width(12.dp))
-            Txt(if (picking) "Close" else "Choose", 15.sp, Ink.Accent, FontWeight.Bold, Modifier, 1)
+            Txt(if (picking) tr("Close") else tr("Choose"), 15.sp, Ink.Accent, FontWeight.Bold, Modifier, 1)
         }
         if (picking) {
             val list = albums
             when {
                 albumProblem != null -> Txt(albumProblem!!, 14.sp, Ink.Bad, FontWeight.Medium, Modifier, 4)
-                list == null -> Txt("Asking Immich for the albums…", 14.sp, Ink.Muted, FontWeight.Normal, Modifier, 1)
+                list == null -> Txt(tr("Asking Immich for the albums…"), 14.sp, Ink.Muted, FontWeight.Normal, Modifier, 1)
                 else -> Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Ink.PanelHigh)) {
-                    AlbumRow("Any album", null, f.albumId == null) {
+                    AlbumRow(tr("Any album"), null, f.albumId == null) {
                         picking = false
                         choose(f.copy(albumId = null, albumName = null))
                     }

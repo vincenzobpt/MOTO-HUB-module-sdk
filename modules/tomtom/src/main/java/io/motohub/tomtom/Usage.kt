@@ -12,14 +12,24 @@ import java.util.Properties
  * The TomTom APIs the module calls, with the monthly allowance of a free key (TomTom's published
  * pricing, October 2026). Map tiles are not here: TomTom counts them, the phone cannot.
  */
-enum class Api(val label: String, val allowance: Int) {
-    SUGGEST("Suggestions", 10_000),
-    DISCOVER("Place search", 5_000),
-    DETAILS("Place details", 5_000),
+enum class Api(val allowance: Int) {
+    SUGGEST(10_000),
+    DISCOVER(5_000),
+    DETAILS(5_000),
     // Pins named on the map and the Road info panel: both are TomTom reverse geocoding.
-    REVERSE("Reverse lookup", 20_000),
-    INCIDENTS("Traffic incidents", 2_500),
-    ROUTING("Drive times", 20_000)
+    REVERSE(20_000),
+    INCIDENTS(2_500),
+    ROUTING(20_000);
+
+    /** The name on the module's page, in the app's language: read each time, not fixed at class load. */
+    val label: String get() = when (this) {
+        SUGGEST -> tr("Suggestions")
+        DISCOVER -> tr("Place search")
+        DETAILS -> tr("Place details")
+        REVERSE -> tr("Reverse lookup")
+        INCIDENTS -> tr("Traffic incidents")
+        ROUTING -> tr("Drive times")
+    }
 }
 
 /**

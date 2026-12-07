@@ -168,9 +168,9 @@ internal fun RelayDiagram(modifier: Modifier) {
             drawEnvelope(Offset(left + (right - left) * p, cy), alpha)
         }
         Row(Modifier.fillMaxWidth().padding(top = 6.dp)) {
-            DiagramLabel("Your phone", "holds your keys", Modifier.weight(1f))
-            DiagramLabel("Public relay", "passes it on, cannot read it", Modifier.weight(1f))
-            DiagramLabel("A rider's phone", "holds their keys", Modifier.weight(1f))
+            DiagramLabel(tr("Your phone"), tr("holds your keys"), Modifier.weight(1f))
+            DiagramLabel(tr("Public relay"), tr("passes it on, cannot read it"), Modifier.weight(1f))
+            DiagramLabel(tr("A rider's phone"), tr("holds their keys"), Modifier.weight(1f))
         }
     }
 }

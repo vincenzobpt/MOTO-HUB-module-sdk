@@ -1,0 +1,117 @@
+# Immich module, ko-KR: English<TAB>translation, one per line
+Normal	정상
+Upside down	거꾸로
+Turned right	오른쪽으로 회전
+Turned left	왼쪽으로 회전
+Mirrored (%1$s)	반전됨 (%1$s)
+Immich photos	Immich 사진
+Your Immich server and its photos on the NAV map	내 Immich 서버와 NAV 지도의 사진
+Photo	사진
+A photo from Immich	Immich의 사진
+Enter the address and the API key first.	먼저 주소와 API 키를 입력하세요.
+The address must start with https://	주소는 https://로 시작해야 합니다
+No answer.	응답이 없습니다.
+This address answers, but not as an Immich server.	이 주소는 응답하지만 Immich 서버가 아닙니다.
+Not an Immich album.	Immich 앨범이 아닙니다.
+Not an Immich photo.	Immich 사진이 아닙니다.
+Could not save %1$s.	%1$s을(를) 저장하지 못했습니다.
+The key has characters a key cannot have.	키에 사용할 수 없는 문자가 있습니다.
+Immich did not answer in time.	Immich가 제시간에 응답하지 않았습니다.
+Immich is not reachable at %1$s.	%1$s에서 Immich에 연결할 수 없습니다.
+Immich refused the key.	Immich가 키를 거부했습니다.
+The key is not allowed to do this; give it the permission in Immich.	키에 이 작업 권한이 없습니다. Immich에서 권한을 부여하세요.
+Immich does not know this address. Is it the one of the web page?	Immich가 이 주소를 모릅니다. 웹 페이지 주소가 맞나요?
+Immich answered %1$s.	Immich 응답: %1$s.
+Asking Immich…	Immich에 요청 중…
+Navigate here	여기로 길 안내
+Preparing…	준비 중…
+Share	공유
+Open in Immich	Immich에서 열기
+Video	동영상
+Favourite	즐겨찾기
+Live photo	라이브 포토
+Panorama	파노라마
+Edited	편집됨
+Archived	보관됨
+In the trash	휴지통에 있음
+Where	어디서
+Place	장소
+Coordinates	좌표
+Position	위치
+The photo carries none	사진에 위치 정보가 없습니다
+Aperture	조리개
+Shutter	셔터
+Focal length	초점 거리
+Camera	카메라
+People	인물
+Albums	앨범
+Tags	태그
+File	파일
+Name	이름
+Resolution	해상도
+Size	크기
+Format	형식
+Orientation	방향
+Taken	촬영
+Uploaded	업로드
+File changed	파일 변경
+Owner	소유자
+Visibility	공개 범위
+On the server	서버 경로
+Id	ID
+The map is not available	지도를 사용할 수 없습니다
+Untitled	제목 없음
+Immich did not list the albums.	Immich가 앨범 목록을 보내지 않았습니다.
+Favourites only	즐겨찾기만
+The photos with a heart in Immich	Immich에서 하트를 누른 사진
+When	기간
+Any time	전체 기간
+Last 12 months	최근 12개월
+Album	앨범
+Any album	모든 앨범
+Close	닫기
+Choose	선택
+Asking Immich for the albums…	Immich에 앨범 요청 중…
+Server	서버
+Address	주소
+API key	API 키
+Paste the key made in Immich	Immich에서 만든 키를 붙여넣으세요
+Testing…	테스트 중…
+Test connection	연결 테스트
+The server accepts this key.	서버가 이 키를 허용합니다.
+Photos on the map	지도의 사진
+Every photo that carries a position becomes a pin on the NAV map; new ones come in by themselves. Switch them on or off there: Layers, Immich photos.	위치 정보가 있는 모든 사진은 NAV 지도에 핀으로 표시되며, 새 사진은 자동으로 추가됩니다. 지도에서 켜거나 끄세요: 레이어, Immich 사진.
+Downloading…	다운로드 중…
+Download the photos	사진 다운로드
+Update the photos	사진 업데이트
+What the map shows	지도에 표시할 항목
+On this phone	이 휴대폰
+Saved images	저장된 이미지
+%1$s of %2$s kept so photos open at once; the oldest go first	사진을 바로 열 수 있도록 %2$s 중 %1$s 보관 중이며, 오래된 것부터 삭제됩니다
+Clear	비우기
+The key	키
+CONNECTED	연결됨
+NOT CHECKED YET	아직 확인 안 됨
+NOT CONNECTED	연결 안 됨
+Your Immich	내 Immich
+Enter the address and the key below	아래에 주소와 키를 입력하세요
+photos on the map	지도의 사진
+of %1$s	/ %1$s
+updated %1$s	업데이트: %1$s
+Make it in Immich: Account settings, API keys, New API key. Give it these permissions:	Immich에서 만드세요: 계정 설정, API 키, 새 API 키. 다음 권한을 부여하세요:
+MOTO-HUB only reads: it never changes your library. The key stays on this phone, sealed.	MOTO-HUB는 읽기만 하며 라이브러리를 절대 변경하지 않습니다. 키는 이 휴대폰에 암호화되어 보관됩니다.
+Hide	숨기기
+Show	보기
+Immich did not send the photo.	Immich가 사진을 보내지 않았습니다.
+Check the address in the module's settings.	모듈 설정에서 주소를 확인하세요.
+This phone has nothing to share with.	이 휴대폰에는 공유할 앱이 없습니다.
+This video could not be played.	이 동영상을 재생할 수 없습니다.
+The key may not play videos: give it asset.view in Immich.	키에 동영상 재생 권한이 없습니다. Immich에서 asset.view를 부여하세요.
+Check the address and the key in the module's settings.	모듈 설정에서 주소와 키를 확인하세요.
+Sound	소리
+Mute	음소거
+Tap a photo on the NAV map to open it here.	NAV 지도에서 사진을 탭하면 여기에서 열립니다.
+Immich did not answer.	Immich가 응답하지 않았습니다.
+Photos here	이곳의 사진
+%1$s photos taken here	이곳에서 찍은 사진 %1$s장
+Loading…	불러오는 중…

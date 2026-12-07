@@ -105,7 +105,7 @@ class Wt9011Link(
     @Volatile private var awaitingTries = 0
 
     /** The screen's state. Written from whichever thread owns the event, read by the composable. */
-    @Volatile var status: String = "Idle"
+    @Volatile var status: String = tr("Idle")
         private set
     @Volatile var connected: Boolean = false
         private set
@@ -261,11 +261,11 @@ class Wt9011Link(
      */
     fun resume() {
         if (pinnedAddress == null) {
-            status = "Turn the sensor on, then tap Connect."
+            status = tr("Turn the sensor on, then tap Connect.")
             return
         }
         if (!autoConnect) {
-            status = "Disconnected. Tap Connect to use the sensor."
+            status = tr("Disconnected. Tap Connect to use the sensor.")
             return
         }
         if (!connected && !scanning && !connecting) {
@@ -279,7 +279,7 @@ class Wt9011Link(
         autoConnect = true
         saveSetup()
         main.post {
-            shutDown("Reconnecting…")
+            shutDown(tr("Reconnecting…"))
             scanAttempts = 0
             beginScan()
         }
@@ -303,41 +303,40 @@ class Wt9011Link(
         saveSetup()
         main.post {
             rejected.clear()
-            shutDown("Sensor forgotten. Turn the new one on, then tap Connect.")
+            shutDown(tr("Sensor forgotten. Turn the new one on, then tap Connect."))
         }
         note("sensor forgotten; zero cleared")
-        return "Sensor forgotten and zero cleared. Turn the new sensor on, then tap Connect."
+        return tr("Sensor forgotten and zero cleared. Turn the new sensor on, then tap Connect.")
     }
 
     /** Stops the link and the automatic reconnect with it. */
     fun disconnect() {
         autoConnect = false
         saveSetup()
-        main.post { shutDown("Disconnected") }
+        main.post { shutDown(tr("Disconnected")) }
     }
 
     /** Captures the current attitude as zero. Returns a message for the screen either way. */
     fun captureZero(): String {
-        if (!connected) return "No link - connect the sensor first."
-        val packet = latest ?: return "No sample yet - is the sensor streaming?"
+        if (!connected) return tr("No link - connect the sensor first.")
+        val packet = latest ?: return tr("No sample yet - is the sensor streaming?")
         val age = if (lastFrameAt > 0L) SystemClock.elapsedRealtime() - lastFrameAt else -1L
         if (age < 0L || age > ZERO_MAX_AGE_MS) {
-            return "No fresh sample - wait for the sensor to stream before zeroing."
+            return tr("No fresh sample - wait for the sensor to stream before zeroing.")
         }
         val mounted = mountPosition.apply(packet)
         val refusal = zeroRefusal(mounted)
         if (refusal != null) return refusal
         val captured = Zero.of(mounted, System.currentTimeMillis())
-            ?: return "That sample cannot be a zero - try again when the bike is still."
+            ?: return tr("That sample cannot be a zero - try again when the bike is still.")
         zero = captured
         saveZero(captured)
         peaks.reset()
         note("zero captured: lean %.2f°, pitch %.2f°".format(Locale.ROOT, captured.leanDeg, captured.pitchDeg))
-        return String.format(
-            Locale.ROOT,
-            "Zeroed at lean %.1f°, pitch %.1f°.",
-            captured.leanDeg,
-            captured.pitchDeg
+        return tr(
+            "Zeroed at lean %1\$s°, pitch %2\$s°.",
+            String.format(Locale.ROOT, "%.1f", captured.leanDeg),
+            String.format(Locale.ROOT, "%.1f", captured.pitchDeg)
         )
     }
 
@@ -346,14 +345,14 @@ class Wt9011Link(
         zeroFile.delete()
         peaks.reset()
         note("zero cleared")
-        return "Zero cleared - readings are the sensor's own again."
+        return tr("Zero cleared - readings are the sensor's own again.")
     }
 
     /** Clears the directional peaks; the screen's Reset peaks button. */
     fun resetPeaks(): String {
         peaks.reset()
         note("peaks reset")
-        return "Peaks reset."
+        return tr("Peaks reset.")
     }
 
     /**
@@ -397,11 +396,11 @@ class Wt9011Link(
      * for something else. It is not part of connecting: the device writes this to its own flash.
      */
     fun configureSensor(): String {
-        if (!connected) return "Connect first - configuration needs a live link."
+        if (!connected) return tr("Connect first - configuration needs a live link.")
         outputContentFixes = 0
         note("set-up requested by hand")
         runSetupBlock { readOutputContent() }
-        return "Set-up sent. The sensor stops streaming for about a second."
+        return tr("Set-up sent. The sensor stops streaming for about a second.")
     }
 
     /** Asks for battery and temperature now instead of waiting for the periodic poll. */
@@ -421,7 +420,7 @@ class Wt9011Link(
     fun release() {
         released = true
         motionListeners.clear()
-        main.post { shutDown("Idle") }
+        main.post { shutDown(tr("Idle")) }
     }
 
     // ---------------------------------------------------------------------------------------
@@ -433,23 +432,23 @@ class Wt9011Link(
         if (released || scanning || connecting || connected) return
         val adapter = adapter()
         if (adapter == null) {
-            status = "This phone reports no Bluetooth adapter."
+            status = tr("This phone reports no Bluetooth adapter.")
             retryWhenReady()
             return
         }
         if (!hasPermissions()) {
-            status = "Bluetooth permission is not granted to MOTO-HUB."
+            status = tr("Bluetooth permission is not granted to MOTO-HUB.")
             retryWhenReady()
             return
         }
         if (!adapter.isEnabled) {
-            status = "Bluetooth is off."
+            status = tr("Bluetooth is off.")
             retryWhenReady()
             return
         }
         val scanner = adapter.bluetoothLeScanner
         if (scanner == null) {
-            status = "This phone has no BLE scanner."
+            status = tr("This phone has no BLE scanner.")
             retryWhenReady()
             return
         }
@@ -471,16 +470,20 @@ class Wt9011Link(
             // hide a unit whose advertisement is minimal, and the name is checked below anyway.
             scanner.startScan(filters, settings, scanCallback)
         } catch (_: SecurityException) {
-            status = "Bluetooth permission was refused."
+            status = tr("Bluetooth permission was refused.")
             retryWhenReady()
             return
         }
         scanning = true
         scanAttempts++
         status = if (scanAttempts <= MAX_SCAN_ATTEMPTS) {
-            "Searching for ${if (pinnedAddress != null) "the sensor" else "a WT sensor"} (attempt $scanAttempts of $MAX_SCAN_ATTEMPTS)…"
+            if (pinnedAddress != null) {
+                tr("Searching for the sensor (attempt %1\$s of %2\$s)…", scanAttempts, MAX_SCAN_ATTEMPTS)
+            } else {
+                tr("Searching for a WT sensor (attempt %1\$s of %2\$s)…", scanAttempts, MAX_SCAN_ATTEMPTS)
+            }
         } else {
-            "Searching for the sensor…"
+            tr("Searching for the sensor…")
         }
         note("scan started")
         main.postDelayed(scanTimeout, SCAN_TIMEOUT_MS)
@@ -489,18 +492,18 @@ class Wt9011Link(
     private val scanTimeout = Runnable {
         if (!scanning) return@Runnable
         stopScan()
-        status = "No WT sensor answered."
+        status = tr("No WT sensor answered.")
         note("scan timed out")
         if (autoConnect) {
             // Never give up while the rider wants the sensor: it may be back in a minute, in the
             // middle of a ride. After the first attempts the gaps get longer.
             val delay = if (scanAttempts < MAX_SCAN_ATTEMPTS) RECONNECT_DELAY_MS else IDLE_RETRY_MS
-            if (scanAttempts >= MAX_SCAN_ATTEMPTS) status = "Sensor not in range. Looking again every ${IDLE_RETRY_MS / 1000} s."
+            if (scanAttempts >= MAX_SCAN_ATTEMPTS) status = tr("Sensor not in range. Looking again every %1\$s s.", IDLE_RETRY_MS / 1000)
             main.postDelayed({
                 if (autoConnect && !connected && !scanning && !connecting) beginScan()
             }, delay)
         } else {
-            status = "No WT sensor found. Turn it on, then tap Connect."
+            status = tr("No WT sensor found. Turn it on, then tap Connect.")
         }
     }
 
@@ -531,7 +534,7 @@ class Wt9011Link(
                 return
             }
             val name = advertisementName(result)
-                ?: if (pinned != null) "the sensor" else return
+                ?: if (pinned != null) tr("the sensor") else return
             if (pinned == null && !name.startsWith(Wt9011Protocol.NAME_PREFIX)) return
             if (connecting || connected) return
             stopScan()
@@ -544,7 +547,7 @@ class Wt9011Link(
             main.post {
                 scanning = false
                 main.removeCallbacks(scanTimeout)
-                status = "Scan failed (code $errorCode)."
+                status = tr("Scan failed (code %1\$s).", errorCode)
                 note("scan failed: $errorCode")
                 retryWhenReady()
             }
@@ -569,7 +572,7 @@ class Wt9011Link(
         }
         stopScan()
         connecting = true
-        status = "Connecting to ${deviceLabel ?: "the sensor"}…"
+        status = deviceLabel?.let { tr("Connecting to %1\$s…", it) } ?: tr("Connecting to the sensor…")
         val opened = try {
             device.connectGatt(context, false, gattCallback, BluetoothDevice.TRANSPORT_LE)
         } catch (_: SecurityException) {
@@ -577,7 +580,7 @@ class Wt9011Link(
         }
         if (opened == null) {
             connecting = false
-            status = "Could not open the Bluetooth link."
+            status = tr("Could not open the Bluetooth link.")
             return
         }
         gatt = opened
@@ -587,7 +590,7 @@ class Wt9011Link(
     private val connectTimeout = Runnable {
         if (!connected && connecting) {
             note("connect timed out")
-            shutDown("Connecting timed out.")
+            shutDown(tr("Connecting timed out."))
             retryLater()
         }
     }
@@ -645,7 +648,7 @@ class Wt9011Link(
         // on "Discovering services…" forever: every automatic retry waits for !connecting.
         // AI-NOTE: keep this behaviour when you regenerate or refactor this code; see docs/MAINTAINER_FIXES.md.
         main.postDelayed(connectTimeout, CONNECT_TIMEOUT_MS)
-        status = "Discovering services…"
+        status = tr("Discovering services…")
         try {
             gatt.requestConnectionPriority(BluetoothGatt.CONNECTION_PRIORITY_HIGH)
         } catch (_: SecurityException) {
@@ -657,7 +660,7 @@ class Wt9011Link(
             false
         }
         if (!started) {
-            shutDown("Service discovery would not start.")
+            shutDown(tr("Service discovery would not start."))
             retryLater()
         }
     }
@@ -666,7 +669,7 @@ class Wt9011Link(
     private fun onServices(gatt: BluetoothGatt, status: Int) {
         if (gatt !== this.gatt) return
         if (status != BluetoothGatt.GATT_SUCCESS) {
-            shutDown("Service discovery failed (status $status).")
+            shutDown(tr("Service discovery failed (status %1\$s).", status))
             retryLater()
             return
         }
@@ -683,7 +686,7 @@ class Wt9011Link(
         if (service == null) {
             note("no ffe5 and no fallback service on this device")
             rejected += gatt.device.address
-            shutDown("That device has no WT sensor service - it is not the IMU.")
+            shutDown(tr("That device has no WT sensor service - it is not the IMU."))
             retryLater()
             return
         }
@@ -703,14 +706,14 @@ class Wt9011Link(
             command = service.getCharacteristic(Wt9011Protocol.FALLBACK_COMMAND)
         }
         if (data == null || command == null) {
-            shutDown("The WT service is missing its data or command characteristic.")
+            shutDown(tr("The WT service is missing its data or command characteristic."))
             retryLater()
             return
         }
         commandCharacteristic = command
         val cccd = data.getDescriptor(Wt9011Protocol.CCCD)
         if (cccd == null) {
-            shutDown("The data characteristic has no notification descriptor.")
+            shutDown(tr("The data characteristic has no notification descriptor."))
             retryLater()
             return
         }
@@ -722,18 +725,18 @@ class Wt9011Link(
             false
         }
         if (!subscribed) {
-            shutDown("Could not subscribe to the data characteristic.")
+            shutDown(tr("Could not subscribe to the data characteristic."))
             retryLater()
             return
         }
-        this.status = "Subscribing…"
+        this.status = tr("Subscribing…")
     }
 
     @SuppressLint("MissingPermission")
     private fun onSubscribed(gatt: BluetoothGatt, status: Int) {
         if (gatt !== this.gatt) return
         if (status != BluetoothGatt.GATT_SUCCESS) {
-            shutDown("The sensor refused the notification subscription ($status).")
+            shutDown(tr("The sensor refused the notification subscription (%1\$s).", status))
             retryLater()
             return
         }
@@ -752,7 +755,7 @@ class Wt9011Link(
         lastFrameAt = 0L
         scanAttempts = 0
         outputContentFixes = 0
-        this.status = "Listening"
+        this.status = tr("Listening")
         note("subscribed; the sensor streams on its own from here")
         main.removeCallbacks(watchdog)
         main.postDelayed(watchdog, WATCHDOG_MS)
@@ -791,7 +794,7 @@ class Wt9011Link(
     private fun onLinkLost(gatt: BluetoothGatt?, status: Int) {
         if (gatt != null && this.gatt != null && gatt !== this.gatt) return
         val wasConnected = connected
-        shutDown(if (wasConnected) "Link lost (status $status)." else "Could not connect.")
+        shutDown(if (wasConnected) tr("Link lost (status %1\$s).", status) else tr("Could not connect."))
         if (wasConnected) note("link lost, status $status")
         retryLater()
     }
@@ -946,7 +949,7 @@ class Wt9011Link(
             val age = now - reference
             if (age > STALE_TEARDOWN_MS) {
                 note("no frames for $age ms - tearing the link down")
-                shutDown("No data for ${age / 1000} s.")
+                shutDown(tr("No data for %1\$s s.", age / 1000))
                 retryLater()
                 return
             }

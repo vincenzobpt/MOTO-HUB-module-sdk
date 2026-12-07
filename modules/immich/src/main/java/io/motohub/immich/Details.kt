@@ -186,11 +186,11 @@ object Words {
 
     /** EXIF orientation numbers as words. */
     fun orientation(value: String): String = when (value) {
-        "1" -> "Normal"
-        "3" -> "Upside down"
-        "6" -> "Turned right"
-        "8" -> "Turned left"
-        "2", "4", "5", "7" -> "Mirrored ($value)"
+        "1" -> tr("Normal")
+        "3" -> tr("Upside down")
+        "6" -> tr("Turned right")
+        "8" -> tr("Turned left")
+        "2", "4", "5", "7" -> tr("Mirrored (%1\$s)", value)
         else -> value
     }
 }

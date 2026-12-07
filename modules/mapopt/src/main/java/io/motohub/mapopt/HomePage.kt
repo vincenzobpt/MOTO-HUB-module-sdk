@@ -46,9 +46,11 @@ internal fun HomePage(host: MotoHubModuleHost, account: MapboxAccount, onBack: (
 
     host.ui.Screen("MapOpt", onBack) {
         host.ui.Paragraph(
-            "With your own Mapbox token the 3D POV - in the ride replay and on the Ride Dashboard - " +
-                "is drawn by Mapbox with its Standard map: terrain, trees, landmarks and light. " +
-                "Without one, or switched off, it keeps the app's own map."
+            tr(
+                "With your own Mapbox token the 3D POV - in the ride replay and on the Ride Dashboard - " +
+                    "is drawn by Mapbox with its Standard map: terrain, trees, landmarks and light. " +
+                    "Without one, or switched off, it keeps the app's own map."
+            )
         )
         if (saved.isNotEmpty()) {
             host.ui.SectionLabel("Mapbox")
@@ -57,29 +59,29 @@ internal fun HomePage(host: MotoHubModuleHost, account: MapboxAccount, onBack: (
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                Text(if (on) "Mapbox in the 3D POV: ON" else "Mapbox in the 3D POV: OFF", color = MaterialTheme.colorScheme.onSurface)
+                Text(if (on) tr("Mapbox in the 3D POV: ON") else tr("Mapbox in the 3D POV: OFF"), color = MaterialTheme.colorScheme.onSurface)
                 Switch(checked = on, onCheckedChange = { account.switchOn(it); on = it })
             }
-            host.ui.Fact("Token", saved, false)
-            host.ui.Fact("Style", MAPBOX_STYLE, true)
-            host.ui.SectionLabel("This month")
+            host.ui.Fact(tr("Token"), saved, false)
+            host.ui.Fact(tr("Style"), MAPBOX_STYLE, true)
+            host.ui.SectionLabel(tr("This month"))
             UsageBars(account.usage)
-            host.ui.ActionRow("Remove the token", "The 3D POV goes back to the app's own map") {
+            host.ui.ActionRow(tr("Remove the token"), tr("The 3D POV goes back to the app's own map")) {
                 account.forget()
                 saved = ""
             }
-            host.ui.Paragraph("Opens with the next 3D POV. Map data © Mapbox © OpenStreetMap.")
+            host.ui.Paragraph(tr("Opens with the next 3D POV. Map data © Mapbox © OpenStreetMap."))
         } else {
-            host.ui.SectionLabel("Your Mapbox token")
+            host.ui.SectionLabel(tr("Your Mapbox token"))
             OutlinedTextField(
                 value = draft,
                 onValueChange = { draft = it.trim(); problem = null },
-                label = { Text("Public token (pk.…)") },
+                label = { Text(tr("Public token (pk.…)")) },
                 singleLine = true,
                 modifier = Modifier.fillMaxWidth()
             )
             problem?.let { host.ui.Paragraph(it) }
-            host.ui.PrimaryButton(if (checking) "Checking…" else "Check and save", !checking && draft.isNotBlank()) {
+            host.ui.PrimaryButton(if (checking) tr("Checking…") else tr("Check and save"), !checking && draft.isNotBlank()) {
                 checking = true
                 val candidate = draft
                 Thread {
@@ -93,13 +95,13 @@ internal fun HomePage(host: MotoHubModuleHost, account: MapboxAccount, onBack: (
                     checking = false
                 }.start()
             }
-            host.ui.ActionRow("Get a token", "Free at mapbox.com: Account, Tokens, the default public token") {
+            host.ui.ActionRow(tr("Get a token"), tr("Free at mapbox.com: Account, Tokens, the default public token")) {
                 runCatching {
                     host.context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(TOKENS_URL)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
                 }
             }
         }
-        host.ui.Paragraph("Not made by or affiliated with Mapbox. Your token, your Mapbox account and its terms.")
+        host.ui.Paragraph(tr("Not made by or affiliated with Mapbox. Your token, your Mapbox account and its terms."))
     }
 }
 
@@ -120,7 +122,7 @@ private fun UsageBars(usage: Usage) {
             }
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                    Text(billed.label, color = colors.onSurface)
+                    Text(tr(billed.label), color = colors.onSurface)
                     Text(format.format(count) + " / " + format.format(billed.allowance), color = colors.onSurfaceVariant)
                 }
                 Box(Modifier.fillMaxWidth().height(6.dp).clip(RoundedCornerShape(3.dp)).background(colors.surfaceVariant)) {
@@ -133,7 +135,7 @@ private fun UsageBars(usage: Usage) {
         }
     }
     Text(
-        "Every 3D POV opened with Mapbox is one map load. Counted on this phone; your Mapbox account page has the exact numbers.",
+        tr("Every 3D POV opened with Mapbox is one map load. Counted on this phone; your Mapbox account page has the exact numbers."),
         color = colors.onSurfaceVariant,
         style = MaterialTheme.typography.bodySmall
     )

@@ -60,7 +60,7 @@ import io.motohub.paddock.qr.requestCameraPermission
 import kotlin.math.min
 import kotlin.math.sin
 
-private const val NOT_A_ROOM = "That's not a Paddock room code. Ask for the code on the room's Invite riders screen in Paddock."
+private val NOT_A_ROOM get() = tr("That's not a Paddock room code. Ask for the code on the room's Invite riders screen in Paddock.")
 
 /**
  * The camera, full screen, with a viewfinder: point it at the leader's code. A link sent in a
@@ -126,10 +126,10 @@ internal fun JoinScreen(controller: PaddockController, rooms: List<Room>, slot: 
 
     // Chosen on Home: the link alone, without the camera or its permission.
     if (paste) {
-        Page("Paste a room link", onBack) {
+        Page(tr("Paste a room link"), onBack) {
             Spacer(Modifier.height(8.dp))
             if (joining) {
-                WaitingRow("Room link read. Joining…", "Paddock is contacting the room's leader.")
+                WaitingRow(tr("Room link read. Joining…"), tr("Paddock is contacting the room's leader."))
                 Spacer(Modifier.height(16.dp))
             }
             PasteForm(pasted, { pasted = it; problem = null }, problem, joining, { pasted = clipboardText(context).let { extractLink(it) ?: it }; problem = null }) { tryJoin(pasted) }
@@ -146,8 +146,8 @@ internal fun JoinScreen(controller: PaddockController, rooms: List<Room>, slot: 
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(12.dp)
         ) {
-            RoundIconButton(PI.CLOSE, "Close", onBack, tint = Color.White, bg = P.glass, outlined = false)
-            Txt("Join a room", Ty.TITLE, Color.White, Modifier.weight(1f), maxLines = 1)
+            RoundIconButton(PI.CLOSE, tr("Close"), onBack, tint = Color.White, bg = P.glass, outlined = false)
+            Txt(tr("Join a room"), Ty.TITLE, Color.White, Modifier.weight(1f), maxLines = 1)
         }
 
         Column(
@@ -158,26 +158,26 @@ internal fun JoinScreen(controller: PaddockController, rooms: List<Room>, slot: 
         ) {
             val shownProblem = problem
             when {
-                joining -> WaitingRow("Room code read. Joining…", "Paddock is contacting the room's leader.")
+                joining -> WaitingRow(tr("Room code read. Joining…"), tr("Paddock is contacting the room's leader."))
                 shownProblem != null -> Notice(PI.WARNING, P.warn, P.surface, shownProblem)
                 status == ScannerStatus.NO_CAMERA ->
-                    Notice(PI.CAMERA, P.warn, P.surface, "This phone has no camera Paddock can use. Paste the room link instead.")
+                    Notice(PI.CAMERA, P.warn, P.surface, tr("This phone has no camera Paddock can use. Paste the room link instead."))
                 status == ScannerStatus.ERROR -> {
-                    Notice(PI.WARNING, P.warn, P.surface, "The camera could not start. Another app may be using it.")
-                    SecondaryButton("Try the camera again", PI.CAMERA) { attempt++ }
+                    Notice(PI.WARNING, P.warn, P.surface, tr("The camera could not start. Another app may be using it."))
+                    SecondaryButton(tr("Try the camera again"), PI.CAMERA) { attempt++ }
                 }
-                status == ScannerStatus.STARTING -> WaitingRow("Starting the camera…", null)
+                status == ScannerStatus.STARTING -> WaitingRow(tr("Starting the camera…"), null)
                 else -> Txt(
-                    "Point the camera at the room's QR code.",
+                    tr("Point the camera at the room's QR code."),
                     Ty.HEADING, Color.White, Modifier.fillMaxWidth(), align = TextAlign.Center
                 )
             }
-            SecondaryButton("Paste a link instead", PI.LINK) { pasting = true }
+            SecondaryButton(tr("Paste a link instead"), PI.LINK) { pasting = true }
         }
 
         if (!granted || status == ScannerStatus.NO_PERMISSION) CameraPermission(context, onBack) { pasting = true }
 
-        Sheet(pasting, slot, "Paste a room link", { pasting = false }) {
+        Sheet(pasting, slot, tr("Paste a room link"), { pasting = false }) {
             PasteForm(pasted, { pasted = it; problem = null }, problem, joining, { pasted = clipboardText(context).let { extractLink(it) ?: it }; problem = null }) { tryJoin(pasted) }
         }
     }
@@ -188,19 +188,19 @@ internal fun JoinScreen(controller: PaddockController, rooms: List<Room>, slot: 
 @ComposableTarget(ModuleUi.UI_APPLIER)
 private fun PasteForm(pasted: String, onChange: (String) -> Unit, problem: String?, joining: Boolean, onPaste: () -> Unit, onJoin: () -> Unit) {
     Txt(
-        "Ask a rider of the room to open Invite riders, tap Share link and send it to you. Copy the whole message and paste it here.",
+        tr("Ask a rider of the room to open Invite riders, tap Share link and send it to you. Copy the whole message and paste it here."),
         Ty.SMALL, P.dim
     )
     Spacer(Modifier.height(16.dp))
-    Field("Room link", pasted, onChange, "paddock://join?…", 2000)
+    Field(tr("Room link"), pasted, onChange, "paddock://join?…", 2000)
     if (problem != null) {
         Spacer(Modifier.height(12.dp))
         Notice(PI.WARNING, P.warn, P.warnSoft, problem)
     }
     Spacer(Modifier.height(18.dp))
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        SecondaryButton("Paste", PI.PASTE, modifier = Modifier.weight(1f), onClick = onPaste)
-        PrimaryButton("Join", PI.CHECK, pasted.isNotBlank() && !joining, Modifier.weight(1f), onClick = onJoin)
+        SecondaryButton(tr("Paste"), PI.PASTE, modifier = Modifier.weight(1f), onClick = onPaste)
+        PrimaryButton(tr("Join"), PI.CHECK, pasted.isNotBlank() && !joining, Modifier.weight(1f), onClick = onJoin)
     }
 }
 
@@ -209,7 +209,7 @@ private fun PasteForm(pasted: String, onChange: (String) -> Unit, problem: Strin
 @ComposableTarget(ModuleUi.UI_APPLIER)
 private fun CameraPermission(context: Context, onBack: () -> Unit, onPaste: () -> Unit) {
     Box(Modifier.fillMaxSize().background(P.bg)) {
-        Page("Join a room", onBack, backIcon = PI.CLOSE) {
+        Page(tr("Join a room"), onBack, backIcon = PI.CLOSE) {
             Spacer(Modifier.height(12.dp))
             Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
                 Box(Modifier.size(112.dp).clip(CircleShape).background(P.accentSoft), contentAlignment = Alignment.Center) {
@@ -217,25 +217,25 @@ private fun CameraPermission(context: Context, onBack: () -> Unit, onPaste: () -
                 }
             }
             Spacer(Modifier.height(24.dp))
-            Txt("Allow the camera", Ty.TITLE, P.text)
+            Txt(tr("Allow the camera"), Ty.TITLE, P.text)
             Spacer(Modifier.height(8.dp))
             Txt(
-                "Paddock uses the camera only to read the room's QR code. The picture is read on this phone, " +
-                    "and it is never recorded or sent.",
+                tr("Paddock uses the camera only to read the room's QR code. The picture is read on this phone, " +
+                    "and it is never recorded or sent."),
                 Ty.BODY, P.text2
             )
             Spacer(Modifier.height(S.section))
-            PrimaryButton("Allow camera", PI.CAMERA, true) { requestCameraPermission(context) }
+            PrimaryButton(tr("Allow camera"), PI.CAMERA, true) { requestCameraPermission(context) }
             Spacer(Modifier.height(10.dp))
-            SecondaryButton("Open app settings", PI.GEAR) { openAppSettings(context) }
+            SecondaryButton(tr("Open app settings"), PI.GEAR) { openAppSettings(context) }
             Spacer(Modifier.height(10.dp))
             Txt(
-                "If Android does not ask, open the app settings, tap Permissions, then Camera, and choose Allow only while using the app.",
+                tr("If Android does not ask, open the app settings, tap Permissions, then Camera, and choose Allow only while using the app."),
                 Ty.SMALL, P.dim
             )
             Spacer(Modifier.height(16.dp))
             Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
-                TextLink("Paste a link instead", onClick = onPaste)
+                TextLink(tr("Paste a link instead"), onClick = onPaste)
             }
         }
     }

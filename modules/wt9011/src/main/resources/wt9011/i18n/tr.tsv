@@ -1,0 +1,128 @@
+# WT9011 IMU, tr-TR: English<TAB>translation, one per line
+Lean, g-forces and heading from a WitMotion WT9011DCL over Bluetooth LE.	Bluetooth LE üzerinden bir WitMotion WT9011DCL'den yatış, g kuvvetleri ve yön.
+Lean %1$s° right · %2$s g	Yatış %1$s° sağ · %2$s g
+Lean %1$s° left · %2$s g	Yatış %1$s° sol · %2$s g
+Lean %1$s°	Yatış %1$s°
+Reconnecting to the sensor…	Sensöre yeniden bağlanılıyor…
+Looking for a WT sensor…	Bir WT sensörü aranıyor…
+Mount changed to %1$s, on edge.	Montaj değişti: %1$s, kenar üstü.
+Mount changed to %1$s, label up.	Montaj değişti: %1$s, etiket yukarı.
+The old zero was cleared.	Eski sıfır silindi.
+Switching the sensor to the vertical installation direction…	Sensör dikey montaj yönüne geçiriliyor…
+The installation direction is written on the next connection.	Montaj yönü bir sonraki bağlantıda yazılır.
+Tap ZERO with the bike upright once it streams again.	Veri yeniden gelmeye başlayınca motosiklet dikken SIFIRLA'ya dokunun.
+Ride	Sürüş
+Heading	Yön
+Forward	İleri
+Lateral	Yanal
+Vertical	Dikey
+Link	Bağlantı
+Status	Durum
+Sensor	Sensör
+Frames	Çerçeveler
+%1$s per second	Saniyede %1$s
+Last frame	Son çerçeve
+Frames received	Alınan çerçeveler
+Reconnect	Yeniden bağlan
+Connect	Bağlan
+Drop the link and look for the sensor again.	Bağlantıyı kesip sensörü yeniden arayın.
+Look for a WT sensor and subscribe.	Bir WT sensörü arayıp verilerine abone olun.
+Reconnecting…	Yeniden bağlanılıyor…
+Disconnect	Bağlantıyı kes
+Stop the link; nothing reconnects until Connect.	Bağlantıyı durdurur; Bağlan'a dokunulana kadar yeniden bağlanılmaz.
+Disconnected.	Bağlantı kesildi.
+Forget this sensor	Bu sensörü unut
+Only %1$s is used. Tap to forget it, then tap Connect for the new sensor.	Yalnızca %1$s kullanılıyor. Unutmak için dokunun, ardından yeni sensör için Bağlan'a dokunun.
+Zero and set-up	Sıfır ve kurulum
+Clear zero	Sıfırı sil
+Throw the captured attitude away.	Kaydedilen duruşu atar.
+Send set-up	Kurulumu gönder
+Rewrite rate, bandwidth, 9-axis and installation direction.	Hız, bant genişliği, 9 eksen ve montaj yönünü yeniden yazar.
+Write the set-up block now instead of waiting for the next connection.	Kurulum bloğunu bir sonraki bağlantıyı beklemeden şimdi yazar.
+Power and health	Güç ve sağlık
+Battery	Pil
+Battery raw	Pil ham değeri
+Temperature	Sıcaklık
+Auto-connect	Otomatik bağlan
+on	açık
+off	kapalı
+Recent	Son olaylar
+Nothing yet.	Henüz bir şey yok.
+CONNECT	BAĞLAN
+ZERO	SIFIRLA
+No sensor	Sensör yok
+Not zeroed — tap ZERO with the bike upright.	Sıfırlanmadı — motosiklet dikken SIFIRLA'ya dokunun.
+Zeroed at lean %1$s°, pitch %2$s°.	%1$s° yatış, %2$s° yunuslama ile sıfırlandı.
+MAX L	MAKS SOL
+PITCH	YUNUSLAMA
+MAX R	MAKS SAĞ
+R	SAĞ
+L	SOL
+ACCEL	HIZLANMA
+BRAKE	FREN
+RESET PEAKS	ZİRVELERİ SIFIRLA
+MOUNTING	MONTAJ
+Flat · label up	Düz · etiket yukarı
+On edge · label face (+Y up, USB down)	Kenar üstü · etiket yüzü (+Y yukarı, USB aşağı)
+Advanced	Gelişmiş
+%1$s° magnetic	%1$s° manyetik
+%1$s ms ago	%1$s ms önce
+%1$s s ago	%1$s sn önce
+Front	Ön
+Right	Sağ
+Back	Arka
+Left	Sol
+%1$s · on edge	%1$s · kenar üstü
+%1$s · Label up	%1$s · Etiket yukarı
+%1$s · Label down	%1$s · Etiket aşağı
+Idle	Boşta
+Turn the sensor on, then tap Connect.	Sensörü açın, ardından Bağlan'a dokunun.
+Disconnected. Tap Connect to use the sensor.	Bağlantı kesildi. Sensörü kullanmak için Bağlan'a dokunun.
+Sensor forgotten. Turn the new one on, then tap Connect.	Sensör unutuldu. Yenisini açın, ardından Bağlan'a dokunun.
+Sensor forgotten and zero cleared. Turn the new sensor on, then tap Connect.	Sensör unutuldu ve sıfır silindi. Yeni sensörü açın, ardından Bağlan'a dokunun.
+Disconnected	Bağlantı kesildi
+No link - connect the sensor first.	Bağlantı yok - önce sensörü bağlayın.
+No sample yet - is the sensor streaming?	Henüz örnek yok - sensör veri gönderiyor mu?
+No fresh sample - wait for the sensor to stream before zeroing.	Güncel örnek yok - sıfırlamadan önce sensörün veri göndermesini bekleyin.
+That sample cannot be a zero - try again when the bike is still.	Bu örnek sıfır olamaz - motosiklet hareketsizken yeniden deneyin.
+Zero cleared - readings are the sensor's own again.	Sıfır silindi - değerler yeniden sensörün kendi değerleri.
+Peaks reset.	Zirveler sıfırlandı.
+Connect first - configuration needs a live link.	Önce bağlanın - kurulum için etkin bir bağlantı gerekir.
+Set-up sent. The sensor stops streaming for about a second.	Kurulum gönderildi. Sensör yaklaşık bir saniye veri göndermez.
+This phone reports no Bluetooth adapter.	Bu telefon bir Bluetooth adaptörü bildirmiyor.
+Bluetooth permission is not granted to MOTO-HUB.	MOTO-HUB'a Bluetooth izni verilmemiş.
+Bluetooth is off.	Bluetooth kapalı.
+This phone has no BLE scanner.	Bu telefonda BLE tarayıcı yok.
+Bluetooth permission was refused.	Bluetooth izni reddedildi.
+Searching for the sensor (attempt %1$s of %2$s)…	Sensör aranıyor (deneme %1$s / %2$s)…
+Searching for a WT sensor (attempt %1$s of %2$s)…	Bir WT sensörü aranıyor (deneme %1$s / %2$s)…
+Searching for the sensor…	Sensör aranıyor…
+No WT sensor answered.	Hiçbir WT sensörü yanıt vermedi.
+Sensor not in range. Looking again every %1$s s.	Sensör menzil dışında. %1$s sn'de bir yeniden aranıyor.
+No WT sensor found. Turn it on, then tap Connect.	WT sensörü bulunamadı. Açın, ardından Bağlan'a dokunun.
+the sensor	sensör
+Scan failed (code %1$s).	Tarama başarısız (kod %1$s).
+Connecting to %1$s…	Bağlanılıyor: %1$s…
+Connecting to the sensor…	Sensöre bağlanılıyor…
+Could not open the Bluetooth link.	Bluetooth bağlantısı açılamadı.
+Connecting timed out.	Bağlantı zaman aşımına uğradı.
+Discovering services…	Hizmetler bulunuyor…
+Service discovery would not start.	Hizmet bulma başlamadı.
+Service discovery failed (status %1$s).	Hizmet bulma başarısız (durum %1$s).
+That device has no WT sensor service - it is not the IMU.	Bu cihazda WT sensör hizmeti yok - bu IMU değil.
+The WT service is missing its data or command characteristic.	WT hizmetinde veri veya komut karakteristiği eksik.
+The data characteristic has no notification descriptor.	Veri karakteristiğinde bildirim tanımlayıcısı yok.
+Could not subscribe to the data characteristic.	Veri karakteristiğine abone olunamadı.
+Subscribing…	Abone olunuyor…
+The sensor refused the notification subscription (%1$s).	Sensör bildirim aboneliğini reddetti (%1$s).
+Listening	Dinleniyor
+Link lost (status %1$s).	Bağlantı koptu (durum %1$s).
+Could not connect.	Bağlanılamadı.
+No data for %1$s s.	%1$s sn'dir veri yok.
+Hold the bike still: gravity reads %1$s g, expected 1.00 g	Motosikleti sabit tutun: yerçekimi %1$s g gösteriyor, beklenen 1.00 g
+Sensor is not upright: vertical axis reads %1$s g (bench test T1)	Sensör dik değil: dikey eksen %1$s g gösteriyor (tezgâh testi T1)
+battery %1$s%%	pil %1$s%%
+Connected	Bağlandı
+Waiting for data	Veri bekleniyor
+Not connected	Bağlı değil
+Last sensor: %1$s	Son sensör: %1$s

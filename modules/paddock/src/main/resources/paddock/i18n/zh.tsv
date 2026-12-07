@@ -1,0 +1,518 @@
+# Paddock, zh-CN: English<TAB>translation, one per line
+Ride together, privately	私密结伴骑行
+Paddock room	Paddock 房间
+A room in Paddock	Paddock 中的房间
+Paddock chat	Paddock 聊天
+A room's chat in Paddock	Paddock 中房间的聊天
+Paddock call	Paddock 通话
+A call in a Paddock room	Paddock 房间中的通话
+Open Paddock	打开 Paddock
+Your room, its QR code and the riders	你的房间、它的 QR 码和骑手
+Calling…	正在呼叫…
+Ringing…	正在响铃…
+Connected	已连接
+%1$s muted their microphone	%1$s 已将麦克风静音
+On your headset	在你的耳机上
+Decline	拒接
+Answer	接听
+Unmute	取消静音
+Mute	静音
+Speaker on	扬声器已开
+Speaker	扬声器
+Hang up	挂断
+Cancel	取消
+Riding with this room · end-to-end encrypted	正与此房间同行 · 端到端加密
+End-to-end encrypted	端到端加密
+Fetching the new message…	正在获取新消息…
+From %1$s's phone	来自 %1$s 的手机
+Not here yet: %1$s's phone is offline. The message arrives when their Paddock connects again, or from the mailbox if they left it there.	尚未送达：%1$s 的手机离线。对方的 Paddock 重新连接时消息就会送达；如果消息已存放在信箱中，也会从信箱送达。
+%1$s sent to %2$s	%1$s 已发送给 %2$s
+Back	返回
+1 rider	1 名骑手
+%1$s riders	%1$s 名骑手
+%1$s · %2$s online	%1$s · %2$s 人在线
+No messages yet	暂无消息
+Messages go only to the riders of %1$s, end-to-end encrypted. A rider who is offline gets them when their phone is back.	消息只发送给 %1$s 的骑手，端到端加密。离线的骑手会在手机恢复在线后收到。
+Loading earlier messages…	正在加载更早的消息…
+%1$s · replaced by a newer route	%1$s · 已被更新的路线取代
+%1$s from you	距你 %1$s
+My spot	我的位置
+Show on map	在地图上显示
+You · quick message	你 · 快捷消息
+quick message	快捷消息
+No rider can receive it yet	暂时没有骑手能接收
+No other rider in the room yet	房间里还没有其他骑手
+Delivered	已送达
+Delivered to everyone	已送达所有人
+Sending…	正在发送…
+Delivered to %1$s of %2$s	已送达 %2$s 人中的 %1$s 人
+Offline, sent when they are back	离线，对方上线后发送
+Sending	发送中
+Not delivered, left the room	未送达，对方已离开房间
+Quick messages	快捷消息
+Message %1$s	发消息到 %1$s
+Send	发送
+Close	关闭
+Create a room	创建房间
+Creating the room…	正在创建房间…
+Your phone is creating the room and its QR code.	你的手机正在创建房间及其 QR 码。
+Create room	创建房间
+Name the group	为群组命名
+A room is a group you ride with again and again. Every rider in it sees its name.	房间是你经常一起骑行的群组。其中每位骑手都能看到它的名称。
+Room name	房间名称
+Sunday group	周日小组
+Protection	保护
+Post-quantum security activated	已启用后量子安全
+Classic room	经典房间
+Every rider needs Paddock 0.5.26 or newer	每位骑手都需要 Paddock 0.5.26 或更高版本
+Also older Paddocks can join, without the post-quantum seal	旧版 Paddock 也能加入，但没有后量子密封
+Turn it off only if a rider of the group cannot update Paddock.	仅当群组中有骑手无法更新 Paddock 时才关闭它。
+What happens next	接下来会怎样
+Your phone makes the room and its QR code.	你的手机会创建房间及其 QR 码。
+Your riders scan it with Paddock, and your phone lets them in. It must be online when they scan.	你的骑手用 Paddock 扫码，你的手机让他们加入。他们扫码时你的手机必须在线。
+The room stays on every rider's phone. When you ride together, tap Start ride: positions go to this room until you stop.	房间会保留在每位骑手的手机上。一起骑行时，点按“开始骑行”：位置会发送到这个房间，直到你停止。
+%1$s group	%1$s小组
+The room was closed by %1$s.	房间已被 %1$s 关闭。
+%1$s left the room.	%1$s 已离开房间。
+You were removed from %1$s.	你已被移出 %1$s。
+%1$s joined the room.	%1$s 已加入房间。
+You joined %1$s.	你已加入 %1$s。
+The room is now called %1$s.	房间已改名为 %1$s。
+%1$s was removed from the room.	%1$s 已被移出房间。
+%1$s answered.	%1$s 已接听。
+%1$s is calling.	%1$s 正在呼叫。
+%1$s cannot be reached: MOTO-HUB may be closed on their phone.	无法联系 %1$s：对方手机上的 MOTO-HUB 可能已关闭。
+%1$s cannot be reached.	无法联系 %1$s。
+%1$s did not answer the network.	%1$s 未响应网络。
+No answer from %1$s.	%1$s 无人接听。
+Missed call from %1$s.	来自 %1$s 的未接来电。
+%1$s declined the call.	%1$s 拒绝了通话。
+%1$s is in another call.	%1$s 正在另一通话中。
+%1$s hung up.	%1$s 已挂断。
+Paddock is connected to 1 relay. A room needs at least %1$s, so your riders can always reach you: it is connecting to more. Try again in a few seconds.	Paddock 已连接 1 个中继。房间至少需要 %1$s 个，这样你的骑手才能随时联系到你：正在连接更多中继。请几秒后重试。
+Paddock is connected to %1$s relays. A room needs at least %2$s, so your riders can always reach you: it is connecting to more. Try again in a few seconds.	Paddock 已连接 %1$s 个中继。房间至少需要 %2$s 个，这样你的骑手才能随时联系到你：正在连接更多中继。请几秒后重试。
+Route: %1$s	路线：%1$s
+Automatic: %1$s	自动：%1$s
+Paddock could not start: %1$s	Paddock 无法启动：%1$s
+Settings	设置
+Reaching the relays…	正在连接中继…
+No relay answers yet. Paddock keeps trying others: see Settings ▸ Relays. If it lasts, check that the phone is online.	暂时没有中继响应。Paddock 会继续尝试其他中继：见 设置 ▸ 中继。如果持续如此，请检查手机是否联网。
+A group you lead. Your riders join by scanning its code.	你带领的群组。你的骑手扫描它的码即可加入。
+Scan a QR code	扫描 QR 码
+Point the camera at the room's code on another rider's phone.	将摄像头对准另一位骑手手机上的房间码。
+Paste a link	粘贴链接
+Use a room link a rider sent you in a message.	使用骑手在消息中发给你的房间链接。
+Paddock could not start.	Paddock 无法启动。
+Privacy & how it works	隐私与工作原理
+What is shared, with whom, and what the relay sees	共享了什么、与谁共享，以及中继能看到什么
+Riding with %1$s	正与 %1$s 同行
+1 new message	1 条新消息
+%1$s new messages	%1$s 条新消息
+Your position goes to this room every 10 s. Tap to open it.	你的位置每 10 秒发送到这个房间。点按即可打开。
+You	你
+Your rooms	你的房间
+No rooms yet	还没有房间
+A room is a group you ride with again and again: your Sunday group, track days, a trip to the mountains. Create one and invite your riders, or join one with its QR code. Rooms keep their chat and stay on this phone until you leave them.	房间是你经常一起骑行的群组：你的周日小组、赛道日、山间旅行。创建一个房间并邀请你的骑手，或用 QR 码加入一个。房间会保留聊天记录，并一直留在这部手机上，直到你离开。
+Rooms you lead	你带领的房间
+Rooms you joined	你加入的房间
+Messages sent while you were away wait, encrypted, in a public mailbox. They arrive when you open Paddock.	你不在时发来的消息会加密存放在公共信箱中。打开 Paddock 时即会送达。
+Riding	骑行中
+Joining…	正在加入…
+No bike added	未添加摩托车
+Private · end-to-end encrypted	私密 · 端到端加密
+Disconnect	断开连接
+You are disconnected	你已断开连接
+Paddock does not connect, not even when MOTO-HUB starts, until you tap Connect. Your rooms are kept.	在你点按“连接”之前，Paddock 不会连接，即使 MOTO-HUB 启动时也不会。你的房间会保留。
+Connect	连接
+Disconnected	已断开
+Relay online · %1$s	中继在线 · %1$s
+Relay offline	中继离线
+Relay offline · %1$s	中继离线 · %1$s
+Not started	未启动
+Starting…	正在启动…
+Getting Paddock ready	正在准备 Paddock
+Paddock starts its own encrypted connection on this phone. The first start takes a little longer.	Paddock 会在这部手机上建立自己的加密连接。首次启动需要稍长时间。
+Getting ready	正在准备
+Restart MOTO-HUB to continue	重启 MOTO-HUB 以继续
+Paddock could not start	Paddock 无法启动
+Restart MOTO-HUB	重启 MOTO-HUB
+Try again	重试
+Back up my rider ID	备份我的骑手 ID
+This text is your rider ID	这段文本就是你的骑手 ID
+Move it, or get it back	迁移或找回
+With it you can use your rider ID on a new phone, or get it back after a reset.	有了它，你可以在新手机上使用你的骑手 ID，或在重置后找回它。
+Keep it like a password	像密码一样保管
+Anyone who has this text can act as you in Paddock. Keep it in a password manager, and never post it.	任何拥有这段文本的人都能在 Paddock 中冒充你。请把它保存在密码管理器中，切勿公开发布。
+Already in MOTO-HUB's backup	已包含在 MOTO-HUB 的备份中
+MOTO-HUB's own backup file (.mhb) contains your rider ID too.	MOTO-HUB 自己的备份文件（.mhb）也包含你的骑手 ID。
+Show my rider ID	显示我的骑手 ID
+There is no rider ID on this phone yet. Paddock makes it the first time it starts.	这部手机上还没有骑手 ID。Paddock 首次启动时会生成它。
+Your rider ID	你的骑手 ID
+The spaces are only there to make it easier to read: Paddock ignores them when you restore.	空格只是为了便于阅读：恢复时 Paddock 会忽略它们。
+Copy	复制
+Copied. Paste it somewhere safe, then clear your clipboard.	已复制。把它粘贴到安全的地方，然后清空剪贴板。
+Share	分享
+Restore a rider ID	恢复骑手 ID
+Restore	恢复
+Bring back a saved rider ID	找回已保存的骑手 ID
+Paste the text you saved with Back up my rider ID. Paddock reads it on this phone and sends it nowhere.	粘贴你通过“备份我的骑手 ID”保存的文本。Paddock 在这部手机上读取它，不会发送到任何地方。
+This replaces the rider ID on this phone, and removes from it the rooms of the old ID. The rooms themselves stay as they are for their other riders.	这会替换这部手机上的骑手 ID，并从手机上移除旧 ID 的房间。房间本身对其他骑手保持不变。
+Rider ID	骑手 ID
+Paste the rider ID text	粘贴骑手 ID 文本
+Paste	粘贴
+Then close MOTO-HUB completely and open it again: Paddock starts with the restored rider ID.	然后完全关闭 MOTO-HUB 并重新打开：Paddock 会使用恢复的骑手 ID 启动。
+Next, you choose the name, colour and bike that riders see: they are not part of the rider ID.	接下来，选择骑手们看到的名字、颜色和摩托车：它们不属于骑手 ID。
+Replace your rider ID?	替换你的骑手 ID？
+The rider ID on this phone is replaced by the one you pasted. Without a backup, the current one cannot be brought back, and you leave your rooms.	这部手机上的骑手 ID 将被你粘贴的 ID 替换。如果没有备份，当前 ID 将无法找回，并且你会离开你的房间。
+Replace	替换
+My Paddock rider ID	我的 Paddock 骑手 ID
+Save your rider ID	保存你的骑手 ID
+Your phone	你的手机
+holds your keys	保管你的密钥
+Public relay	公共中继
+passes it on, cannot read it	负责转发，无法读取
+A rider's phone	骑手的手机
+holds their keys	保管其密钥
+That's not a Paddock room code. Ask for the code on the room's Invite riders screen in Paddock.	这不是 Paddock 房间码。请在 Paddock 中该房间的“邀请骑手”页面获取房间码。
+Paste a room link	粘贴房间链接
+Room link read. Joining…	已读取房间链接。正在加入…
+Paddock is contacting the room's leader.	Paddock 正在联系房间的队长。
+Join a room	加入房间
+Room code read. Joining…	已读取房间码。正在加入…
+This phone has no camera Paddock can use. Paste the room link instead.	这部手机没有 Paddock 可用的摄像头。请改为粘贴房间链接。
+The camera could not start. Another app may be using it.	摄像头无法启动。可能有其他应用正在使用它。
+Try the camera again	再次尝试摄像头
+Starting the camera…	正在启动摄像头…
+Point the camera at the room's QR code.	将摄像头对准房间的 QR 码。
+Paste a link instead	改为粘贴链接
+Ask a rider of the room to open Invite riders, tap Share link and send it to you. Copy the whole message and paste it here.	请房间里的骑手打开“邀请骑手”，点按“分享链接”并发给你。复制整条消息并粘贴到这里。
+Room link	房间链接
+Join	加入
+Allow the camera	允许使用摄像头
+Paddock uses the camera only to read the room's QR code. The picture is read on this phone, and it is never recorded or sent.	Paddock 仅用摄像头读取房间的 QR 码。画面在这部手机上读取，不会被录制或发送。
+Allow camera	允许使用摄像头
+Open app settings	打开应用设置
+If Android does not ask, open the app settings, tap Permissions, then Camera, and choose Allow only while using the app.	如果 Android 没有询问，请打开应用设置，点按“权限”，然后点按“相机”，并选择“仅在使用该应用时允许”。
+Rider ID restored. Now choose how riders see you.	骑手 ID 已恢复。现在选择骑手们如何看到你。
+Rider ID restored.	骑手 ID 已恢复。
+Let calls ring like a phone call	让来电像电话一样响铃
+When a rider of your rooms calls you, Paddock rings your phone and shows the call on the whole screen, also when it is locked or in your pocket. Android blocks that for MOTO-HUB now, so a call would only be a small notification you may not see.\n\nTap Allow, then turn on full-screen notifications for MOTO-HUB.	当你房间里的骑手呼叫你时，Paddock 会让手机响铃并全屏显示来电，即使手机已锁定或放在口袋里。Android 目前为 MOTO-HUB 阻止了这项功能，因此来电只会是一条你可能看不到的小通知。\n\n点按“允许”，然后为 MOTO-HUB 开启全屏通知。
+Allow	允许
+What post-quantum means	后量子是什么意思
+Messages, quick messages and positions in this room are sealed with the room's own key before Reticulum encrypts them again. The key travels only in the room's code and link, never through Reticulum: even a future quantum computer that breaks today's encryption finds a sealed message.\n\nSo the code is the room's password: show it and send the link only to your riders. Calls are not covered, and who talks to whom stays visible to the relays as before.	这个房间里的消息、快捷消息和位置会先用房间自己的密钥密封，再由 Reticulum 再次加密。该密钥只随房间码和链接传递，从不经过 Reticulum：即使未来的量子计算机破解了今天的加密，看到的也只是密封的消息。\n\n因此，房间码就是房间的密码：只向你的骑手展示它、发送链接。通话不受此保护，谁与谁通信仍和以前一样对中继可见。
+Your rides stay between your riders	你的骑行只留在你的骑手之间
+Paddock has no account. The riders' phones send each other end-to-end encrypted messages through a public Reticulum relay. MOTO-HUB's only part is a doorbell for riders whose app is in the background.	Paddock 无需账户。骑手们的手机通过公共 Reticulum 中继互相发送端到端加密的消息。MOTO-HUB 唯一的作用是为应用处于后台的骑手充当门铃。
+What is shared, and with whom	共享了什么、与谁共享
+Your name, colour and bike go only to the riders of your rooms, and a chat message only to the riders of its room. Your position goes only to the one room you ride with, every 10 seconds, and only from Start ride to Stop ride. Other rooms get nothing.	你的名字、颜色和摩托车只发给你房间里的骑手，聊天消息只发给所在房间的骑手。你的位置只发送到你正在同行的那一个房间，每 10 秒一次，且仅在“开始骑行”到“停止骑行”之间。其他房间什么也收不到。
+What is kept, and where	保存了什么、保存在哪里
+On this phone: your rider ID, your profile, the relay you chose, and your rooms with their riders. A MOTO-HUB backup file (.mhb) you make includes your rider ID and your rooms' keys too: keep it like a password. When you leave a room or its leader deletes it, Paddock deletes it with its riders' names, bikes and positions; Reticulum's routing cache keeps only their Paddock addresses (random codes, no names) until you forget your rider ID.	在这部手机上：你的骑手 ID、你的资料、你选择的中继，以及你的房间和其中的骑手。你制作的 MOTO-HUB 备份文件（.mhb）也包含你的骑手 ID 和房间密钥：请像密码一样保管。当你离开房间或队长删除房间时，Paddock 会将其连同骑手的名字、摩托车和位置一并删除；Reticulum 的路由缓存只保留他们的 Paddock 地址（随机代码，无名字），直到你忘记你的骑手 ID。
+The doorbell	门铃
+When a rider cannot be reached because MOTO-HUB is in the background on their phone, MOTO-HUB's push service asks Google to ring it: "a message", "a call" or "a rider asking to join", with a random room code. No names, no text, no positions, and it keeps nothing. Your phone's push code goes only to the riders of your rooms and, if you lead a room, into its QR code and link.	当某位骑手因 MOTO-HUB 在其手机后台运行而无法联系时，MOTO-HUB 的推送服务会请 Google 让其手机响铃：“一条消息”“一个来电”或“一位骑手请求加入”，并附带一个随机房间代码。没有名字、没有文本、没有位置，也不保存任何内容。你手机的推送代码只发给你房间里的骑手；如果你带领某个房间，也会放入该房间的 QR 码和链接中。
+What the relay sees	中继能看到什么
+The relay forwards encrypted messages that it cannot read: it never sees names, bikes or positions. Like any internet service, it does see your phone's IP address and that some traffic is flowing.	中继转发它无法读取的加密消息：它永远看不到名字、摩托车或位置。和任何互联网服务一样，它能看到你手机的 IP 地址，以及有流量在传输。
+Messages for riders who are offline	发给离线骑手的消息
+A chat message a rider could not receive straight away waits on a public propagation node, encrypted so that only that rider can read it. The node sees who it is for, its size and when it arrived, not the text. A route the leader shares from the NAV travels the same way.	骑手无法立即接收的聊天消息会在公共传播节点上等待，并经过加密，只有该骑手能读取。节点能看到消息是发给谁的、大小以及到达时间，但看不到文本。队长从 NAV 分享的路线也以同样方式传递。
+Who can join	谁可以加入
+Anyone who has a room's QR code or link can ask to join it, so show it only to the people you ride with. The leader's phone lets them in. The leader can delete the room at any time, and then the code stops working.	任何拥有房间 QR 码或链接的人都可以申请加入，所以只给一起骑行的人看。队长的手机会让他们加入。队长可以随时删除房间，之后该码即失效。
+A pair of keys made on this phone. The public key goes to your rooms, so riders know a message really comes from you. Paddock never sends the secret key anywhere: it leaves this phone only if you back it up yourself, in Settings, where Forget my rider ID also deletes it.	在这部手机上生成的一对密钥。公钥会发给你的房间，让骑手确认消息确实来自你。Paddock 从不把私钥发往任何地方：只有你自己在“设置”中备份时它才会离开这部手机，而在“设置”中“忘记我的骑手 ID”也会删除它。
+The cryptography	加密技术
+Keys are agreed with X25519, messages are encrypted with AES-256 and signed with Ed25519: the cryptography of Reticulum and LXMF.\n\nIn a post-quantum room (the default) every message, quick message and position is first sealed with the room's own key (AES-256 with HMAC-SHA256). That key is made on the leader's phone and travels only in the room's code and link, never through Reticulum, so a future quantum computer that breaks X25519 still finds a sealed message. Calls are not sealed this way.	密钥通过 X25519 协商，消息用 AES-256 加密并用 Ed25519 签名：这是 Reticulum 和 LXMF 的加密技术。\n\n在后量子房间（默认）中，每条消息、快捷消息和位置都会先用房间自己的密钥密封（AES-256 加 HMAC-SHA256）。该密钥在队长的手机上生成，只随房间码和链接传递，从不经过 Reticulum，因此即使未来的量子计算机破解了 X25519，看到的也只是密封的消息。通话不以这种方式密封。
+Built on open source	基于开源构建
+Paddock builds on Reticulum and LXMF by Mark Qvist, and on Columba by torlando-tech. Thank you. Paddock itself is free software under the Mozilla Public License 2.0.	Paddock 基于 Mark Qvist 的 Reticulum 和 LXMF，以及 torlando-tech 的 Columba 构建。谢谢。Paddock 本身是采用 Mozilla Public License 2.0 的自由软件。
+Edit profile	编辑资料
+Save and continue	保存并继续
+Save changes	保存更改
+Your name	你的名字
+Your bike	你的摩托车
+Name	名字
+Your first name or nickname	你的名字或昵称
+Shown to the riders of your rooms.	向你房间里的骑手显示。
+Your colour on the map	你在地图上的颜色
+Bike (optional)	摩托车（可选）
+Your rider ID is a pair of keys made on this phone.	你的骑手 ID 是在这部手机上生成的一对密钥。
+Paddock never sends the secret key anywhere; only you can back it up. There is no account: your name, colour and bike are sent only to the riders of your rooms, encrypted.	Paddock 从不把私钥发往任何地方；只有你能备份它。没有账户：你的名字、颜色和摩托车只会加密发给你房间里的骑手。
+Colour	颜色
+%1$s, chosen	%1$s，已选择
+One tap, sent to everyone in %1$s	一键发送给 %1$s 的所有人
+Emergency. Hold for 2 seconds to send it with your position.	紧急求助。按住 2 秒，连同你的位置一起发送。
+Emergency	紧急
+Hold to send	按住发送
+Keep holding…	继续按住…
+Hold 2 seconds · adds your position when the GPS has one	按住 2 秒 · GPS 有定位时附上你的位置
+Relays	中继
+Paddock reaches the other riders through public relays: computers on the internet that pass on messages they cannot read.	Paddock 通过公共中继联系其他骑手：这些是互联网上的计算机，负责转发它们无法读取的消息。
+It picks the fastest ones by itself.	它会自动选择最快的中继。
+You chose one relay below.	你在下方选择了一个中继。
+Riders of a room also connect to the relays its leader shares in the room's code.	房间的骑手也会连接队长在房间码中分享的中继。
+Other relays	其他中继
+Connected · %1$s	已连接 · %1$s
+Connecting…	正在连接…
+Not connected to any relay yet.	尚未连接到任何中继。
+Connected · shared by your room's leader	已连接 · 由房间队长分享
+Connected · found on the network	已连接 · 在网络上发现
+Connected · one of the fastest from here	已连接 · 从这里最快的之一
+%1$s does not answer now. Paddock keeps trying.	%1$s 目前没有响应。Paddock 会继续尝试。
+%1$s do not answer now. Paddock keeps trying.	%1$s 目前没有响应。Paddock 会继续尝试。
+Other relays · %1$s	其他中继 · %1$s
+Relays tell the network about themselves now and then. They appear here, and on the map, as Paddock hears of them.	中继会不时向网络通报自己。Paddock 获知它们后，它们会显示在这里和地图上。
+Paddock can switch to these by itself if the connected ones stop answering.	如果已连接的中继停止响应，Paddock 可以自动切换到这些中继。
+Heard of recently	最近获知
+Not heard of for a day or more	一天或更久未获知
+Use one relay of your own	使用你自己的中继
+Relay (host:port)	中继（host:port）
+Use only this relay	仅使用此中继
+Back to automatic	恢复自动
+%1$s from the next start of MOTO-HUB.	%1$s：MOTO-HUB 下次启动时生效。
+Automatic	自动
+near you	在你附近
+Rename room	重命名房间
+Every rider in the room sees the new name.	房间里的每位骑手都会看到新名称。
+Save name	保存名称
+Post-quantum room	后量子房间
+Remove %1$s from %2$s?	将 %1$s 移出 %2$s？
+rider	骑手
+The room disappears from their phone, and they stop getting its messages and positions. They can come back only with the room's code or link.	房间会从对方手机上消失，对方也不再收到它的消息和位置。只有凭房间码或链接才能重新加入。
+Remove	移除
+Ride with %1$s instead?	改为与 %1$s 同行？
+You are riding with %1$s. Starting this ride stops sharing your position with %2$s: from now on it goes only to %3$s.	你正在与 %1$s 同行。开始这次骑行后，将停止向 %2$s 共享你的位置：从现在起只发送到 %3$s。
+Start ride	开始骑行
+Delete %1$s for everyone?	为所有人删除 %1$s？
+The room disappears from every rider's phone, and its code stops working. This cannot be undone.	房间会从每位骑手的手机上消失，房间码也会失效。此操作无法撤销。
+Delete room	删除房间
+Leave %1$s?	离开 %1$s？
+The room disappears from this phone and you stop receiving its riders' positions. To come back you need its code or link again, and the leader's phone must be online to let you in.	房间会从这部手机上消失，你将不再收到其骑手的位置。要重新加入，你需要再次获得房间码或链接，并且队长的手机必须在线才能让你加入。
+Leave room	离开房间
+Asking to join	正在申请加入
+Asking the leader of %1$s to let you in…	正在请求 %1$s 的队长让你加入…
+If the leader's MOTO-HUB is in the background, Paddock rings their phone. You can leave this screen or close MOTO-HUB: a notification tells you when you are in.	如果队长的 MOTO-HUB 在后台，Paddock 会让对方手机响铃。你可以离开此页面或关闭 MOTO-HUB：加入成功时会有通知告诉你。
+You lead this room	你是这个房间的队长
+Member	成员
+Led by %1$s	队长：%1$s
+Starting the ride…	正在开始骑行…
+Paddock starts sending your position to this room.	Paddock 开始将你的位置发送到这个房间。
+Stopping the ride…	正在停止骑行…
+Your position stops going to this room.	你的位置将不再发送到这个房间。
+Riding with this room	正与此房间同行
+Your position is shared every 10 s, also when this page is closed.	你的位置每 10 秒共享一次，关闭此页面后也会继续。
+Stop ride	停止骑行
+Start ride with this room	与此房间开始骑行
+Your position goes only to this room, end-to-end encrypted, and only while you ride with it. Other rooms get nothing, and Paddock does not use the GPS when you are not riding.	你的位置只发送到这个房间，端到端加密，且仅在你与它同行时发送。其他房间什么也收不到，不骑行时 Paddock 不使用 GPS。
+More	更多
+Invite riders	邀请骑手
+Show the room's QR code or share its link	显示房间的 QR 码或分享其链接
+Share the room's code. The leader's phone must be online to let them in.	分享房间码。队长的手机必须在线才能让他们加入。
+Riders	骑手
+The others appear here as they join.	其他人加入后会显示在这里。
+Show riders on the map	在地图上显示骑手
+Riders appear on the NAV map, in the Paddock riders layer, when they ride with this room.	骑手与此房间同行时，会显示在 NAV 地图的 Paddock 骑手图层中。
+Deleting the room…	正在删除房间…
+Telling every rider that the room is deleted.	正在通知每位骑手房间已删除。
+Leaving the room…	正在离开房间…
+Telling the leader that you are leaving.	正在通知队长你要离开。
+Delete room for everyone	为所有人删除房间
+Leader	队长
+Call %1$s	呼叫 %1$s
+Remove %1$s from the room	将 %1$s 移出房间
+Sharing	共享中
+Not riding	未在骑行
+Live	实时
+Offline · gets messages later	离线 · 稍后接收消息
+Online	在线
+Last seen	上次在线
+%1$s min ago	%1$s 分钟前
+%1$s h ago	%1$s 小时前
+%1$s days ago	%1$s 天前
+Show this to your riders. Anyone with this code can join.	把这个给你的骑手看。任何拥有此码的人都可以加入。
+Show this to a rider you want in the room. Anyone with this code can ask to join.	把这个给你想拉进房间的骑手看。任何拥有此码的人都可以申请加入。
+Your phone lets them in, so it must be online when they scan.	你的手机会让他们加入，所以他们扫码时你的手机必须在线。
+The leader lets them in, so the leader's phone must be online when they scan.	队长会让他们加入，所以他们扫码时队长的手机必须在线。
+The code carries the room key: keep it among your riders.	此码包含房间密钥：只在你的骑手之间传递。
+Share link	分享链接
+For a rider who is not with you: send the link in a private message.	对于不在你身边的骑手：通过私信发送链接。
+Chat	聊天
+%1$s new	%1$s 条新
+No messages yet. Say hello, or send a quick message while you ride.	还没有消息。打个招呼，或在骑行时发送快捷消息。
+Your position stops when the phone is locked	手机锁屏后你的位置会停止共享
+Android gives MOTO-HUB your location only while the app is open. Allow location "All the time" so the room keeps seeing you with the phone in your pocket.	Android 仅在应用打开时向 MOTO-HUB 提供你的位置。请将位置权限设为“始终允许”，这样手机放在口袋里时房间也能看到你。
+Allow all the time	始终允许
+Route	路线
+Sending the route…	正在发送路线…
+Reading it from the NAV and sending it to the room.	正在从 NAV 读取并发送到房间。
+shared with the room	已与房间共享
+from the leader	来自队长
+Share a route	分享路线
+Send one of your NAV routes to every rider	将你的一条 NAV 路线发给每位骑手
+Share another route	分享另一条路线
+It replaces this one on every rider's phone	它会替换每位骑手手机上的这条路线
+Needs a newer Paddock to receive routes: %1$s	需要更新版 Paddock 才能接收路线：%1$s
+Update MOTO-HUB SOLO to open this route in the NAV.	更新 MOTO-HUB SOLO 以在 NAV 中打开此路线。
+Open in NAV	在 NAV 中打开
+Saved in your NAV routes in place of this room's earlier one. Start it from the NAV.	已保存到你的 NAV 路线中，替换了此房间之前的路线。请从 NAV 启动它。
+Reading your NAV routes…	正在读取你的 NAV 路线…
+No routes in the NAV yet. Plan one or import a GPX file in the NAV, then come back.	NAV 中还没有路线。请在 NAV 中规划一条或导入 GPX 文件，然后再回来。
+Share with %1$s?	与 %1$s 分享？
+Every rider in the room gets "%1$s".	房间里的每位骑手都会收到“%1$s”。
+It replaces "%1$s".	它将替换“%1$s”。
+Share route	分享路线
+The route on the NAV now	NAV 当前的路线
+saved %1$s	保存于 %1$s
+Edit name, colour and bike	编辑名字、颜色和摩托车
+Keep it to move to a new phone, or to get it back after a reset	保留它，以便迁移到新手机，或在重置后找回
+Replace this phone's rider ID with one you saved	用你保存的骑手 ID 替换这部手机上的骑手 ID
+Your Paddock address: %1$s	你的 Paddock 地址：%1$s
+Connection	连接
+Always on	始终在线
+On: always reachable, uses more battery	开：随时可被联系，更耗电
+Off: connected only when needed	关：仅在需要时连接
+Paddock stays connected to the relays all the time, also with the screen off and MOTO-HUB closed. Messages, room invites and calls reach you at once.\n\nPaddock is a decentralised network with no central server: to stay reachable your phone keeps its connections to the relays open, and the relays keep sending it news from the whole network. This uses battery every hour, also when you are not riding. Turn it off if your battery drops too fast.	Paddock 会一直与中继保持连接，即使屏幕关闭、MOTO-HUB 已关闭也是如此。消息、房间邀请和来电都会立即送达。\n\nPaddock 是一个没有中央服务器的去中心化网络：为了保持可被联系，你的手机会与中继保持连接，中继也会不断向它发送整个网络的动态。这每小时都会耗电，即使你没在骑行。如果电量下降太快，请关闭此项。
+Paddock connects to the relays only when it is needed: while you ride with a room, during a Paddock call, and while MOTO-HUB is on screen (and for one minute after you leave it). The rest of the time it uses almost no battery.\n\nMeanwhile a rider who writes, calls or asks to join your room rings your phone: tap the notification and the message, the call or the rider comes in.	Paddock 只在需要时连接中继：与房间同行时、Paddock 通话期间，以及 MOTO-HUB 显示在屏幕上时（离开后再保持一分钟）。其余时间几乎不耗电。\n\n在此期间，若有骑手给你写消息、呼叫你或申请加入你的房间，会让你的手机响铃：点按通知，消息、来电或骑手就会进来。
+Calls	通话
+Let calls light up the screen	让来电点亮屏幕
+Android blocks it now. Tap, then allow full-screen notifications for MOTO-HUB	Android 目前阻止了此功能。点按，然后为 MOTO-HUB 允许全屏通知
+on a map, and every relay heard of	在地图上，以及获知的每个中继
+Start over	重新开始
+Forget my rider ID	忘记我的骑手 ID
+Deletes your keys, your profile and any room from this phone.	从这部手机上删除你的密钥、资料和所有房间。
+Available once Paddock has started.	Paddock 启动后可用。
+Paddock · free software under the Mozilla Public License 2.0	Paddock · 采用 Mozilla Public License 2.0 的自由软件
+Forget your rider ID?	忘记你的骑手 ID？
+Paddock deletes your keys, your profile and your rooms from this phone. It tells the riders: rooms you lead close for them, and you leave the others. Riders it cannot reach before you close MOTO-HUB keep the room. This cannot be undone. Then close MOTO-HUB completely and open it again to make a new rider ID.	Paddock 会从这部手机上删除你的密钥、资料和房间，并通知骑手：你带领的房间会对他们关闭，其他房间你会离开。在你关闭 MOTO-HUB 之前未能联系到的骑手会保留该房间。此操作无法撤销。然后完全关闭 MOTO-HUB 并重新打开，以生成新的骑手 ID。
+Forget rider ID	忘记骑手 ID
+active just now	刚刚活跃
+active %1$s min ago	%1$s 分钟前活跃
+active %1$s h ago	%1$s 小时前活跃
+active yesterday	昨天活跃
+active %1$s days ago	%1$s 天前活跃
+You asked everyone to stop	你请大家停车
+%1$s asks everyone to stop	%1$s 请大家停车
+You need fuel	你需要加油
+%1$s needs fuel	%1$s 需要加油
+You asked to slow down	你请大家减速
+%1$s asks to slow down	%1$s 请大家减速
+You asked the others to wait	你请其他人等一等
+%1$s asks you to wait	%1$s 请你等一等
+You asked for a photo stop	你提议停车拍照
+%1$s wants a photo stop	%1$s 想停车拍照
+You shared your spot	你分享了你的位置
+%1$s shared their spot	%1$s 分享了位置
+You sent an emergency	你发出了紧急求助
+%1$s needs help	%1$s 需要帮助
+Yesterday	昨天
+Today	今天
+Ride together, privately.	私密结伴骑行。
+Keep a room for each group you ride with, and see each other on the NAV map while you ride.	为每个一起骑行的群组保留一个房间，骑行时在 NAV 地图上看到彼此。
+No account	无需账户
+No email, no phone number, no password. Your rider ID is made on this phone.	无需邮箱、手机号或密码。你的骑手 ID 在这部手机上生成。
+Phones talk to each other	手机之间直接通信
+Messages go from phone to phone, encrypted. MOTO-HUB only rings a rider's phone when their app is asleep, and never sees names, messages or positions.	消息加密后在手机之间传递。MOTO-HUB 只在骑手的应用休眠时让其手机响铃，从不看到名字、消息或位置。
+Only the riders of your rooms can read your name and bike, and only the room you ride with sees where you are.	只有你房间里的骑手能看到你的名字和摩托车，也只有你正在同行的房间能看到你在哪里。
+A public community network	公共社区网络
+Messages travel over Reticulum, an open network. Its relays pass on encrypted data they cannot read.	消息通过开放网络 Reticulum 传输。它的中继转发它们无法读取的加密数据。
+Make my rider ID	生成我的骑手 ID
+I already have a rider ID	我已有骑手 ID
+How it works	工作原理
+Go to your Paddock	前往你的 Paddock
+Disconnected · open to connect	已断开 · 打开以连接
+Create or join a room	创建或加入房间
+1 room	1 个房间
+%1$s rooms	%1$s 个房间
+Standby	待机
+Connecting	正在连接
+Offline	离线
+Paddock riders	Paddock 骑手
+Paddock rooms	Paddock 房间
+Riders joining your Paddock rooms	加入你的 Paddock 房间的骑手
+Paddock messages	Paddock 消息
+Chat messages in your Paddock rooms	你的 Paddock 房间中的聊天消息
+%1$s unread	%1$s 条未读
+%1$s sent you a message. Open it to read it.	%1$s 给你发了一条消息。打开即可阅读。
+Paddock incoming calls	Paddock 来电
+Rings when a rider of your Paddock rooms calls while MOTO-HUB is in the background	MOTO-HUB 在后台时，你的 Paddock 房间里的骑手来电会响铃
+%1$s is calling	%1$s 正在呼叫
+Paddock · %1$s. Open to answer.	Paddock · %1$s。打开以接听。
+Someone who is not in this room tried to ring you. Paddock ignored it.	不在这个房间里的人试图让你的手机响铃。Paddock 已忽略。
+Paddock ignored rings	Paddock 已忽略的响铃
+Rings from riders who are no longer in your rooms	来自已不在你房间中的骑手的响铃
+The call could not be answered.	无法接听来电。
+Unknown message.	未知消息。
+Paddock is not running.	Paddock 未运行。
+Start a ride with a room in Paddock first.	请先在 Paddock 中与某个房间开始骑行。
+The room could not be created.	无法创建房间。
+That room code is not valid.	该房间码无效。
+The room could not be renamed.	无法重命名房间。
+The rider could not be removed.	无法移除该骑手。
+The message could not be sent.	无法发送消息。
+MOTO-HUB may not use the microphone. Allow it to call.	MOTO-HUB 无权使用麦克风。请允许后再呼叫。
+The call could not start.	无法发起通话。
+This route is no longer in the NAV.	此路线已不在 NAV 中。
+The route could not be shared.	无法分享路线。
+The route could not be opened.	无法打开路线。
+MOTO-HUB could not open this route.	MOTO-HUB 无法打开此路线。
+The ride could not start.	无法开始骑行。
+Paddock: riding with your room	Paddock：正与你的房间同行
+Paddock: delivering your message	Paddock：正在投递你的消息
+Paddock: call in progress	Paddock：通话中
+MOTO-HUB may not use your location, so your position cannot be shared. Allow precise location for MOTO-HUB in Android settings.	MOTO-HUB 无权使用你的位置，因此无法共享你的位置。请在 Android 设置中为 MOTO-HUB 允许精确位置。
+Paddock room: %1$s	Paddock 房间：%1$s
+Join my Paddock room "%1$s" in MOTO-HUB. Open Paddock, tap Join and paste this link:\n%2$s	加入我在 MOTO-HUB 中的 Paddock 房间“%1$s”。打开 Paddock，点按“加入”并粘贴此链接：\n%2$s
+Share the room link	分享房间链接
+No rider has shared a position yet. They appear on the NAV map as soon as they do.	还没有骑手共享位置。一旦共享，他们就会出现在 NAV 地图上。
+That relay address is not valid.	该中继地址无效。
+That is not a rider ID. Paste the whole text you saved, nothing more.	这不是骑手 ID。请粘贴你保存的完整文本，不要多加内容。
+Paddock is still starting. Try again in a moment.	Paddock 仍在启动。请稍后重试。
+Something went wrong: %1$s	出错了：%1$s
+A ring for a room that is not on this phone. Paddock ignored it.	一个针对不在这部手机上的房间的响铃。Paddock 已忽略。
+A rider is asking to join %1$s. Open Paddock to let them in.	有骑手申请加入 %1$s。打开 Paddock 让对方加入。
+Open Paddock and tap Connect	打开 Paddock 并点按“连接”
+Connects when you open Paddock	打开 Paddock 时连接
+Connects when you go to your Paddock	前往你的 Paddock 时连接
+Not working	无法工作
+Connects again when you open MOTO-HUB	打开 MOTO-HUB 时重新连接
+Reaching the relay	正在连接中继
+No room yet	还没有房间
+Calling %1$s…	正在呼叫 %1$s…
+In a call with %1$s	正与 %1$s 通话
+Paddock calls	Paddock 通话
+Calls from riders in your Paddock rooms	来自你 Paddock 房间中骑手的来电
+Stop	停车
+Fuel	加油
+Slow down	减速
+Wait for me	等等我
+Photo stop	停车拍照
+Share my spot	分享位置
+Orange	橙色
+Yellow	黄色
+Green	绿色
+Sky blue	天蓝色
+Blue	蓝色
+Purple	紫色
+Pink	粉色
+White	白色
+Unpacking Paddock (first time only)	正在解包 Paddock（仅首次）
+Starting the secure engine	正在启动安全引擎
+Connecting to the relay	正在连接中继
+Paddock was updated or restarted while MOTO-HUB was running. Close MOTO-HUB completely and open it again.	Paddock 在 MOTO-HUB 运行时被更新或重启。请完全关闭 MOTO-HUB 并重新打开。
+Your rider ID is deleted. Close MOTO-HUB completely and open it again to make a new one.	你的骑手 ID 已删除。请完全关闭 MOTO-HUB 并重新打开以生成新的骑手 ID。
+Rider ID restored. Close MOTO-HUB completely and open it again to use it.	骑手 ID 已恢复。请完全关闭 MOTO-HUB 并重新打开以使用它。
+Not started.	未启动。
+This room needs a newer Paddock: update it in Modules.	此房间需要更新版 Paddock：请在“模块”中更新。
+This is not a Paddock room link.	这不是 Paddock 房间链接。
+This is your own room.	这是你自己的房间。
+You are already in this room.	你已在这个房间中。
+You are already in this room. Paddock now also uses its leader's relays.	你已在这个房间中。Paddock 现在也会使用其队长的中继。
+Only the leader can rename a room.	只有队长可以重命名房间。
+This room is not ready yet.	此房间尚未就绪。
+This rider is not in the room.	该骑手不在房间中。
+This rider is not in the room any more.	该骑手已不在房间中。
+Write something first.	请先输入内容。
+Unknown quick message.	未知快捷消息。
+Only the leader can remove a rider.	只有队长可以移除骑手。
+This route cannot be shared: it is empty, damaged or too long.	无法分享此路线：路线为空、已损坏或过长。
+Only the leader can share a route.	只有队长可以分享路线。
+This room has no route.	此房间没有路线。
+You are already in a call.	你已在通话中。
+This rider's key is not valid.	该骑手的密钥无效。
+There is no call to answer.	没有可接听的来电。
+The call was lost.	通话已中断。
+Call declined.	已拒绝通话。
+Call ended.	通话已结束。

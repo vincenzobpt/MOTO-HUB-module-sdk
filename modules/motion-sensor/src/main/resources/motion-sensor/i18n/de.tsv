@@ -1,0 +1,67 @@
+# Motion sensor, de-DE: English<TAB>translation, one per line
+Motion sensor	Bewegungssensor
+Live values from the sensor and its commands	Live-Werte des Sensors und seine Befehle
+SENSOR	SENSOR
+Status	Status
+Device	Gerät
+MOTO-HUB needs the Nearby devices permission to find the sensor.	MOTO-HUB braucht die Berechtigung „Geräte in der Nähe“, um den Sensor zu finden.
+Open MOTO-HUB's app settings	App-Einstellungen von MOTO-HUB öffnen
+Permissions ▸ Nearby devices ▸ Allow	Berechtigungen ▸ Geräte in der Nähe ▸ Zulassen
+The sensor only shows itself while nothing else is connected to it. Close nRF Connect (or tap Disconnect there), make sure the ESP32 is powered, then tap Connect.	Der Sensor zeigt sich nur, solange nichts anderes mit ihm verbunden ist. Schließe nRF Connect (oder tippe dort auf Disconnect), sorge dafür, dass der ESP32 Strom hat, und tippe dann auf Verbinden.
+Disconnect	Trennen
+Connect	Verbinden
+LIVE	LIVE
+Lean	Schräglage
+Pitch	Nickwinkel
+Acceleration / braking	Beschleunigung / Bremsen
+Sideways	Seitlich
+Vertical	Vertikal
+Heading	Richtung
+LINK	VERBINDUNG
+Packets per second	Pakete pro Sekunde
+Received / lost	Empfangen / verloren
+Sensor	Sensor
+No data from the sensor	Keine Daten vom Sensor
+Fall alert	Sturzalarm
+ALERT	ALARM
+Watching	Überwacht
+No	Nein
+Packet version	Paketversion
+Sensor clock	Sensoruhr
+COMMANDS	BEFEHLE
+Calibrate	Kalibrieren
+Bike upright and still. Zeroes lean, pitch and g-forces; also resets the statistics. %1$s	Motorrad aufrecht und still. Setzt Schräglage, Nickwinkel und g-Kräfte auf null; setzt auch die Statistik zurück. %1$s
+Last: %1$s	Zuletzt: %1$s
+Not calibrated yet: sideways g includes the box's tilt.	Noch nicht kalibriert: Das seitliche g enthält die Neigung der Box.
+Cancel the fall alert	Sturzalarm aufheben
+Tells the sensor the rider is fine	Sagt dem Sensor, dass es dem Fahrer gut geht
+Reset the statistics	Statistik zurücksetzen
+Maximum lean and alert count back to zero	Maximale Schräglage und Alarmzähler wieder auf null
+Read the statistics	Statistik lesen
+Maximum lean each side, alerts, time on	Maximale Schräglage je Seite, Alarme, Einschaltzeit
+RECENT EVENTS	LETZTE EREIGNISSE
+Nothing yet.	Noch nichts.
+Everything above is also in MOTO-HUB's diagnostics report.	Alles oben steht auch im Diagnosebericht von MOTO-HUB.
+MOUNTING	MONTAGE
+If tilting the nose up shows "nose down", or leaning right shows "left", switch the matching row on.	Wenn beim Anheben der Nase "Nase runter" erscheint oder beim Neigen nach rechts "links", schalte die passende Zeile ein.
+Nose up reads as down	Nase hoch wird als runter gelesen
+On: pitch and acceleration are flipped	An: Nickwinkel und Beschleunigung sind umgekehrt
+Off	Aus
+Right reads as left	Rechts wird als links gelesen
+On: lean and sideways are flipped	An: Schräglage und seitlich sind umgekehrt
+%1$s° right	%1$s° rechts
+%1$s° left	%1$s° links
+%1$s° nose up	%1$s° Nase hoch
+%1$s° nose down	%1$s° Nase runter
+Bluetooth scan failed (%1$s)	Bluetooth-Suche fehlgeschlagen (%1$s)
+Disconnected (status %1$s)	Getrennt (Status %1$s)
+Not connected	Nicht verbunden
+Nearby devices permission missing	Berechtigung „Geräte in der Nähe“ fehlt
+Bluetooth is off	Bluetooth ist aus
+Looking for the sensor…	Sensor wird gesucht…
+Calibrating: keep the bike upright and still…	Kalibrierung: Motorrad aufrecht und still halten…
+Connected	Verbunden
+Sensor not found	Sensor nicht gefunden
+Connecting…	Verbindung wird hergestellt…
+Reading the sensor's services…	Dienste des Sensors werden gelesen…
+Connected, but no packet characteristic: the firmware is older than V6	Verbunden, aber ohne Paket-Characteristic: Die Firmware ist älter als V6

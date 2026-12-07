@@ -1,0 +1,67 @@
+# Motion sensor, zh-CN: English<TAB>translation, one per line
+Motion sensor	运动传感器
+Live values from the sensor and its commands	传感器的实时数值及其命令
+SENSOR	传感器
+Status	状态
+Device	设备
+MOTO-HUB needs the Nearby devices permission to find the sensor.	MOTO-HUB 需要“附近的设备”权限才能找到传感器。
+Open MOTO-HUB's app settings	打开 MOTO-HUB 的应用设置
+Permissions ▸ Nearby devices ▸ Allow	权限 ▸ 附近的设备 ▸ 允许
+The sensor only shows itself while nothing else is connected to it. Close nRF Connect (or tap Disconnect there), make sure the ESP32 is powered, then tap Connect.	只有在没有其他设备连接时，传感器才会显示。关闭 nRF Connect（或在其中点按 Disconnect），确认 ESP32 已通电，然后点按“连接”。
+Disconnect	断开连接
+Connect	连接
+LIVE	实时
+Lean	倾角
+Pitch	俯仰
+Acceleration / braking	加速 / 制动
+Sideways	侧向
+Vertical	垂直
+Heading	航向
+LINK	链路
+Packets per second	每秒数据包
+Received / lost	已接收 / 已丢失
+Sensor	传感器
+No data from the sensor	传感器无数据
+Fall alert	摔车警报
+ALERT	警报
+Watching	监测中
+No	否
+Packet version	数据包版本
+Sensor clock	传感器时钟
+COMMANDS	命令
+Calibrate	校准
+Bike upright and still. Zeroes lean, pitch and g-forces; also resets the statistics. %1$s	让摩托车保持直立静止。将倾角、俯仰和 g 力归零；同时重置统计数据。%1$s
+Last: %1$s	上次：%1$s
+Not calibrated yet: sideways g includes the box's tilt.	尚未校准：侧向 g 包含盒子本身的倾斜。
+Cancel the fall alert	取消摔车警报
+Tells the sensor the rider is fine	告诉传感器骑手没事
+Reset the statistics	重置统计数据
+Maximum lean and alert count back to zero	最大倾角和警报次数归零
+Read the statistics	读取统计数据
+Maximum lean each side, alerts, time on	每侧最大倾角、警报、开机时间
+RECENT EVENTS	最近事件
+Nothing yet.	暂无。
+Everything above is also in MOTO-HUB's diagnostics report.	以上所有内容也在 MOTO-HUB 的诊断报告中。
+MOUNTING	安装方向
+If tilting the nose up shows "nose down", or leaning right shows "left", switch the matching row on.	如果抬起车头时显示“低头”，或向右倾斜时显示“左”，请打开对应的那一行。
+Nose up reads as down	抬头被读成低头
+On: pitch and acceleration are flipped	开：俯仰和加速已反转
+Off	关
+Right reads as left	右被读成左
+On: lean and sideways are flipped	开：倾角和侧向已反转
+%1$s° right	右 %1$s°
+%1$s° left	左 %1$s°
+%1$s° nose up	抬头 %1$s°
+%1$s° nose down	低头 %1$s°
+Bluetooth scan failed (%1$s)	蓝牙扫描失败（%1$s）
+Disconnected (status %1$s)	已断开（状态 %1$s）
+Not connected	未连接
+Nearby devices permission missing	缺少“附近的设备”权限
+Bluetooth is off	蓝牙已关闭
+Looking for the sensor…	正在查找传感器…
+Calibrating: keep the bike upright and still…	正在校准：保持摩托车直立静止…
+Connected	已连接
+Sensor not found	未找到传感器
+Connecting…	正在连接…
+Reading the sensor's services…	正在读取传感器的服务…
+Connected, but no packet characteristic: the firmware is older than V6	已连接，但没有数据包特征：固件早于 V6

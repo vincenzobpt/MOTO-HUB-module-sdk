@@ -1,0 +1,128 @@
+# WT9011 IMU, ru-RU: English<TAB>translation, one per line
+Lean, g-forces and heading from a WitMotion WT9011DCL over Bluetooth LE.	Наклон, перегрузки и курс с WitMotion WT9011DCL по Bluetooth LE.
+Lean %1$s° right · %2$s g	Наклон %1$s° вправо · %2$s g
+Lean %1$s° left · %2$s g	Наклон %1$s° влево · %2$s g
+Lean %1$s°	Наклон %1$s°
+Reconnecting to the sensor…	Повторное подключение к датчику…
+Looking for a WT sensor…	Поиск датчика WT…
+Mount changed to %1$s, on edge.	Крепление изменено: %1$s, на ребре.
+Mount changed to %1$s, label up.	Крепление изменено: %1$s, этикеткой вверх.
+The old zero was cleared.	Старый ноль сброшен.
+Switching the sensor to the vertical installation direction…	Переключение датчика на вертикальное направление установки…
+The installation direction is written on the next connection.	Направление установки будет записано при следующем подключении.
+Tap ZERO with the bike upright once it streams again.	Нажмите НОЛЬ, держа мотоцикл вертикально, как только данные снова пойдут.
+Ride	Поездка
+Heading	Курс
+Forward	Продольная
+Lateral	Боковая
+Vertical	Вертикальная
+Link	Связь
+Status	Состояние
+Sensor	Датчик
+Frames	Кадры
+%1$s per second	%1$s в секунду
+Last frame	Последний кадр
+Frames received	Получено кадров
+Reconnect	Переподключить
+Connect	Подключить
+Drop the link and look for the sensor again.	Разорвать связь и снова найти датчик.
+Look for a WT sensor and subscribe.	Найти датчик WT и подписаться на его данные.
+Reconnecting…	Переподключение…
+Disconnect	Отключить
+Stop the link; nothing reconnects until Connect.	Остановить связь; ничего не переподключится до нажатия «Подключить».
+Disconnected.	Отключено.
+Forget this sensor	Забыть этот датчик
+Only %1$s is used. Tap to forget it, then tap Connect for the new sensor.	Используется только %1$s. Нажмите, чтобы забыть его, затем нажмите «Подключить» для нового датчика.
+Zero and set-up	Ноль и настройка
+Clear zero	Сбросить ноль
+Throw the captured attitude away.	Отбросить сохранённое положение.
+Send set-up	Отправить настройку
+Rewrite rate, bandwidth, 9-axis and installation direction.	Перезаписать частоту, полосу, 9 осей и направление установки.
+Write the set-up block now instead of waiting for the next connection.	Записать блок настройки сейчас, не дожидаясь следующего подключения.
+Power and health	Питание и состояние
+Battery	Батарея
+Battery raw	Батарея (сырое значение)
+Temperature	Температура
+Auto-connect	Автоподключение
+on	вкл.
+off	выкл.
+Recent	Последние события
+Nothing yet.	Пока ничего.
+CONNECT	ПОДКЛЮЧИТЬ
+ZERO	НОЛЬ
+No sensor	Нет датчика
+Not zeroed — tap ZERO with the bike upright.	Ноль не задан — нажмите НОЛЬ, держа мотоцикл вертикально.
+Zeroed at lean %1$s°, pitch %2$s°.	Ноль задан при наклоне %1$s°, тангаже %2$s°.
+MAX L	МАКС Л
+PITCH	ТАНГАЖ
+MAX R	МАКС П
+R	П
+L	Л
+ACCEL	РАЗГОН
+BRAKE	ТОРМОЖ.
+RESET PEAKS	СБРОС ПИКОВ
+MOUNTING	КРЕПЛЕНИЕ
+Flat · label up	Плашмя · этикеткой вверх
+On edge · label face (+Y up, USB down)	На ребре · сторона этикетки (+Y вверх, USB вниз)
+Advanced	Дополнительно
+%1$s° magnetic	%1$s° магн.
+%1$s ms ago	%1$s мс назад
+%1$s s ago	%1$s с назад
+Front	Вперёд
+Right	Вправо
+Back	Назад
+Left	Влево
+%1$s · on edge	%1$s · на ребре
+%1$s · Label up	%1$s · Этикеткой вверх
+%1$s · Label down	%1$s · Этикеткой вниз
+Idle	Ожидание
+Turn the sensor on, then tap Connect.	Включите датчик, затем нажмите «Подключить».
+Disconnected. Tap Connect to use the sensor.	Отключено. Нажмите «Подключить», чтобы использовать датчик.
+Sensor forgotten. Turn the new one on, then tap Connect.	Датчик забыт. Включите новый, затем нажмите «Подключить».
+Sensor forgotten and zero cleared. Turn the new sensor on, then tap Connect.	Датчик забыт, ноль сброшен. Включите новый датчик, затем нажмите «Подключить».
+Disconnected	Отключено
+No link - connect the sensor first.	Нет связи - сначала подключите датчик.
+No sample yet - is the sensor streaming?	Данных ещё нет - датчик передаёт?
+No fresh sample - wait for the sensor to stream before zeroing.	Нет свежих данных - дождитесь передачи от датчика, прежде чем задавать ноль.
+That sample cannot be a zero - try again when the bike is still.	Эти данные не годятся как ноль - повторите, когда мотоцикл неподвижен.
+Zero cleared - readings are the sensor's own again.	Ноль сброшен - показания снова собственные показания датчика.
+Peaks reset.	Пики сброшены.
+Connect first - configuration needs a live link.	Сначала подключитесь - для настройки нужна активная связь.
+Set-up sent. The sensor stops streaming for about a second.	Настройка отправлена. Датчик примерно на секунду перестанет передавать.
+This phone reports no Bluetooth adapter.	Этот телефон не сообщает о Bluetooth-адаптере.
+Bluetooth permission is not granted to MOTO-HUB.	У MOTO-HUB нет разрешения на Bluetooth.
+Bluetooth is off.	Bluetooth выключен.
+This phone has no BLE scanner.	У этого телефона нет BLE-сканера.
+Bluetooth permission was refused.	В разрешении на Bluetooth отказано.
+Searching for the sensor (attempt %1$s of %2$s)…	Поиск датчика (попытка %1$s из %2$s)…
+Searching for a WT sensor (attempt %1$s of %2$s)…	Поиск датчика WT (попытка %1$s из %2$s)…
+Searching for the sensor…	Поиск датчика…
+No WT sensor answered.	Ни один датчик WT не ответил.
+Sensor not in range. Looking again every %1$s s.	Датчик вне зоны действия. Повторный поиск каждые %1$s с.
+No WT sensor found. Turn it on, then tap Connect.	Датчик WT не найден. Включите его, затем нажмите «Подключить».
+the sensor	датчик
+Scan failed (code %1$s).	Ошибка поиска (код %1$s).
+Connecting to %1$s…	Подключение к %1$s…
+Connecting to the sensor…	Подключение к датчику…
+Could not open the Bluetooth link.	Не удалось открыть связь Bluetooth.
+Connecting timed out.	Время подключения истекло.
+Discovering services…	Поиск сервисов…
+Service discovery would not start.	Поиск сервисов не запустился.
+Service discovery failed (status %1$s).	Ошибка поиска сервисов (статус %1$s).
+That device has no WT sensor service - it is not the IMU.	У этого устройства нет сервиса датчика WT - это не IMU.
+The WT service is missing its data or command characteristic.	У сервиса WT нет характеристики данных или команд.
+The data characteristic has no notification descriptor.	У характеристики данных нет дескриптора уведомлений.
+Could not subscribe to the data characteristic.	Не удалось подписаться на характеристику данных.
+Subscribing…	Подписка…
+The sensor refused the notification subscription (%1$s).	Датчик отклонил подписку на уведомления (%1$s).
+Listening	Приём данных
+Link lost (status %1$s).	Связь потеряна (статус %1$s).
+Could not connect.	Не удалось подключиться.
+No data for %1$s s.	Нет данных уже %1$s с.
+Hold the bike still: gravity reads %1$s g, expected 1.00 g	Держите мотоцикл неподвижно: гравитация показывает %1$s g, ожидается 1.00 g
+Sensor is not upright: vertical axis reads %1$s g (bench test T1)	Датчик стоит не вертикально: вертикальная ось показывает %1$s g (стендовый тест T1)
+battery %1$s%%	батарея %1$s%%
+Connected	Подключено
+Waiting for data	Ожидание данных
+Not connected	Не подключено
+Last sensor: %1$s	Последний датчик: %1$s

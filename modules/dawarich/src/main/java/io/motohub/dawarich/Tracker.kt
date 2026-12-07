@@ -66,7 +66,8 @@ class Tracker(private val host: MotoHubModuleHost) {
         host.log.log(it)
         android.util.Log.i("MotoHubDawarich", it)
     }
-    @Volatile var lastUpload = "Nothing sent yet"
+    // Empty until the first upload: the pages show "Nothing sent yet" in the rider's language.
+    @Volatile var lastUpload = ""
     @Volatile var sent = 0L
     private var intervalMs = FAST_MS
     private var stillSince = 0L
@@ -315,14 +316,14 @@ class Tracker(private val host: MotoHubModuleHost) {
     // The key goes in a header, not the URL: a reverse proxy's access log keeps every URL.
     private fun open(url: URL): HttpURLConnection {
         val key = apiKey.trim()
-        if (key.any { it.code < 0x21 || it.code > 0x7E }) throw java.io.IOException("The key has characters a key cannot have.")
+        if (key.any { it.code < 0x21 || it.code > 0x7E }) throw java.io.IOException(tr("The key has characters a key cannot have."))
         return (url.openConnection() as HttpURLConnection).apply { setRequestProperty("Authorization", "Bearer $key") }
     }
 
     /** Asks the server who the key belongs to. Blocks: call it off the main thread. */
     fun check(): String {
-        if (!configured) return "Enter the address and the API key first."
-        val url = endpoint("/api/v1/users/me") ?: return "The server address must start with https://"
+        if (!configured) return tr("Enter the address and the API key first.")
+        val url = endpoint("/api/v1/users/me") ?: return tr("The server address must start with https://")
         return try {
             val c = open(url)
             c.connectTimeout = 10_000
@@ -330,14 +331,14 @@ class Tracker(private val host: MotoHubModuleHost) {
             val code = c.responseCode
             c.disconnect()
             when {
-                code in 200..299 -> "Connected: the server accepts this key."
-                code == 401 || code == 403 -> "The server refused the API key ($code)."
+                code in 200..299 -> tr("Connected: the server accepts this key.")
+                code == 401 || code == 403 -> tr("The server refused the API key (%1\$s).", code)
                 // Older Dawarich has no users/me: the server answers, the key is untested.
-                code == 404 -> "The server answers 404: check the address, or this version cannot check the key."
-                else -> "The server answered $code."
+                code == 404 -> tr("The server answers 404: check the address, or this version cannot check the key.")
+                else -> tr("The server answered %1\$s.", code)
             }
         } catch (e: java.io.IOException) {
-            "Cannot reach the server: ${e.message}"
+            tr("Cannot reach the server: %1\$s", e.message)
         }
     }
 
@@ -376,25 +377,25 @@ class Tracker(private val host: MotoHubModuleHost) {
      * thread.
      */
     fun sendTrack(fixes: List<Fix>, onProgress: (Int) -> Unit): SendResult {
-        if (!configured) return SendResult(false, "Enter the address and the API key first.")
+        if (!configured) return SendResult(false, tr("Enter the address and the API key first."))
         var done = 0
         var refused = 0
         for (chunk in fixes.chunked(BATCH)) {
             val outcome = post(Overland.batch(chunk.map { Overland.feature(it) }))
-            if (outcome == Outcome.RETRY) return SendResult(false, "Stopped after $done of ${fixes.size} points: $lastUpload")
+            if (outcome == Outcome.RETRY) return SendResult(false, tr("Stopped after %1\$s of %2\$s points: %3\$s", done, fixes.size, lastUpload))
             if (outcome == Outcome.REJECTED) refused += chunk.size
             done += chunk.size
             onProgress(done)
         }
-        if (refused > 0) return SendResult(false, "Sent ${done - refused} points; the server refused $refused.")
-        return SendResult(true, "Sent $done points.")
+        if (refused > 0) return SendResult(false, tr("Sent %1\$s points; the server refused %2\$s.", done - refused, refused))
+        return SendResult(true, tr("Sent %1\$s points.", done))
     }
 
     private fun post(body: String): Outcome {
         return try {
             val url = endpoint("/api/v1/overland/batches")
             if (url == null) {
-                lastUpload = "The server address must start with https://"
+                lastUpload = tr("The server address must start with https://")
                 return Outcome.RETRY
             }
             val c = open(url)
@@ -408,14 +409,14 @@ class Tracker(private val host: MotoHubModuleHost) {
             drain(c, code)
             val outcome = outcomeOf(code)
             lastUpload = when {
-                outcome == Outcome.OK -> "Sent at " + java.text.DateFormat.getTimeInstance().format(java.util.Date())
-                code == 401 || code == 403 -> "Server refused the API key ($code)"
-                outcome == Outcome.REJECTED -> "Server rejected a batch ($code), dropped it"
-                else -> "Server answered $code, will retry"
+                outcome == Outcome.OK -> tr("Sent at %1\$s", java.text.DateFormat.getTimeInstance().format(java.util.Date()))
+                code == 401 || code == 403 -> tr("Server refused the API key (%1\$s)", code)
+                outcome == Outcome.REJECTED -> tr("Server rejected a batch (%1\$s), dropped it", code)
+                else -> tr("Server answered %1\$s, will retry", code)
             }
             outcome
         } catch (e: java.io.IOException) {
-            lastUpload = "No connection, will retry"
+            lastUpload = tr("No connection, will retry")
             Outcome.RETRY
         }
     }

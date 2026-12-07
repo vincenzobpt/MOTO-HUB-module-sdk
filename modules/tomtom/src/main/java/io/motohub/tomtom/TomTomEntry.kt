@@ -73,21 +73,21 @@ private class TomTomFeatures(
         ModuleFeature(
             id = HOME_FEATURE,
             title = "TomTom",
-            description = "Traffic, places, search and road info from your own TomTom key",
+            description = tr("Traffic, places, search and road info from your own TomTom key"),
             placement = ModuleFeaturePlacement.MODULES,
             screen = { onBack -> HomePage(host, service, onBack) }
         ),
         ModuleFeature(
             id = ROAD_FEATURE,
-            title = "Road info",
-            description = "The road under you and its speed limit",
+            title = tr("Road info"),
+            description = tr("The road under you and its speed limit"),
             placement = ModuleFeaturePlacement.NAV_PANEL,
             screen = { onBack -> RoadPanel(host, service, onBack) }
         ),
         ModuleFeature(
             id = INCIDENT_FEATURE,
-            title = "Traffic incident",
-            description = "An incident from TomTom",
+            title = tr("Traffic incident"),
+            description = tr("An incident from TomTom"),
             placement = ModuleFeaturePlacement.NONE,
             screen = { onBack -> IncidentPage(host, incidents.open, onBack) }
         )

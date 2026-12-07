@@ -1,0 +1,110 @@
+# Dawarich module, zh: English<TAB>translation, one per line
+Recording started	已开始记录
+Recording stopped	已停止记录
+Upload started	已开始上传
+Asked: start…	已请求：开始…
+Asked: stop…	已请求：停止…
+Asked: upload…	已请求：上传…
+Could not open the Dawarich app: %1$s	无法打开 Dawarich 应用：%1$s
+The Dawarich app refused the command: %1$s	Dawarich 应用拒绝了命令：%1$s
+Could not reach the Dawarich app. Is it installed?	无法连接 Dawarich 应用。是否已安装？
+The Dawarich app has no location permission: open it and allow location all the time.	Dawarich 应用没有位置权限：请打开它并始终允许位置。
+Android did not let the Dawarich app start recording in the background: open it once.	Android 不允许 Dawarich 应用在后台开始记录：请打开它一次。
+Automation is off in the Dawarich app: turn it on in its Settings > Android automation.	Dawarich 应用中的自动化已关闭：请在 Settings > Android automation 中开启。
+The Dawarich app did not say why it refused.	Dawarich 应用没有说明拒绝的原因。
+The Dawarich app answered with error %1$s.	Dawarich 应用返回错误 %1$s。
+Records your rides to your own Dawarich server	将你的骑行记录到你自己的 Dawarich 服务器
+Server settings	服务器设置
+Address, API key, connection test	地址、API 密钥、连接测试
+Status	状态
+What is waiting, what was sent, permissions	等待中、已发送、权限
+Send to Dawarich	发送到 Dawarich
+Sends this ride's track to your Dawarich server	将此次骑行的轨迹发送到你的 Dawarich 服务器
+Open this from a recorded ride.	请从已记录的骑行中打开。
+Ride	骑行
+Distance	距离
+ALREADY SENT	已发送
+Sent on	发送时间
+Points	点数
+To	发送至
+This ride is already on your server. Send it again only if you deleted it there: points the server already has are ignored.	此次骑行已在你的服务器上。仅当你在服务器上删除了它时才重新发送：服务器已有的点会被忽略。
+It went to a different server than the one set now. Send it again to put it on this one too.	它被发送到了与当前设置不同的服务器。重新发送可将其也放到此服务器上。
+ALREADY ON YOUR SERVER	已在你的服务器上
+Points in this ride's time	此次骑行时段内的点数
+Your server already has points from this ride, sent earlier or by live tracking. Send it again only to fill gaps: points the server already has are ignored.	你的服务器已有此次骑行的点，来自之前的发送或实时追踪。仅为填补空缺时才重新发送：服务器已有的点会被忽略。
+Fills any gap live tracking left. Points the server already has are ignored, so sending a ride twice is harmless.	填补实时追踪留下的空缺。服务器已有的点会被忽略，因此同一次骑行发送两次也无妨。
+Server	服务器
+Checking whether it has this ride…	正在检查服务器是否有此次骑行…
+Set the server address and API key on the Dawarich page first.	请先在 Dawarich 页面设置服务器地址和 API 密钥。
+Send this ride again?	重新发送此次骑行？
+Sending…	正在发送…
+Send	发送
+Yes, send it again	是，重新发送
+Send again…	重新发送…
+Reading the ride…	正在读取骑行…
+This ride no longer exists.	此次骑行已不存在。
+Sent %1$s of %2$s	已发送 %1$s / %2$s
+Failed: %1$s	失败：%1$s
+Recording	正在记录
+Not recording	未在记录
+With the Dawarich app · %1$s	通过 Dawarich 应用 · %1$s
+Nothing sent yet	尚未发送任何内容
+With MOTO-HUB · %1$s points sent	通过 MOTO-HUB · 已发送 %1$s 个点
+Set your server first: Server settings, below	请先设置服务器：见下方的服务器设置
+With MOTO-HUB	通过 MOTO-HUB
+Stop recording	停止记录
+Start recording	开始记录
+WHO RECORDS	由谁记录
+Follows the GPS itself and sends it to your server	自行跟踪 GPS 并发送到你的服务器
+The Dawarich app	Dawarich 应用
+MOTO-HUB starts and stops the Dawarich app	MOTO-HUB 启动和停止 Dawarich 应用
+Install the Dawarich app to choose it	安装 Dawarich 应用后才能选择
+Allow MOTO-HUB in the Dawarich app	在 Dawarich 应用中允许 MOTO-HUB
+Once: turn on Android automation there	仅需一次：在该应用中开启 Android 自动化
+AUTOMATIC	自动
+Start with the ride: on	随骑行开始：开
+Start with the ride: off	随骑行开始：关
+Records whenever MOTO-HUB is connected to the motorcycle	只要 MOTO-HUB 连接到摩托车就会记录
+MORE	更多
+Your own Dawarich server. MOTO-HUB sends rides here, and its own recording when it records.	你自己的 Dawarich 服务器。MOTO-HUB 会把骑行发送到这里，自己记录时也会发送其记录。
+Address (https://…)	地址 (https://…)
+API key	API 密钥
+Test connection	测试连接
+Asks the server whether it accepts this key	询问服务器是否接受此密钥
+Testing…	正在测试…
+Connection	连接
+WHEN MOTO-HUB RECORDS	MOTO-HUB 记录时
+Send each point at once: on	每个点立即发送：开
+Send each point at once: off	每个点立即发送：关
+Each point goes out the moment it arrives	每个点一到就发出
+Points go out together every 20 seconds	点每 20 秒一起发出
+Dawarich app	Dawarich 应用
+Following the GPS	正在跟踪 GPS
+yes	是
+no	否
+Location permission	位置权限
+granted	已授予
+missing: grant it to MOTO-HUB in Android settings	缺失：请在 Android 设置中授予 MOTO-HUB
+Waiting to send	等待发送
+Sent	已发送
+Last upload	上次上传
+shown	显示
+hidden	隐藏
+Hide the key	隐藏密钥
+Show the key	显示密钥
+The key has characters a key cannot have.	密钥包含密钥中不能有的字符。
+Enter the address and the API key first.	请先输入地址和 API 密钥。
+The server address must start with https://	服务器地址必须以 https:// 开头
+Connected: the server accepts this key.	已连接：服务器接受此密钥。
+The server refused the API key (%1$s).	服务器拒绝了 API 密钥 (%1$s)。
+The server answers 404: check the address, or this version cannot check the key.	服务器返回 404：请检查地址，或此版本无法验证密钥。
+The server answered %1$s.	服务器返回 %1$s。
+Cannot reach the server: %1$s	无法连接服务器：%1$s
+Stopped after %1$s of %2$s points: %3$s	已在发送 %1$s / %2$s 个点后停止：%3$s
+Sent %1$s points; the server refused %2$s.	已发送 %1$s 个点；服务器拒绝了 %2$s 个。
+Sent %1$s points.	已发送 %1$s 个点。
+Sent at %1$s	发送于 %1$s
+Server refused the API key (%1$s)	服务器拒绝了 API 密钥 (%1$s)
+Server rejected a batch (%1$s), dropped it	服务器拒绝了一批数据 (%1$s)，已丢弃
+Server answered %1$s, will retry	服务器返回 %1$s，将重试
+No connection, will retry	无连接，将重试

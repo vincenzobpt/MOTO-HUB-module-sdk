@@ -1,0 +1,67 @@
+# Motion sensor, tr-TR: English<TAB>translation, one per line
+Motion sensor	Hareket sensörü
+Live values from the sensor and its commands	Sensörden canlı değerler ve komutları
+SENSOR	SENSÖR
+Status	Durum
+Device	Cihaz
+MOTO-HUB needs the Nearby devices permission to find the sensor.	MOTO-HUB'ın sensörü bulması için Yakındaki cihazlar iznine ihtiyacı var.
+Open MOTO-HUB's app settings	MOTO-HUB uygulama ayarlarını açın
+Permissions ▸ Nearby devices ▸ Allow	İzinler ▸ Yakındaki cihazlar ▸ İzin ver
+The sensor only shows itself while nothing else is connected to it. Close nRF Connect (or tap Disconnect there), make sure the ESP32 is powered, then tap Connect.	Sensör yalnızca kendisine başka bir şey bağlı değilken görünür. nRF Connect'i kapatın (veya orada Disconnect'e dokunun), ESP32'nin güç aldığından emin olun, sonra Bağlan'a dokunun.
+Disconnect	Bağlantıyı kes
+Connect	Bağlan
+LIVE	CANLI
+Lean	Yatış
+Pitch	Yunuslama
+Acceleration / braking	Hızlanma / fren
+Sideways	Yanal
+Vertical	Dikey
+Heading	Yön
+LINK	BAĞLANTI
+Packets per second	Saniyede paket
+Received / lost	Alınan / kayıp
+Sensor	Sensör
+No data from the sensor	Sensörden veri yok
+Fall alert	Düşme alarmı
+ALERT	ALARM
+Watching	İzleniyor
+No	Hayır
+Packet version	Paket sürümü
+Sensor clock	Sensör saati
+COMMANDS	KOMUTLAR
+Calibrate	Kalibre et
+Bike upright and still. Zeroes lean, pitch and g-forces; also resets the statistics. %1$s	Motosiklet dik ve hareketsiz. Yatışı, yunuslamayı ve g kuvvetlerini sıfırlar; istatistikleri de sıfırlar. %1$s
+Last: %1$s	Son: %1$s
+Not calibrated yet: sideways g includes the box's tilt.	Henüz kalibre edilmedi: yanal g kutunun eğimini içerir.
+Cancel the fall alert	Düşme alarmını iptal et
+Tells the sensor the rider is fine	Sensöre sürücünün iyi olduğunu bildirir
+Reset the statistics	İstatistikleri sıfırla
+Maximum lean and alert count back to zero	En yüksek yatış ve alarm sayısı sıfıra döner
+Read the statistics	İstatistikleri oku
+Maximum lean each side, alerts, time on	Her iki yanda en yüksek yatış, alarmlar, açık kalma süresi
+RECENT EVENTS	SON OLAYLAR
+Nothing yet.	Henüz bir şey yok.
+Everything above is also in MOTO-HUB's diagnostics report.	Yukarıdaki her şey MOTO-HUB'ın tanılama raporunda da var.
+MOUNTING	MONTAJ
+If tilting the nose up shows "nose down", or leaning right shows "left", switch the matching row on.	Burnu kaldırınca "burun aşağı" görünüyorsa veya sağa yatınca "sol" görünüyorsa, ilgili satırı açın.
+Nose up reads as down	Burun yukarı aşağı okunuyor
+On: pitch and acceleration are flipped	Açık: yunuslama ve hızlanma ters çevrildi
+Off	Kapalı
+Right reads as left	Sağ sol okunuyor
+On: lean and sideways are flipped	Açık: yatış ve yanal ters çevrildi
+%1$s° right	%1$s° sağ
+%1$s° left	%1$s° sol
+%1$s° nose up	%1$s° burun yukarı
+%1$s° nose down	%1$s° burun aşağı
+Bluetooth scan failed (%1$s)	Bluetooth taraması başarısız (%1$s)
+Disconnected (status %1$s)	Bağlantı kesildi (durum %1$s)
+Not connected	Bağlı değil
+Nearby devices permission missing	Yakındaki cihazlar izni eksik
+Bluetooth is off	Bluetooth kapalı
+Looking for the sensor…	Sensör aranıyor…
+Calibrating: keep the bike upright and still…	Kalibrasyon: motosikleti dik ve hareketsiz tutun…
+Connected	Bağlı
+Sensor not found	Sensör bulunamadı
+Connecting…	Bağlanıyor…
+Reading the sensor's services…	Sensörün hizmetleri okunuyor…
+Connected, but no packet characteristic: the firmware is older than V6	Bağlı, ancak paket özelliği yok: donanım yazılımı V6'dan eski

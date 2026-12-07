@@ -69,7 +69,7 @@ internal fun PqGlyph(height: Dp, color: Color) {
 internal fun PqPill(onClick: () -> Unit) {
     Row(
         Modifier.heightIn(min = 32.dp).clip(RoundedCornerShape(16.dp)).background(P.okSoft)
-            .clickable(role = Role.Button, onClickLabel = "What post-quantum means", onClick = onClick)
+            .clickable(role = Role.Button, onClickLabel = tr("What post-quantum means"), onClick = onClick)
             .padding(start = 6.dp, end = 12.dp, top = 4.dp, bottom = 4.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(6.dp)
@@ -90,12 +90,12 @@ internal fun PqWordmark(color: Color) {
 }
 
 /** The explanation behind the mark, for a [Sheet]. */
-internal const val PQ_EXPLAINED =
-    "Messages, quick messages and positions in this room are sealed with the room's own key before " +
+internal val PQ_EXPLAINED: String get() =
+    tr("Messages, quick messages and positions in this room are sealed with the room's own key before " +
         "Reticulum encrypts them again. The key travels only in the room's code and link, never through " +
         "Reticulum: even a future quantum computer that breaks today's encryption finds a sealed message.\n\n" +
         "So the code is the room's password: show it and send the link only to your riders. " +
-        "Calls are not covered, and who talks to whom stays visible to the relays as before."
+        "Calls are not covered, and who talks to whom stays visible to the relays as before.")
 
 private fun shield(u: Float, cx: Float, top: Float, right: Float, shoulder: Float, waist: Float, curve: Float, tip: Float): Path {
     val left = 2 * cx - right

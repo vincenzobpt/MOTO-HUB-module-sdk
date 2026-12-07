@@ -218,20 +218,20 @@ class TomTomService(private val host: MotoHubModuleHost) {
         // [product]: the name of the API among the key's products in TomTom's dashboard.
         fun row(name: String, product: String, a: Answer<*>) = when (a) {
             is Answer.Ok -> CheckRow(name, null)
-            is Answer.Exhausted -> CheckRow(name, "This month's free allowance is used up.")
+            is Answer.Exhausted -> CheckRow(name, tr("This month's free allowance is used up."))
             is Answer.Failed ->
-                if (a.refused) CheckRow(name, "Not allowed for this key: “$product” is not ticked on it.", product)
+                if (a.refused) CheckRow(name, tr("Not allowed for this key: “%1\$s” is not ticked on it.", product), product)
                 else CheckRow(name, a.why)
         }
         val rows = listOf(
             row(
-                "Places", "Search",
+                tr("Places"), "Search",
                 orbis(Api.DISCOVER, "POST", "/maps/orbis/places/discover", "3", "results(id)", """{"query":"cafe","maxResults":1}""") { it }
             ),
-            row("Traffic", "Traffic", incidents(4.8854, 52.3693, 4.8979, 52.3750)),
-            row("Search", "Search", orbis(Api.SUGGEST, "POST", "/maps/orbis/places/suggest", "3", "results(id)", """{"query":"ams","maxResults":1}""") { it }),
-            row("Road info", "Reverse Geocoding", roadAt(52.37576, 4.61049)),
-            row("Drive times", "Routing", drive(52.37576, 4.61049, 52.38341, 4.61409))
+            row(tr("Traffic"), "Traffic", incidents(4.8854, 52.3693, 4.8979, 52.3750)),
+            row(tr("Search"), "Search", orbis(Api.SUGGEST, "POST", "/maps/orbis/places/suggest", "3", "results(id)", """{"query":"ams","maxResults":1}""") { it }),
+            row(tr("Road info"), "Reverse Geocoding", roadAt(52.37576, 4.61049)),
+            row(tr("Drive times"), "Routing", drive(52.37576, 4.61049, 52.38341, 4.61409))
         )
         lastCheck = rows
         return rows
@@ -253,8 +253,8 @@ class TomTomService(private val host: MotoHubModuleHost) {
         send(api, "GET", "https://api.tomtom.com$pathAndQuery" + (if ('?' in pathAndQuery) "&" else "?") + "key=" + enc(apiKey.trim()), read) { null }
 
     private fun <T> send(api: Api?, method: String, url: String, read: (String) -> T, prepare: (HttpURLConnection) -> String?): Answer<T> {
-        if (!ready) return Answer.Failed("TomTom is not set up.")
-        if (apiKey.any { it.isWhitespace() || it.code < 0x21 || it.code > 0x7E }) return Answer.Failed("The key has characters a key cannot have.")
+        if (!ready) return Answer.Failed(tr("TomTom is not set up."))
+        if (apiKey.any { it.isWhitespace() || it.code < 0x21 || it.code > 0x7E }) return Answer.Failed(tr("The key has characters a key cannot have."))
         if (api != null && !usage.allowed(api)) return Answer.Exhausted
         gate.acquire()
         try {
@@ -282,20 +282,20 @@ class TomTomService(private val host: MotoHubModuleHost) {
                 c.disconnect()
             }
         } catch (e: java.net.SocketTimeoutException) {
-            return Answer.Failed("TomTom did not answer in time.")
+            return Answer.Failed(tr("TomTom did not answer in time."))
         } catch (e: IOException) {
-            return Answer.Failed("TomTom is not reachable.")
+            return Answer.Failed(tr("TomTom is not reachable."))
         } catch (e: Exception) {
-            return Answer.Failed("TomTom sent something this module cannot read.")
+            return Answer.Failed(tr("TomTom sent something this module cannot read."))
         } finally {
             gate.release()
         }
     }
 
     private fun problem(status: Int) = when (status) {
-        401, 403 -> "TomTom refused the key. Is this API switched on for it in your TomTom dashboard?"
-        429 -> "TomTom says: too many requests. Wait a moment."
-        else -> "TomTom answered $status."
+        401, 403 -> tr("TomTom refused the key. Is this API switched on for it in your TomTom dashboard?")
+        429 -> tr("TomTom says: too many requests. Wait a moment.")
+        else -> tr("TomTom answered %1\$s.", status)
     }
 
     private fun languages(): String {

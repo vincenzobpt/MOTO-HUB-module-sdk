@@ -116,7 +116,7 @@ internal fun ChatScreen(controller: PaddockController, room: Room, slot: BackSlo
                     horizontalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
                     PIcon(PI.LOCK, MINT, 16.dp)
-                    Txt("Riding with this room · end-to-end encrypted", Ty.SMALL, MINT, maxLines = 1)
+                    Txt(tr("Riding with this room · end-to-end encrypted"), Ty.SMALL, MINT, maxLines = 1)
                 }
             } else {
                 Row(
@@ -126,7 +126,7 @@ internal fun ChatScreen(controller: PaddockController, room: Room, slot: BackSlo
                 ) {
                     PIcon(PI.LOCK, P.dim, 14.dp)
                     Spacer(Modifier.width(6.dp))
-                    Txt("End-to-end encrypted", Ty.SMALL, P.dim)
+                    Txt(tr("End-to-end encrypted"), Ty.SMALL, P.dim)
                 }
             }
 
@@ -159,12 +159,12 @@ internal fun ChatScreen(controller: PaddockController, room: Room, slot: BackSlo
             val openedAt = remember(room.id) { now }
             fetching[room.id]?.let { (name, _) ->
                 if ((now - openedAt) * 1000L < io.motohub.paddock.engine.Push.FETCH_SHOWN_MILLIS) {
-                    WaitingRow("Fetching the new message…", "From $name's phone", Modifier.padding(horizontal = 16.dp, vertical = 6.dp))
+                    WaitingRow(tr("Fetching the new message…"), tr("From %1\$s's phone", name), Modifier.padding(horizontal = 16.dp, vertical = 6.dp))
                 } else {
                     Notice(
                         PI.CLOCK, P.warn, P.warnSoft,
-                        "Not here yet: $name's phone is offline. The message arrives when their Paddock connects again, " +
-                            "or from the mailbox if they left it there.",
+                        tr("Not here yet: %1\$s's phone is offline. The message arrives when their Paddock connects again, " +
+                            "or from the mailbox if they left it there.", name),
                         Modifier.padding(horizontal = 16.dp, vertical = 6.dp)
                     )
                 }
@@ -181,7 +181,7 @@ internal fun ChatScreen(controller: PaddockController, room: Room, slot: BackSlo
         QuickSheet(quick, slot, room.name, onSend = { kind ->
             controller.sendQuick(room.id, kind)
             quick = false
-            onToast(ToastMessage("${kind.label} sent to ${room.name}", quickIcon(kind), quickTint(kind)))
+            onToast(ToastMessage(tr("%1\$s sent to %2\$s", tr(kind.label), room.name), quickIcon(kind), quickTint(kind)))
         }, onDismiss = { quick = false })
     }
 }
@@ -196,13 +196,13 @@ private fun ChatHeader(room: Room, online: Int, onBack: () -> Unit) {
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(12.dp)
     ) {
-        RoundIconButton(PI.BACK, "Back", onBack)
+        RoundIconButton(PI.BACK, tr("Back"), onBack)
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
             Txt(room.name, Ty.HEADING, P.text, maxLines = 1)
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 Box(Modifier.size(8.dp).clip(CircleShape).background(if (online > 1) P.ok else P.faint))
-                val riders = if (room.members.size == 1) "1 rider" else "${room.members.size} riders"
-                Txt("$riders · $online online", Ty.SMALL, P.dim, maxLines = 1)
+                val riders = if (room.members.size == 1) tr("1 rider") else tr("%1\$s riders", room.members.size)
+                Txt(tr("%1\$s · %2\$s online", riders, online), Ty.SMALL, P.dim, maxLines = 1)
             }
         }
         AvatarStack(room.members)
@@ -236,10 +236,10 @@ private fun EmptyChat(roomName: String) {
             PIcon(PI.CHAT, P.accent, 32.dp)
         }
         Spacer(Modifier.height(16.dp))
-        Txt("No messages yet", Ty.HEADING, P.text, align = TextAlign.Center)
+        Txt(tr("No messages yet"), Ty.HEADING, P.text, align = TextAlign.Center)
         Spacer(Modifier.height(6.dp))
         Txt(
-            "Messages go only to the riders of $roomName, end-to-end encrypted. A rider who is offline gets them when their phone is back.",
+            tr("Messages go only to the riders of %1\$s, end-to-end encrypted. A rider who is offline gets them when their phone is back.", roomName),
             Ty.SMALL, P.dim, align = TextAlign.Center
         )
     }
@@ -251,7 +251,7 @@ private fun LoadingEarlier() {
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically) {
         Spinner(16.dp, P.dim)
         Spacer(Modifier.width(8.dp))
-        Txt("Loading earlier messages…", Ty.SMALL, P.dim)
+        Txt(tr("Loading earlier messages…"), Ty.SMALL, P.dim)
     }
 }
 
@@ -264,7 +264,7 @@ private fun MessageRow(controller: PaddockController, room: Room, m: ChatMessage
         ) {
             Box(Modifier.size(6.dp).clip(CircleShape).background(P.faint))
             Spacer(Modifier.width(8.dp))
-            Txt(m.text, Ty.SMALL, P.dim, align = TextAlign.Center)
+            Txt(trEngine(m.text), Ty.SMALL, P.dim, align = TextAlign.Center)
         }
         m.kind == ChatKind.QUICK && m.quick != null -> QuickMessage(controller, room, m, m.quick)
         m.kind == ChatKind.ROUTE -> RouteMessage(controller, room, m)
@@ -294,9 +294,9 @@ private fun RouteMessage(controller: PaddockController, room: Room, m: ChatMessa
                 .padding(horizontal = 14.dp, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
-            Txt(m.text, Ty.BODY_STRONG, P.text)
+            Txt(trEngine(m.text), Ty.BODY_STRONG, P.text)
             val length = m.distanceMeters?.let { distanceText(it) }.orEmpty()
-            Txt(if (m.current) length else "$length · replaced by a newer route", Ty.SMALL, P.dim)
+            Txt(if (m.current) length else tr("%1\$s · replaced by a newer route", length), Ty.SMALL, P.dim)
             if (m.current && !m.mine) OpenRoute(controller, room.id)
         }
     }
@@ -333,7 +333,7 @@ private fun QuickMessage(controller: PaddockController, room: Room, m: ChatMessa
     var sender: Member? = null
     for (x in room.members) if (x.hash == m.fromHash) sender = x
     val metres = if (!m.mine && sender != null) controller.distanceTo(sender) else null
-    val subtitle = quickSentence(kind, m.name, m.mine) + if (metres != null) " · ${distanceText(metres)} from you" else ""
+    val subtitle = quickSentence(kind, m.name, m.mine) + if (metres != null) " · " + tr("%1\$s from you", distanceText(metres)) else ""
     val lat = m.lat
     val lon = m.lon
     val card: @Composable @ComposableTarget(ModuleUi.UI_APPLIER) () -> Unit = {
@@ -348,33 +348,33 @@ private fun QuickMessage(controller: PaddockController, room: Room, m: ChatMessa
                     PIcon(quickIcon(kind), P.ink, 24.dp)
                 }
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                    Txt(kind.label, Ty.TITLE, tint, maxLines = 1)
+                    Txt(tr(kind.label), Ty.TITLE, tint, maxLines = 1)
                     Txt(subtitle, Ty.SMALL, P.text2)
                 }
             }
             if ((kind == QuickKind.SPOT || kind == QuickKind.EMERGENCY) && lat != null && lon != null) {
                 Row(
                     Modifier.fillMaxWidth().heightIn(min = 52.dp).clip(RoundedCornerShape(14.dp)).background(tint.copy(alpha = 0.22f))
-                        .clickable { controller.showPoint(lat, lon, if (m.mine) "My spot" else m.name) }
+                        .clickable { controller.showPoint(lat, lon, if (m.mine) tr("My spot") else m.name) }
                         .padding(horizontal = 14.dp),
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.Center
                 ) {
                     PIcon(PI.MAP, tint, 20.dp)
                     Spacer(Modifier.width(10.dp))
-                    Txt("Show on map", Ty.BODY_STRONG, tint)
+                    Txt(tr("Show on map"), Ty.BODY_STRONG, tint)
                 }
             }
         }
     }
     if (m.mine) {
         Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.End, verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            Txt("You · quick message", Ty.LABEL, P.accent, maxLines = 1)
+            Txt(tr("You · quick message"), Ty.LABEL, P.accent, maxLines = 1)
             card()
             DeliveryLine(m)
         }
     } else {
-        Incoming(m, " · quick message", card)
+        Incoming(m, " · " + tr("quick message"), card)
     }
 }
 
@@ -392,28 +392,28 @@ private fun DeliveryLine(m: ChatMessage) {
             when {
                 d == null -> {}
                 d.total == 0 -> Txt(
-                    if (m.kind == ChatKind.ROUTE) "No rider can receive it yet" else "No other rider in the room yet",
+                    if (m.kind == ChatKind.ROUTE) tr("No rider can receive it yet") else tr("No other rider in the room yet"),
                     Ty.SMALL, P.dim, align = TextAlign.End
                 )
                 d.delivered >= d.total -> {
                     PIcon(PI.DOUBLE_CHECK, P.ok, 16.dp)
-                    Txt(if (d.total == 1) "Delivered" else "Delivered to everyone", Ty.SMALL, P.ok, align = TextAlign.End)
+                    Txt(if (d.total == 1) tr("Delivered") else tr("Delivered to everyone"), Ty.SMALL, P.ok, align = TextAlign.End)
                 }
                 d.delivered == 0 && d.failed == 0 && d.waiting == 0 && d.mailbox == 0 -> {
                     Spinner(12.dp, P.dim)
-                    Txt("Sending…", Ty.SMALL, P.dim)
+                    Txt(tr("Sending…"), Ty.SMALL, P.dim)
                 }
-                else -> Txt("Delivered to ${d.delivered} of ${d.total}", Ty.SMALL, P.text2, align = TextAlign.End)
+                else -> Txt(tr("Delivered to %1\$s of %2\$s", d.delivered, d.total), Ty.SMALL, P.text2, align = TextAlign.End)
             }
         }
         if (d != null && d.who.isNotEmpty()) {
             fun names(vararg states: String) = d.who.filter { it.second in states }.map { it.first }
-            DeliveryNames(PI.DOUBLE_CHECK, P.ok, "Delivered", names("delivered"))
+            DeliveryNames(PI.DOUBLE_CHECK, P.ok, tr("Delivered"), names("delivered"))
             // Waiting or in a mailbox are the same to the rider: their phone is off or out of
             // reach, and Paddock sends it again as soon as it hears them.
-            DeliveryNames(PI.CLOCK, P.warn, "Offline, sent when they are back", names("waiting", "mailbox"))
-            DeliveryNames(null, P.dim, "Sending", names("pending"))
-            DeliveryNames(PI.WARNING, P.dangerText, "Not delivered, left the room", names("failed"))
+            DeliveryNames(PI.CLOCK, P.warn, tr("Offline, sent when they are back"), names("waiting", "mailbox"))
+            DeliveryNames(null, P.dim, tr("Sending"), names("pending"))
+            DeliveryNames(PI.WARNING, P.dangerText, tr("Not delivered, left the room"), names("failed"))
         }
     }
 }
@@ -438,14 +438,14 @@ private fun ChatComposer(roomName: String, draft: String, onDraft: (String) -> U
         verticalAlignment = Alignment.Bottom,
         horizontalArrangement = Arrangement.spacedBy(8.dp)
     ) {
-        RoundIconButton(PI.BOLT, "Quick messages", onQuick, tint = P.accentText, bg = P.accentSoft, outlined = false)
+        RoundIconButton(PI.BOLT, tr("Quick messages"), onQuick, tint = P.accentText, bg = P.accentSoft, outlined = false)
         val shape = RoundedCornerShape(24.dp)
         Box(
             Modifier.weight(1f).heightIn(min = 48.dp).clip(shape).background(P.surface).border(1.dp, P.line, shape)
                 .padding(horizontal = 18.dp, vertical = 13.dp),
             contentAlignment = Alignment.CenterStart
         ) {
-            if (draft.isEmpty()) Txt("Message $roomName", Ty.BODY, P.faint, maxLines = 1)
+            if (draft.isEmpty()) Txt(tr("Message %1\$s", roomName), Ty.BODY, P.faint, maxLines = 1)
             BasicTextField(
                 value = draft,
                 onValueChange = { v -> onDraft(if (v.length > 2000) v.substring(0, 2000) else v) },
@@ -458,7 +458,7 @@ private fun ChatComposer(roomName: String, draft: String, onDraft: (String) -> U
         val ready = draft.isNotBlank()
         Box(
             Modifier.size(S.touch).clip(CircleShape).background(if (ready) P.accent else P.line)
-                .clickable(enabled = ready, onClick = onSend).semantics { contentDescription = "Send" },
+                .clickable(enabled = ready, onClick = onSend).semantics { contentDescription = tr("Send") },
             contentAlignment = Alignment.Center
         ) { PIcon(PI.SEND, if (ready) P.accentInk else P.dim, 22.dp) }
     }

@@ -230,11 +230,11 @@ internal fun activeAgo(now: Long, at: Long): String {
     if (at <= 0) return ""
     val s = now - at
     return when {
-        s < 60 -> "active just now"
-        s < 3600 -> "active ${s / 60} min ago"
-        s < 86400 -> "active ${s / 3600} h ago"
-        s < 2 * 86400 -> "active yesterday"
-        else -> "active ${s / 86400} days ago"
+        s < 60 -> tr("active just now")
+        s < 3600 -> tr("active %1\$s min ago", s / 60)
+        s < 86400 -> tr("active %1\$s h ago", s / 3600)
+        s < 2 * 86400 -> tr("active yesterday")
+        else -> tr("active %1\$s days ago", s / 86400)
     }
 }
 
@@ -270,13 +270,13 @@ internal fun quickTint(kind: io.motohub.paddock.engine.QuickKind): Color = when 
 internal fun quickSentence(kind: io.motohub.paddock.engine.QuickKind, name: String, mine: Boolean): String {
     val who = if (mine) "You" else name
     return when (kind) {
-        io.motohub.paddock.engine.QuickKind.STOP -> if (mine) "You asked everyone to stop" else "$who asks everyone to stop"
-        io.motohub.paddock.engine.QuickKind.FUEL -> if (mine) "You need fuel" else "$who needs fuel"
-        io.motohub.paddock.engine.QuickKind.SLOW -> if (mine) "You asked to slow down" else "$who asks to slow down"
-        io.motohub.paddock.engine.QuickKind.WAIT -> if (mine) "You asked the others to wait" else "$who asks you to wait"
-        io.motohub.paddock.engine.QuickKind.PHOTO -> if (mine) "You asked for a photo stop" else "$who wants a photo stop"
-        io.motohub.paddock.engine.QuickKind.SPOT -> if (mine) "You shared your spot" else "$who shared their spot"
-        io.motohub.paddock.engine.QuickKind.EMERGENCY -> if (mine) "You sent an emergency" else "$who needs help"
+        io.motohub.paddock.engine.QuickKind.STOP -> if (mine) tr("You asked everyone to stop") else tr("%1\$s asks everyone to stop", who)
+        io.motohub.paddock.engine.QuickKind.FUEL -> if (mine) tr("You need fuel") else tr("%1\$s needs fuel", who)
+        io.motohub.paddock.engine.QuickKind.SLOW -> if (mine) tr("You asked to slow down") else tr("%1\$s asks to slow down", who)
+        io.motohub.paddock.engine.QuickKind.WAIT -> if (mine) tr("You asked the others to wait") else tr("%1\$s asks you to wait", who)
+        io.motohub.paddock.engine.QuickKind.PHOTO -> if (mine) tr("You asked for a photo stop") else tr("%1\$s wants a photo stop", who)
+        io.motohub.paddock.engine.QuickKind.SPOT -> if (mine) tr("You shared your spot") else tr("%1\$s shared their spot", who)
+        io.motohub.paddock.engine.QuickKind.EMERGENCY -> if (mine) tr("You sent an emergency") else tr("%1\$s needs help", who)
     }
 }
 
@@ -286,9 +286,10 @@ internal fun distanceText(metres: Double): String =
     else String.format(java.util.Locale.ENGLISH, "%.1f km", metres / 1000)
 
 private val HM = java.time.format.DateTimeFormatter.ofPattern("HH:mm", java.util.Locale.ENGLISH)
-private val WEEKDAY = java.time.format.DateTimeFormatter.ofPattern("EEE", java.util.Locale.ENGLISH)
-private val DAY_MONTH = java.time.format.DateTimeFormatter.ofPattern("d MMM", java.util.Locale.ENGLISH)
-private val DAY_LABEL = java.time.format.DateTimeFormatter.ofPattern("EEE d MMM", java.util.Locale.ENGLISH)
+// Read each time: the app's language can change while the module is loaded.
+private val WEEKDAY get() = java.time.format.DateTimeFormatter.ofPattern("EEE", java.util.Locale.getDefault())
+private val DAY_MONTH get() = java.time.format.DateTimeFormatter.ofPattern("d MMM", java.util.Locale.getDefault())
+private val DAY_LABEL get() = java.time.format.DateTimeFormatter.ofPattern("EEE d MMM", java.util.Locale.getDefault())
 
 private fun zoned(atMillis: Long) = java.time.Instant.ofEpochMilli(atMillis).atZone(java.time.ZoneId.systemDefault())
 
@@ -301,7 +302,7 @@ internal fun listTime(atMillis: Long): String {
     val today = java.time.LocalDate.now()
     return when {
         day == today -> clockTime(atMillis)
-        day == today.minusDays(1) -> "Yesterday"
+        day == today.minusDays(1) -> tr("Yesterday")
         day.isAfter(today.minusDays(7)) -> WEEKDAY.format(day)
         else -> DAY_MONTH.format(day)
     }
@@ -312,8 +313,8 @@ internal fun dayLabel(atMillis: Long): String {
     val day = zoned(atMillis).toLocalDate()
     val today = java.time.LocalDate.now()
     val name = when (day) {
-        today -> "Today"
-        today.minusDays(1) -> "Yesterday"
+        today -> tr("Today")
+        today.minusDays(1) -> tr("Yesterday")
         else -> DAY_LABEL.format(day)
     }
     return (name + " " + clockTime(atMillis)).uppercase()

@@ -1,0 +1,28 @@
+# MapOpt, zh-CN: English<TAB>translation, one per line
+With your own Mapbox token the 3D POV - in the ride replay and on the Ride Dashboard - is drawn by Mapbox with its Standard map: terrain, trees, landmarks and light. Without one, or switched off, it keeps the app's own map.	使用你自己的 Mapbox 令牌后，3D POV（行程回放和骑行仪表盘中）由 Mapbox 用其 Standard 地图绘制：地形、树木、地标和光照。没有令牌或已关闭时，仍使用应用自带的地图。
+Mapbox in the 3D POV: ON	3D POV 中的 Mapbox：开
+Mapbox in the 3D POV: OFF	3D POV 中的 Mapbox：关
+Token	令牌
+Style	样式
+This month	本月
+Remove the token	移除令牌
+The 3D POV goes back to the app's own map	3D POV 恢复使用应用自带的地图
+Opens with the next 3D POV. Map data © Mapbox © OpenStreetMap.	下次打开 3D POV 时生效。地图数据 © Mapbox © OpenStreetMap。
+Your Mapbox token	你的 Mapbox 令牌
+Public token (pk.…)	公共令牌（pk.…）
+Checking…	正在检查…
+Check and save	检查并保存
+Get a token	获取令牌
+Free at mapbox.com: Account, Tokens, the default public token	在 mapbox.com 免费获取：Account、Tokens、默认公共令牌
+Not made by or affiliated with Mapbox. Your token, your Mapbox account and its terms.	并非由 Mapbox 制作，也与 Mapbox 无关。令牌和 Mapbox 账户都是你的，适用其条款。
+Every 3D POV opened with Mapbox is one map load. Counted on this phone; your Mapbox account page has the exact numbers.	每次用 Mapbox 打开 3D POV 计为一次地图加载。在本手机上计数；准确数字见你的 Mapbox 账户页面。
+Your Mapbox token for the 3D POV	用于 3D POV 的 Mapbox 令牌
+Mapbox does not know this token.	Mapbox 不认识此令牌。
+Mapbox refused this token. If it has URL restrictions, remove them: an app has no URL.	Mapbox 拒绝了此令牌。如果它设有 URL 限制，请删除：应用没有 URL。
+Mapbox answered %1$s. Try again in a moment.	Mapbox 返回 %1$s。请稍后重试。
+Mapbox could not be reached. Are you online?	无法连接 Mapbox。你在线吗？
+Paste your Mapbox token first.	请先粘贴你的 Mapbox 令牌。
+That is a secret token. Use a public one: it starts with pk.	这是秘密令牌。请使用公共令牌：以 pk. 开头。
+A Mapbox public token starts with pk.	Mapbox 公共令牌以 pk. 开头。
+The token has characters a token cannot have.	令牌中有令牌不能包含的字符。
+3D POV map loads	3D POV 地图加载次数

@@ -1,0 +1,28 @@
+# MapOpt, th-TH: English<TAB>translation, one per line
+With your own Mapbox token the 3D POV - in the ride replay and on the Ride Dashboard - is drawn by Mapbox with its Standard map: terrain, trees, landmarks and light. Without one, or switched off, it keeps the app's own map.	เมื่อใช้โทเค็น Mapbox ของคุณเอง 3D POV - ทั้งในการเล่นซ้ำการขี่และบน Ride Dashboard - จะวาดโดย Mapbox ด้วยแผนที่ Standard: ภูมิประเทศ ต้นไม้ สถานที่สำคัญ และแสง หากไม่มีโทเค็นหรือปิดไว้ จะใช้แผนที่ของแอปตามเดิม
+Mapbox in the 3D POV: ON	Mapbox ใน 3D POV: เปิด
+Mapbox in the 3D POV: OFF	Mapbox ใน 3D POV: ปิด
+Token	โทเค็น
+Style	สไตล์
+This month	เดือนนี้
+Remove the token	นำโทเค็นออก
+The 3D POV goes back to the app's own map	3D POV กลับไปใช้แผนที่ของแอป
+Opens with the next 3D POV. Map data © Mapbox © OpenStreetMap.	มีผลเมื่อเปิด 3D POV ครั้งถัดไป ข้อมูลแผนที่ © Mapbox © OpenStreetMap
+Your Mapbox token	โทเค็น Mapbox ของคุณ
+Public token (pk.…)	โทเค็นสาธารณะ (pk.…)
+Checking…	กำลังตรวจสอบ…
+Check and save	ตรวจสอบและบันทึก
+Get a token	รับโทเค็น
+Free at mapbox.com: Account, Tokens, the default public token	ฟรีที่ mapbox.com: Account, Tokens, โทเค็นสาธารณะเริ่มต้น
+Not made by or affiliated with Mapbox. Your token, your Mapbox account and its terms.	ไม่ได้สร้างโดยหรือเกี่ยวข้องกับ Mapbox โทเค็นของคุณ บัญชี Mapbox ของคุณ และข้อกำหนดของบัญชีนั้น
+Every 3D POV opened with Mapbox is one map load. Counted on this phone; your Mapbox account page has the exact numbers.	การเปิด 3D POV ด้วย Mapbox แต่ละครั้งนับเป็นการโหลดแผนที่หนึ่งครั้ง นับบนโทรศัพท์เครื่องนี้ ตัวเลขที่แน่นอนอยู่ในหน้าบัญชี Mapbox ของคุณ
+Your Mapbox token for the 3D POV	โทเค็น Mapbox ของคุณสำหรับ 3D POV
+Mapbox does not know this token.	Mapbox ไม่รู้จักโทเค็นนี้
+Mapbox refused this token. If it has URL restrictions, remove them: an app has no URL.	Mapbox ปฏิเสธโทเค็นนี้ หากมีการจำกัด URL ให้นำออก: แอปไม่มี URL
+Mapbox answered %1$s. Try again in a moment.	Mapbox ตอบกลับ %1$s ลองอีกครั้งในอีกสักครู่
+Mapbox could not be reached. Are you online?	ติดต่อ Mapbox ไม่ได้ คุณออนไลน์อยู่หรือไม่
+Paste your Mapbox token first.	วางโทเค็น Mapbox ของคุณก่อน
+That is a secret token. Use a public one: it starts with pk.	นี่คือโทเค็นลับ ใช้โทเค็นสาธารณะ: ขึ้นต้นด้วย pk.
+A Mapbox public token starts with pk.	โทเค็นสาธารณะของ Mapbox ขึ้นต้นด้วย pk.
+The token has characters a token cannot have.	โทเค็นมีอักขระที่โทเค็นมีไม่ได้
+3D POV map loads	การโหลดแผนที่ 3D POV

@@ -29,7 +29,7 @@ import kotlin.math.sqrt
 /** Traffic flow as raster tiles over the map. Tiles are counted by TomTom, not by this phone. */
 internal class TrafficOverlay(private val service: TomTomService) : ModuleMapOverlay {
 
-    override val title = "Traffic"
+    override val title get() = tr("Traffic")
     override val attribution = "© TomTom"
 
     override fun tiles(dark: Boolean): Array<ModuleOverlayTiles> =
@@ -52,19 +52,19 @@ internal object IncidentLook {
     }
 
     fun title(category: Int): String = when (category) {
-        1 -> "Accident"
-        2 -> "Fog"
-        3 -> "Dangerous conditions"
-        4 -> "Rain"
-        5 -> "Ice"
-        6 -> "Traffic jam"
-        7 -> "Lane closed"
-        8 -> "Road closed"
-        9 -> "Road works"
-        10 -> "Wind"
-        11 -> "Flooding"
-        14 -> "Broken-down vehicle"
-        else -> "Traffic incident"
+        1 -> tr("Accident")
+        2 -> tr("Fog")
+        3 -> tr("Dangerous conditions")
+        4 -> tr("Rain")
+        5 -> tr("Ice")
+        6 -> tr("Traffic jam")
+        7 -> tr("Lane closed")
+        8 -> tr("Road closed")
+        9 -> tr("Road works")
+        10 -> tr("Wind")
+        11 -> tr("Flooding")
+        14 -> tr("Broken-down vehicle")
+        else -> tr("Traffic incident")
     }
 
     /** Minor and unknown are amber, moderate red, major and the undefined of a closure deep red. */
@@ -75,10 +75,10 @@ internal object IncidentLook {
     }
 
     fun magnitudeWords(magnitude: Int): String? = when (magnitude) {
-        1 -> "Minor"
-        2 -> "Moderate"
-        3 -> "Major"
-        4 -> "Closure"
+        1 -> tr("Minor")
+        2 -> tr("Moderate")
+        3 -> tr("Major")
+        4 -> tr("Closure")
         else -> null
     }
 
@@ -90,7 +90,7 @@ internal object IncidentLook {
 /** The incidents as pins on the NAV map; a tap opens the incident's page. */
 internal class IncidentLayer(private val host: MotoHubModuleHost, private val service: TomTomService) : ModuleMapLayer {
 
-    override val title = "Traffic"
+    override val title get() = tr("Traffic")
 
     // One cell of the grid and what TomTom said about it, until it expires.
     private class Cell(val until: Long, val incidents: List<Incident>)
@@ -159,7 +159,7 @@ internal fun meters(lat1: Double, lon1: Double, lat2: Double, lon2: Double): Dou
 internal class TomTomPlaces(private val service: TomTomService) : ModulePlaceProvider {
 
     override val title = "TomTom"
-    override val attribution = "Place data © TomTom"
+    override val attribution get() = tr("Place data © TomTom")
 
     private class Held(val until: Long, val places: List<ModulePoi>)
 
@@ -215,7 +215,7 @@ internal class TomTomPlaces(private val service: TomTomService) : ModulePlacePro
 /** TomTom's search, put before the app's own. */
 internal class TomTomSearch(private val service: TomTomService) : ModuleGeocoder {
 
-    override val attribution = "Results from TomTom"
+    override val attribution get() = tr("Results from TomTom")
 
     override fun suggest(query: String, nearLatitude: Double, nearLongitude: Double, limit: Int): ModuleGeocodeResult =
         result(service.on(Feature.SEARCH)) { service.suggest(query, nearLatitude, nearLongitude, limit) }
@@ -254,7 +254,7 @@ internal class TomTomSearch(private val service: TomTomService) : ModuleGeocoder
  */
 internal class TomTomDrive(private val service: TomTomService) : ModuleTravelTimes {
 
-    override val attribution = "Drive times by TomTom"
+    override val attribution get() = tr("Drive times by TomTom")
 
     override fun secondsTo(fromLatitude: Double, fromLongitude: Double, toLatitudes: DoubleArray, toLongitudes: DoubleArray): DoubleArray? {
         if (!service.on(Feature.DRIVE)) return null

@@ -1,0 +1,518 @@
+# Paddock, fr-FR: English<TAB>translation, one per line
+Ride together, privately	Rouler ensemble, en privé
+Paddock room	Salon Paddock
+A room in Paddock	Un salon dans Paddock
+Paddock chat	Chat Paddock
+A room's chat in Paddock	Le chat d'un salon dans Paddock
+Paddock call	Appel Paddock
+A call in a Paddock room	Un appel dans un salon Paddock
+Open Paddock	Ouvrir Paddock
+Your room, its QR code and the riders	Votre salon, son QR code et les motards
+Calling…	Appel…
+Ringing…	Sonnerie…
+Connected	Connecté
+%1$s muted their microphone	%1$s a coupé son micro
+On your headset	Sur votre casque
+Decline	Refuser
+Answer	Répondre
+Unmute	Réactiver
+Mute	Muet
+Speaker on	Haut-parleur activé
+Speaker	Haut-parleur
+Hang up	Raccrocher
+Cancel	Annuler
+Riding with this room · end-to-end encrypted	En sortie avec ce salon · chiffré de bout en bout
+End-to-end encrypted	Chiffré de bout en bout
+Fetching the new message…	Récupération du nouveau message…
+From %1$s's phone	Du téléphone de %1$s
+Not here yet: %1$s's phone is offline. The message arrives when their Paddock connects again, or from the mailbox if they left it there.	Pas encore arrivé : le téléphone de %1$s est hors ligne. Le message arrive quand son Paddock se reconnecte, ou depuis la boîte aux lettres s'il y a été laissé.
+%1$s sent to %2$s	%1$s a envoyé à %2$s
+Back	Retour
+1 rider	1 motard
+%1$s riders	%1$s motards
+%1$s · %2$s online	%1$s · %2$s en ligne
+No messages yet	Aucun message
+Messages go only to the riders of %1$s, end-to-end encrypted. A rider who is offline gets them when their phone is back.	Les messages vont uniquement aux motards de %1$s, chiffrés de bout en bout. Un motard hors ligne les reçoit quand son téléphone revient.
+Loading earlier messages…	Chargement des messages précédents…
+%1$s · replaced by a newer route	%1$s · remplacé par un itinéraire plus récent
+%1$s from you	À %1$s de vous
+My spot	Ma position
+Show on map	Voir sur la carte
+You · quick message	Vous · message rapide
+quick message	message rapide
+No rider can receive it yet	Aucun motard ne peut encore le recevoir
+No other rider in the room yet	Aucun autre motard dans le salon pour l'instant
+Delivered	Remis
+Delivered to everyone	Remis à tous
+Sending…	Envoi…
+Delivered to %1$s of %2$s	Remis à %1$s sur %2$s
+Offline, sent when they are back	Hors ligne, envoyé à leur retour
+Sending	Envoi
+Not delivered, left the room	Non remis, a quitté le salon
+Quick messages	Messages rapides
+Message %1$s	Écrire à %1$s
+Send	Envoyer
+Close	Fermer
+Create a room	Créer un salon
+Creating the room…	Création du salon…
+Your phone is creating the room and its QR code.	Votre téléphone crée le salon et son QR code.
+Create room	Créer le salon
+Name the group	Nommer le groupe
+A room is a group you ride with again and again. Every rider in it sees its name.	Un salon, c'est un groupe avec qui vous roulez encore et encore. Chaque motard du salon en voit le nom.
+Room name	Nom du salon
+Sunday group	Groupe du dimanche
+Protection	Protection
+Post-quantum security activated	Sécurité post-quantique activée
+Classic room	Salon classique
+Every rider needs Paddock 0.5.26 or newer	Chaque motard a besoin de Paddock 0.5.26 ou plus récent
+Also older Paddocks can join, without the post-quantum seal	Les anciens Paddock peuvent aussi rejoindre, sans le sceau post-quantique
+Turn it off only if a rider of the group cannot update Paddock.	Désactivez-la seulement si un motard du groupe ne peut pas mettre à jour Paddock.
+What happens next	Et ensuite
+Your phone makes the room and its QR code.	Votre téléphone crée le salon et son QR code.
+Your riders scan it with Paddock, and your phone lets them in. It must be online when they scan.	Vos motards le scannent avec Paddock, et votre téléphone les laisse entrer. Il doit être en ligne quand ils scannent.
+The room stays on every rider's phone. When you ride together, tap Start ride: positions go to this room until you stop.	Le salon reste sur le téléphone de chaque motard. Quand vous roulez ensemble, appuyez sur Démarrer la sortie : les positions vont à ce salon jusqu'à ce que vous arrêtiez.
+%1$s group	Groupe du %1$s
+The room was closed by %1$s.	Le salon a été fermé par %1$s.
+%1$s left the room.	%1$s a quitté le salon.
+You were removed from %1$s.	Vous avez été retiré de %1$s.
+%1$s joined the room.	%1$s a rejoint le salon.
+You joined %1$s.	Vous avez rejoint %1$s.
+The room is now called %1$s.	Le salon s'appelle maintenant %1$s.
+%1$s was removed from the room.	%1$s a été retiré du salon.
+%1$s answered.	%1$s a répondu.
+%1$s is calling.	%1$s appelle.
+%1$s cannot be reached: MOTO-HUB may be closed on their phone.	%1$s est injoignable : MOTO-HUB est peut-être fermé sur son téléphone.
+%1$s cannot be reached.	%1$s est injoignable.
+%1$s did not answer the network.	%1$s n'a pas répondu au réseau.
+No answer from %1$s.	Pas de réponse de %1$s.
+Missed call from %1$s.	Appel manqué de %1$s.
+%1$s declined the call.	%1$s a refusé l'appel.
+%1$s is in another call.	%1$s est déjà en appel.
+%1$s hung up.	%1$s a raccroché.
+Paddock is connected to 1 relay. A room needs at least %1$s, so your riders can always reach you: it is connecting to more. Try again in a few seconds.	Paddock est connecté à 1 relais. Un salon en demande au moins %1$s, pour que vos motards puissent toujours vous joindre : il se connecte à d'autres. Réessayez dans quelques secondes.
+Paddock is connected to %1$s relays. A room needs at least %2$s, so your riders can always reach you: it is connecting to more. Try again in a few seconds.	Paddock est connecté à %1$s relais. Un salon en demande au moins %2$s, pour que vos motards puissent toujours vous joindre : il se connecte à d'autres. Réessayez dans quelques secondes.
+Route: %1$s	Itinéraire : %1$s
+Automatic: %1$s	Automatique : %1$s
+Paddock could not start: %1$s	Paddock n'a pas pu démarrer : %1$s
+Settings	Réglages
+Reaching the relays…	Contact des relais…
+No relay answers yet. Paddock keeps trying others: see Settings ▸ Relays. If it lasts, check that the phone is online.	Aucun relais ne répond encore. Paddock continue d'en essayer d'autres : voir Réglages ▸ Relais. Si cela dure, vérifiez que le téléphone est en ligne.
+A group you lead. Your riders join by scanning its code.	Un groupe que vous menez. Vos motards le rejoignent en scannant son code.
+Scan a QR code	Scanner un QR code
+Point the camera at the room's code on another rider's phone.	Pointez l'appareil photo vers le code du salon sur le téléphone d'un autre motard.
+Paste a link	Coller un lien
+Use a room link a rider sent you in a message.	Utilisez un lien de salon qu'un motard vous a envoyé dans un message.
+Paddock could not start.	Paddock n'a pas pu démarrer.
+Privacy & how it works	Confidentialité et fonctionnement
+What is shared, with whom, and what the relay sees	Ce qui est partagé, avec qui, et ce que voit le relais
+Riding with %1$s	En sortie avec %1$s
+1 new message	1 nouveau message
+%1$s new messages	%1$s nouveaux messages
+Your position goes to this room every 10 s. Tap to open it.	Votre position va à ce salon toutes les 10 s. Appuyez pour l'ouvrir.
+You	Vous
+Your rooms	Vos salons
+No rooms yet	Aucun salon
+A room is a group you ride with again and again: your Sunday group, track days, a trip to the mountains. Create one and invite your riders, or join one with its QR code. Rooms keep their chat and stay on this phone until you leave them.	Un salon, c'est un groupe avec qui vous roulez encore et encore : votre groupe du dimanche, les journées circuit, un voyage à la montagne. Créez-en un et invitez vos motards, ou rejoignez-en un avec son QR code. Les salons gardent leur chat et restent sur ce téléphone jusqu'à ce que vous les quittiez.
+Rooms you lead	Salons que vous menez
+Rooms you joined	Salons rejoints
+Messages sent while you were away wait, encrypted, in a public mailbox. They arrive when you open Paddock.	Les messages envoyés pendant votre absence attendent, chiffrés, dans une boîte aux lettres publique. Ils arrivent quand vous ouvrez Paddock.
+Riding	En sortie
+Joining…	Entrée…
+No bike added	Aucune moto ajoutée
+Private · end-to-end encrypted	Privé · chiffré de bout en bout
+Disconnect	Déconnecter
+You are disconnected	Vous êtes déconnecté
+Paddock does not connect, not even when MOTO-HUB starts, until you tap Connect. Your rooms are kept.	Paddock ne se connecte pas, même au démarrage de MOTO-HUB, tant que vous n'appuyez pas sur Connecter. Vos salons sont conservés.
+Connect	Connecter
+Disconnected	Déconnecté
+Relay online · %1$s	Relais en ligne · %1$s
+Relay offline	Relais hors ligne
+Relay offline · %1$s	Relais hors ligne · %1$s
+Not started	Pas démarré
+Starting…	Démarrage…
+Getting Paddock ready	Préparation de Paddock
+Paddock starts its own encrypted connection on this phone. The first start takes a little longer.	Paddock démarre sa propre connexion chiffrée sur ce téléphone. Le premier démarrage prend un peu plus de temps.
+Getting ready	Préparation
+Restart MOTO-HUB to continue	Redémarrez MOTO-HUB pour continuer
+Paddock could not start	Paddock n'a pas pu démarrer
+Restart MOTO-HUB	Redémarrer MOTO-HUB
+Try again	Réessayer
+Back up my rider ID	Sauvegarder mon ID motard
+This text is your rider ID	Ce texte est votre ID motard
+Move it, or get it back	Le transférer ou le récupérer
+With it you can use your rider ID on a new phone, or get it back after a reset.	Avec lui, vous pouvez utiliser votre ID motard sur un nouveau téléphone, ou le récupérer après une réinitialisation.
+Keep it like a password	Gardez-le comme un mot de passe
+Anyone who has this text can act as you in Paddock. Keep it in a password manager, and never post it.	Quiconque possède ce texte peut agir en votre nom dans Paddock. Gardez-le dans un gestionnaire de mots de passe, et ne le publiez jamais.
+Already in MOTO-HUB's backup	Déjà dans la sauvegarde de MOTO-HUB
+MOTO-HUB's own backup file (.mhb) contains your rider ID too.	Le fichier de sauvegarde de MOTO-HUB (.mhb) contient aussi votre ID motard.
+Show my rider ID	Afficher mon ID motard
+There is no rider ID on this phone yet. Paddock makes it the first time it starts.	Il n'y a pas encore d'ID motard sur ce téléphone. Paddock le crée à son premier démarrage.
+Your rider ID	Votre ID motard
+The spaces are only there to make it easier to read: Paddock ignores them when you restore.	Les espaces servent seulement à faciliter la lecture : Paddock les ignore à la restauration.
+Copy	Copier
+Copied. Paste it somewhere safe, then clear your clipboard.	Copié. Collez-le dans un endroit sûr, puis videz votre presse-papiers.
+Share	Partager
+Restore a rider ID	Restaurer un ID motard
+Restore	Restaurer
+Bring back a saved rider ID	Récupérer un ID motard sauvegardé
+Paste the text you saved with Back up my rider ID. Paddock reads it on this phone and sends it nowhere.	Collez le texte enregistré avec Sauvegarder mon ID motard. Paddock le lit sur ce téléphone et ne l'envoie nulle part.
+This replaces the rider ID on this phone, and removes from it the rooms of the old ID. The rooms themselves stay as they are for their other riders.	Cela remplace l'ID motard de ce téléphone et en retire les salons de l'ancien ID. Les salons eux-mêmes restent tels quels pour leurs autres motards.
+Rider ID	ID motard
+Paste the rider ID text	Collez le texte de l'ID motard
+Paste	Coller
+Then close MOTO-HUB completely and open it again: Paddock starts with the restored rider ID.	Ensuite, fermez complètement MOTO-HUB et rouvrez-le : Paddock démarre avec l'ID motard restauré.
+Next, you choose the name, colour and bike that riders see: they are not part of the rider ID.	Ensuite, vous choisissez le nom, la couleur et la moto que voient les motards : ils ne font pas partie de l'ID motard.
+Replace your rider ID?	Remplacer votre ID motard ?
+The rider ID on this phone is replaced by the one you pasted. Without a backup, the current one cannot be brought back, and you leave your rooms.	L'ID motard de ce téléphone est remplacé par celui que vous avez collé. Sans sauvegarde, l'actuel ne peut pas être récupéré, et vous quittez vos salons.
+Replace	Remplacer
+My Paddock rider ID	Mon ID motard Paddock
+Save your rider ID	Enregistrez votre ID motard
+Your phone	Votre téléphone
+holds your keys	détient vos clés
+Public relay	Relais public
+passes it on, cannot read it	le transmet, ne peut pas le lire
+A rider's phone	Le téléphone d'un motard
+holds their keys	détient ses clés
+That's not a Paddock room code. Ask for the code on the room's Invite riders screen in Paddock.	Ce n'est pas un code de salon Paddock. Demandez le code affiché sur l'écran Inviter des motards du salon dans Paddock.
+Paste a room link	Coller un lien de salon
+Room link read. Joining…	Lien du salon lu. Entrée en cours…
+Paddock is contacting the room's leader.	Paddock contacte le leader du salon.
+Join a room	Rejoindre un salon
+Room code read. Joining…	Code du salon lu. Entrée en cours…
+This phone has no camera Paddock can use. Paste the room link instead.	Ce téléphone n'a pas d'appareil photo utilisable par Paddock. Collez plutôt le lien du salon.
+The camera could not start. Another app may be using it.	L'appareil photo n'a pas pu démarrer. Une autre application l'utilise peut-être.
+Try the camera again	Réessayer l'appareil photo
+Starting the camera…	Démarrage de l'appareil photo…
+Point the camera at the room's QR code.	Pointez l'appareil photo vers le QR code du salon.
+Paste a link instead	Coller plutôt un lien
+Ask a rider of the room to open Invite riders, tap Share link and send it to you. Copy the whole message and paste it here.	Demandez à un motard du salon d'ouvrir Inviter des motards, d'appuyer sur Partager le lien et de vous l'envoyer. Copiez tout le message et collez-le ici.
+Room link	Lien du salon
+Join	Rejoindre
+Allow the camera	Autoriser l'appareil photo
+Paddock uses the camera only to read the room's QR code. The picture is read on this phone, and it is never recorded or sent.	Paddock utilise l'appareil photo uniquement pour lire le QR code du salon. L'image est lue sur ce téléphone, et elle n'est jamais enregistrée ni envoyée.
+Allow camera	Autoriser l'appareil photo
+Open app settings	Ouvrir les paramètres de l'appli
+If Android does not ask, open the app settings, tap Permissions, then Camera, and choose Allow only while using the app.	Si Android ne demande rien, ouvrez les paramètres de l'appli, appuyez sur Autorisations, puis Appareil photo, et choisissez Autoriser seulement si l'appli est en cours d'utilisation.
+Rider ID restored. Now choose how riders see you.	ID motard restauré. Choisissez maintenant comment les motards vous voient.
+Rider ID restored.	ID motard restauré.
+Let calls ring like a phone call	Faire sonner les appels comme un appel téléphonique
+When a rider of your rooms calls you, Paddock rings your phone and shows the call on the whole screen, also when it is locked or in your pocket. Android blocks that for MOTO-HUB now, so a call would only be a small notification you may not see.\n\nTap Allow, then turn on full-screen notifications for MOTO-HUB.	Quand un motard de vos salons vous appelle, Paddock fait sonner votre téléphone et affiche l'appel en plein écran, même verrouillé ou dans votre poche. Android le bloque pour l'instant pour MOTO-HUB, donc un appel ne serait qu'une petite notification que vous risquez de ne pas voir.\n\nAppuyez sur Autoriser, puis activez les notifications en plein écran pour MOTO-HUB.
+Allow	Autoriser
+What post-quantum means	Ce que signifie post-quantique
+Messages, quick messages and positions in this room are sealed with the room's own key before Reticulum encrypts them again. The key travels only in the room's code and link, never through Reticulum: even a future quantum computer that breaks today's encryption finds a sealed message.\n\nSo the code is the room's password: show it and send the link only to your riders. Calls are not covered, and who talks to whom stays visible to the relays as before.	Les messages, messages rapides et positions de ce salon sont scellés avec la clé propre au salon avant que Reticulum ne les chiffre à nouveau. La clé voyage uniquement dans le code et le lien du salon, jamais par Reticulum : même un futur ordinateur quantique qui casserait le chiffrement d'aujourd'hui trouverait un message scellé.\n\nLe code est donc le mot de passe du salon : montrez-le et envoyez le lien uniquement à vos motards. Les appels ne sont pas couverts, et qui parle à qui reste visible pour les relais, comme avant.
+Your rides stay between your riders	Vos sorties restent entre vos motards
+Paddock has no account. The riders' phones send each other end-to-end encrypted messages through a public Reticulum relay. MOTO-HUB's only part is a doorbell for riders whose app is in the background.	Paddock n'a pas de compte. Les téléphones des motards s'envoient des messages chiffrés de bout en bout via un relais Reticulum public. Le seul rôle de MOTO-HUB est celui d'une sonnette pour les motards dont l'appli est en arrière-plan.
+What is shared, and with whom	Ce qui est partagé, et avec qui
+Your name, colour and bike go only to the riders of your rooms, and a chat message only to the riders of its room. Your position goes only to the one room you ride with, every 10 seconds, and only from Start ride to Stop ride. Other rooms get nothing.	Votre nom, votre couleur et votre moto vont uniquement aux motards de vos salons, et un message de chat uniquement aux motards de son salon. Votre position va uniquement au salon avec lequel vous roulez, toutes les 10 secondes, et seulement entre Démarrer la sortie et Arrêter la sortie. Les autres salons ne reçoivent rien.
+What is kept, and where	Ce qui est conservé, et où
+On this phone: your rider ID, your profile, the relay you chose, and your rooms with their riders. A MOTO-HUB backup file (.mhb) you make includes your rider ID and your rooms' keys too: keep it like a password. When you leave a room or its leader deletes it, Paddock deletes it with its riders' names, bikes and positions; Reticulum's routing cache keeps only their Paddock addresses (random codes, no names) until you forget your rider ID.	Sur ce téléphone : votre ID motard, votre profil, le relais choisi, et vos salons avec leurs motards. Un fichier de sauvegarde MOTO-HUB (.mhb) que vous créez contient aussi votre ID motard et les clés de vos salons : gardez-le comme un mot de passe. Quand vous quittez un salon ou que son leader le supprime, Paddock le supprime avec les noms, motos et positions de ses motards ; le cache de routage de Reticulum garde seulement leurs adresses Paddock (codes aléatoires, sans noms) jusqu'à ce que vous oubliiez votre ID motard.
+The doorbell	La sonnette
+When a rider cannot be reached because MOTO-HUB is in the background on their phone, MOTO-HUB's push service asks Google to ring it: "a message", "a call" or "a rider asking to join", with a random room code. No names, no text, no positions, and it keeps nothing. Your phone's push code goes only to the riders of your rooms and, if you lead a room, into its QR code and link.	Quand un motard est injoignable parce que MOTO-HUB est en arrière-plan sur son téléphone, le service push de MOTO-HUB demande à Google de le faire sonner : « un message », « un appel » ou « un motard demande à rejoindre », avec un code de salon aléatoire. Pas de noms, pas de texte, pas de positions, et il ne garde rien. Le code push de votre téléphone va uniquement aux motards de vos salons et, si vous menez un salon, dans son QR code et son lien.
+What the relay sees	Ce que voit le relais
+The relay forwards encrypted messages that it cannot read: it never sees names, bikes or positions. Like any internet service, it does see your phone's IP address and that some traffic is flowing.	Le relais transmet des messages chiffrés qu'il ne peut pas lire : il ne voit jamais les noms, les motos ou les positions. Comme tout service internet, il voit l'adresse IP de votre téléphone et le fait qu'il y a du trafic.
+Messages for riders who are offline	Messages pour les motards hors ligne
+A chat message a rider could not receive straight away waits on a public propagation node, encrypted so that only that rider can read it. The node sees who it is for, its size and when it arrived, not the text. A route the leader shares from the NAV travels the same way.	Un message de chat qu'un motard n'a pas pu recevoir tout de suite attend sur un nœud de propagation public, chiffré pour que seul ce motard puisse le lire. Le nœud voit à qui il est destiné, sa taille et quand il est arrivé, pas le texte. Un itinéraire que le leader partage depuis la NAV voyage de la même façon.
+Who can join	Qui peut rejoindre
+Anyone who has a room's QR code or link can ask to join it, so show it only to the people you ride with. The leader's phone lets them in. The leader can delete the room at any time, and then the code stops working.	Quiconque a le QR code ou le lien d'un salon peut demander à le rejoindre, alors montrez-le uniquement aux personnes avec qui vous roulez. Le téléphone du leader les laisse entrer. Le leader peut supprimer le salon à tout moment, et le code cesse alors de fonctionner.
+A pair of keys made on this phone. The public key goes to your rooms, so riders know a message really comes from you. Paddock never sends the secret key anywhere: it leaves this phone only if you back it up yourself, in Settings, where Forget my rider ID also deletes it.	Une paire de clés créée sur ce téléphone. La clé publique va à vos salons, pour que les motards sachent qu'un message vient vraiment de vous. Paddock n'envoie jamais la clé secrète nulle part : elle ne quitte ce téléphone que si vous la sauvegardez vous-même, dans Réglages, où Oublier mon ID motard la supprime aussi.
+The cryptography	La cryptographie
+Keys are agreed with X25519, messages are encrypted with AES-256 and signed with Ed25519: the cryptography of Reticulum and LXMF.\n\nIn a post-quantum room (the default) every message, quick message and position is first sealed with the room's own key (AES-256 with HMAC-SHA256). That key is made on the leader's phone and travels only in the room's code and link, never through Reticulum, so a future quantum computer that breaks X25519 still finds a sealed message. Calls are not sealed this way.	Les clés sont convenues avec X25519, les messages sont chiffrés avec AES-256 et signés avec Ed25519 : la cryptographie de Reticulum et LXMF.\n\nDans un salon post-quantique (par défaut), chaque message, message rapide et position est d'abord scellé avec la clé propre au salon (AES-256 avec HMAC-SHA256). Cette clé est créée sur le téléphone du leader et voyage uniquement dans le code et le lien du salon, jamais par Reticulum : un futur ordinateur quantique qui casserait X25519 trouverait donc encore un message scellé. Les appels ne sont pas scellés de cette façon.
+Built on open source	Construit sur l'open source
+Paddock builds on Reticulum and LXMF by Mark Qvist, and on Columba by torlando-tech. Thank you. Paddock itself is free software under the Mozilla Public License 2.0.	Paddock s'appuie sur Reticulum et LXMF de Mark Qvist, et sur Columba de torlando-tech. Merci. Paddock lui-même est un logiciel libre sous Mozilla Public License 2.0.
+Edit profile	Modifier le profil
+Save and continue	Enregistrer et continuer
+Save changes	Enregistrer
+Your name	Votre nom
+Your bike	Votre moto
+Name	Nom
+Your first name or nickname	Votre prénom ou surnom
+Shown to the riders of your rooms.	Visible par les motards de vos salons.
+Your colour on the map	Votre couleur sur la carte
+Bike (optional)	Moto (facultatif)
+Your rider ID is a pair of keys made on this phone.	Votre ID motard est une paire de clés créée sur ce téléphone.
+Paddock never sends the secret key anywhere; only you can back it up. There is no account: your name, colour and bike are sent only to the riders of your rooms, encrypted.	Paddock n'envoie jamais la clé secrète nulle part ; vous seul pouvez la sauvegarder. Il n'y a pas de compte : votre nom, votre couleur et votre moto sont envoyés uniquement aux motards de vos salons, chiffrés.
+Colour	Couleur
+%1$s, chosen	Couleur %1$s, choisie
+One tap, sent to everyone in %1$s	Un appui, envoyé à tout le monde dans %1$s
+Emergency. Hold for 2 seconds to send it with your position.	Urgence. Maintenez 2 secondes pour l'envoyer avec votre position.
+Emergency	Urgence
+Hold to send	Maintenir pour envoyer
+Keep holding…	Maintenez…
+Hold 2 seconds · adds your position when the GPS has one	Maintenir 2 secondes · ajoute votre position si le GPS en a une
+Relays	Relais
+Paddock reaches the other riders through public relays: computers on the internet that pass on messages they cannot read.	Paddock joint les autres motards via des relais publics : des ordinateurs sur internet qui transmettent des messages qu'ils ne peuvent pas lire.
+It picks the fastest ones by itself.	Il choisit lui-même les plus rapides.
+You chose one relay below.	Vous avez choisi un relais ci-dessous.
+Riders of a room also connect to the relays its leader shares in the room's code.	Les motards d'un salon se connectent aussi aux relais que son leader partage dans le code du salon.
+Other relays	Autres relais
+Connected · %1$s	Connecté · %1$s
+Connecting…	Connexion…
+Not connected to any relay yet.	Pas encore connecté à un relais.
+Connected · shared by your room's leader	Connecté · partagé par le leader de votre salon
+Connected · found on the network	Connecté · trouvé sur le réseau
+Connected · one of the fastest from here	Connecté · l'un des plus rapides d'ici
+%1$s does not answer now. Paddock keeps trying.	%1$s ne répond pas pour l'instant. Paddock continue d'essayer.
+%1$s do not answer now. Paddock keeps trying.	%1$s ne répondent pas pour l'instant. Paddock continue d'essayer.
+Other relays · %1$s	Autres relais · %1$s
+Relays tell the network about themselves now and then. They appear here, and on the map, as Paddock hears of them.	Les relais s'annoncent au réseau de temps en temps. Ils apparaissent ici, et sur la carte, à mesure que Paddock les entend.
+Paddock can switch to these by itself if the connected ones stop answering.	Paddock peut passer à ceux-ci tout seul si ceux qui sont connectés cessent de répondre.
+Heard of recently	Entendus récemment
+Not heard of for a day or more	Pas entendus depuis un jour ou plus
+Use one relay of your own	Utiliser votre propre relais
+Relay (host:port)	Relais (host:port)
+Use only this relay	Utiliser uniquement ce relais
+Back to automatic	Revenir en automatique
+%1$s from the next start of MOTO-HUB.	%1$s au prochain démarrage de MOTO-HUB.
+Automatic	Automatique
+near you	près de vous
+Rename room	Renommer le salon
+Every rider in the room sees the new name.	Chaque motard du salon voit le nouveau nom.
+Save name	Enregistrer le nom
+Post-quantum room	Salon post-quantique
+Remove %1$s from %2$s?	Retirer %1$s de %2$s ?
+rider	motard
+The room disappears from their phone, and they stop getting its messages and positions. They can come back only with the room's code or link.	Le salon disparaît de son téléphone, et il ne reçoit plus ses messages ni ses positions. Il ne peut revenir qu'avec le code ou le lien du salon.
+Remove	Retirer
+Ride with %1$s instead?	Rouler plutôt avec %1$s ?
+You are riding with %1$s. Starting this ride stops sharing your position with %2$s: from now on it goes only to %3$s.	Vous roulez avec %1$s. Démarrer cette sortie arrête le partage de votre position avec %2$s : désormais, elle va uniquement à %3$s.
+Start ride	Démarrer la sortie
+Delete %1$s for everyone?	Supprimer %1$s pour tout le monde ?
+The room disappears from every rider's phone, and its code stops working. This cannot be undone.	Le salon disparaît du téléphone de chaque motard, et son code cesse de fonctionner. Action irréversible.
+Delete room	Supprimer le salon
+Leave %1$s?	Quitter %1$s ?
+The room disappears from this phone and you stop receiving its riders' positions. To come back you need its code or link again, and the leader's phone must be online to let you in.	Le salon disparaît de ce téléphone et vous ne recevez plus les positions de ses motards. Pour revenir, il vous faut à nouveau son code ou son lien, et le téléphone du leader doit être en ligne pour vous laisser entrer.
+Leave room	Quitter le salon
+Asking to join	Demande pour rejoindre
+Asking the leader of %1$s to let you in…	Demande au leader de %1$s de vous laisser entrer…
+If the leader's MOTO-HUB is in the background, Paddock rings their phone. You can leave this screen or close MOTO-HUB: a notification tells you when you are in.	Si le MOTO-HUB du leader est en arrière-plan, Paddock fait sonner son téléphone. Vous pouvez quitter cet écran ou fermer MOTO-HUB : une notification vous prévient quand vous êtes entré.
+You lead this room	Vous menez ce salon
+Member	Membre
+Led by %1$s	Mené par %1$s
+Starting the ride…	Démarrage de la sortie…
+Paddock starts sending your position to this room.	Paddock commence à envoyer votre position à ce salon.
+Stopping the ride…	Arrêt de la sortie…
+Your position stops going to this room.	Votre position n'est plus envoyée à ce salon.
+Riding with this room	En sortie avec ce salon
+Your position is shared every 10 s, also when this page is closed.	Votre position est partagée toutes les 10 s, même quand cette page est fermée.
+Stop ride	Arrêter la sortie
+Start ride with this room	Démarrer la sortie avec ce salon
+Your position goes only to this room, end-to-end encrypted, and only while you ride with it. Other rooms get nothing, and Paddock does not use the GPS when you are not riding.	Votre position va uniquement à ce salon, chiffrée de bout en bout, et seulement pendant que vous roulez avec lui. Les autres salons ne reçoivent rien, et Paddock n'utilise pas le GPS quand vous ne roulez pas.
+More	Plus
+Invite riders	Inviter des motards
+Show the room's QR code or share its link	Afficher le QR code du salon ou partager son lien
+Share the room's code. The leader's phone must be online to let them in.	Partagez le code du salon. Le téléphone du leader doit être en ligne pour les laisser entrer.
+Riders	Motards
+The others appear here as they join.	Les autres apparaissent ici à mesure qu'ils rejoignent.
+Show riders on the map	Afficher les motards sur la carte
+Riders appear on the NAV map, in the Paddock riders layer, when they ride with this room.	Les motards apparaissent sur la carte NAV, dans le calque Motards Paddock, quand ils roulent avec ce salon.
+Deleting the room…	Suppression du salon…
+Telling every rider that the room is deleted.	Chaque motard est prévenu que le salon est supprimé.
+Leaving the room…	Départ du salon…
+Telling the leader that you are leaving.	Le leader est prévenu de votre départ.
+Delete room for everyone	Supprimer le salon pour tous
+Leader	Leader
+Call %1$s	Appeler %1$s
+Remove %1$s from the room	Retirer %1$s du salon
+Sharing	Partage
+Not riding	Pas en sortie
+Live	En direct
+Offline · gets messages later	Hors ligne · reçoit les messages plus tard
+Online	En ligne
+Last seen	Dernière activité
+%1$s min ago	il y a %1$s min
+%1$s h ago	il y a %1$s h
+%1$s days ago	il y a %1$s j
+Show this to your riders. Anyone with this code can join.	Montrez ceci à vos motards. Quiconque a ce code peut rejoindre.
+Show this to a rider you want in the room. Anyone with this code can ask to join.	Montrez ceci à un motard que vous voulez dans le salon. Quiconque a ce code peut demander à rejoindre.
+Your phone lets them in, so it must be online when they scan.	Votre téléphone les laisse entrer, il doit donc être en ligne quand ils scannent.
+The leader lets them in, so the leader's phone must be online when they scan.	Le leader les laisse entrer, son téléphone doit donc être en ligne quand ils scannent.
+The code carries the room key: keep it among your riders.	Le code contient la clé du salon : gardez-le entre vos motards.
+Share link	Partager le lien
+For a rider who is not with you: send the link in a private message.	Pour un motard qui n'est pas avec vous : envoyez le lien dans un message privé.
+Chat	Chat
+%1$s new	Nouveaux : %1$s
+No messages yet. Say hello, or send a quick message while you ride.	Aucun message pour l'instant. Dites bonjour, ou envoyez un message rapide en roulant.
+Your position stops when the phone is locked	Votre position s'arrête quand le téléphone est verrouillé
+Android gives MOTO-HUB your location only while the app is open. Allow location "All the time" so the room keeps seeing you with the phone in your pocket.	Android donne votre position à MOTO-HUB uniquement quand l'appli est ouverte. Réglez la position sur « Toujours autoriser » pour que le salon continue de vous voir, téléphone en poche.
+Allow all the time	Toujours autoriser
+Route	Itinéraire
+Sending the route…	Envoi de l'itinéraire…
+Reading it from the NAV and sending it to the room.	Lecture depuis la NAV et envoi au salon.
+shared with the room	partagé avec le salon
+from the leader	du leader
+Share a route	Partager un itinéraire
+Send one of your NAV routes to every rider	Envoyer un de vos itinéraires NAV à chaque motard
+Share another route	Partager un autre itinéraire
+It replaces this one on every rider's phone	Il remplace celui-ci sur le téléphone de chaque motard
+Needs a newer Paddock to receive routes: %1$s	Un Paddock plus récent est nécessaire pour recevoir les itinéraires : %1$s
+Update MOTO-HUB SOLO to open this route in the NAV.	Mettez à jour MOTO-HUB SOLO pour ouvrir cet itinéraire dans la NAV.
+Open in NAV	Ouvrir dans la NAV
+Saved in your NAV routes in place of this room's earlier one. Start it from the NAV.	Enregistré dans vos itinéraires NAV à la place du précédent de ce salon. Lancez-le depuis la NAV.
+Reading your NAV routes…	Lecture de vos itinéraires NAV…
+No routes in the NAV yet. Plan one or import a GPX file in the NAV, then come back.	Pas encore d'itinéraire dans la NAV. Planifiez-en un ou importez un fichier GPX dans la NAV, puis revenez.
+Share with %1$s?	Partager avec %1$s ?
+Every rider in the room gets "%1$s".	Chaque motard du salon reçoit « %1$s ».
+It replaces "%1$s".	Il remplace « %1$s ».
+Share route	Partager l'itinéraire
+The route on the NAV now	L'itinéraire actuel dans la NAV
+saved %1$s	enregistré le %1$s
+Edit name, colour and bike	Modifier le nom, la couleur et la moto
+Keep it to move to a new phone, or to get it back after a reset	Conservez-le pour passer à un nouveau téléphone, ou pour le récupérer après une réinitialisation
+Replace this phone's rider ID with one you saved	Remplacer l'ID motard de ce téléphone par un ID sauvegardé
+Your Paddock address: %1$s	Votre adresse Paddock : %1$s
+Connection	Connexion
+Always on	Toujours actif
+On: always reachable, uses more battery	Activé : toujours joignable, consomme plus de batterie
+Off: connected only when needed	Désactivé : connecté seulement si nécessaire
+Paddock stays connected to the relays all the time, also with the screen off and MOTO-HUB closed. Messages, room invites and calls reach you at once.\n\nPaddock is a decentralised network with no central server: to stay reachable your phone keeps its connections to the relays open, and the relays keep sending it news from the whole network. This uses battery every hour, also when you are not riding. Turn it off if your battery drops too fast.	Paddock reste connecté aux relais en permanence, même écran éteint et MOTO-HUB fermé. Les messages, les invitations aux salons et les appels vous parviennent immédiatement.\n\nPaddock est un réseau décentralisé sans serveur central : pour rester joignable, votre téléphone garde ses connexions aux relais ouvertes, et les relais continuent de lui envoyer des nouvelles de tout le réseau. Cela consomme de la batterie chaque heure, même quand vous ne roulez pas. Désactivez-le si votre batterie baisse trop vite.
+Paddock connects to the relays only when it is needed: while you ride with a room, during a Paddock call, and while MOTO-HUB is on screen (and for one minute after you leave it). The rest of the time it uses almost no battery.\n\nMeanwhile a rider who writes, calls or asks to join your room rings your phone: tap the notification and the message, the call or the rider comes in.	Paddock se connecte aux relais seulement quand c'est nécessaire : pendant une sortie avec un salon, pendant un appel Paddock, et tant que MOTO-HUB est à l'écran (et une minute après l'avoir quitté). Le reste du temps, il ne consomme presque pas de batterie.\n\nEntre-temps, un motard qui écrit, appelle ou demande à rejoindre votre salon fait sonner votre téléphone : appuyez sur la notification et le message, l'appel ou le motard arrive.
+Calls	Appels
+Let calls light up the screen	Allumer l'écran pour les appels
+Android blocks it now. Tap, then allow full-screen notifications for MOTO-HUB	Android le bloque pour l'instant. Appuyez, puis autorisez les notifications en plein écran pour MOTO-HUB
+on a map, and every relay heard of	sur une carte, et chaque relais entendu
+Start over	Repartir de zéro
+Forget my rider ID	Oublier mon ID motard
+Deletes your keys, your profile and any room from this phone.	Supprime vos clés, votre profil et tous les salons de ce téléphone.
+Available once Paddock has started.	Disponible une fois Paddock démarré.
+Paddock · free software under the Mozilla Public License 2.0	Paddock · logiciel libre sous Mozilla Public License 2.0
+Forget your rider ID?	Oublier votre ID motard ?
+Paddock deletes your keys, your profile and your rooms from this phone. It tells the riders: rooms you lead close for them, and you leave the others. Riders it cannot reach before you close MOTO-HUB keep the room. This cannot be undone. Then close MOTO-HUB completely and open it again to make a new rider ID.	Paddock supprime vos clés, votre profil et vos salons de ce téléphone. Il prévient les motards : les salons que vous menez se ferment pour eux, et vous quittez les autres. Les motards qu'il ne peut pas joindre avant que vous fermiez MOTO-HUB gardent le salon. Action irréversible. Ensuite, fermez complètement MOTO-HUB et rouvrez-le pour créer un nouvel ID motard.
+Forget rider ID	Oublier l'ID motard
+active just now	actif à l'instant
+active %1$s min ago	actif il y a %1$s min
+active %1$s h ago	actif il y a %1$s h
+active yesterday	actif hier
+active %1$s days ago	actif il y a %1$s j
+You asked everyone to stop	Vous avez demandé à tous de s'arrêter
+%1$s asks everyone to stop	%1$s demande à tous de s'arrêter
+You need fuel	Vous avez besoin d'essence
+%1$s needs fuel	%1$s a besoin d'essence
+You asked to slow down	Vous avez demandé de ralentir
+%1$s asks to slow down	%1$s demande de ralentir
+You asked the others to wait	Vous avez demandé aux autres d'attendre
+%1$s asks you to wait	%1$s vous demande d'attendre
+You asked for a photo stop	Vous avez demandé une pause photo
+%1$s wants a photo stop	%1$s veut une pause photo
+You shared your spot	Vous avez partagé votre position
+%1$s shared their spot	%1$s a partagé sa position
+You sent an emergency	Vous avez envoyé une urgence
+%1$s needs help	%1$s a besoin d'aide
+Yesterday	Hier
+Today	Aujourd'hui
+Ride together, privately.	Rouler ensemble, en privé.
+Keep a room for each group you ride with, and see each other on the NAV map while you ride.	Gardez un salon pour chaque groupe avec qui vous roulez, et voyez-vous sur la carte NAV pendant que vous roulez.
+No account	Aucun compte
+No email, no phone number, no password. Your rider ID is made on this phone.	Pas d'e-mail, pas de numéro de téléphone, pas de mot de passe. Votre ID motard est créé sur ce téléphone.
+Phones talk to each other	Les téléphones se parlent entre eux
+Messages go from phone to phone, encrypted. MOTO-HUB only rings a rider's phone when their app is asleep, and never sees names, messages or positions.	Les messages vont de téléphone à téléphone, chiffrés. MOTO-HUB fait seulement sonner le téléphone d'un motard quand son appli dort, et ne voit jamais les noms, les messages ou les positions.
+Only the riders of your rooms can read your name and bike, and only the room you ride with sees where you are.	Seuls les motards de vos salons peuvent lire votre nom et votre moto, et seul le salon avec lequel vous roulez voit où vous êtes.
+A public community network	Un réseau communautaire public
+Messages travel over Reticulum, an open network. Its relays pass on encrypted data they cannot read.	Les messages voyagent sur Reticulum, un réseau ouvert. Ses relais transmettent des données chiffrées qu'ils ne peuvent pas lire.
+Make my rider ID	Créer mon ID motard
+I already have a rider ID	J'ai déjà un ID motard
+How it works	Comment ça marche
+Go to your Paddock	Aller à votre Paddock
+Disconnected · open to connect	Déconnecté · ouvrir pour se connecter
+Create or join a room	Créer ou rejoindre un salon
+1 room	1 salon
+%1$s rooms	%1$s salons
+Standby	En veille
+Connecting	Connexion en cours
+Offline	Hors ligne
+Paddock riders	Motards Paddock
+Paddock rooms	Salons Paddock
+Riders joining your Paddock rooms	Motards qui rejoignent vos salons Paddock
+Paddock messages	Messages Paddock
+Chat messages in your Paddock rooms	Messages de chat dans vos salons Paddock
+%1$s unread	Non lus : %1$s
+%1$s sent you a message. Open it to read it.	%1$s vous a envoyé un message. Ouvrez-le pour le lire.
+Paddock incoming calls	Appels entrants Paddock
+Rings when a rider of your Paddock rooms calls while MOTO-HUB is in the background	Sonne quand un motard de vos salons Paddock appelle pendant que MOTO-HUB est en arrière-plan
+%1$s is calling	%1$s appelle
+Paddock · %1$s. Open to answer.	Paddock · %1$s. Ouvrez pour répondre.
+Someone who is not in this room tried to ring you. Paddock ignored it.	Quelqu'un qui n'est pas dans ce salon a essayé de vous faire sonner. Paddock l'a ignoré.
+Paddock ignored rings	Sonneries ignorées par Paddock
+Rings from riders who are no longer in your rooms	Sonneries de motards qui ne sont plus dans vos salons
+The call could not be answered.	Impossible de répondre à l'appel.
+Unknown message.	Message inconnu.
+Paddock is not running.	Paddock n'est pas en cours d'exécution.
+Start a ride with a room in Paddock first.	Démarrez d'abord une sortie avec un salon dans Paddock.
+The room could not be created.	Impossible de créer le salon.
+That room code is not valid.	Ce code de salon n'est pas valide.
+The room could not be renamed.	Impossible de renommer le salon.
+The rider could not be removed.	Impossible de retirer le motard.
+The message could not be sent.	Impossible d'envoyer le message.
+MOTO-HUB may not use the microphone. Allow it to call.	MOTO-HUB n'a pas accès au micro. Autorisez-le pour appeler.
+The call could not start.	Impossible de démarrer l'appel.
+This route is no longer in the NAV.	Cet itinéraire n'est plus dans la NAV.
+The route could not be shared.	Impossible de partager l'itinéraire.
+The route could not be opened.	Impossible d'ouvrir l'itinéraire.
+MOTO-HUB could not open this route.	MOTO-HUB n'a pas pu ouvrir cet itinéraire.
+The ride could not start.	Impossible de démarrer la sortie.
+Paddock: riding with your room	Paddock : en sortie avec votre salon
+Paddock: delivering your message	Paddock : envoi de votre message
+Paddock: call in progress	Paddock : appel en cours
+MOTO-HUB may not use your location, so your position cannot be shared. Allow precise location for MOTO-HUB in Android settings.	MOTO-HUB n'a pas accès à votre position, elle ne peut donc pas être partagée. Autorisez la position précise pour MOTO-HUB dans les paramètres Android.
+Paddock room: %1$s	Salon Paddock : %1$s
+Join my Paddock room "%1$s" in MOTO-HUB. Open Paddock, tap Join and paste this link:\n%2$s	Rejoignez mon salon Paddock « %1$s » dans MOTO-HUB. Ouvrez Paddock, appuyez sur Rejoindre et collez ce lien :\n%2$s
+Share the room link	Partager le lien du salon
+No rider has shared a position yet. They appear on the NAV map as soon as they do.	Aucun motard n'a encore partagé sa position. Ils apparaissent sur la carte NAV dès qu'ils le font.
+That relay address is not valid.	Cette adresse de relais n'est pas valide.
+That is not a rider ID. Paste the whole text you saved, nothing more.	Ce n'est pas un ID motard. Collez tout le texte enregistré, rien de plus.
+Paddock is still starting. Try again in a moment.	Paddock démarre encore. Réessayez dans un instant.
+Something went wrong: %1$s	Une erreur s'est produite : %1$s
+A ring for a room that is not on this phone. Paddock ignored it.	Une sonnerie pour un salon qui n'est pas sur ce téléphone. Paddock l'a ignorée.
+A rider is asking to join %1$s. Open Paddock to let them in.	Un motard demande à rejoindre %1$s. Ouvrez Paddock pour le laisser entrer.
+Open Paddock and tap Connect	Ouvrez Paddock et appuyez sur Connecter
+Connects when you open Paddock	Se connecte quand vous ouvrez Paddock
+Connects when you go to your Paddock	Se connecte quand vous allez dans votre Paddock
+Not working	Ne fonctionne pas
+Connects again when you open MOTO-HUB	Se reconnecte quand vous ouvrez MOTO-HUB
+Reaching the relay	Contact du relais
+No room yet	Aucun salon
+Calling %1$s…	Appel vers %1$s…
+In a call with %1$s	En appel avec %1$s
+Paddock calls	Appels Paddock
+Calls from riders in your Paddock rooms	Appels des motards de vos salons Paddock
+Stop	Stop
+Fuel	Essence
+Slow down	Ralentir
+Wait for me	Attendez-moi
+Photo stop	Pause photo
+Share my spot	Partager ma position
+Orange	Orange
+Yellow	Jaune
+Green	Vert
+Sky blue	Bleu ciel
+Blue	Bleu
+Purple	Violet
+Pink	Rose
+White	Blanc
+Unpacking Paddock (first time only)	Décompression de Paddock (première fois uniquement)
+Starting the secure engine	Démarrage du moteur sécurisé
+Connecting to the relay	Connexion au relais
+Paddock was updated or restarted while MOTO-HUB was running. Close MOTO-HUB completely and open it again.	Paddock a été mis à jour ou redémarré pendant que MOTO-HUB tournait. Fermez complètement MOTO-HUB et rouvrez-le.
+Your rider ID is deleted. Close MOTO-HUB completely and open it again to make a new one.	Votre ID motard est supprimé. Fermez complètement MOTO-HUB et rouvrez-le pour en créer un nouveau.
+Rider ID restored. Close MOTO-HUB completely and open it again to use it.	ID motard restauré. Fermez complètement MOTO-HUB et rouvrez-le pour l'utiliser.
+Not started.	Pas démarré.
+This room needs a newer Paddock: update it in Modules.	Ce salon nécessite un Paddock plus récent : mettez-le à jour dans Modules.
+This is not a Paddock room link.	Ce n'est pas un lien de salon Paddock.
+This is your own room.	C'est votre propre salon.
+You are already in this room.	Vous êtes déjà dans ce salon.
+You are already in this room. Paddock now also uses its leader's relays.	Vous êtes déjà dans ce salon. Paddock utilise maintenant aussi les relais de son leader.
+Only the leader can rename a room.	Seul le leader peut renommer un salon.
+This room is not ready yet.	Ce salon n'est pas encore prêt.
+This rider is not in the room.	Ce motard n'est pas dans le salon.
+This rider is not in the room any more.	Ce motard n'est plus dans le salon.
+Write something first.	Écrivez d'abord quelque chose.
+Unknown quick message.	Message rapide inconnu.
+Only the leader can remove a rider.	Seul le leader peut retirer un motard.
+This route cannot be shared: it is empty, damaged or too long.	Cet itinéraire ne peut pas être partagé : il est vide, endommagé ou trop long.
+Only the leader can share a route.	Seul le leader peut partager un itinéraire.
+This room has no route.	Ce salon n'a pas d'itinéraire.
+You are already in a call.	Vous êtes déjà en appel.
+This rider's key is not valid.	La clé de ce motard n'est pas valide.
+There is no call to answer.	Il n'y a aucun appel auquel répondre.
+The call was lost.	L'appel a été perdu.
+Call declined.	Appel refusé.
+Call ended.	Appel terminé.

@@ -1,0 +1,518 @@
+# Paddock, cs-CZ: English<TAB>translation, one per line
+Ride together, privately	Jezděte spolu, v soukromí
+Paddock room	Místnost Paddock
+A room in Paddock	Místnost v modulu Paddock
+Paddock chat	Chat Paddock
+A room's chat in Paddock	Chat místnosti v modulu Paddock
+Paddock call	Hovor Paddock
+A call in a Paddock room	Hovor v místnosti Paddock
+Open Paddock	Otevřít Paddock
+Your room, its QR code and the riders	Vaše místnost, její QR kód a jezdci
+Calling…	Volání…
+Ringing…	Vyzvánění…
+Connected	Připojeno
+%1$s muted their microphone	%1$s ztlumil(a) mikrofon
+On your headset	Ve sluchátkách
+Decline	Odmítnout
+Answer	Přijmout
+Unmute	Zapnout mikrofon
+Mute	Ztlumit
+Speaker on	Reproduktor zap.
+Speaker	Reproduktor
+Hang up	Zavěsit
+Cancel	Zrušit
+Riding with this room · end-to-end encrypted	Jízda s touto místností · koncově šifrováno
+End-to-end encrypted	Koncově šifrováno
+Fetching the new message…	Načítání nové zprávy…
+From %1$s's phone	Z telefonu jezdce %1$s
+Not here yet: %1$s's phone is offline. The message arrives when their Paddock connects again, or from the mailbox if they left it there.	Zatím nedoručeno: telefon jezdce %1$s je offline. Zpráva dorazí, až se jeho Paddock znovu připojí, nebo z poštovní schránky, pokud tam byla uložena.
+%1$s sent to %2$s	%1$s · odesláno pro %2$s
+Back	Zpět
+1 rider	1 jezdec
+%1$s riders	Jezdci: %1$s
+%1$s · %2$s online	%1$s · online: %2$s
+No messages yet	Zatím žádné zprávy
+Messages go only to the riders of %1$s, end-to-end encrypted. A rider who is offline gets them when their phone is back.	Zprávy jdou jen jezdcům místnosti %1$s, koncově šifrované. Jezdec, který je offline, je dostane, až bude jeho telefon zpět online.
+Loading earlier messages…	Načítání starších zpráv…
+%1$s · replaced by a newer route	%1$s · nahrazeno novější trasou
+%1$s from you	%1$s od vás
+My spot	Moje poloha
+Show on map	Zobrazit na mapě
+You · quick message	Vy · rychlá zpráva
+quick message	rychlá zpráva
+No rider can receive it yet	Zatím ji nemůže přijmout žádný jezdec
+No other rider in the room yet	V místnosti zatím není jiný jezdec
+Delivered	Doručeno
+Delivered to everyone	Doručeno všem
+Sending…	Odesílání…
+Delivered to %1$s of %2$s	Doručeno %1$s z %2$s
+Offline, sent when they are back	Offline, odešle se, až budou zpět
+Sending	Odesílá se
+Not delivered, left the room	Nedoručeno, jezdec opustil místnost
+Quick messages	Rychlé zprávy
+Message %1$s	Zpráva pro %1$s
+Send	Odeslat
+Close	Zavřít
+Create a room	Vytvořit místnost
+Creating the room…	Vytváření místnosti…
+Your phone is creating the room and its QR code.	Váš telefon vytváří místnost a její QR kód.
+Create room	Vytvořit místnost
+Name the group	Pojmenujte skupinu
+A room is a group you ride with again and again. Every rider in it sees its name.	Místnost je skupina, se kterou jezdíte znovu a znovu. Její název vidí každý jezdec v ní.
+Room name	Název místnosti
+Sunday group	Nedělní skupina
+Protection	Ochrana
+Post-quantum security activated	Postkvantové zabezpečení aktivováno
+Classic room	Klasická místnost
+Every rider needs Paddock 0.5.26 or newer	Každý jezdec potřebuje Paddock 0.5.26 nebo novější
+Also older Paddocks can join, without the post-quantum seal	Přidat se mohou i starší verze Paddock, bez postkvantové pečeti
+Turn it off only if a rider of the group cannot update Paddock.	Vypněte to, jen pokud některý jezdec skupiny nemůže Paddock aktualizovat.
+What happens next	Co bude dál
+Your phone makes the room and its QR code.	Váš telefon vytvoří místnost a její QR kód.
+Your riders scan it with Paddock, and your phone lets them in. It must be online when they scan.	Vaši jezdci ho naskenují v modulu Paddock a váš telefon je pustí dovnitř. Při skenování musí být online.
+The room stays on every rider's phone. When you ride together, tap Start ride: positions go to this room until you stop.	Místnost zůstane v telefonu každého jezdce. Když jedete spolu, klepněte na Zahájit jízdu: polohy jdou do této místnosti, dokud jízdu neukončíte.
+%1$s group	Skupina – %1$s
+The room was closed by %1$s.	Místnost zavřel(a) %1$s.
+%1$s left the room.	%1$s opustil(a) místnost.
+You were removed from %1$s.	Byli jste odebráni z %1$s.
+%1$s joined the room.	%1$s se přidal(a) k místnosti.
+You joined %1$s.	Přidali jste se k %1$s.
+The room is now called %1$s.	Místnost se nyní jmenuje %1$s.
+%1$s was removed from the room.	%1$s byl(a) odebrán(a) z místnosti.
+%1$s answered.	%1$s přijal(a) hovor.
+%1$s is calling.	%1$s volá.
+%1$s cannot be reached: MOTO-HUB may be closed on their phone.	%1$s nelze zastihnout: v telefonu může být MOTO-HUB zavřený.
+%1$s cannot be reached.	%1$s nelze zastihnout.
+%1$s did not answer the network.	%1$s neodpověděl(a) síti.
+No answer from %1$s.	Žádná odpověď: %1$s.
+Missed call from %1$s.	Zmeškaný hovor: %1$s.
+%1$s declined the call.	%1$s hovor odmítl(a).
+%1$s is in another call.	%1$s má jiný hovor.
+%1$s hung up.	%1$s zavěsil(a).
+Paddock is connected to 1 relay. A room needs at least %1$s, so your riders can always reach you: it is connecting to more. Try again in a few seconds.	Paddock je připojen k 1 převaděči. Místnost potřebuje alespoň %1$s, aby vás jezdci vždy zastihli: připojuje se k dalším. Zkuste to znovu za pár sekund.
+Paddock is connected to %1$s relays. A room needs at least %2$s, so your riders can always reach you: it is connecting to more. Try again in a few seconds.	Paddock je připojen k převaděčům (počet: %1$s). Místnost potřebuje alespoň %2$s, aby vás jezdci vždy zastihli: připojuje se k dalším. Zkuste to znovu za pár sekund.
+Route: %1$s	Trasa: %1$s
+Automatic: %1$s	Automaticky: %1$s
+Paddock could not start: %1$s	Paddock se nepodařilo spustit: %1$s
+Settings	Nastavení
+Reaching the relays…	Spojování s převaděči…
+No relay answers yet. Paddock keeps trying others: see Settings ▸ Relays. If it lasts, check that the phone is online.	Zatím neodpovídá žádný převaděč. Paddock zkouší další: viz Nastavení ▸ Převaděče. Pokud to trvá, zkontrolujte, zda je telefon online.
+A group you lead. Your riders join by scanning its code.	Skupina, kterou vedete. Vaši jezdci se přidají naskenováním jejího kódu.
+Scan a QR code	Naskenovat QR kód
+Point the camera at the room's code on another rider's phone.	Namiřte fotoaparát na kód místnosti v telefonu jiného jezdce.
+Paste a link	Vložit odkaz
+Use a room link a rider sent you in a message.	Použijte odkaz na místnost, který vám jezdec poslal ve zprávě.
+Paddock could not start.	Paddock se nepodařilo spustit.
+Privacy & how it works	Soukromí a jak to funguje
+What is shared, with whom, and what the relay sees	Co se sdílí, s kým a co vidí převaděč
+Riding with %1$s	Jízda s místností %1$s
+1 new message	1 nová zpráva
+%1$s new messages	Nové zprávy: %1$s
+Your position goes to this room every 10 s. Tap to open it.	Vaše poloha jde do této místnosti každých 10 s. Klepnutím ji otevřete.
+You	Vy
+Your rooms	Vaše místnosti
+No rooms yet	Zatím žádné místnosti
+A room is a group you ride with again and again: your Sunday group, track days, a trip to the mountains. Create one and invite your riders, or join one with its QR code. Rooms keep their chat and stay on this phone until you leave them.	Místnost je skupina, se kterou jezdíte znovu a znovu: vaše nedělní skupina, dny na okruhu, výlet do hor. Vytvořte si ji a pozvěte své jezdce, nebo se přidejte k existující pomocí jejího QR kódu. Místnosti si uchovávají svůj chat a zůstávají v tomto telefonu, dokud je neopustíte.
+Rooms you lead	Místnosti, které vedete
+Rooms you joined	Místnosti, ke kterým jste se přidali
+Messages sent while you were away wait, encrypted, in a public mailbox. They arrive when you open Paddock.	Zprávy odeslané během vaší nepřítomnosti čekají zašifrované ve veřejné poštovní schránce. Dorazí, až otevřete Paddock.
+Riding	Na jízdě
+Joining…	Přidávání…
+No bike added	Žádný motocykl
+Private · end-to-end encrypted	Soukromé · koncově šifrováno
+Disconnect	Odpojit
+You are disconnected	Jste odpojeni
+Paddock does not connect, not even when MOTO-HUB starts, until you tap Connect. Your rooms are kept.	Paddock se nepřipojí, ani když se spustí MOTO-HUB, dokud neklepnete na Připojit. Vaše místnosti zůstanou zachovány.
+Connect	Připojit
+Disconnected	Odpojeno
+Relay online · %1$s	Převaděč online · %1$s
+Relay offline	Převaděč offline
+Relay offline · %1$s	Převaděč offline · %1$s
+Not started	Nespuštěno
+Starting…	Spouštění…
+Getting Paddock ready	Příprava modulu Paddock
+Paddock starts its own encrypted connection on this phone. The first start takes a little longer.	Paddock v tomto telefonu spouští vlastní šifrované spojení. První spuštění trvá o něco déle.
+Getting ready	Příprava
+Restart MOTO-HUB to continue	Pro pokračování restartujte MOTO-HUB
+Paddock could not start	Paddock se nepodařilo spustit
+Restart MOTO-HUB	Restartovat MOTO-HUB
+Try again	Zkuste to znovu
+Back up my rider ID	Zálohovat moje ID jezdce
+This text is your rider ID	Tento text je vaše ID jezdce
+Move it, or get it back	Přeneste ho, nebo ho získejte zpět
+With it you can use your rider ID on a new phone, or get it back after a reset.	Díky němu můžete použít své ID jezdce v novém telefonu nebo ho získat zpět po resetu.
+Keep it like a password	Uchovejte ho jako heslo
+Anyone who has this text can act as you in Paddock. Keep it in a password manager, and never post it.	Kdokoli, kdo má tento text, může v modulu Paddock vystupovat jako vy. Uložte ho do správce hesel a nikdy ho nezveřejňujte.
+Already in MOTO-HUB's backup	Už je v záloze MOTO-HUB
+MOTO-HUB's own backup file (.mhb) contains your rider ID too.	Vlastní záložní soubor MOTO-HUB (.mhb) obsahuje také vaše ID jezdce.
+Show my rider ID	Zobrazit moje ID jezdce
+There is no rider ID on this phone yet. Paddock makes it the first time it starts.	V tomto telefonu zatím není žádné ID jezdce. Paddock ho vytvoří při prvním spuštění.
+Your rider ID	Vaše ID jezdce
+The spaces are only there to make it easier to read: Paddock ignores them when you restore.	Mezery jsou tu jen pro snazší čtení: Paddock je při obnovení ignoruje.
+Copy	Kopírovat
+Copied. Paste it somewhere safe, then clear your clipboard.	Zkopírováno. Vložte ho na bezpečné místo a pak vymažte schránku.
+Share	Sdílet
+Restore a rider ID	Obnovit ID jezdce
+Restore	Obnovit
+Bring back a saved rider ID	Vraťte uložené ID jezdce
+Paste the text you saved with Back up my rider ID. Paddock reads it on this phone and sends it nowhere.	Vložte text, který jste uložili pomocí Zálohovat moje ID jezdce. Paddock ho přečte v tomto telefonu a nikam ho neposílá.
+This replaces the rider ID on this phone, and removes from it the rooms of the old ID. The rooms themselves stay as they are for their other riders.	Tím nahradíte ID jezdce v tomto telefonu a odeberete z něj místnosti starého ID. Samotné místnosti zůstanou pro ostatní jezdce beze změny.
+Rider ID	ID jezdce
+Paste the rider ID text	Vložte text ID jezdce
+Paste	Vložit
+Then close MOTO-HUB completely and open it again: Paddock starts with the restored rider ID.	Pak MOTO-HUB úplně zavřete a znovu otevřete: Paddock se spustí s obnoveným ID jezdce.
+Next, you choose the name, colour and bike that riders see: they are not part of the rider ID.	Dále si zvolíte jméno, barvu a motocykl, které jezdci uvidí: nejsou součástí ID jezdce.
+Replace your rider ID?	Nahradit vaše ID jezdce?
+The rider ID on this phone is replaced by the one you pasted. Without a backup, the current one cannot be brought back, and you leave your rooms.	ID jezdce v tomto telefonu bude nahrazeno tím, které jste vložili. Bez zálohy současné ID nelze vrátit a opustíte své místnosti.
+Replace	Nahradit
+My Paddock rider ID	Moje ID jezdce Paddock
+Save your rider ID	Uložte své ID jezdce
+Your phone	Váš telefon
+holds your keys	drží vaše klíče
+Public relay	Veřejný převaděč
+passes it on, cannot read it	předává dál, nemůže číst
+A rider's phone	Telefon jezdce
+holds their keys	drží jeho klíče
+That's not a Paddock room code. Ask for the code on the room's Invite riders screen in Paddock.	To není kód místnosti Paddock. Požádejte o kód z obrazovky Pozvat jezdce dané místnosti v modulu Paddock.
+Paste a room link	Vložte odkaz na místnost
+Room link read. Joining…	Odkaz na místnost načten. Přidávání…
+Paddock is contacting the room's leader.	Paddock kontaktuje vedoucího místnosti.
+Join a room	Přidat se k místnosti
+Room code read. Joining…	Kód místnosti načten. Přidávání…
+This phone has no camera Paddock can use. Paste the room link instead.	Tento telefon nemá fotoaparát, který by Paddock mohl použít. Vložte místo toho odkaz na místnost.
+The camera could not start. Another app may be using it.	Fotoaparát se nepodařilo spustit. Možná ho používá jiná aplikace.
+Try the camera again	Zkusit fotoaparát znovu
+Starting the camera…	Spouštění fotoaparátu…
+Point the camera at the room's QR code.	Namiřte fotoaparát na QR kód místnosti.
+Paste a link instead	Raději vložit odkaz
+Ask a rider of the room to open Invite riders, tap Share link and send it to you. Copy the whole message and paste it here.	Požádejte jezdce z místnosti, aby otevřel Pozvat jezdce, klepl na Sdílet odkaz a poslal vám ho. Zkopírujte celou zprávu a vložte ji sem.
+Room link	Odkaz na místnost
+Join	Přidat se
+Allow the camera	Povolte fotoaparát
+Paddock uses the camera only to read the room's QR code. The picture is read on this phone, and it is never recorded or sent.	Paddock používá fotoaparát jen ke čtení QR kódu místnosti. Obraz se zpracuje v tomto telefonu a nikdy se nenahrává ani neodesílá.
+Allow camera	Povolit fotoaparát
+Open app settings	Otevřít nastavení aplikace
+If Android does not ask, open the app settings, tap Permissions, then Camera, and choose Allow only while using the app.	Pokud se Android nezeptá, otevřete nastavení aplikace, klepněte na Oprávnění, pak na Fotoaparát a zvolte Povolit jen při používání aplikace.
+Rider ID restored. Now choose how riders see you.	ID jezdce obnoveno. Nyní zvolte, jak vás jezdci uvidí.
+Rider ID restored.	ID jezdce obnoveno.
+Let calls ring like a phone call	Ať hovory zvoní jako telefonní hovor
+When a rider of your rooms calls you, Paddock rings your phone and shows the call on the whole screen, also when it is locked or in your pocket. Android blocks that for MOTO-HUB now, so a call would only be a small notification you may not see.\n\nTap Allow, then turn on full-screen notifications for MOTO-HUB.	Když vám zavolá jezdec z vašich místností, Paddock rozezvoní telefon a zobrazí hovor přes celou obrazovku, i když je zamčený nebo v kapse. Android to nyní pro MOTO-HUB blokuje, takže hovor by byl jen malým oznámením, kterého si nemusíte všimnout.\n\nKlepněte na Povolit a pak zapněte oznámení přes celou obrazovku pro MOTO-HUB.
+Allow	Povolit
+What post-quantum means	Co znamená postkvantové
+Messages, quick messages and positions in this room are sealed with the room's own key before Reticulum encrypts them again. The key travels only in the room's code and link, never through Reticulum: even a future quantum computer that breaks today's encryption finds a sealed message.\n\nSo the code is the room's password: show it and send the link only to your riders. Calls are not covered, and who talks to whom stays visible to the relays as before.	Zprávy, rychlé zprávy a polohy v této místnosti jsou zapečetěny vlastním klíčem místnosti dříve, než je Reticulum znovu zašifruje. Klíč putuje jen v kódu a odkazu místnosti, nikdy přes Reticulum: i budoucí kvantový počítač, který prolomí dnešní šifrování, najde zapečetěnou zprávu.\n\nKód je tedy heslem místnosti: ukazujte ho a posílejte odkaz jen svým jezdcům. Hovory chráněny nejsou a kdo s kým komunikuje, zůstává převaděčům viditelné jako dřív.
+Your rides stay between your riders	Vaše jízdy zůstávají mezi vašimi jezdci
+Paddock has no account. The riders' phones send each other end-to-end encrypted messages through a public Reticulum relay. MOTO-HUB's only part is a doorbell for riders whose app is in the background.	Paddock nemá žádný účet. Telefony jezdců si posílají koncově šifrované zprávy přes veřejný převaděč Reticulum. MOTO-HUB slouží jen jako zvonek pro jezdce, jejichž aplikace běží na pozadí.
+What is shared, and with whom	Co se sdílí a s kým
+Your name, colour and bike go only to the riders of your rooms, and a chat message only to the riders of its room. Your position goes only to the one room you ride with, every 10 seconds, and only from Start ride to Stop ride. Other rooms get nothing.	Vaše jméno, barva a motocykl jdou jen jezdcům vašich místností a zpráva v chatu jen jezdcům její místnosti. Vaše poloha jde jen do jedné místnosti, se kterou jedete, každých 10 sekund, a jen od „Zahájit jízdu“ do „Ukončit jízdu“. Ostatní místnosti nedostanou nic.
+What is kept, and where	Co se uchovává a kde
+On this phone: your rider ID, your profile, the relay you chose, and your rooms with their riders. A MOTO-HUB backup file (.mhb) you make includes your rider ID and your rooms' keys too: keep it like a password. When you leave a room or its leader deletes it, Paddock deletes it with its riders' names, bikes and positions; Reticulum's routing cache keeps only their Paddock addresses (random codes, no names) until you forget your rider ID.	V tomto telefonu: vaše ID jezdce, váš profil, zvolený převaděč a vaše místnosti s jejich jezdci. Záložní soubor MOTO-HUB (.mhb), který vytvoříte, obsahuje také vaše ID jezdce a klíče vašich místností: uchovejte ho jako heslo. Když místnost opustíte nebo ji její vedoucí smaže, Paddock ji smaže i se jmény, motocykly a polohami jejích jezdců; směrovací mezipaměť Reticulum uchovává jen jejich adresy Paddock (náhodné kódy, žádná jména), dokud nezapomenete své ID jezdce.
+The doorbell	Zvonek
+When a rider cannot be reached because MOTO-HUB is in the background on their phone, MOTO-HUB's push service asks Google to ring it: "a message", "a call" or "a rider asking to join", with a random room code. No names, no text, no positions, and it keeps nothing. Your phone's push code goes only to the riders of your rooms and, if you lead a room, into its QR code and link.	Když jezdce nelze zastihnout, protože MOTO-HUB v jeho telefonu běží na pozadí, push služba MOTO-HUB požádá službu Google, aby telefon rozezvonila: „zpráva“, „hovor“ nebo „jezdec žádá o přidání“, s náhodným kódem místnosti. Žádná jména, žádný text, žádné polohy a nic neuchovává. Push kód vašeho telefonu jde jen jezdcům vašich místností a, pokud nějakou místnost vedete, do jejího QR kódu a odkazu.
+What the relay sees	Co vidí převaděč
+The relay forwards encrypted messages that it cannot read: it never sees names, bikes or positions. Like any internet service, it does see your phone's IP address and that some traffic is flowing.	Převaděč předává šifrované zprávy, které nemůže číst: nikdy nevidí jména, motocykly ani polohy. Jako každá internetová služba ale vidí IP adresu vašeho telefonu a to, že probíhá nějaký provoz.
+Messages for riders who are offline	Zprávy pro jezdce, kteří jsou offline
+A chat message a rider could not receive straight away waits on a public propagation node, encrypted so that only that rider can read it. The node sees who it is for, its size and when it arrived, not the text. A route the leader shares from the NAV travels the same way.	Zpráva v chatu, kterou jezdec nemohl hned přijmout, čeká na veřejném propagačním uzlu, zašifrovaná tak, aby ji mohl přečíst jen tento jezdec. Uzel vidí, pro koho je, jak je velká a kdy dorazila, ne text. Stejnou cestou putuje i trasa, kterou vedoucí sdílí z NAV.
+Who can join	Kdo se může přidat
+Anyone who has a room's QR code or link can ask to join it, so show it only to the people you ride with. The leader's phone lets them in. The leader can delete the room at any time, and then the code stops working.	Kdokoli, kdo má QR kód nebo odkaz místnosti, může požádat o přidání, proto ho ukazujte jen lidem, se kterými jezdíte. Telefon vedoucího je pustí dovnitř. Vedoucí může místnost kdykoli smazat a kód pak přestane fungovat.
+A pair of keys made on this phone. The public key goes to your rooms, so riders know a message really comes from you. Paddock never sends the secret key anywhere: it leaves this phone only if you back it up yourself, in Settings, where Forget my rider ID also deletes it.	Pár klíčů vytvořený v tomto telefonu. Veřejný klíč jde do vašich místností, takže jezdci vědí, že zpráva opravdu pochází od vás. Paddock tajný klíč nikdy nikam neposílá: telefon opustí, jen pokud ho sami zálohujete v Nastavení, kde ho Zapomenout moje ID jezdce také smaže.
+The cryptography	Kryptografie
+Keys are agreed with X25519, messages are encrypted with AES-256 and signed with Ed25519: the cryptography of Reticulum and LXMF.\n\nIn a post-quantum room (the default) every message, quick message and position is first sealed with the room's own key (AES-256 with HMAC-SHA256). That key is made on the leader's phone and travels only in the room's code and link, never through Reticulum, so a future quantum computer that breaks X25519 still finds a sealed message. Calls are not sealed this way.	Klíče se dohadují pomocí X25519, zprávy se šifrují pomocí AES-256 a podepisují pomocí Ed25519: kryptografie Reticulum a LXMF.\n\nV postkvantové místnosti (výchozí) je každá zpráva, rychlá zpráva i poloha nejprve zapečetěna vlastním klíčem místnosti (AES-256 s HMAC-SHA256). Tento klíč vzniká v telefonu vedoucího a putuje jen v kódu a odkazu místnosti, nikdy přes Reticulum, takže budoucí kvantový počítač, který prolomí X25519, stále najde zapečetěnou zprávu. Hovory takto zapečetěny nejsou.
+Built on open source	Postaveno na open source
+Paddock builds on Reticulum and LXMF by Mark Qvist, and on Columba by torlando-tech. Thank you. Paddock itself is free software under the Mozilla Public License 2.0.	Paddock staví na projektech Reticulum a LXMF, jejichž autorem je Mark Qvist, a na projektu Columba od torlando-tech. Děkujeme. Samotný Paddock je svobodný software pod licencí Mozilla Public License 2.0.
+Edit profile	Upravit profil
+Save and continue	Uložit a pokračovat
+Save changes	Uložit změny
+Your name	Vaše jméno
+Your bike	Váš motocykl
+Name	Jméno
+Your first name or nickname	Vaše křestní jméno nebo přezdívka
+Shown to the riders of your rooms.	Zobrazuje se jezdcům vašich místností.
+Your colour on the map	Vaše barva na mapě
+Bike (optional)	Motocykl (nepovinné)
+Your rider ID is a pair of keys made on this phone.	Vaše ID jezdce je pár klíčů vytvořený v tomto telefonu.
+Paddock never sends the secret key anywhere; only you can back it up. There is no account: your name, colour and bike are sent only to the riders of your rooms, encrypted.	Paddock tajný klíč nikdy nikam neposílá; zálohovat ho můžete jen vy. Neexistuje žádný účet: vaše jméno, barva a motocykl se posílají šifrovaně jen jezdcům vašich místností.
+Colour	Barva
+%1$s, chosen	%1$s, vybráno
+One tap, sent to everyone in %1$s	Jedno klepnutí, odešle se všem v %1$s
+Emergency. Hold for 2 seconds to send it with your position.	Nouze. Podržením na 2 sekundy ji odešlete s vaší polohou.
+Emergency	Nouze
+Hold to send	Podržte pro odeslání
+Keep holding…	Držte dál…
+Hold 2 seconds · adds your position when the GPS has one	Podržte 2 sekundy · přidá polohu, pokud ji GPS má
+Relays	Převaděče
+Paddock reaches the other riders through public relays: computers on the internet that pass on messages they cannot read.	Paddock se k ostatním jezdcům dostává přes veřejné převaděče: počítače na internetu, které předávají zprávy, jež nemohou číst.
+It picks the fastest ones by itself.	Nejrychlejší si vybírá sám.
+You chose one relay below.	Níže jste zvolili jeden převaděč.
+Riders of a room also connect to the relays its leader shares in the room's code.	Jezdci místnosti se připojují také k převaděčům, které její vedoucí sdílí v kódu místnosti.
+Other relays	Další převaděče
+Connected · %1$s	Připojeno · %1$s
+Connecting…	Připojování…
+Not connected to any relay yet.	Zatím nepřipojeno k žádnému převaděči.
+Connected · shared by your room's leader	Připojeno · sdílel vedoucí vaší místnosti
+Connected · found on the network	Připojeno · nalezeno v síti
+Connected · one of the fastest from here	Připojeno · jeden z nejrychlejších odsud
+%1$s does not answer now. Paddock keeps trying.	%1$s teď neodpovídá. Paddock to dál zkouší.
+%1$s do not answer now. Paddock keeps trying.	%1$s teď neodpovídají. Paddock to dál zkouší.
+Other relays · %1$s	Další převaděče · %1$s
+Relays tell the network about themselves now and then. They appear here, and on the map, as Paddock hears of them.	Převaděče o sobě občas dávají síti vědět. Zobrazují se zde i na mapě, jakmile o nich Paddock uslyší.
+Paddock can switch to these by itself if the connected ones stop answering.	Paddock na ně může sám přepnout, pokud připojené přestanou odpovídat.
+Heard of recently	Nedávno zaslechnuté
+Not heard of for a day or more	Nezaslechnuté den či déle
+Use one relay of your own	Použít vlastní převaděč
+Relay (host:port)	Převaděč (host:port)
+Use only this relay	Použít jen tento převaděč
+Back to automatic	Zpět na automatiku
+%1$s from the next start of MOTO-HUB.	%1$s od příštího spuštění MOTO-HUB.
+Automatic	Automaticky
+near you	ve vašem okolí
+Rename room	Přejmenovat místnost
+Every rider in the room sees the new name.	Nový název uvidí každý jezdec v místnosti.
+Save name	Uložit název
+Post-quantum room	Postkvantová místnost
+Remove %1$s from %2$s?	Odebrat %1$s z %2$s?
+rider	jezdec
+The room disappears from their phone, and they stop getting its messages and positions. They can come back only with the room's code or link.	Místnost zmizí z jeho telefonu a přestane dostávat její zprávy a polohy. Vrátit se může jen s kódem nebo odkazem místnosti.
+Remove	Odebrat
+Ride with %1$s instead?	Jet raději s místností %1$s?
+You are riding with %1$s. Starting this ride stops sharing your position with %2$s: from now on it goes only to %3$s.	Jedete s místností %1$s. Zahájením této jízdy přestanete sdílet polohu s místností %2$s: od teď jde jen do místnosti %3$s.
+Start ride	Zahájit jízdu
+Delete %1$s for everyone?	Smazat %1$s pro všechny?
+The room disappears from every rider's phone, and its code stops working. This cannot be undone.	Místnost zmizí z telefonu každého jezdce a její kód přestane fungovat. Tuto akci nelze vrátit zpět.
+Delete room	Smazat místnost
+Leave %1$s?	Opustit %1$s?
+The room disappears from this phone and you stop receiving its riders' positions. To come back you need its code or link again, and the leader's phone must be online to let you in.	Místnost zmizí z tohoto telefonu a přestanete dostávat polohy jejích jezdců. Pro návrat budete znovu potřebovat její kód nebo odkaz a telefon vedoucího musí být online, aby vás pustil dovnitř.
+Leave room	Opustit místnost
+Asking to join	Žádost o přidání
+Asking the leader of %1$s to let you in…	Žádáme vedoucího místnosti %1$s o vpuštění…
+If the leader's MOTO-HUB is in the background, Paddock rings their phone. You can leave this screen or close MOTO-HUB: a notification tells you when you are in.	Pokud MOTO-HUB vedoucího běží na pozadí, Paddock rozezvoní jeho telefon. Tuto obrazovku můžete opustit nebo MOTO-HUB zavřít: oznámení vám dá vědět, až budete uvnitř.
+You lead this room	Tuto místnost vedete
+Member	Člen
+Led by %1$s	Vede %1$s
+Starting the ride…	Zahajování jízdy…
+Paddock starts sending your position to this room.	Paddock začíná posílat vaši polohu do této místnosti.
+Stopping the ride…	Ukončování jízdy…
+Your position stops going to this room.	Vaše poloha přestává jít do této místnosti.
+Riding with this room	Jízda s touto místností
+Your position is shared every 10 s, also when this page is closed.	Vaše poloha se sdílí každých 10 s, i když je tato stránka zavřená.
+Stop ride	Ukončit jízdu
+Start ride with this room	Zahájit jízdu s touto místností
+Your position goes only to this room, end-to-end encrypted, and only while you ride with it. Other rooms get nothing, and Paddock does not use the GPS when you are not riding.	Vaše poloha jde jen do této místnosti, koncově šifrovaná, a jen během jízdy s ní. Ostatní místnosti nedostanou nic a Paddock nepoužívá GPS, když nejedete.
+More	Více
+Invite riders	Pozvat jezdce
+Show the room's QR code or share its link	Zobrazit QR kód místnosti nebo sdílet odkaz
+Share the room's code. The leader's phone must be online to let them in.	Sdílejte kód místnosti. Telefon vedoucího musí být online, aby je pustil dovnitř.
+Riders	Jezdci
+The others appear here as they join.	Ostatní se zde zobrazí, jakmile se přidají.
+Show riders on the map	Zobrazit jezdce na mapě
+Riders appear on the NAV map, in the Paddock riders layer, when they ride with this room.	Jezdci se zobrazí na mapě NAV ve vrstvě Jezdci Paddock, když jedou s touto místností.
+Deleting the room…	Mazání místnosti…
+Telling every rider that the room is deleted.	Oznamujeme všem jezdcům, že místnost je smazána.
+Leaving the room…	Opouštění místnosti…
+Telling the leader that you are leaving.	Oznamujeme vedoucímu, že odcházíte.
+Delete room for everyone	Smazat místnost pro všechny
+Leader	Vedoucí
+Call %1$s	Zavolat %1$s
+Remove %1$s from the room	Odebrat %1$s z místnosti
+Sharing	Sdílení
+Not riding	Mimo jízdu
+Live	Živě
+Offline · gets messages later	Offline · zprávy dostane později
+Online	Online
+Last seen	Naposledy viděno
+%1$s min ago	před %1$s min
+%1$s h ago	před %1$s h
+%1$s days ago	před %1$s d
+Show this to your riders. Anyone with this code can join.	Ukažte to svým jezdcům. Kdokoli s tímto kódem se může přidat.
+Show this to a rider you want in the room. Anyone with this code can ask to join.	Ukažte to jezdci, kterého chcete v místnosti. Kdokoli s tímto kódem může požádat o přidání.
+Your phone lets them in, so it must be online when they scan.	Váš telefon je pustí dovnitř, proto musí být při skenování online.
+The leader lets them in, so the leader's phone must be online when they scan.	Vedoucí je pustí dovnitř, proto musí být telefon vedoucího při skenování online.
+The code carries the room key: keep it among your riders.	Kód nese klíč místnosti: nechte ho mezi svými jezdci.
+Share link	Sdílet odkaz
+For a rider who is not with you: send the link in a private message.	Pro jezdce, který s vámi není: pošlete odkaz soukromou zprávou.
+Chat	Chat
+%1$s new	Nové: %1$s
+No messages yet. Say hello, or send a quick message while you ride.	Zatím žádné zprávy. Pozdravte, nebo během jízdy pošlete rychlou zprávu.
+Your position stops when the phone is locked	Při zamčeném telefonu se vaše poloha zastaví
+Android gives MOTO-HUB your location only while the app is open. Allow location "All the time" so the room keeps seeing you with the phone in your pocket.	Android dává MOTO-HUB vaši polohu, jen když je aplikace otevřená. Povolte polohu „Povolit vždy“, aby vás místnost viděla i s telefonem v kapse.
+Allow all the time	Povolit vždy
+Route	Trasa
+Sending the route…	Odesílání trasy…
+Reading it from the NAV and sending it to the room.	Načítá se z NAV a odesílá do místnosti.
+shared with the room	sdíleno s místností
+from the leader	od vedoucího
+Share a route	Sdílet trasu
+Send one of your NAV routes to every rider	Pošlete jednu ze svých tras NAV všem jezdcům
+Share another route	Sdílet jinou trasu
+It replaces this one on every rider's phone	Nahradí tuto v telefonu každého jezdce
+Needs a newer Paddock to receive routes: %1$s	K přijímání tras je potřeba novější Paddock: %1$s
+Update MOTO-HUB SOLO to open this route in the NAV.	Aktualizujte MOTO-HUB SOLO, abyste tuto trasu otevřeli v NAV.
+Open in NAV	Otevřít v NAV
+Saved in your NAV routes in place of this room's earlier one. Start it from the NAV.	Uloženo do vašich tras NAV místo dřívější trasy této místnosti. Spusťte ji z NAV.
+Reading your NAV routes…	Načítání vašich tras NAV…
+No routes in the NAV yet. Plan one or import a GPX file in the NAV, then come back.	V NAV zatím nejsou žádné trasy. Naplánujte trasu nebo importujte soubor GPX v NAV a pak se vraťte.
+Share with %1$s?	Sdílet s %1$s?
+Every rider in the room gets "%1$s".	Každý jezdec v místnosti dostane „%1$s“.
+It replaces "%1$s".	Nahradí „%1$s“.
+Share route	Sdílet trasu
+The route on the NAV now	Aktuální trasa v NAV
+saved %1$s	uloženo %1$s
+Edit name, colour and bike	Upravit jméno, barvu a motocykl
+Keep it to move to a new phone, or to get it back after a reset	Uchovejte ho pro přechod na nový telefon nebo pro obnovu po resetu
+Replace this phone's rider ID with one you saved	Nahradit ID jezdce v tomto telefonu uloženým
+Your Paddock address: %1$s	Vaše adresa Paddock: %1$s
+Connection	Připojení
+Always on	Vždy zapnuto
+On: always reachable, uses more battery	Zapnuto: vždy k zastižení, více baterie
+Off: connected only when needed	Vypnuto: připojeno jen v případě potřeby
+Paddock stays connected to the relays all the time, also with the screen off and MOTO-HUB closed. Messages, room invites and calls reach you at once.\n\nPaddock is a decentralised network with no central server: to stay reachable your phone keeps its connections to the relays open, and the relays keep sending it news from the whole network. This uses battery every hour, also when you are not riding. Turn it off if your battery drops too fast.	Paddock zůstává k převaděčům připojený neustále, i při vypnuté obrazovce a zavřeném MOTO-HUB. Zprávy, pozvánky do místností a hovory k vám dorazí okamžitě.\n\nPaddock je decentralizovaná síť bez centrálního serveru: aby zůstal k zastižení, udržuje váš telefon otevřená spojení s převaděči a ty mu posílají novinky z celé sítě. To spotřebovává baterii každou hodinu, i když nejedete. Vypněte to, pokud se vám baterie vybíjí příliš rychle.
+Paddock connects to the relays only when it is needed: while you ride with a room, during a Paddock call, and while MOTO-HUB is on screen (and for one minute after you leave it). The rest of the time it uses almost no battery.\n\nMeanwhile a rider who writes, calls or asks to join your room rings your phone: tap the notification and the message, the call or the rider comes in.	Paddock se připojuje k převaděčům, jen když je to potřeba: během jízdy s místností, během hovoru Paddock a když je MOTO-HUB na obrazovce (a ještě minutu poté, co ho opustíte). Zbytek času nespotřebovává téměř žádnou baterii.\n\nMezitím jezdec, který píše, volá nebo žádá o přidání do vaší místnosti, rozezvoní váš telefon: klepněte na oznámení a zpráva, hovor nebo jezdec dorazí.
+Calls	Hovory
+Let calls light up the screen	Ať hovory rozsvítí obrazovku
+Android blocks it now. Tap, then allow full-screen notifications for MOTO-HUB	Android to nyní blokuje. Klepněte a povolte oznámení přes celou obrazovku pro MOTO-HUB
+on a map, and every relay heard of	na mapě a všechny zaslechnuté převaděče
+Start over	Začít znovu
+Forget my rider ID	Zapomenout moje ID jezdce
+Deletes your keys, your profile and any room from this phone.	Smaže vaše klíče, váš profil a všechny místnosti z tohoto telefonu.
+Available once Paddock has started.	Dostupné po spuštění modulu Paddock.
+Paddock · free software under the Mozilla Public License 2.0	Paddock · svobodný software pod licencí Mozilla Public License 2.0
+Forget your rider ID?	Zapomenout vaše ID jezdce?
+Paddock deletes your keys, your profile and your rooms from this phone. It tells the riders: rooms you lead close for them, and you leave the others. Riders it cannot reach before you close MOTO-HUB keep the room. This cannot be undone. Then close MOTO-HUB completely and open it again to make a new rider ID.	Paddock smaže z tohoto telefonu vaše klíče, váš profil a vaše místnosti. Oznámí to jezdcům: místnosti, které vedete, se pro ně zavřou a z ostatních odejdete. Jezdcům, které nezastihne před zavřením MOTO-HUB, místnost zůstane. Tuto akci nelze vrátit zpět. Pak MOTO-HUB úplně zavřete a znovu otevřete, abyste vytvořili nové ID jezdce.
+Forget rider ID	Zapomenout ID jezdce
+active just now	aktivní právě teď
+active %1$s min ago	aktivní před %1$s min
+active %1$s h ago	aktivní před %1$s h
+active yesterday	aktivní včera
+active %1$s days ago	aktivní před %1$s d
+You asked everyone to stop	Požádali jste všechny o zastavení
+%1$s asks everyone to stop	%1$s žádá všechny o zastavení
+You need fuel	Potřebujete palivo
+%1$s needs fuel	%1$s potřebuje palivo
+You asked to slow down	Požádali jste o zpomalení
+%1$s asks to slow down	%1$s žádá o zpomalení
+You asked the others to wait	Požádali jste ostatní, aby počkali
+%1$s asks you to wait	%1$s vás žádá, abyste počkali
+You asked for a photo stop	Požádali jste o zastávku na fotku
+%1$s wants a photo stop	%1$s chce zastávku na fotku
+You shared your spot	Sdíleli jste svou polohu
+%1$s shared their spot	%1$s sdílí svou polohu
+You sent an emergency	Odeslali jste nouzový signál
+%1$s needs help	%1$s potřebuje pomoc
+Yesterday	Včera
+Today	Dnes
+Ride together, privately.	Jezděte spolu, v soukromí.
+Keep a room for each group you ride with, and see each other on the NAV map while you ride.	Mějte místnost pro každou skupinu, se kterou jezdíte, a během jízdy se navzájem vidíte na mapě NAV.
+No account	Žádný účet
+No email, no phone number, no password. Your rider ID is made on this phone.	Žádný e-mail, žádné telefonní číslo, žádné heslo. Vaše ID jezdce vzniká v tomto telefonu.
+Phones talk to each other	Telefony spolu mluví přímo
+Messages go from phone to phone, encrypted. MOTO-HUB only rings a rider's phone when their app is asleep, and never sees names, messages or positions.	Zprávy jdou z telefonu do telefonu, šifrované. MOTO-HUB jen rozezvoní telefon jezdce, když jeho aplikace spí, a nikdy nevidí jména, zprávy ani polohy.
+Only the riders of your rooms can read your name and bike, and only the room you ride with sees where you are.	Vaše jméno a motocykl mohou číst jen jezdci vašich místností a kde jste, vidí jen místnost, se kterou jedete.
+A public community network	Veřejná komunitní síť
+Messages travel over Reticulum, an open network. Its relays pass on encrypted data they cannot read.	Zprávy putují přes Reticulum, otevřenou síť. Její převaděče předávají šifrovaná data, která nemohou číst.
+Make my rider ID	Vytvořit moje ID jezdce
+I already have a rider ID	ID jezdce už mám
+How it works	Jak to funguje
+Go to your Paddock	Přejít do Paddock
+Disconnected · open to connect	Odpojeno · otevřete pro připojení
+Create or join a room	Vytvořte místnost nebo se přidejte k existující
+1 room	1 místnost
+%1$s rooms	Místnosti: %1$s
+Standby	Pohotovost
+Connecting	Připojování
+Offline	Offline
+Paddock riders	Jezdci Paddock
+Paddock rooms	Místnosti Paddock
+Riders joining your Paddock rooms	Jezdci, kteří se přidávají k vašim místnostem Paddock
+Paddock messages	Zprávy Paddock
+Chat messages in your Paddock rooms	Zprávy chatu ve vašich místnostech Paddock
+%1$s unread	Nepřečtené: %1$s
+%1$s sent you a message. Open it to read it.	%1$s vám poslal(a) zprávu. Otevřete ji a přečtěte si ji.
+Paddock incoming calls	Příchozí hovory Paddock
+Rings when a rider of your Paddock rooms calls while MOTO-HUB is in the background	Zvoní, když volá jezdec z vašich místností Paddock, zatímco MOTO-HUB běží na pozadí
+%1$s is calling	%1$s volá
+Paddock · %1$s. Open to answer.	Paddock · %1$s. Otevřete a přijměte.
+Someone who is not in this room tried to ring you. Paddock ignored it.	Někdo, kdo není v této místnosti, se vás pokusil rozezvonit. Paddock to ignoroval.
+Paddock ignored rings	Ignorovaná zvonění Paddock
+Rings from riders who are no longer in your rooms	Zvonění od jezdců, kteří už nejsou ve vašich místnostech
+The call could not be answered.	Hovor se nepodařilo přijmout.
+Unknown message.	Neznámá zpráva.
+Paddock is not running.	Paddock neběží.
+Start a ride with a room in Paddock first.	Nejprve v modulu Paddock zahajte jízdu s místností.
+The room could not be created.	Místnost se nepodařilo vytvořit.
+That room code is not valid.	Tento kód místnosti není platný.
+The room could not be renamed.	Místnost se nepodařilo přejmenovat.
+The rider could not be removed.	Jezdce se nepodařilo odebrat.
+The message could not be sent.	Zprávu se nepodařilo odeslat.
+MOTO-HUB may not use the microphone. Allow it to call.	MOTO-HUB nesmí používat mikrofon. Povolte ho, abyste mohli volat.
+The call could not start.	Hovor se nepodařilo zahájit.
+This route is no longer in the NAV.	Tato trasa už v NAV není.
+The route could not be shared.	Trasu se nepodařilo sdílet.
+The route could not be opened.	Trasu se nepodařilo otevřít.
+MOTO-HUB could not open this route.	MOTO-HUB nemohl tuto trasu otevřít.
+The ride could not start.	Jízdu se nepodařilo zahájit.
+Paddock: riding with your room	Paddock: jízda s vaší místností
+Paddock: delivering your message	Paddock: doručování vaší zprávy
+Paddock: call in progress	Paddock: probíhá hovor
+MOTO-HUB may not use your location, so your position cannot be shared. Allow precise location for MOTO-HUB in Android settings.	MOTO-HUB nesmí používat vaši polohu, takže ji nelze sdílet. Povolte pro MOTO-HUB přesnou polohu v nastavení systému Android.
+Paddock room: %1$s	Místnost Paddock: %1$s
+Join my Paddock room "%1$s" in MOTO-HUB. Open Paddock, tap Join and paste this link:\n%2$s	Přidejte se k mé místnosti Paddock „%1$s“ v MOTO-HUB. Otevřete Paddock, klepněte na Přidat se a vložte tento odkaz:\n%2$s
+Share the room link	Sdílet odkaz na místnost
+No rider has shared a position yet. They appear on the NAV map as soon as they do.	Polohu zatím nesdílel žádný jezdec. Na mapě NAV se objeví, jakmile ji budou sdílet.
+That relay address is not valid.	Adresa převaděče není platná.
+That is not a rider ID. Paste the whole text you saved, nothing more.	Toto není ID jezdce. Vložte celý text, který jste uložili, nic víc.
+Paddock is still starting. Try again in a moment.	Paddock se stále spouští. Zkuste to za chvíli znovu.
+Something went wrong: %1$s	Něco se pokazilo: %1$s
+A ring for a room that is not on this phone. Paddock ignored it.	Zvonění pro místnost, která v tomto telefonu není. Paddock ho ignoroval.
+A rider is asking to join %1$s. Open Paddock to let them in.	Jezdec žádá o přidání do %1$s. Otevřete Paddock a pusťte ho dovnitř.
+Open Paddock and tap Connect	Otevřete Paddock a klepněte na Připojit
+Connects when you open Paddock	Připojí se, když otevřete Paddock
+Connects when you go to your Paddock	Připojí se, když přejdete do Paddock
+Not working	Nefunguje
+Connects again when you open MOTO-HUB	Znovu se připojí, když otevřete MOTO-HUB
+Reaching the relay	Spojování s převaděčem
+No room yet	Zatím žádná místnost
+Calling %1$s…	Volání: %1$s…
+In a call with %1$s	V hovoru: %1$s
+Paddock calls	Hovory Paddock
+Calls from riders in your Paddock rooms	Hovory od jezdců ve vašich místnostech Paddock
+Stop	Stop
+Fuel	Palivo
+Slow down	Zpomalte
+Wait for me	Počkejte na mě
+Photo stop	Zastávka na foto
+Share my spot	Sdílet polohu
+Orange	Oranžová
+Yellow	Žlutá
+Green	Zelená
+Sky blue	Nebesky modrá
+Blue	Modrá
+Purple	Fialová
+Pink	Růžová
+White	Bílá
+Unpacking Paddock (first time only)	Rozbalování modulu Paddock (jen poprvé)
+Starting the secure engine	Spouštění zabezpečeného jádra
+Connecting to the relay	Připojování k převaděči
+Paddock was updated or restarted while MOTO-HUB was running. Close MOTO-HUB completely and open it again.	Paddock byl aktualizován nebo restartován, zatímco MOTO-HUB běžel. MOTO-HUB úplně zavřete a znovu otevřete.
+Your rider ID is deleted. Close MOTO-HUB completely and open it again to make a new one.	Vaše ID jezdce je smazáno. MOTO-HUB úplně zavřete a znovu otevřete, abyste vytvořili nové.
+Rider ID restored. Close MOTO-HUB completely and open it again to use it.	ID jezdce obnoveno. Pro jeho použití MOTO-HUB úplně zavřete a znovu otevřete.
+Not started.	Nespuštěno.
+This room needs a newer Paddock: update it in Modules.	Tato místnost potřebuje novější Paddock: aktualizujte ho v části Moduly.
+This is not a Paddock room link.	Toto není odkaz na místnost Paddock.
+This is your own room.	Toto je vaše vlastní místnost.
+You are already in this room.	V této místnosti už jste.
+You are already in this room. Paddock now also uses its leader's relays.	V této místnosti už jste. Paddock nyní používá i převaděče jejího vedoucího.
+Only the leader can rename a room.	Místnost může přejmenovat jen vedoucí.
+This room is not ready yet.	Tato místnost ještě není připravena.
+This rider is not in the room.	Tento jezdec v místnosti není.
+This rider is not in the room any more.	Tento jezdec už v místnosti není.
+Write something first.	Nejprve něco napište.
+Unknown quick message.	Neznámá rychlá zpráva.
+Only the leader can remove a rider.	Jezdce může odebrat jen vedoucí.
+This route cannot be shared: it is empty, damaged or too long.	Tuto trasu nelze sdílet: je prázdná, poškozená nebo příliš dlouhá.
+Only the leader can share a route.	Trasu může sdílet jen vedoucí.
+This room has no route.	Tato místnost nemá trasu.
+You are already in a call.	Už máte hovor.
+This rider's key is not valid.	Klíč tohoto jezdce není platný.
+There is no call to answer.	Není žádný hovor k přijetí.
+The call was lost.	Hovor byl ztracen.
+Call declined.	Hovor odmítnut.
+Call ended.	Hovor ukončen.

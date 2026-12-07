@@ -1,0 +1,67 @@
+# Motion sensor, cs-CZ: English<TAB>translation, one per line
+Motion sensor	Senzor pohybu
+Live values from the sensor and its commands	Živé hodnoty ze senzoru a jeho příkazy
+SENSOR	SENZOR
+Status	Stav
+Device	Zařízení
+MOTO-HUB needs the Nearby devices permission to find the sensor.	MOTO-HUB potřebuje oprávnění Zařízení v okolí, aby senzor našel.
+Open MOTO-HUB's app settings	Otevřít nastavení aplikace MOTO-HUB
+Permissions ▸ Nearby devices ▸ Allow	Oprávnění ▸ Zařízení v okolí ▸ Povolit
+The sensor only shows itself while nothing else is connected to it. Close nRF Connect (or tap Disconnect there), make sure the ESP32 is powered, then tap Connect.	Senzor je vidět, jen když k němu není připojeno nic jiného. Zavřete nRF Connect (nebo tam klepněte na Disconnect), ověřte, že ESP32 má napájení, a pak klepněte na Připojit.
+Disconnect	Odpojit
+Connect	Připojit
+LIVE	ŽIVĚ
+Lean	Náklon
+Pitch	Klopení
+Acceleration / braking	Zrychlení / brzdění
+Sideways	Do strany
+Vertical	Svisle
+Heading	Směr
+LINK	SPOJENÍ
+Packets per second	Paketů za sekundu
+Received / lost	Přijato / ztraceno
+Sensor	Senzor
+No data from the sensor	Žádná data ze senzoru
+Fall alert	Upozornění na pád
+ALERT	POPLACH
+Watching	Hlídá
+No	Ne
+Packet version	Verze paketu
+Sensor clock	Hodiny senzoru
+COMMANDS	PŘÍKAZY
+Calibrate	Kalibrovat
+Bike upright and still. Zeroes lean, pitch and g-forces; also resets the statistics. %1$s	Motorka rovně a v klidu. Vynuluje náklon, klopení a g-síly; vynuluje také statistiky. %1$s
+Last: %1$s	Naposledy: %1$s
+Not calibrated yet: sideways g includes the box's tilt.	Zatím nekalibrováno: boční g zahrnuje náklon krabičky.
+Cancel the fall alert	Zrušit upozornění na pád
+Tells the sensor the rider is fine	Řekne senzoru, že jezdec je v pořádku
+Reset the statistics	Vynulovat statistiky
+Maximum lean and alert count back to zero	Maximální náklon a počet upozornění zpět na nulu
+Read the statistics	Přečíst statistiky
+Maximum lean each side, alerts, time on	Maximální náklon na každou stranu, upozornění, doba zapnutí
+RECENT EVENTS	NEDÁVNÉ UDÁLOSTI
+Nothing yet.	Zatím nic.
+Everything above is also in MOTO-HUB's diagnostics report.	Vše výše je také v diagnostickém hlášení MOTO-HUB.
+MOUNTING	MONTÁŽ
+If tilting the nose up shows "nose down", or leaning right shows "left", switch the matching row on.	Pokud zvednutí předku ukazuje "předek dolů" nebo náklon doprava ukazuje "vlevo", zapněte odpovídající řádek.
+Nose up reads as down	Předek nahoru se čte jako dolů
+On: pitch and acceleration are flipped	Zapnuto: klopení a zrychlení jsou obrácené
+Off	Vypnuto
+Right reads as left	Vpravo se čte jako vlevo
+On: lean and sideways are flipped	Zapnuto: náklon a boční směr jsou obrácené
+%1$s° right	%1$s° vpravo
+%1$s° left	%1$s° vlevo
+%1$s° nose up	%1$s° předek nahoru
+%1$s° nose down	%1$s° předek dolů
+Bluetooth scan failed (%1$s)	Vyhledávání Bluetooth selhalo (%1$s)
+Disconnected (status %1$s)	Odpojeno (stav %1$s)
+Not connected	Nepřipojeno
+Nearby devices permission missing	Chybí oprávnění Zařízení v okolí
+Bluetooth is off	Bluetooth je vypnutý
+Looking for the sensor…	Hledání senzoru…
+Calibrating: keep the bike upright and still…	Kalibrace: držte motorku rovně a v klidu…
+Connected	Připojeno
+Sensor not found	Senzor nenalezen
+Connecting…	Připojování…
+Reading the sensor's services…	Čtení služeb senzoru…
+Connected, but no packet characteristic: the firmware is older than V6	Připojeno, ale bez charakteristiky paketů: firmware je starší než V6

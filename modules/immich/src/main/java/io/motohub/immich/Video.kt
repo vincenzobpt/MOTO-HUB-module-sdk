@@ -109,10 +109,10 @@ internal class VideoPlayback(context: Context) {
 
             override fun onPlayerError(error: PlaybackException) {
                 problem = when (val code = (error.cause as? HttpDataSource.InvalidResponseCodeException)?.responseCode) {
-                    null -> "This video could not be played."
-                    401 -> "Immich refused the key."
-                    403 -> "The key may not play videos: give it asset.view in Immich."
-                    else -> "Immich answered $code."
+                    null -> tr("This video could not be played.")
+                    401 -> tr("Immich refused the key.")
+                    403 -> tr("The key may not play videos: give it asset.view in Immich.")
+                    else -> tr("Immich answered %1\$s.", code)
                 }
             }
         })
@@ -130,7 +130,7 @@ internal class VideoPlayback(context: Context) {
         val root = server.base
         val key = server.apiKey.trim()
         if (root == null || key.isEmpty() || key.any { it.code < 0x21 || it.code > 0x7E }) {
-            problem = "Check the address and the key in the module's settings."
+            problem = tr("Check the address and the key in the module's settings.")
             return
         }
         val http = DefaultHttpDataSource.Factory()
@@ -225,7 +225,7 @@ internal fun VideoBar(video: VideoPlayback, modifier: Modifier) {
             modifier = Modifier.weight(1f)
         )
         Txt(if (total > 0) clock(total) else "–:––", 14.sp, Color(0xCCFFFFFF), FontWeight.SemiBold, Modifier.padding(horizontal = 6.dp), 1)
-        GlassKey(if (video.muted) "Sound" else "Mute", video.muted) { video.mute() }
+        GlassKey(if (video.muted) tr("Sound") else tr("Mute"), video.muted) { video.mute() }
     }
 }
 

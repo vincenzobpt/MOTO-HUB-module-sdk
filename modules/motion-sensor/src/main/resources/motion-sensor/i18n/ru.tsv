@@ -1,0 +1,67 @@
+# Motion sensor, ru-RU: English<TAB>translation, one per line
+Motion sensor	Датчик движения
+Live values from the sensor and its commands	Показания датчика в реальном времени и его команды
+SENSOR	ДАТЧИК
+Status	Состояние
+Device	Устройство
+MOTO-HUB needs the Nearby devices permission to find the sensor.	MOTO-HUB нужно разрешение «Устройства поблизости», чтобы найти датчик.
+Open MOTO-HUB's app settings	Открыть настройки приложения MOTO-HUB
+Permissions ▸ Nearby devices ▸ Allow	Разрешения ▸ Устройства поблизости ▸ Разрешить
+The sensor only shows itself while nothing else is connected to it. Close nRF Connect (or tap Disconnect there), make sure the ESP32 is powered, then tap Connect.	Датчик виден, только пока к нему ничего не подключено. Закройте nRF Connect (или нажмите там Disconnect), убедитесь, что ESP32 получает питание, затем нажмите «Подключить».
+Disconnect	Отключить
+Connect	Подключить
+LIVE	В РЕАЛЬНОМ ВРЕМЕНИ
+Lean	Наклон
+Pitch	Тангаж
+Acceleration / braking	Ускорение / торможение
+Sideways	Вбок
+Vertical	Вертикально
+Heading	Курс
+LINK	СВЯЗЬ
+Packets per second	Пакетов в секунду
+Received / lost	Получено / потеряно
+Sensor	Датчик
+No data from the sensor	Нет данных от датчика
+Fall alert	Сигнал падения
+ALERT	ТРЕВОГА
+Watching	Наблюдение
+No	Нет
+Packet version	Версия пакета
+Sensor clock	Часы датчика
+COMMANDS	КОМАНДЫ
+Calibrate	Калибровать
+Bike upright and still. Zeroes lean, pitch and g-forces; also resets the statistics. %1$s	Мотоцикл ровно и неподвижно. Обнуляет наклон, тангаж и перегрузки; также сбрасывает статистику. %1$s
+Last: %1$s	Последняя: %1$s
+Not calibrated yet: sideways g includes the box's tilt.	Ещё не откалиброван: боковое g включает наклон корпуса.
+Cancel the fall alert	Отменить сигнал падения
+Tells the sensor the rider is fine	Сообщает датчику, что с райдером всё в порядке
+Reset the statistics	Сбросить статистику
+Maximum lean and alert count back to zero	Максимальный наклон и число тревог обнуляются
+Read the statistics	Прочитать статистику
+Maximum lean each side, alerts, time on	Максимальный наклон в каждую сторону, тревоги, время работы
+RECENT EVENTS	НЕДАВНИЕ СОБЫТИЯ
+Nothing yet.	Пока ничего.
+Everything above is also in MOTO-HUB's diagnostics report.	Всё, что выше, есть и в диагностическом отчёте MOTO-HUB.
+MOUNTING	УСТАНОВКА
+If tilting the nose up shows "nose down", or leaning right shows "left", switch the matching row on.	Если при подъёме носа показано "нос вниз" или при наклоне вправо показано "влево", включите соответствующую строку.
+Nose up reads as down	Нос вверх читается как вниз
+On: pitch and acceleration are flipped	Вкл: тангаж и ускорение инвертированы
+Off	Выкл
+Right reads as left	Вправо читается как влево
+On: lean and sideways are flipped	Вкл: наклон и боковое направление инвертированы
+%1$s° right	%1$s° вправо
+%1$s° left	%1$s° влево
+%1$s° nose up	%1$s° нос вверх
+%1$s° nose down	%1$s° нос вниз
+Bluetooth scan failed (%1$s)	Ошибка поиска Bluetooth (%1$s)
+Disconnected (status %1$s)	Отключено (статус %1$s)
+Not connected	Не подключено
+Nearby devices permission missing	Нет разрешения «Устройства поблизости»
+Bluetooth is off	Bluetooth выключен
+Looking for the sensor…	Поиск датчика…
+Calibrating: keep the bike upright and still…	Калибровка: держите мотоцикл ровно и неподвижно…
+Connected	Подключено
+Sensor not found	Датчик не найден
+Connecting…	Подключение…
+Reading the sensor's services…	Чтение сервисов датчика…
+Connected, but no packet characteristic: the firmware is older than V6	Подключено, но нет характеристики пакетов: прошивка старше V6

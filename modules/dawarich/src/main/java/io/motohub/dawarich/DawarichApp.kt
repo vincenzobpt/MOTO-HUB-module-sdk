@@ -29,13 +29,28 @@ import android.os.Looper
  */
 class DawarichApp(private val context: Context, private val log: (String) -> Unit) {
 
-    enum class Command(val runner: String, val done: String) {
-        START("app.dawarich.Dawarich.tasker.StartTrackingActionRunner", "Recording started"),
-        STOP("app.dawarich.Dawarich.tasker.StopTrackingActionRunner", "Recording stopped"),
-        UPLOAD("app.dawarich.Dawarich.tasker.UploadTrackActionRunner", "Upload started")
+    enum class Command(val runner: String) {
+        START("app.dawarich.Dawarich.tasker.StartTrackingActionRunner"),
+        STOP("app.dawarich.Dawarich.tasker.StopTrackingActionRunner"),
+        UPLOAD("app.dawarich.Dawarich.tasker.UploadTrackActionRunner");
+
+        // Getters, not constructor values: read in the rider's language when shown.
+        val done: String
+            get() = when (this) {
+                START -> tr("Recording started")
+                STOP -> tr("Recording stopped")
+                UPLOAD -> tr("Upload started")
+            }
+        val asked: String
+            get() = when (this) {
+                START -> tr("Asked: start…")
+                STOP -> tr("Asked: stop…")
+                UPLOAD -> tr("Asked: upload…")
+            }
     }
 
-    @Volatile var lastResult = "Nothing sent yet"
+    // Empty until the first command: the pages show "Nothing sent yet" in the rider's language.
+    @Volatile var lastResult = ""
     /** Called with the command and whether the app accepted it. */
     @Volatile var onResult: (Command, Boolean) -> Unit = { _, _ -> }
 
@@ -59,7 +74,7 @@ class DawarichApp(private val context: Context, private val log: (String) -> Uni
         try {
             context.startActivity(open)
         } catch (e: Exception) {
-            lastResult = "Could not open the Dawarich app: ${e.message}"
+            lastResult = tr("Could not open the Dawarich app: %1\$s", e.message)
         }
     }
 
@@ -84,7 +99,7 @@ class DawarichApp(private val context: Context, private val log: (String) -> Uni
                     try {
                         context.startService(run)
                     } catch (e: Exception) {
-                        lastResult = "The Dawarich app refused the command: ${e.message}"
+                        lastResult = tr("The Dawarich app refused the command: %1\$s", e.message)
                         unbind(command)
                     }
                 }
@@ -97,13 +112,13 @@ class DawarichApp(private val context: Context, private val log: (String) -> Uni
                 false
             }
             if (!bound) {
-                lastResult = "Could not reach the Dawarich app. Is it installed?"
+                lastResult = tr("Could not reach the Dawarich app. Is it installed?")
                 runCatching { context.unbindService(connection) }
                 return@post
             }
             bindings[command] = connection
             main.postDelayed({ unbind(command) }, HOLD_MS)
-            lastResult = "Asked: ${command.name.lowercase()}…"
+            lastResult = command.asked
             log("Dawarich app: sent ${command.name}")
         }
     }
@@ -169,9 +184,9 @@ internal fun describeError(variables: Bundle?): String =
         ?: describeErrorCode(variables?.getString("%err")?.toIntOrNull() ?: 0)
 
 internal fun describeErrorCode(code: Int): String = when (code) {
-    1001, 1002 -> "The Dawarich app has no location permission: open it and allow location all the time."
-    1003 -> "Android did not let the Dawarich app start recording in the background: open it once."
-    1007 -> "Automation is off in the Dawarich app: turn it on in its Settings > Android automation."
-    0 -> "The Dawarich app did not say why it refused."
-    else -> "The Dawarich app answered with error $code."
+    1001, 1002 -> tr("The Dawarich app has no location permission: open it and allow location all the time.")
+    1003 -> tr("Android did not let the Dawarich app start recording in the background: open it once.")
+    1007 -> tr("Automation is off in the Dawarich app: turn it on in its Settings > Android automation.")
+    0 -> tr("The Dawarich app did not say why it refused.")
+    else -> tr("The Dawarich app answered with error %1\$s.", code)
 }

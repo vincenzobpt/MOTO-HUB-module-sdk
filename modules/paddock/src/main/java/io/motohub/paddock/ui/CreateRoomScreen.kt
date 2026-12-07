@@ -59,10 +59,10 @@ internal fun CreateRoomScreen(controller: PaddockController, rooms: List<Room>, 
     }
 
     Page(
-        "Create a room", onBack,
+        tr("Create a room"), onBack,
         bottom = {
-            if (opening) WaitingRow("Creating the room…", "Your phone is creating the room and its QR code.")
-            else PrimaryButton("Create room", PI.FLAG, name.isNotBlank()) {
+            if (opening) WaitingRow(tr("Creating the room…"), tr("Your phone is creating the room and its QR code."))
+            else PrimaryButton(tr("Create room"), PI.FLAG, name.isNotBlank()) {
                 before = roomIds(rooms)
                 controller.createRoom(name.trim(), classic = !pq)
             }
@@ -72,12 +72,12 @@ internal fun CreateRoomScreen(controller: PaddockController, rooms: List<Room>, 
             PIcon(PI.FLAG, P.accent, 30.dp)
         }
         Spacer(Modifier.height(16.dp))
-        Txt("Name the group", Ty.TITLE, P.text)
-        Txt("A room is a group you ride with again and again. Every rider in it sees its name.", Ty.BODY, P.dim)
+        Txt(tr("Name the group"), Ty.TITLE, P.text)
+        Txt(tr("A room is a group you ride with again and again. Every rider in it sees its name."), Ty.BODY, P.dim)
         Spacer(Modifier.height(20.dp))
-        Field("Room name", name, { name = it }, "Sunday group", 40)
+        Field(tr("Room name"), name, { name = it }, tr("Sunday group"), 40)
         Spacer(Modifier.height(S.section))
-        SectionLabel("Protection")
+        SectionLabel(tr("Protection"))
         Card {
             Row(
                 Modifier.fillMaxWidth().heightIn(min = 72.dp)
@@ -88,10 +88,10 @@ internal fun CreateRoomScreen(controller: PaddockController, rooms: List<Room>, 
             ) {
                 if (pq) PqMark(32.dp) else PIcon(PI.LOCK, P.dim, 28.dp)
                 Column(Modifier.weight(1f)) {
-                    Txt(if (pq) "Post-quantum security activated" else "Classic room", Ty.BODY_STRONG, P.text, maxLines = 2)
+                    Txt(if (pq) tr("Post-quantum security activated") else tr("Classic room"), Ty.BODY_STRONG, P.text, maxLines = 2)
                     Txt(
-                        if (pq) "Every rider needs Paddock 0.5.26 or newer"
-                        else "Also older Paddocks can join, without the post-quantum seal",
+                        if (pq) tr("Every rider needs Paddock 0.5.26 or newer")
+                        else tr("Also older Paddocks can join, without the post-quantum seal"),
                         Ty.SMALL, P.dim, maxLines = 2
                     )
                 }
@@ -99,15 +99,15 @@ internal fun CreateRoomScreen(controller: PaddockController, rooms: List<Room>, 
             }
         }
         Txt(
-            "Turn it off only if a rider of the group cannot update Paddock.",
+            tr("Turn it off only if a rider of the group cannot update Paddock."),
             Ty.SMALL, P.dim, Modifier.padding(start = 4.dp, top = 10.dp)
         )
         Spacer(Modifier.height(S.section))
-        SectionLabel("What happens next")
+        SectionLabel(tr("What happens next"))
         Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
-            Step(1, "Your phone makes the room and its QR code.")
-            Step(2, "Your riders scan it with Paddock, and your phone lets them in. It must be online when they scan.")
-            Step(3, "The room stays on every rider's phone. When you ride together, tap Start ride: positions go to this room until you stop.")
+            Step(1, tr("Your phone makes the room and its QR code."))
+            Step(2, tr("Your riders scan it with Paddock, and your phone lets them in. It must be online when they scan."))
+            Step(3, tr("The room stays on every rider's phone. When you ride together, tap Start ride: positions go to this room until you stop."))
         }
     }
 }
@@ -126,4 +126,4 @@ internal fun Step(number: Int, text: String) {
 
 /** "Saturday group", after today. */
 private fun defaultRoomName(): String =
-    java.time.LocalDate.now().dayOfWeek.getDisplayName(java.time.format.TextStyle.FULL, Locale.ENGLISH) + " group"
+    tr("%1\$s group", java.time.LocalDate.now().dayOfWeek.getDisplayName(java.time.format.TextStyle.FULL, Locale.getDefault()))

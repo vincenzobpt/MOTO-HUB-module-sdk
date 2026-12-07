@@ -1,0 +1,117 @@
+# Immich module, ru-RU: English<TAB>translation, one per line
+Normal	Обычная
+Upside down	Вверх ногами
+Turned right	Повёрнута вправо
+Turned left	Повёрнута влево
+Mirrored (%1$s)	Отражена (%1$s)
+Immich photos	Фото Immich
+Your Immich server and its photos on the NAV map	Ваш сервер Immich и его фото на карте NAV
+Photo	Фото
+A photo from Immich	Фото из Immich
+Enter the address and the API key first.	Сначала введите адрес и API-ключ.
+The address must start with https://	Адрес должен начинаться с https://
+No answer.	Нет ответа.
+This address answers, but not as an Immich server.	Этот адрес отвечает, но не как сервер Immich.
+Not an Immich album.	Это не альбом Immich.
+Not an Immich photo.	Это не фото Immich.
+Could not save %1$s.	Не удалось сохранить %1$s.
+The key has characters a key cannot have.	В ключе есть символы, которых в ключе быть не может.
+Immich did not answer in time.	Immich не ответил вовремя.
+Immich is not reachable at %1$s.	Immich недоступен по адресу %1$s.
+Immich refused the key.	Immich отклонил ключ.
+The key is not allowed to do this; give it the permission in Immich.	У ключа нет права на это; выдайте ему разрешение в Immich.
+Immich does not know this address. Is it the one of the web page?	Immich не знает этот адрес. Это адрес веб-страницы?
+Immich answered %1$s.	Immich ответил %1$s.
+Asking Immich…	Запрос к Immich…
+Navigate here	Проложить маршрут сюда
+Preparing…	Подготовка…
+Share	Поделиться
+Open in Immich	Открыть в Immich
+Video	Видео
+Favourite	Избранное
+Live photo	Live Photo
+Panorama	Панорама
+Edited	Изменено
+Archived	В архиве
+In the trash	В корзине
+Where	Где
+Place	Место
+Coordinates	Координаты
+Position	Местоположение
+The photo carries none	В фото его нет
+Aperture	Диафрагма
+Shutter	Выдержка
+Focal length	Фокусное расстояние
+Camera	Камера
+People	Люди
+Albums	Альбомы
+Tags	Теги
+File	Файл
+Name	Имя
+Resolution	Разрешение
+Size	Размер
+Format	Формат
+Orientation	Ориентация
+Taken	Снято
+Uploaded	Загружено
+File changed	Файл изменён
+Owner	Владелец
+Visibility	Видимость
+On the server	На сервере
+Id	ID
+The map is not available	Карта недоступна
+Untitled	Без названия
+Immich did not list the albums.	Immich не вернул список альбомов.
+Favourites only	Только избранное
+The photos with a heart in Immich	Фото с сердечком в Immich
+When	Когда
+Any time	За всё время
+Last 12 months	Последние 12 месяцев
+Album	Альбом
+Any album	Любой альбом
+Close	Закрыть
+Choose	Выбрать
+Asking Immich for the albums…	Запрос альбомов у Immich…
+Server	Сервер
+Address	Адрес
+API key	API-ключ
+Paste the key made in Immich	Вставьте ключ, созданный в Immich
+Testing…	Проверка…
+Test connection	Проверить подключение
+The server accepts this key.	Сервер принимает этот ключ.
+Photos on the map	Фото на карте
+Every photo that carries a position becomes a pin on the NAV map; new ones come in by themselves. Switch them on or off there: Layers, Immich photos.	Каждое фото с местоположением становится меткой на карте NAV; новые появляются сами. Включайте или выключайте их там: Слои, Фото Immich.
+Downloading…	Скачивание…
+Download the photos	Скачать фото
+Update the photos	Обновить фото
+What the map shows	Что показывает карта
+On this phone	На этом телефоне
+Saved images	Сохранённые изображения
+%1$s of %2$s kept so photos open at once; the oldest go first	Сохранено %1$s из %2$s, чтобы фото открывались сразу; самые старые удаляются первыми
+Clear	Очистить
+The key	Ключ
+CONNECTED	ПОДКЛЮЧЕНО
+NOT CHECKED YET	ЕЩЁ НЕ ПРОВЕРЕНО
+NOT CONNECTED	НЕ ПОДКЛЮЧЕНО
+Your Immich	Ваш Immich
+Enter the address and the key below	Введите адрес и ключ ниже
+photos on the map	фото на карте
+of %1$s	из %1$s
+updated %1$s	обновлено %1$s
+Make it in Immich: Account settings, API keys, New API key. Give it these permissions:	Создайте его в Immich: Настройки аккаунта, API-ключи, Новый API-ключ. Дайте ему эти разрешения:
+MOTO-HUB only reads: it never changes your library. The key stays on this phone, sealed.	MOTO-HUB только читает: он никогда не меняет вашу библиотеку. Ключ остаётся на этом телефоне в зашифрованном виде.
+Hide	Скрыть
+Show	Показать
+Immich did not send the photo.	Immich не прислал фото.
+Check the address in the module's settings.	Проверьте адрес в настройках модуля.
+This phone has nothing to share with.	На этом телефоне нечем поделиться.
+This video could not be played.	Не удалось воспроизвести это видео.
+The key may not play videos: give it asset.view in Immich.	Ключу нельзя воспроизводить видео: выдайте ему asset.view в Immich.
+Check the address and the key in the module's settings.	Проверьте адрес и ключ в настройках модуля.
+Sound	Звук
+Mute	Без звука
+Tap a photo on the NAV map to open it here.	Нажмите на фото на карте NAV, чтобы открыть его здесь.
+Immich did not answer.	Immich не ответил.
+Photos here	Фото здесь
+%1$s photos taken here	Снято здесь фото: %1$s
+Loading…	Загрузка…

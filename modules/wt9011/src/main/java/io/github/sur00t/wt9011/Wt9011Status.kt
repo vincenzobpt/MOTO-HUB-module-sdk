@@ -20,14 +20,14 @@ internal class Wt9011Status : ModuleStatus {
     override val status: StateFlow<ModuleStatusState?> = state
 
     fun publish(snapshot: Wt9011Snapshot, fresh: Boolean, lean: String?) {
-        val battery = snapshot.batteryPercent?.let { "battery $it%" }
+        val battery = snapshot.batteryPercent?.let { tr("battery %1\$s%%", it) }
         val next = when {
             fresh -> ModuleStatusState(
-                ModuleStatusLevel.ACTIVE, "Connected",
+                ModuleStatusLevel.ACTIVE, tr("Connected"),
                 listOfNotNull(lean, battery).joinToString(" · ").ifBlank { null }
             )
-            snapshot.connected -> ModuleStatusState(ModuleStatusLevel.CONNECTING, "Waiting for data", battery)
-            else -> ModuleStatusState(ModuleStatusLevel.OFF, "Not connected", snapshot.deviceLabel?.let { "Last sensor: $it" })
+            snapshot.connected -> ModuleStatusState(ModuleStatusLevel.CONNECTING, tr("Waiting for data"), battery)
+            else -> ModuleStatusState(ModuleStatusLevel.OFF, tr("Not connected"), snapshot.deviceLabel?.let { tr("Last sensor: %1\$s", it) })
         }
         // Asked twice a second: only a change reaches the app.
         val now = state.value

@@ -14,6 +14,7 @@ import io.motohub.android.module.ModuleMapLayerPin
 import io.motohub.paddock.engine.Freshness
 import io.motohub.paddock.engine.Member
 import io.motohub.paddock.engine.PaddockController
+import io.motohub.paddock.ui.tr
 
 /**
  * The room's riders on the NAV map (contract 30), asked again every few seconds by an app at
@@ -25,7 +26,7 @@ internal class RidersLayer(
     private val featureId: String
 ) : ModuleMapLayer {
 
-    override val title = "Paddock riders"
+    override val title get() = tr("Paddock riders")
 
     override val refreshSeconds: Int get() = 5
 

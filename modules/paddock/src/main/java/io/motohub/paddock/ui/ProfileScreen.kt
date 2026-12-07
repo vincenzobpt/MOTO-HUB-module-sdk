@@ -49,9 +49,9 @@ internal fun ProfileScreen(current: Profile?, onSave: (Profile) -> Unit, onBack:
     val shown = riderColor(color)
 
     Page(
-        if (first) "Your rider ID" else "Edit profile", onBack,
+        if (first) tr("Your rider ID") else tr("Edit profile"), onBack,
         bottom = {
-            PrimaryButton(if (first) "Save and continue" else "Save changes", PI.CHECK, ready) {
+            PrimaryButton(if (first) tr("Save and continue") else tr("Save changes"), PI.CHECK, ready) {
                 onSave(Profile(name.trim(), color, bike.trim()))
             }
         }
@@ -59,27 +59,27 @@ internal fun ProfileScreen(current: Profile?, onSave: (Profile) -> Unit, onBack:
         // How the others will see me, updating as I type.
         Column(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             CallingRings(shown, Modifier.size(150.dp)) { Avatar(name.ifBlank { "?" }, shown, 88.dp) }
-            Txt(name.trim().ifEmpty { "Your name" }, Ty.TITLE, if (ready) P.text else P.faint, maxLines = 1)
-            Txt(bike.trim().ifEmpty { "Your bike" }, Ty.SMALL, P.dim, maxLines = 1)
+            Txt(name.trim().ifEmpty { tr("Your name") }, Ty.TITLE, if (ready) P.text else P.faint, maxLines = 1)
+            Txt(bike.trim().ifEmpty { tr("Your bike") }, Ty.SMALL, P.dim, maxLines = 1)
         }
         Spacer(Modifier.height(S.section))
-        Field("Name", name, { name = it }, "Your first name or nickname", 32)
-        Txt("Shown to the riders of your rooms.", Ty.SMALL, P.dim, Modifier.padding(start = 4.dp, top = 6.dp))
+        Field(tr("Name"), name, { name = it }, tr("Your first name or nickname"), 32)
+        Txt(tr("Shown to the riders of your rooms."), Ty.SMALL, P.dim, Modifier.padding(start = 4.dp, top = 6.dp))
         Spacer(Modifier.height(24.dp))
-        SectionLabel("Your colour on the map")
+        SectionLabel(tr("Your colour on the map"))
         ColorPicker(color) { color = it }
         Spacer(Modifier.height(24.dp))
-        Field("Bike (optional)", bike, { bike = it }, "CFMOTO 800MT Explore", 48)
+        Field(tr("Bike (optional)"), bike, { bike = it }, "CFMOTO 800MT Explore", 48)
         Spacer(Modifier.height(S.section))
         Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
             Box(Modifier.size(44.dp).clip(CircleShape).background(P.okSoft), contentAlignment = Alignment.Center) {
                 PIcon(PI.KEY, P.ok, 22.dp)
             }
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                Txt("Your rider ID is a pair of keys made on this phone.", Ty.BODY_STRONG, P.text)
+                Txt(tr("Your rider ID is a pair of keys made on this phone."), Ty.BODY_STRONG, P.text)
                 Txt(
-                    "Paddock never sends the secret key anywhere; only you can back it up. There is no account: your name, colour and bike " +
-                        "are sent only to the riders of your rooms, encrypted.",
+                    tr("Paddock never sends the secret key anywhere; only you can back it up. There is no account: your name, colour and bike " +
+                        "are sent only to the riders of your rooms, encrypted."),
                     Ty.SMALL, P.dim
                 )
             }
@@ -105,7 +105,10 @@ private fun ColorPicker(selected: String, onPick: (String) -> Unit) {
                                 Modifier.size(60.dp).clip(CircleShape)
                                     .border(2.5.dp, if (on) P.text else Color.Transparent, CircleShape)
                                     .clickable { onPick(hex) }
-                                    .semantics { contentDescription = (if (i < RiderColorNames.size) RiderColorNames[i] else "Colour") + if (on) ", chosen" else "" }
+                                    .semantics {
+                                        val colour = if (i < RiderColorNames.size) tr(RiderColorNames[i]) else tr("Colour")
+                                        contentDescription = if (on) tr("%1\$s, chosen", colour) else colour
+                                    }
                                     .padding(6.dp).clip(CircleShape).background(c),
                                 contentAlignment = Alignment.Center
                             ) {

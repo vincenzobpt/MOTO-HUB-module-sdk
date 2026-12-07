@@ -1,0 +1,67 @@
+# Motion sensor, th-TH: English<TAB>translation, one per line
+Motion sensor	เซ็นเซอร์การเคลื่อนไหว
+Live values from the sensor and its commands	ค่าสดจากเซ็นเซอร์และคำสั่งของมัน
+SENSOR	เซ็นเซอร์
+Status	สถานะ
+Device	อุปกรณ์
+MOTO-HUB needs the Nearby devices permission to find the sensor.	MOTO-HUB ต้องได้รับสิทธิ์อุปกรณ์ที่อยู่ใกล้เคียงเพื่อค้นหาเซ็นเซอร์
+Open MOTO-HUB's app settings	เปิดการตั้งค่าแอป MOTO-HUB
+Permissions ▸ Nearby devices ▸ Allow	สิทธิ์ ▸ อุปกรณ์ที่อยู่ใกล้เคียง ▸ อนุญาต
+The sensor only shows itself while nothing else is connected to it. Close nRF Connect (or tap Disconnect there), make sure the ESP32 is powered, then tap Connect.	เซ็นเซอร์จะแสดงตัวเฉพาะเมื่อไม่มีอุปกรณ์อื่นเชื่อมต่ออยู่ ปิด nRF Connect (หรือแตะ Disconnect ในแอปนั้น) ตรวจสอบว่า ESP32 มีไฟเลี้ยง แล้วแตะเชื่อมต่อ
+Disconnect	ยกเลิกการเชื่อมต่อ
+Connect	เชื่อมต่อ
+LIVE	สด
+Lean	มุมเอียง
+Pitch	มุมก้มเงย
+Acceleration / braking	เร่ง / เบรก
+Sideways	ด้านข้าง
+Vertical	แนวดิ่ง
+Heading	ทิศทาง
+LINK	การเชื่อมต่อ
+Packets per second	แพ็กเก็ตต่อวินาที
+Received / lost	ได้รับ / สูญหาย
+Sensor	เซ็นเซอร์
+No data from the sensor	ไม่มีข้อมูลจากเซ็นเซอร์
+Fall alert	แจ้งเตือนการล้ม
+ALERT	แจ้งเตือน
+Watching	กำลังเฝ้าดู
+No	ไม่
+Packet version	เวอร์ชันแพ็กเก็ต
+Sensor clock	นาฬิกาเซ็นเซอร์
+COMMANDS	คำสั่ง
+Calibrate	ปรับเทียบ
+Bike upright and still. Zeroes lean, pitch and g-forces; also resets the statistics. %1$s	ตั้งรถตรงและนิ่ง ตั้งค่ามุมเอียง มุมก้มเงย และแรง g เป็นศูนย์ และรีเซ็ตสถิติด้วย %1$s
+Last: %1$s	ล่าสุด: %1$s
+Not calibrated yet: sideways g includes the box's tilt.	ยังไม่ได้ปรับเทียบ: แรง g ด้านข้างรวมความเอียงของกล่องอยู่ด้วย
+Cancel the fall alert	ยกเลิกการแจ้งเตือนการล้ม
+Tells the sensor the rider is fine	บอกเซ็นเซอร์ว่าผู้ขี่ปลอดภัย
+Reset the statistics	รีเซ็ตสถิติ
+Maximum lean and alert count back to zero	มุมเอียงสูงสุดและจำนวนการแจ้งเตือนกลับเป็นศูนย์
+Read the statistics	อ่านสถิติ
+Maximum lean each side, alerts, time on	มุมเอียงสูงสุดแต่ละด้าน การแจ้งเตือน เวลาที่เปิด
+RECENT EVENTS	เหตุการณ์ล่าสุด
+Nothing yet.	ยังไม่มี
+Everything above is also in MOTO-HUB's diagnostics report.	ทุกอย่างด้านบนอยู่ในรายงานวินิจฉัยของ MOTO-HUB ด้วย
+MOUNTING	การติดตั้ง
+If tilting the nose up shows "nose down", or leaning right shows "left", switch the matching row on.	หากเงยหัวขึ้นแล้วแสดง "หัวทิ่ม" หรือเอียงขวาแล้วแสดง "ซ้าย" ให้เปิดแถวที่ตรงกัน
+Nose up reads as down	หัวเชิดอ่านเป็นหัวทิ่ม
+On: pitch and acceleration are flipped	เปิด: มุมก้มเงยและการเร่งกลับด้าน
+Off	ปิด
+Right reads as left	ขวาอ่านเป็นซ้าย
+On: lean and sideways are flipped	เปิด: มุมเอียงและด้านข้างกลับด้าน
+%1$s° right	%1$s° ขวา
+%1$s° left	%1$s° ซ้าย
+%1$s° nose up	%1$s° หัวเชิด
+%1$s° nose down	%1$s° หัวทิ่ม
+Bluetooth scan failed (%1$s)	สแกน Bluetooth ไม่สำเร็จ (%1$s)
+Disconnected (status %1$s)	ตัดการเชื่อมต่อแล้ว (สถานะ %1$s)
+Not connected	ไม่ได้เชื่อมต่อ
+Nearby devices permission missing	ไม่มีสิทธิ์อุปกรณ์ที่อยู่ใกล้เคียง
+Bluetooth is off	Bluetooth ปิดอยู่
+Looking for the sensor…	กำลังค้นหาเซ็นเซอร์…
+Calibrating: keep the bike upright and still…	กำลังปรับเทียบ: ตั้งรถตรงและนิ่ง…
+Connected	เชื่อมต่อแล้ว
+Sensor not found	ไม่พบเซ็นเซอร์
+Connecting…	กำลังเชื่อมต่อ…
+Reading the sensor's services…	กำลังอ่านบริการของเซ็นเซอร์…
+Connected, but no packet characteristic: the firmware is older than V6	เชื่อมต่อแล้ว แต่ไม่มีคุณลักษณะแพ็กเก็ต: เฟิร์มแวร์เก่ากว่า V6

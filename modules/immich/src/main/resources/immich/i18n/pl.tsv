@@ -1,0 +1,117 @@
+# Immich module, pl-PL: English<TAB>translation, one per line
+Normal	Normalna
+Upside down	Do góry nogami
+Turned right	Obrócona w prawo
+Turned left	Obrócona w lewo
+Mirrored (%1$s)	Odbita lustrzanie (%1$s)
+Immich photos	Zdjęcia z Immich
+Your Immich server and its photos on the NAV map	Twój serwer Immich i jego zdjęcia na mapie NAV
+Photo	Zdjęcie
+A photo from Immich	Zdjęcie z Immich
+Enter the address and the API key first.	Najpierw wpisz adres i klucz API.
+The address must start with https://	Adres musi zaczynać się od https://
+No answer.	Brak odpowiedzi.
+This address answers, but not as an Immich server.	Ten adres odpowiada, ale nie jak serwer Immich.
+Not an Immich album.	To nie jest album Immich.
+Not an Immich photo.	To nie jest zdjęcie Immich.
+Could not save %1$s.	Nie udało się zapisać %1$s.
+The key has characters a key cannot have.	Klucz zawiera znaki, których klucz nie może mieć.
+Immich did not answer in time.	Immich nie odpowiedział na czas.
+Immich is not reachable at %1$s.	Immich jest nieosiągalny pod adresem %1$s.
+Immich refused the key.	Immich odrzucił klucz.
+The key is not allowed to do this; give it the permission in Immich.	Klucz nie ma do tego uprawnień; nadaj mu je w Immich.
+Immich does not know this address. Is it the one of the web page?	Immich nie zna tego adresu. Czy to adres strony internetowej?
+Immich answered %1$s.	Immich odpowiedział: %1$s.
+Asking Immich…	Pytam Immich…
+Navigate here	Nawiguj tutaj
+Preparing…	Przygotowywanie…
+Share	Udostępnij
+Open in Immich	Otwórz w Immich
+Video	Wideo
+Favourite	Ulubione
+Live photo	Live Photo
+Panorama	Panorama
+Edited	Edytowane
+Archived	Zarchiwizowane
+In the trash	W koszu
+Where	Gdzie
+Place	Miejsce
+Coordinates	Współrzędne
+Position	Pozycja
+The photo carries none	Zdjęcie jej nie ma
+Aperture	Przysłona
+Shutter	Migawka
+Focal length	Ogniskowa
+Camera	Aparat
+People	Osoby
+Albums	Albumy
+Tags	Tagi
+File	Plik
+Name	Nazwa
+Resolution	Rozdzielczość
+Size	Rozmiar
+Format	Format
+Orientation	Orientacja
+Taken	Zrobione
+Uploaded	Przesłane
+File changed	Plik zmieniony
+Owner	Właściciel
+Visibility	Widoczność
+On the server	Na serwerze
+Id	ID
+The map is not available	Mapa jest niedostępna
+Untitled	Bez tytułu
+Immich did not list the albums.	Immich nie podał listy albumów.
+Favourites only	Tylko ulubione
+The photos with a heart in Immich	Zdjęcia z serduszkiem w Immich
+When	Kiedy
+Any time	Dowolny czas
+Last 12 months	Ostatnie 12 miesięcy
+Album	Album
+Any album	Dowolny album
+Close	Zamknij
+Choose	Wybierz
+Asking Immich for the albums…	Pytam Immich o albumy…
+Server	Serwer
+Address	Adres
+API key	Klucz API
+Paste the key made in Immich	Wklej klucz utworzony w Immich
+Testing…	Testowanie…
+Test connection	Testuj połączenie
+The server accepts this key.	Serwer akceptuje ten klucz.
+Photos on the map	Zdjęcia na mapie
+Every photo that carries a position becomes a pin on the NAV map; new ones come in by themselves. Switch them on or off there: Layers, Immich photos.	Każde zdjęcie z pozycją staje się pinezką na mapie NAV; nowe dochodzą same. Włączaj je lub wyłączaj tam: Warstwy, Zdjęcia z Immich.
+Downloading…	Pobieranie…
+Download the photos	Pobierz zdjęcia
+Update the photos	Zaktualizuj zdjęcia
+What the map shows	Co pokazuje mapa
+On this phone	Na tym telefonie
+Saved images	Zapisane obrazy
+%1$s of %2$s kept so photos open at once; the oldest go first	Zachowano %1$s z %2$s, by zdjęcia otwierały się od razu; najstarsze znikają pierwsze
+Clear	Wyczyść
+The key	Klucz
+CONNECTED	POŁĄCZONO
+NOT CHECKED YET	JESZCZE NIESPRAWDZONE
+NOT CONNECTED	NIEPOŁĄCZONO
+Your Immich	Twój Immich
+Enter the address and the key below	Wpisz poniżej adres i klucz
+photos on the map	zdjęcia na mapie
+of %1$s	z %1$s
+updated %1$s	zaktualizowano %1$s
+Make it in Immich: Account settings, API keys, New API key. Give it these permissions:	Utwórz go w Immich: Ustawienia konta, Klucze API, Nowy klucz API. Nadaj mu te uprawnienia:
+MOTO-HUB only reads: it never changes your library. The key stays on this phone, sealed.	MOTO-HUB tylko czyta: nigdy nie zmienia Twojej biblioteki. Klucz zostaje na tym telefonie, zaszyfrowany.
+Hide	Ukryj
+Show	Pokaż
+Immich did not send the photo.	Immich nie wysłał zdjęcia.
+Check the address in the module's settings.	Sprawdź adres w ustawieniach modułu.
+This phone has nothing to share with.	Ten telefon nie ma czym udostępnić.
+This video could not be played.	Nie udało się odtworzyć tego wideo.
+The key may not play videos: give it asset.view in Immich.	Klucz nie może odtwarzać wideo: nadaj mu asset.view w Immich.
+Check the address and the key in the module's settings.	Sprawdź adres i klucz w ustawieniach modułu.
+Sound	Dźwięk
+Mute	Wycisz
+Tap a photo on the NAV map to open it here.	Dotknij zdjęcia na mapie NAV, aby otworzyć je tutaj.
+Immich did not answer.	Immich nie odpowiedział.
+Photos here	Zdjęcia tutaj
+%1$s photos taken here	Zdjęcia zrobione tutaj: %1$s
+Loading…	Ładowanie…

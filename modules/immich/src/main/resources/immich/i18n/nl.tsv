@@ -1,0 +1,117 @@
+# Immich module, nl-NL: English<TAB>translation, one per line
+Normal	Normaal
+Upside down	Ondersteboven
+Turned right	Naar rechts gedraaid
+Turned left	Naar links gedraaid
+Mirrored (%1$s)	Gespiegeld (%1$s)
+Immich photos	Immich-foto's
+Your Immich server and its photos on the NAV map	Je Immich-server en zijn foto's op de NAV-kaart
+Photo	Foto
+A photo from Immich	Een foto uit Immich
+Enter the address and the API key first.	Vul eerst het adres en de API-sleutel in.
+The address must start with https://	Het adres moet beginnen met https://
+No answer.	Geen antwoord.
+This address answers, but not as an Immich server.	Dit adres antwoordt, maar niet als een Immich-server.
+Not an Immich album.	Geen Immich-album.
+Not an Immich photo.	Geen Immich-foto.
+Could not save %1$s.	Kan %1$s niet opslaan.
+The key has characters a key cannot have.	De sleutel bevat tekens die een sleutel niet kan hebben.
+Immich did not answer in time.	Immich antwoordde niet op tijd.
+Immich is not reachable at %1$s.	Immich is niet bereikbaar op %1$s.
+Immich refused the key.	Immich weigerde de sleutel.
+The key is not allowed to do this; give it the permission in Immich.	De sleutel mag dit niet; geef hem de machtiging in Immich.
+Immich does not know this address. Is it the one of the web page?	Immich kent dit adres niet. Is het dat van de webpagina?
+Immich answered %1$s.	Immich antwoordde %1$s.
+Asking Immich…	Immich wordt gevraagd…
+Navigate here	Hierheen navigeren
+Preparing…	Voorbereiden…
+Share	Delen
+Open in Immich	Openen in Immich
+Video	Video
+Favourite	Favoriet
+Live photo	Live Photo
+Panorama	Panorama
+Edited	Bewerkt
+Archived	Gearchiveerd
+In the trash	In de prullenbak
+Where	Waar
+Place	Plaats
+Coordinates	Coördinaten
+Position	Positie
+The photo carries none	De foto heeft er geen
+Aperture	Diafragma
+Shutter	Sluiter
+Focal length	Brandpuntsafstand
+Camera	Camera
+People	Personen
+Albums	Albums
+Tags	Tags
+File	Bestand
+Name	Naam
+Resolution	Resolutie
+Size	Grootte
+Format	Formaat
+Orientation	Oriëntatie
+Taken	Gemaakt
+Uploaded	Geüpload
+File changed	Bestand gewijzigd
+Owner	Eigenaar
+Visibility	Zichtbaarheid
+On the server	Op de server
+Id	ID
+The map is not available	De kaart is niet beschikbaar
+Untitled	Naamloos
+Immich did not list the albums.	Immich gaf de albums niet.
+Favourites only	Alleen favorieten
+The photos with a heart in Immich	De foto's met een hartje in Immich
+When	Wanneer
+Any time	Altijd
+Last 12 months	Afgelopen 12 maanden
+Album	Album
+Any album	Elk album
+Close	Sluiten
+Choose	Kiezen
+Asking Immich for the albums…	Immich wordt om de albums gevraagd…
+Server	Server
+Address	Adres
+API key	API-sleutel
+Paste the key made in Immich	Plak de sleutel die je in Immich hebt gemaakt
+Testing…	Testen…
+Test connection	Verbinding testen
+The server accepts this key.	De server accepteert deze sleutel.
+Photos on the map	Foto's op de kaart
+Every photo that carries a position becomes a pin on the NAV map; new ones come in by themselves. Switch them on or off there: Layers, Immich photos.	Elke foto met een positie wordt een speld op de NAV-kaart; nieuwe komen er vanzelf bij. Zet ze daar aan of uit: Lagen, Immich-foto's.
+Downloading…	Downloaden…
+Download the photos	Foto's downloaden
+Update the photos	Foto's bijwerken
+What the map shows	Wat de kaart toont
+On this phone	Op deze telefoon
+Saved images	Opgeslagen afbeeldingen
+%1$s of %2$s kept so photos open at once; the oldest go first	%1$s van %2$s bewaard zodat foto's meteen openen; de oudste gaan eerst
+Clear	Wissen
+The key	De sleutel
+CONNECTED	VERBONDEN
+NOT CHECKED YET	NOG NIET GECONTROLEERD
+NOT CONNECTED	NIET VERBONDEN
+Your Immich	Je Immich
+Enter the address and the key below	Vul hieronder het adres en de sleutel in
+photos on the map	foto's op de kaart
+of %1$s	van %1$s
+updated %1$s	bijgewerkt %1$s
+Make it in Immich: Account settings, API keys, New API key. Give it these permissions:	Maak hem in Immich: Accountinstellingen, API-sleutels, Nieuwe API-sleutel. Geef hem deze machtigingen:
+MOTO-HUB only reads: it never changes your library. The key stays on this phone, sealed.	MOTO-HUB leest alleen: het wijzigt nooit je bibliotheek. De sleutel blijft versleuteld op deze telefoon.
+Hide	Verbergen
+Show	Tonen
+Immich did not send the photo.	Immich stuurde de foto niet.
+Check the address in the module's settings.	Controleer het adres in de instellingen van de module.
+This phone has nothing to share with.	Deze telefoon heeft niets om mee te delen.
+This video could not be played.	Deze video kon niet worden afgespeeld.
+The key may not play videos: give it asset.view in Immich.	De sleutel mag geen video's afspelen: geef hem asset.view in Immich.
+Check the address and the key in the module's settings.	Controleer het adres en de sleutel in de instellingen van de module.
+Sound	Geluid
+Mute	Dempen
+Tap a photo on the NAV map to open it here.	Tik op een foto op de NAV-kaart om hem hier te openen.
+Immich did not answer.	Immich antwoordde niet.
+Photos here	Foto's hier
+%1$s photos taken here	%1$s foto's hier gemaakt
+Loading…	Laden…

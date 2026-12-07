@@ -1,0 +1,117 @@
+# Immich module, fr-FR: English<TAB>translation, one per line
+Normal	Normale
+Upside down	À l'envers
+Turned right	Tournée à droite
+Turned left	Tournée à gauche
+Mirrored (%1$s)	En miroir (%1$s)
+Immich photos	Photos Immich
+Your Immich server and its photos on the NAV map	Votre serveur Immich et ses photos sur la carte NAV
+Photo	Photo
+A photo from Immich	Une photo d'Immich
+Enter the address and the API key first.	Saisissez d'abord l'adresse et la clé API.
+The address must start with https://	L'adresse doit commencer par https://
+No answer.	Aucune réponse.
+This address answers, but not as an Immich server.	Cette adresse répond, mais pas comme un serveur Immich.
+Not an Immich album.	Ce n'est pas un album Immich.
+Not an Immich photo.	Ce n'est pas une photo Immich.
+Could not save %1$s.	Impossible d'enregistrer %1$s.
+The key has characters a key cannot have.	La clé contient des caractères qu'une clé ne peut pas avoir.
+Immich did not answer in time.	Immich n'a pas répondu à temps.
+Immich is not reachable at %1$s.	Immich est injoignable à %1$s.
+Immich refused the key.	Immich a refusé la clé.
+The key is not allowed to do this; give it the permission in Immich.	La clé n'a pas le droit de faire ceci ; donnez-lui l'autorisation dans Immich.
+Immich does not know this address. Is it the one of the web page?	Immich ne connaît pas cette adresse. Est-ce bien celle de la page web ?
+Immich answered %1$s.	Immich a répondu %1$s.
+Asking Immich…	Interrogation d'Immich…
+Navigate here	Naviguer jusqu'ici
+Preparing…	Préparation…
+Share	Partager
+Open in Immich	Ouvrir dans Immich
+Video	Vidéo
+Favourite	Favori
+Live photo	Live Photo
+Panorama	Panorama
+Edited	Modifiée
+Archived	Archivée
+In the trash	Dans la corbeille
+Where	Où
+Place	Lieu
+Coordinates	Coordonnées
+Position	Position
+The photo carries none	La photo n'en a pas
+Aperture	Ouverture
+Shutter	Obturateur
+Focal length	Focale
+Camera	Appareil
+People	Personnes
+Albums	Albums
+Tags	Tags
+File	Fichier
+Name	Nom
+Resolution	Résolution
+Size	Taille
+Format	Format
+Orientation	Orientation
+Taken	Prise
+Uploaded	Importée
+File changed	Fichier modifié
+Owner	Propriétaire
+Visibility	Visibilité
+On the server	Sur le serveur
+Id	ID
+The map is not available	La carte n'est pas disponible
+Untitled	Sans titre
+Immich did not list the albums.	Immich n'a pas listé les albums.
+Favourites only	Favoris uniquement
+The photos with a heart in Immich	Les photos avec un cœur dans Immich
+When	Quand
+Any time	Toutes les dates
+Last 12 months	12 derniers mois
+Album	Album
+Any album	Tous les albums
+Close	Fermer
+Choose	Choisir
+Asking Immich for the albums…	Demande des albums à Immich…
+Server	Serveur
+Address	Adresse
+API key	Clé API
+Paste the key made in Immich	Collez la clé créée dans Immich
+Testing…	Test…
+Test connection	Tester la connexion
+The server accepts this key.	Le serveur accepte cette clé.
+Photos on the map	Photos sur la carte
+Every photo that carries a position becomes a pin on the NAV map; new ones come in by themselves. Switch them on or off there: Layers, Immich photos.	Chaque photo qui porte une position devient une épingle sur la carte NAV ; les nouvelles arrivent d'elles-mêmes. Activez-les ou désactivez-les là-bas : Calques, Photos Immich.
+Downloading…	Téléchargement…
+Download the photos	Télécharger les photos
+Update the photos	Mettre à jour les photos
+What the map shows	Ce que montre la carte
+On this phone	Sur ce téléphone
+Saved images	Images enregistrées
+%1$s of %2$s kept so photos open at once; the oldest go first	%1$s sur %2$s conservés pour ouvrir les photos aussitôt ; les plus anciennes partent en premier
+Clear	Vider
+The key	La clé
+CONNECTED	CONNECTÉ
+NOT CHECKED YET	PAS ENCORE VÉRIFIÉ
+NOT CONNECTED	NON CONNECTÉ
+Your Immich	Votre Immich
+Enter the address and the key below	Saisissez l'adresse et la clé ci-dessous
+photos on the map	photos sur la carte
+of %1$s	sur %1$s
+updated %1$s	mis à jour %1$s
+Make it in Immich: Account settings, API keys, New API key. Give it these permissions:	Créez-la dans Immich : Paramètres du compte, Clés API, Nouvelle clé API. Donnez-lui ces autorisations :
+MOTO-HUB only reads: it never changes your library. The key stays on this phone, sealed.	MOTO-HUB ne fait que lire : il ne modifie jamais votre bibliothèque. La clé reste sur ce téléphone, chiffrée.
+Hide	Masquer
+Show	Afficher
+Immich did not send the photo.	Immich n'a pas envoyé la photo.
+Check the address in the module's settings.	Vérifiez l'adresse dans les réglages du module.
+This phone has nothing to share with.	Ce téléphone n'a rien avec quoi partager.
+This video could not be played.	Impossible de lire cette vidéo.
+The key may not play videos: give it asset.view in Immich.	La clé ne peut pas lire les vidéos : donnez-lui asset.view dans Immich.
+Check the address and the key in the module's settings.	Vérifiez l'adresse et la clé dans les réglages du module.
+Sound	Son
+Mute	Couper le son
+Tap a photo on the NAV map to open it here.	Touchez une photo sur la carte NAV pour l'ouvrir ici.
+Immich did not answer.	Immich n'a pas répondu.
+Photos here	Photos ici
+%1$s photos taken here	%1$s photos prises ici
+Loading…	Chargement…

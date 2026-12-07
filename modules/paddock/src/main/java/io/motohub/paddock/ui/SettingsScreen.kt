@@ -60,8 +60,8 @@ internal fun SettingsScreen(
     val running = state.stage == EngineStage.RUNNING
 
     Box(Modifier.fillMaxSize()) {
-        Page("Settings", onBack) {
-            SectionLabel("Your rider ID")
+        Page(tr("Settings"), onBack) {
+            SectionLabel(tr("Your rider ID"))
             if (profile != null) Card {
                 val color = riderColor(profile.color)
                 Row(
@@ -72,23 +72,23 @@ internal fun SettingsScreen(
                     Avatar(profile.name, color, 48.dp)
                     Column(Modifier.weight(1f)) {
                         Txt(profile.name, Ty.BODY_STRONG, P.text, maxLines = 1)
-                        Txt("Edit name, colour and bike", Ty.SMALL, P.dim, maxLines = 1)
+                        Txt(tr("Edit name, colour and bike"), Ty.SMALL, P.dim, maxLines = 1)
                     }
                     PIcon(PI.CHEVRON, P.faint, 18.dp)
                 }
             }
             Spacer(Modifier.height(12.dp))
             Card {
-                NavRow(PI.KEY, "Back up my rider ID", "Keep it to move to a new phone, or to get it back after a reset", onBackup)
+                NavRow(PI.KEY, tr("Back up my rider ID"), tr("Keep it to move to a new phone, or to get it back after a reset"), onBackup)
                 Hairline(start = 70.dp)
-                NavRow(PI.PASTE, "Restore a rider ID", "Replace this phone's rider ID with one you saved", onRestore)
+                NavRow(PI.PASTE, tr("Restore a rider ID"), tr("Replace this phone's rider ID with one you saved"), onRestore)
             }
             if (state.myHash.isNotEmpty()) {
-                Txt("Your Paddock address: ${grouped(state.myHash)}", Ty.SMALL, P.dim, Modifier.padding(start = 4.dp, top = 10.dp))
+                Txt(tr("Your Paddock address: %1\$s", grouped(state.myHash)), Ty.SMALL, P.dim, Modifier.padding(start = 4.dp, top = 10.dp))
             }
 
             Spacer(Modifier.height(S.section))
-            SectionLabel("Connection")
+            SectionLabel(tr("Connection"))
             val alwaysOn by controller.alwaysOn.collectAsState()
             Card {
                 Row(
@@ -99,22 +99,22 @@ internal fun SettingsScreen(
                     horizontalArrangement = Arrangement.spacedBy(14.dp)
                 ) {
                     Column(Modifier.weight(1f)) {
-                        Txt("Always on", Ty.BODY_STRONG, P.text, maxLines = 1)
-                        Txt(if (alwaysOn) "On: always reachable, uses more battery" else "Off: connected only when needed", Ty.SMALL, P.dim, maxLines = 2)
+                        Txt(tr("Always on"), Ty.BODY_STRONG, P.text, maxLines = 1)
+                        Txt(if (alwaysOn) tr("On: always reachable, uses more battery") else tr("Off: connected only when needed"), Ty.SMALL, P.dim, maxLines = 2)
                     }
                     OnOffSwitch(alwaysOn)
                 }
             }
             Txt(
-                if (alwaysOn) "Paddock stays connected to the relays all the time, also with the screen off and MOTO-HUB closed. " +
+                if (alwaysOn) tr("Paddock stays connected to the relays all the time, also with the screen off and MOTO-HUB closed. " +
                     "Messages, room invites and calls reach you at once.\n\n" +
                     "Paddock is a decentralised network with no central server: to stay reachable your phone keeps its " +
                     "connections to the relays open, and the relays keep sending it news from the whole network. " +
-                    "This uses battery every hour, also when you are not riding. Turn it off if your battery drops too fast."
-                else "Paddock connects to the relays only when it is needed: while you ride with a room, during a Paddock call, " +
+                    "This uses battery every hour, also when you are not riding. Turn it off if your battery drops too fast.")
+                else tr("Paddock connects to the relays only when it is needed: while you ride with a room, during a Paddock call, " +
                     "and while MOTO-HUB is on screen (and for one minute after you leave it). The rest of the time it uses almost no battery.\n\n" +
                     "Meanwhile a rider who writes, calls or asks to join your room rings your phone: tap the notification " +
-                    "and the message, the call or the rider comes in.",
+                    "and the message, the call or the rider comes in."),
                 Ty.SMALL, P.dim, Modifier.padding(start = 4.dp, top = 10.dp)
             )
 
@@ -126,9 +126,9 @@ internal fun SettingsScreen(
             if (!fullScreen) {
                 val context = androidx.compose.ui.platform.LocalContext.current
                 Spacer(Modifier.height(S.section))
-                SectionLabel("Calls")
+                SectionLabel(tr("Calls"))
                 Card {
-                    NavRow(PI.CALL, "Let calls light up the screen", "Android blocks it now. Tap, then allow full-screen notifications for MOTO-HUB") {
+                    NavRow(PI.CALL, tr("Let calls light up the screen"), tr("Android blocks it now. Tap, then allow full-screen notifications for MOTO-HUB")) {
                         runCatching {
                             context.startActivity(
                                 android.content.Intent(android.provider.Settings.ACTION_MANAGE_APP_USE_FULL_SCREEN_INTENT,
@@ -141,30 +141,30 @@ internal fun SettingsScreen(
             }
 
             Spacer(Modifier.height(S.section))
-            SectionLabel("Relays")
+            SectionLabel(tr("Relays"))
             Card {
-                NavRow(PI.RELAY, "Relays", state.node.ifEmpty { "Automatic" } + " · on a map, and every relay heard of", onRelays)
+                NavRow(PI.RELAY, tr("Relays"), (if (state.node.isEmpty()) tr("Automatic") else trEngine(state.node)) + " · " + tr("on a map, and every relay heard of"), onRelays)
             }
 
             Spacer(Modifier.height(S.section))
-            SectionLabel("Start over")
-            DangerButton("Forget my rider ID", PI.TRASH, filled = false, enabled = running) { forgetting = true }
+            SectionLabel(tr("Start over"))
+            DangerButton(tr("Forget my rider ID"), PI.TRASH, filled = false, enabled = running) { forgetting = true }
             Txt(
-                if (running) "Deletes your keys, your profile and any room from this phone."
-                else "Available once Paddock has started.",
+                if (running) tr("Deletes your keys, your profile and any room from this phone.")
+                else tr("Available once Paddock has started."),
                 Ty.SMALL, P.dim, Modifier.padding(start = 4.dp, top = 8.dp)
             )
 
             Spacer(Modifier.height(36.dp))
-            Txt("Paddock · free software under the Mozilla Public License 2.0", Ty.SMALL, P.faint, Modifier.fillMaxWidth(), align = TextAlign.Center)
+            Txt(tr("Paddock · free software under the Mozilla Public License 2.0"), Ty.SMALL, P.faint, Modifier.fillMaxWidth(), align = TextAlign.Center)
         }
         ConfirmSheet(
             forgetting, slot, PI.TRASH, danger = true,
-            title = "Forget your rider ID?",
-            body = "Paddock deletes your keys, your profile and your rooms from this phone. It tells the riders: rooms you " +
+            title = tr("Forget your rider ID?"),
+            body = tr("Paddock deletes your keys, your profile and your rooms from this phone. It tells the riders: rooms you " +
                 "lead close for them, and you leave the others. Riders it cannot reach before you close MOTO-HUB keep " +
-                "the room. This cannot be undone. Then close MOTO-HUB completely and open it again to make a new rider ID.",
-            confirm = "Forget rider ID",
+                "the room. This cannot be undone. Then close MOTO-HUB completely and open it again to make a new rider ID."),
+            confirm = tr("Forget rider ID"),
             onDismiss = { forgetting = false },
             onConfirm = { forgetting = false; controller.resetEverything() }
         )

@@ -63,7 +63,7 @@ internal fun HomeScreen(
     onDisconnect: () -> Unit = {},
     onConnect: () -> Unit = {}
 ) {
-    Page("Paddock", onBack, trailing = { RoundIconButton(PI.GEAR, "Settings", onSettings) }) {
+    Page("Paddock", onBack, trailing = { RoundIconButton(PI.GEAR, tr("Settings"), onSettings) }) {
         val riding = state.riding
         if (riding != null && state.stage == EngineStage.RUNNING) {
             RidingBanner(riding, state.myHash) { onRoom(riding.id) }
@@ -75,17 +75,17 @@ internal fun HomeScreen(
             EngineStage.RUNNING -> {
                 if (!state.online) {
                     WaitingRow(
-                        "Reaching the relays…",
-                        "No relay answers yet. Paddock keeps trying others: see Settings ▸ Relays. If it lasts, check that the phone is online."
+                        tr("Reaching the relays…"),
+                        tr("No relay answers yet. Paddock keeps trying others: see Settings ▸ Relays. If it lasts, check that the phone is online.")
                     )
                     Spacer(Modifier.height(S.gap))
                 }
-                ActionTile(PI.FLAG, "Create a room", "A group you lead. Your riders join by scanning its code.", primary = true, onClick = onOpenRoom)
+                ActionTile(PI.FLAG, tr("Create a room"), tr("A group you lead. Your riders join by scanning its code."), primary = true, onClick = onOpenRoom)
                 Spacer(Modifier.height(12.dp))
                 // Two ways in, side by side and the same height: neither hides behind the other.
                 Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    JoinTile(PI.SCAN, "Scan a QR code", "Point the camera at the room's code on another rider's phone.", Modifier.weight(1f), onScan)
-                    JoinTile(PI.LINK, "Paste a link", "Use a room link a rider sent you in a message.", Modifier.weight(1f), onPaste)
+                    JoinTile(PI.SCAN, tr("Scan a QR code"), tr("Point the camera at the room's code on another rider's phone."), Modifier.weight(1f), onScan)
+                    JoinTile(PI.LINK, tr("Paste a link"), tr("Use a room link a rider sent you in a message."), Modifier.weight(1f), onPaste)
                 }
                 Spacer(Modifier.height(S.section))
                 YourRooms(state.rooms, state.myHash, onRoom)
@@ -93,11 +93,11 @@ internal fun HomeScreen(
             EngineStage.STARTING, EngineStage.STOPPED -> StartingPanel(state.startStep)
             EngineStage.FAILED -> {
                 val context = androidx.compose.ui.platform.LocalContext.current
-                FailedPanel(state.error ?: "Paddock could not start.", onRetry) { onRestart(context) }
+                FailedPanel(state.error ?: tr("Paddock could not start."), onRetry) { onRestart(context) }
             }
         }
         Spacer(Modifier.height(S.section))
-        Card { NavRow(PI.SHIELD, "Privacy & how it works", "What is shared, with whom, and what the relay sees", onPrivacy) }
+        Card { NavRow(PI.SHIELD, tr("Privacy & how it works"), tr("What is shared, with whom, and what the relay sees"), onPrivacy) }
     }
 }
 
@@ -116,11 +116,11 @@ private fun RidingBanner(room: Room, myHash: String, onClick: () -> Unit) {
     ) {
         LiveDot(P.ok, 22.dp)
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-            Txt("Riding with ${room.name}", Ty.HEADING, MINT_TEXT, maxLines = 1)
+            Txt(tr("Riding with %1\$s", room.name), Ty.HEADING, MINT_TEXT, maxLines = 1)
             Txt(
                 if (room.unread > 0 && last != null)
-                    preview(last, myHash) + " · " + (if (room.unread == 1) "1 new message" else "${room.unread} new messages")
-                else "Your position goes to this room every 10 s. Tap to open it.",
+                    preview(last, myHash) + " · " + (if (room.unread == 1) tr("1 new message") else tr("%1\$s new messages", room.unread))
+                else tr("Your position goes to this room every 10 s. Tap to open it."),
                 Ty.SMALL, P.text2, maxLines = 2
             )
         }
@@ -132,7 +132,7 @@ private val MINT_TEXT get() = P.okText
 
 /** "Luca: Fuel", "You: Tyres booked for Saturday". */
 private fun preview(last: io.motohub.paddock.engine.LastMessage, myHash: String): String =
-    (if (last.fromHash == myHash) "You" else last.name) + ": " + last.text
+    (if (last.fromHash == myHash) tr("You") else last.name) + ": " + (if (last.quick) tr(last.text) else last.text)
 
 /** My rooms in two groups, led and joined, newest activity first (the engine's order). */
 @Composable
@@ -142,30 +142,30 @@ private fun YourRooms(rooms: List<Room>, myHash: String, onRoom: (String) -> Uni
     val led = ArrayList<Room>()
     val joined = ArrayList<Room>()
     for (r in rooms) if (r.iAmLeader) led.add(r) else joined.add(r)
-    Txt("Your rooms", Ty.TITLE, P.text, Modifier.padding(start = 4.dp, bottom = 14.dp))
+    Txt(tr("Your rooms"), Ty.TITLE, P.text, Modifier.padding(start = 4.dp, bottom = 14.dp))
     if (rooms.isEmpty()) {
         Row(Modifier.fillMaxWidth().padding(horizontal = 4.dp), horizontalArrangement = Arrangement.spacedBy(16.dp)) {
             Box(Modifier.size(52.dp).clip(RoundedCornerShape(16.dp)).background(P.surfaceHi), contentAlignment = Alignment.Center) {
                 PIcon(PI.USERS, P.dim, 28.dp)
             }
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                Txt("No rooms yet", Ty.BODY_STRONG, P.text)
+                Txt(tr("No rooms yet"), Ty.BODY_STRONG, P.text)
                 Txt(
-                    "A room is a group you ride with again and again: your Sunday group, track days, a trip to the " +
+                    tr("A room is a group you ride with again and again: your Sunday group, track days, a trip to the " +
                         "mountains. Create one and invite your riders, or join one with its QR code. Rooms keep their " +
-                        "chat and stay on this phone until you leave them.",
+                        "chat and stay on this phone until you leave them."),
                     Ty.SMALL, P.dim
                 )
             }
         }
     } else {
-        if (led.isNotEmpty()) RoomGroup("Rooms you lead", led, now, myHash, onRoom)
+        if (led.isNotEmpty()) RoomGroup(tr("Rooms you lead"), led, now, myHash, onRoom)
         if (led.isNotEmpty() && joined.isNotEmpty()) Spacer(Modifier.height(20.dp))
-        if (joined.isNotEmpty()) RoomGroup("Rooms you joined", joined, now, myHash, onRoom)
+        if (joined.isNotEmpty()) RoomGroup(tr("Rooms you joined"), joined, now, myHash, onRoom)
         Row(Modifier.fillMaxWidth().padding(start = 4.dp, end = 4.dp, top = 18.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             Box(Modifier.padding(top = 2.dp)) { PIcon(PI.MAILBOX, P.ok, 16.dp) }
             Txt(
-                "Messages sent while you were away wait, encrypted, in a public mailbox. They arrive when you open Paddock.",
+                tr("Messages sent while you were away wait, encrypted, in a public mailbox. They arrive when you open Paddock."),
                 Ty.SMALL, P.dim, Modifier.weight(1f)
             )
         }
@@ -209,14 +209,14 @@ private fun RoomRow(room: Room, now: Long, myHash: String, onClick: () -> Unit) 
                 Txt(room.name, Ty.HEADING, P.text, Modifier.weight(1f, fill = false), maxLines = 1)
                 if (room.pq) PqMark(18.dp)
                 when {
-                    room.riding -> Tag("Riding", P.ok, P.okSoft)
-                    room.phase == RoomPhase.JOINING -> Tag("Joining…", P.text2, P.surfaceHi)
+                    room.riding -> Tag(tr("Riding"), P.ok, P.okSoft)
+                    room.phase == RoomPhase.JOINING -> Tag(tr("Joining…"), P.text2, P.surfaceHi)
                 }
             }
             if (last != null) {
                 Txt(preview(last, myHash), if (unread) Ty.SMALL_STRONG else Ty.SMALL, if (unread) P.text else P.text2, maxLines = 1)
             } else {
-                val riders = if (room.members.size == 1) "1 rider" else "${room.members.size} riders"
+                val riders = if (room.members.size == 1) tr("1 rider") else tr("%1\$s riders", room.members.size)
                 val ago = activeAgo(now, room.lastActivity)
                 Txt(if (ago.isEmpty()) riders else "$riders · $ago", Ty.SMALL, P.dim, maxLines = 1)
             }
@@ -256,16 +256,16 @@ private fun RiderCard(profile: Profile, state: PaddockState, disconnected: Boole
             Avatar(profile.name, color, 64.dp)
             Column(Modifier.weight(1f)) {
                 Txt(profile.name, Ty.TITLE, P.text, maxLines = 1)
-                Txt(profile.bike.ifEmpty { "No bike added" }, Ty.SMALL, P.dim, maxLines = 1)
+                Txt(profile.bike.ifEmpty { tr("No bike added") }, Ty.SMALL, P.dim, maxLines = 1)
             }
         }
         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            Pill("Private · end-to-end encrypted", P.ok, P.okSoft) { PIcon(PI.LOCK, P.ok, 16.dp) }
+            Pill(tr("Private · end-to-end encrypted"), P.ok, P.okSoft) { PIcon(PI.LOCK, P.ok, 16.dp) }
             RelayPill(state, disconnected)
         }
         // The rider's own off switch: stays off, across MOTO-HUB restarts, until Connect.
         if (!disconnected && (state.stage == EngineStage.RUNNING || state.stage == EngineStage.STARTING)) {
-            SecondaryButton("Disconnect", PI.RELAY, modifier = Modifier.fillMaxWidth(), onClick = onDisconnect)
+            SecondaryButton(tr("Disconnect"), PI.RELAY, modifier = Modifier.fillMaxWidth(), onClick = onDisconnect)
         }
     }
 }
@@ -278,12 +278,12 @@ private fun DisconnectedPanel(onConnect: () -> Unit) {
         Modifier.fillMaxWidth().clip(RoundedCornerShape(S.cardRadius)).background(P.surface).padding(20.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
-        Txt("You are disconnected", Ty.HEADING, P.text)
+        Txt(tr("You are disconnected"), Ty.HEADING, P.text)
         Txt(
-            "Paddock does not connect, not even when MOTO-HUB starts, until you tap Connect. Your rooms are kept.",
+            tr("Paddock does not connect, not even when MOTO-HUB starts, until you tap Connect. Your rooms are kept."),
             Ty.SMALL, P.dim
         )
-        PrimaryButton("Connect", PI.RELAY, true, Modifier.fillMaxWidth(), onClick = onConnect)
+        PrimaryButton(tr("Connect"), PI.RELAY, true, Modifier.fillMaxWidth(), onClick = onConnect)
     }
 }
 
@@ -292,14 +292,14 @@ private fun DisconnectedPanel(onConnect: () -> Unit) {
 private fun RelayPill(state: PaddockState, disconnected: Boolean) {
     val host = relayHost(state.node)
     when {
-        disconnected -> Pill("Disconnected", P.text2, P.surfaceHi) { LiveDot(P.text2, 14.dp, pulse = false) }
+        disconnected -> Pill(tr("Disconnected"), P.text2, P.surfaceHi) { LiveDot(P.text2, 14.dp, pulse = false) }
         state.stage == EngineStage.RUNNING && state.online ->
-            Pill("Relay online · $host", P.ok, P.okSoft) { LiveDot(P.ok, 14.dp) }
+            Pill(tr("Relay online · %1\$s", trEngine(host)), P.ok, P.okSoft) { LiveDot(P.ok, 14.dp) }
         state.stage == EngineStage.RUNNING ->
-            Pill(if (host.isEmpty()) "Relay offline" else "Relay offline · $host", P.warn, P.warnSoft) { LiveDot(P.warn, 14.dp, pulse = false) }
+            Pill(if (host.isEmpty()) tr("Relay offline") else tr("Relay offline · %1\$s", trEngine(host)), P.warn, P.warnSoft) { LiveDot(P.warn, 14.dp, pulse = false) }
         state.stage == EngineStage.FAILED ->
-            Pill("Not started", P.warn, P.warnSoft) { LiveDot(P.warn, 14.dp, pulse = false) }
-        else -> Pill("Starting…", P.text2, P.surfaceHi) { Spinner(14.dp, P.text2) }
+            Pill(tr("Not started"), P.warn, P.warnSoft) { LiveDot(P.warn, 14.dp, pulse = false) }
+        else -> Pill(tr("Starting…"), P.text2, P.surfaceHi) { Spinner(14.dp, P.text2) }
     }
 }
 
@@ -363,12 +363,12 @@ private fun StartingPanel(step: String) {
         Modifier.fillMaxWidth().clip(RoundedCornerShape(S.cardRadius)).background(P.surface).padding(20.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
-        Txt("Getting Paddock ready", Ty.HEADING, P.text)
-        Txt("Paddock starts its own encrypted connection on this phone. The first start takes a little longer.", Ty.SMALL, P.dim)
+        Txt(tr("Getting Paddock ready"), Ty.HEADING, P.text)
+        Txt(tr("Paddock starts its own encrypted connection on this phone. The first start takes a little longer."), Ty.SMALL, P.dim)
         if (current < 0) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 Spinner(22.dp, P.accent)
-                Txt(step.ifEmpty { "Getting ready" } + "…", Ty.BODY_STRONG, P.text)
+                Txt((if (step.isEmpty()) tr("Getting ready") else trEngine(step)) + "…", Ty.BODY_STRONG, P.text)
             }
         } else {
             for (i in 0 until START_STEPS.size) {
@@ -383,7 +383,7 @@ private fun StartingPanel(step: String) {
                         }
                     }
                     Txt(
-                        START_STEPS[i] + if (i == current) "…" else "",
+                        tr(START_STEPS[i]) + if (i == current) "…" else "",
                         if (i == current) Ty.BODY_STRONG else Ty.BODY,
                         when { i < current -> P.dim; i == current -> P.text; else -> P.faint }
                     )
@@ -406,12 +406,12 @@ private fun FailedPanel(error: String, onRetry: () -> Unit, onRestart: () -> Uni
         // The engine's two "close MOTO-HUB and open it again" cases (a restored rider ID, a module
         // reloaded in-process): trying again here cannot help, only a restart of the app.
         val restart = error.contains("open it again")
-        Txt(if (restart) "Restart MOTO-HUB to continue" else "Paddock could not start", Ty.HEADING, P.text)
-        Txt(error, Ty.SMALL, P.text2)
+        Txt(if (restart) tr("Restart MOTO-HUB to continue") else tr("Paddock could not start"), Ty.HEADING, P.text)
+        Txt(trEngine(error), Ty.SMALL, P.text2)
         Spacer(Modifier.height(4.dp))
         // Swiping MOTO-HUB away does not end it (its foreground service brings it straight back),
         // so the restart is offered here rather than sent to Android's "Force stop".
-        if (restart) PrimaryButton("Restart MOTO-HUB", null, true, onClick = onRestart)
-        else PrimaryButton("Try again", null, true, onClick = onRetry)
+        if (restart) PrimaryButton(tr("Restart MOTO-HUB"), null, true, onClick = onRestart)
+        else PrimaryButton(tr("Try again"), null, true, onClick = onRetry)
     }
 }

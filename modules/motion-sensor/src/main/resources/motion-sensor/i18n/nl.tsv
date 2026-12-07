@@ -1,0 +1,67 @@
+# Motion sensor, nl-NL: English<TAB>translation, one per line
+Motion sensor	Bewegingssensor
+Live values from the sensor and its commands	Live-waarden van de sensor en zijn opdrachten
+SENSOR	SENSOR
+Status	Status
+Device	Apparaat
+MOTO-HUB needs the Nearby devices permission to find the sensor.	MOTO-HUB heeft de rechten voor Apparaten in de buurt nodig om de sensor te vinden.
+Open MOTO-HUB's app settings	App-instellingen van MOTO-HUB openen
+Permissions ▸ Nearby devices ▸ Allow	Rechten ▸ Apparaten in de buurt ▸ Toestaan
+The sensor only shows itself while nothing else is connected to it. Close nRF Connect (or tap Disconnect there), make sure the ESP32 is powered, then tap Connect.	De sensor is alleen zichtbaar als er niets anders mee verbonden is. Sluit nRF Connect (of tik daar op Disconnect), zorg dat de ESP32 stroom heeft en tik dan op Verbinden.
+Disconnect	Verbinding verbreken
+Connect	Verbinden
+LIVE	LIVE
+Lean	Hellingshoek
+Pitch	Stampen
+Acceleration / braking	Accelereren / remmen
+Sideways	Zijwaarts
+Vertical	Verticaal
+Heading	Koers
+LINK	VERBINDING
+Packets per second	Pakketten per seconde
+Received / lost	Ontvangen / verloren
+Sensor	Sensor
+No data from the sensor	Geen gegevens van de sensor
+Fall alert	Valalarm
+ALERT	ALARM
+Watching	Bewaakt
+No	Nee
+Packet version	Pakketversie
+Sensor clock	Sensorklok
+COMMANDS	OPDRACHTEN
+Calibrate	Kalibreren
+Bike upright and still. Zeroes lean, pitch and g-forces; also resets the statistics. %1$s	Motor rechtop en stil. Zet hellingshoek, stampen en g-krachten op nul; zet ook de statistieken terug. %1$s
+Last: %1$s	Laatste: %1$s
+Not calibrated yet: sideways g includes the box's tilt.	Nog niet gekalibreerd: de zijwaartse g bevat de kanteling van de behuizing.
+Cancel the fall alert	Valalarm annuleren
+Tells the sensor the rider is fine	Laat de sensor weten dat het goed gaat met de rijder
+Reset the statistics	Statistieken resetten
+Maximum lean and alert count back to zero	Maximale hellingshoek en aantal alarmen terug naar nul
+Read the statistics	Statistieken lezen
+Maximum lean each side, alerts, time on	Maximale hellingshoek per kant, alarmen, tijd aan
+RECENT EVENTS	RECENTE GEBEURTENISSEN
+Nothing yet.	Nog niets.
+Everything above is also in MOTO-HUB's diagnostics report.	Alles hierboven staat ook in het diagnoserapport van MOTO-HUB.
+MOUNTING	MONTAGE
+If tilting the nose up shows "nose down", or leaning right shows "left", switch the matching row on.	Als de neus omhoog "neus omlaag" toont, of rechts hellen "links" toont, zet dan de bijbehorende regel aan.
+Nose up reads as down	Neus omhoog leest als omlaag
+On: pitch and acceleration are flipped	Aan: stampen en accelereren zijn omgedraaid
+Off	Uit
+Right reads as left	Rechts leest als links
+On: lean and sideways are flipped	Aan: hellingshoek en zijwaarts zijn omgedraaid
+%1$s° right	%1$s° rechts
+%1$s° left	%1$s° links
+%1$s° nose up	%1$s° neus omhoog
+%1$s° nose down	%1$s° neus omlaag
+Bluetooth scan failed (%1$s)	Bluetooth-scan mislukt (%1$s)
+Disconnected (status %1$s)	Verbinding verbroken (status %1$s)
+Not connected	Niet verbonden
+Nearby devices permission missing	Rechten voor Apparaten in de buurt ontbreken
+Bluetooth is off	Bluetooth staat uit
+Looking for the sensor…	Sensor zoeken…
+Calibrating: keep the bike upright and still…	Kalibreren: houd de motor rechtop en stil…
+Connected	Verbonden
+Sensor not found	Sensor niet gevonden
+Connecting…	Verbinden…
+Reading the sensor's services…	Diensten van de sensor lezen…
+Connected, but no packet characteristic: the firmware is older than V6	Verbonden, maar zonder pakket-characteristic: de firmware is ouder dan V6

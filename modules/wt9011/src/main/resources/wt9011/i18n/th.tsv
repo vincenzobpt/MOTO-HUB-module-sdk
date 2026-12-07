@@ -1,0 +1,128 @@
+# WT9011 IMU, th-TH: English<TAB>translation, one per line
+Lean, g-forces and heading from a WitMotion WT9011DCL over Bluetooth LE.	มุมเอียง แรง g และทิศทาง จาก WitMotion WT9011DCL ผ่าน Bluetooth LE
+Lean %1$s° right · %2$s g	เอียง %1$s° ขวา · %2$s g
+Lean %1$s° left · %2$s g	เอียง %1$s° ซ้าย · %2$s g
+Lean %1$s°	เอียง %1$s°
+Reconnecting to the sensor…	กำลังเชื่อมต่อเซ็นเซอร์ใหม่…
+Looking for a WT sensor…	กำลังค้นหาเซ็นเซอร์ WT…
+Mount changed to %1$s, on edge.	เปลี่ยนการติดตั้งเป็น %1$s แบบตั้งขอบ
+Mount changed to %1$s, label up.	เปลี่ยนการติดตั้งเป็น %1$s ฉลากหงายขึ้น
+The old zero was cleared.	ล้างค่าศูนย์เดิมแล้ว
+Switching the sensor to the vertical installation direction…	กำลังเปลี่ยนเซ็นเซอร์เป็นทิศทางการติดตั้งแนวตั้ง…
+The installation direction is written on the next connection.	ทิศทางการติดตั้งจะถูกเขียนเมื่อเชื่อมต่อครั้งถัดไป
+Tap ZERO with the bike upright once it streams again.	แตะ ตั้งศูนย์ โดยตั้งรถตรง เมื่อเซ็นเซอร์ส่งข้อมูลอีกครั้ง
+Ride	การขี่
+Heading	ทิศทาง
+Forward	หน้า-หลัง
+Lateral	ด้านข้าง
+Vertical	แนวตั้ง
+Link	การเชื่อมต่อ
+Status	สถานะ
+Sensor	เซ็นเซอร์
+Frames	เฟรม
+%1$s per second	%1$s ต่อวินาที
+Last frame	เฟรมล่าสุด
+Frames received	เฟรมที่ได้รับ
+Reconnect	เชื่อมต่อใหม่
+Connect	เชื่อมต่อ
+Drop the link and look for the sensor again.	ตัดการเชื่อมต่อแล้วค้นหาเซ็นเซอร์อีกครั้ง
+Look for a WT sensor and subscribe.	ค้นหาเซ็นเซอร์ WT และสมัครรับข้อมูล
+Reconnecting…	กำลังเชื่อมต่อใหม่…
+Disconnect	ยกเลิกการเชื่อมต่อ
+Stop the link; nothing reconnects until Connect.	หยุดการเชื่อมต่อ จะไม่เชื่อมต่อใหม่จนกว่าจะแตะ เชื่อมต่อ
+Disconnected.	ยกเลิกการเชื่อมต่อแล้ว
+Forget this sensor	ลืมเซ็นเซอร์นี้
+Only %1$s is used. Tap to forget it, then tap Connect for the new sensor.	ใช้เฉพาะ %1$s แตะเพื่อลืม แล้วแตะ เชื่อมต่อ สำหรับเซ็นเซอร์ใหม่
+Zero and set-up	ค่าศูนย์และการตั้งค่า
+Clear zero	ล้างค่าศูนย์
+Throw the captured attitude away.	ทิ้งท่าทางที่บันทึกไว้
+Send set-up	ส่งการตั้งค่า
+Rewrite rate, bandwidth, 9-axis and installation direction.	เขียนอัตรา แบนด์วิดท์ 9 แกน และทิศทางการติดตั้งใหม่
+Write the set-up block now instead of waiting for the next connection.	เขียนชุดการตั้งค่าตอนนี้แทนที่จะรอการเชื่อมต่อครั้งถัดไป
+Power and health	พลังงานและสภาพ
+Battery	แบตเตอรี่
+Battery raw	แบตเตอรี่ (ค่าดิบ)
+Temperature	อุณหภูมิ
+Auto-connect	เชื่อมต่ออัตโนมัติ
+on	เปิด
+off	ปิด
+Recent	ล่าสุด
+Nothing yet.	ยังไม่มี
+CONNECT	เชื่อมต่อ
+ZERO	ตั้งศูนย์
+No sensor	ไม่มีเซ็นเซอร์
+Not zeroed — tap ZERO with the bike upright.	ยังไม่ตั้งศูนย์ — แตะ ตั้งศูนย์ โดยตั้งรถตรง
+Zeroed at lean %1$s°, pitch %2$s°.	ตั้งศูนย์ที่มุมเอียง %1$s° พิตช์ %2$s°
+MAX L	สูงสุด ซ
+PITCH	พิตช์
+MAX R	สูงสุด ข
+R	ข
+L	ซ
+ACCEL	เร่ง
+BRAKE	เบรก
+RESET PEAKS	รีเซ็ตค่าสูงสุด
+MOUNTING	การติดตั้ง
+Flat · label up	แนวราบ · ฉลากหงายขึ้น
+On edge · label face (+Y up, USB down)	ตั้งขอบ · ด้านฉลาก (+Y ขึ้น, USB ลง)
+Advanced	ขั้นสูง
+%1$s° magnetic	%1$s° แม่เหล็ก
+%1$s ms ago	%1$s ms ที่แล้ว
+%1$s s ago	%1$s วินาทีที่แล้ว
+Front	หน้า
+Right	ขวา
+Back	หลัง
+Left	ซ้าย
+%1$s · on edge	%1$s · ตั้งขอบ
+%1$s · Label up	%1$s · ฉลากหงายขึ้น
+%1$s · Label down	%1$s · ฉลากคว่ำลง
+Idle	ว่าง
+Turn the sensor on, then tap Connect.	เปิดเซ็นเซอร์ แล้วแตะ เชื่อมต่อ
+Disconnected. Tap Connect to use the sensor.	ยกเลิกการเชื่อมต่อแล้ว แตะ เชื่อมต่อ เพื่อใช้เซ็นเซอร์
+Sensor forgotten. Turn the new one on, then tap Connect.	ลืมเซ็นเซอร์แล้ว เปิดตัวใหม่ แล้วแตะ เชื่อมต่อ
+Sensor forgotten and zero cleared. Turn the new sensor on, then tap Connect.	ลืมเซ็นเซอร์และล้างค่าศูนย์แล้ว เปิดเซ็นเซอร์ตัวใหม่ แล้วแตะ เชื่อมต่อ
+Disconnected	ไม่ได้เชื่อมต่อ
+No link - connect the sensor first.	ไม่มีการเชื่อมต่อ - เชื่อมต่อเซ็นเซอร์ก่อน
+No sample yet - is the sensor streaming?	ยังไม่มีข้อมูลตัวอย่าง - เซ็นเซอร์กำลังส่งข้อมูลอยู่หรือไม่
+No fresh sample - wait for the sensor to stream before zeroing.	ไม่มีข้อมูลตัวอย่างล่าสุด - รอให้เซ็นเซอร์ส่งข้อมูลก่อนตั้งศูนย์
+That sample cannot be a zero - try again when the bike is still.	ข้อมูลตัวอย่างนี้ใช้เป็นค่าศูนย์ไม่ได้ - ลองอีกครั้งเมื่อรถนิ่ง
+Zero cleared - readings are the sensor's own again.	ล้างค่าศูนย์แล้ว - ค่าที่อ่านได้กลับเป็นค่าของเซ็นเซอร์เอง
+Peaks reset.	รีเซ็ตค่าสูงสุดแล้ว
+Connect first - configuration needs a live link.	เชื่อมต่อก่อน - การตั้งค่าต้องมีการเชื่อมต่อที่ใช้งานอยู่
+Set-up sent. The sensor stops streaming for about a second.	ส่งการตั้งค่าแล้ว เซ็นเซอร์จะหยุดส่งข้อมูลประมาณหนึ่งวินาที
+This phone reports no Bluetooth adapter.	โทรศัพท์นี้ไม่พบอะแดปเตอร์ Bluetooth
+Bluetooth permission is not granted to MOTO-HUB.	MOTO-HUB ไม่ได้รับสิทธิ์ Bluetooth
+Bluetooth is off.	Bluetooth ปิดอยู่
+This phone has no BLE scanner.	โทรศัพท์นี้ไม่มีตัวสแกน BLE
+Bluetooth permission was refused.	สิทธิ์ Bluetooth ถูกปฏิเสธ
+Searching for the sensor (attempt %1$s of %2$s)…	กำลังค้นหาเซ็นเซอร์ (ครั้งที่ %1$s จาก %2$s)…
+Searching for a WT sensor (attempt %1$s of %2$s)…	กำลังค้นหาเซ็นเซอร์ WT (ครั้งที่ %1$s จาก %2$s)…
+Searching for the sensor…	กำลังค้นหาเซ็นเซอร์…
+No WT sensor answered.	ไม่มีเซ็นเซอร์ WT ตอบกลับ
+Sensor not in range. Looking again every %1$s s.	เซ็นเซอร์อยู่นอกระยะ จะค้นหาใหม่ทุก %1$s วินาที
+No WT sensor found. Turn it on, then tap Connect.	ไม่พบเซ็นเซอร์ WT เปิดเซ็นเซอร์ แล้วแตะ เชื่อมต่อ
+the sensor	เซ็นเซอร์
+Scan failed (code %1$s).	การสแกนล้มเหลว (รหัส %1$s)
+Connecting to %1$s…	กำลังเชื่อมต่อกับ %1$s…
+Connecting to the sensor…	กำลังเชื่อมต่อกับเซ็นเซอร์…
+Could not open the Bluetooth link.	เปิดการเชื่อมต่อ Bluetooth ไม่ได้
+Connecting timed out.	หมดเวลาการเชื่อมต่อ
+Discovering services…	กำลังค้นหาบริการ…
+Service discovery would not start.	การค้นหาบริการไม่เริ่มทำงาน
+Service discovery failed (status %1$s).	การค้นหาบริการล้มเหลว (สถานะ %1$s)
+That device has no WT sensor service - it is not the IMU.	อุปกรณ์นั้นไม่มีบริการเซ็นเซอร์ WT - ไม่ใช่ IMU
+The WT service is missing its data or command characteristic.	บริการ WT ไม่มีคุณลักษณะข้อมูลหรือคำสั่ง
+The data characteristic has no notification descriptor.	คุณลักษณะข้อมูลไม่มีตัวอธิบายการแจ้งเตือน
+Could not subscribe to the data characteristic.	สมัครรับคุณลักษณะข้อมูลไม่ได้
+Subscribing…	กำลังสมัครรับข้อมูล…
+The sensor refused the notification subscription (%1$s).	เซ็นเซอร์ปฏิเสธการสมัครรับการแจ้งเตือน (%1$s)
+Listening	กำลังรับข้อมูล
+Link lost (status %1$s).	การเชื่อมต่อขาดหาย (สถานะ %1$s)
+Could not connect.	เชื่อมต่อไม่ได้
+No data for %1$s s.	ไม่มีข้อมูลมา %1$s วินาที
+Hold the bike still: gravity reads %1$s g, expected 1.00 g	ให้รถอยู่นิ่ง: แรงโน้มถ่วงอ่านได้ %1$s g ควรเป็น 1.00 g
+Sensor is not upright: vertical axis reads %1$s g (bench test T1)	เซ็นเซอร์ไม่ได้ตั้งตรง: แกนตั้งอ่านได้ %1$s g (การทดสอบบนโต๊ะ T1)
+battery %1$s%%	แบตเตอรี่ %1$s%%
+Connected	เชื่อมต่อแล้ว
+Waiting for data	กำลังรอข้อมูล
+Not connected	ไม่ได้เชื่อมต่อ
+Last sensor: %1$s	เซ็นเซอร์ล่าสุด: %1$s

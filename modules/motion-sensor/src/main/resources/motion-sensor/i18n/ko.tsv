@@ -1,0 +1,67 @@
+# Motion sensor, ko-KR: English<TAB>translation, one per line
+Motion sensor	모션 센서
+Live values from the sensor and its commands	센서의 실시간 값과 명령
+SENSOR	센서
+Status	상태
+Device	기기
+MOTO-HUB needs the Nearby devices permission to find the sensor.	MOTO-HUB가 센서를 찾으려면 근처 기기 권한이 필요합니다.
+Open MOTO-HUB's app settings	MOTO-HUB 앱 설정 열기
+Permissions ▸ Nearby devices ▸ Allow	권한 ▸ 근처 기기 ▸ 허용
+The sensor only shows itself while nothing else is connected to it. Close nRF Connect (or tap Disconnect there), make sure the ESP32 is powered, then tap Connect.	센서는 다른 것이 연결되어 있지 않을 때만 보입니다. nRF Connect를 닫고(또는 거기서 Disconnect를 누르고) ESP32에 전원이 들어와 있는지 확인한 다음 연결을 누르세요.
+Disconnect	연결 끊기
+Connect	연결
+LIVE	실시간
+Lean	기울기
+Pitch	피치
+Acceleration / braking	가속 / 제동
+Sideways	측면
+Vertical	수직
+Heading	방향
+LINK	링크
+Packets per second	초당 패킷
+Received / lost	수신 / 손실
+Sensor	센서
+No data from the sensor	센서 데이터 없음
+Fall alert	전도 경보
+ALERT	경보
+Watching	감시 중
+No	아니요
+Packet version	패킷 버전
+Sensor clock	센서 시계
+COMMANDS	명령
+Calibrate	보정
+Bike upright and still. Zeroes lean, pitch and g-forces; also resets the statistics. %1$s	바이크를 똑바로 세우고 움직이지 마세요. 기울기, 피치, G-포스를 0으로 맞추고 통계도 초기화합니다. %1$s
+Last: %1$s	마지막: %1$s
+Not calibrated yet: sideways g includes the box's tilt.	아직 보정되지 않음: 측면 G에 박스의 기울기가 포함됩니다.
+Cancel the fall alert	전도 경보 취소
+Tells the sensor the rider is fine	라이더가 괜찮다고 센서에 알립니다
+Reset the statistics	통계 초기화
+Maximum lean and alert count back to zero	최대 기울기와 경보 횟수를 0으로 되돌립니다
+Read the statistics	통계 읽기
+Maximum lean each side, alerts, time on	양쪽 최대 기울기, 경보, 켜진 시간
+RECENT EVENTS	최근 이벤트
+Nothing yet.	아직 없습니다.
+Everything above is also in MOTO-HUB's diagnostics report.	위의 모든 내용은 MOTO-HUB 진단 보고서에도 들어 있습니다.
+MOUNTING	장착
+If tilting the nose up shows "nose down", or leaning right shows "left", switch the matching row on.	앞을 들었는데 "앞 숙임"으로 나오거나 오른쪽으로 기울였는데 "왼쪽"으로 나오면 해당 줄을 켜세요.
+Nose up reads as down	앞 들림이 숙임으로 읽힘
+On: pitch and acceleration are flipped	켜짐: 피치와 가속이 반전됨
+Off	꺼짐
+Right reads as left	오른쪽이 왼쪽으로 읽힘
+On: lean and sideways are flipped	켜짐: 기울기와 측면이 반전됨
+%1$s° right	%1$s° 오른쪽
+%1$s° left	%1$s° 왼쪽
+%1$s° nose up	%1$s° 앞 들림
+%1$s° nose down	%1$s° 앞 숙임
+Bluetooth scan failed (%1$s)	Bluetooth 검색 실패 (%1$s)
+Disconnected (status %1$s)	연결 끊김 (상태 %1$s)
+Not connected	연결되지 않음
+Nearby devices permission missing	근처 기기 권한 없음
+Bluetooth is off	Bluetooth가 꺼져 있음
+Looking for the sensor…	센서를 찾는 중…
+Calibrating: keep the bike upright and still…	보정 중: 바이크를 똑바로 세우고 움직이지 마세요…
+Connected	연결됨
+Sensor not found	센서를 찾을 수 없음
+Connecting…	연결 중…
+Reading the sensor's services…	센서 서비스 읽는 중…
+Connected, but no packet characteristic: the firmware is older than V6	연결됐지만 패킷 특성이 없음: 펌웨어가 V6보다 오래되었습니다

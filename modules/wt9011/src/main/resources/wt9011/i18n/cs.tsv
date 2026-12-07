@@ -1,0 +1,128 @@
+# WT9011 IMU, cs-CZ: English<TAB>translation, one per line
+Lean, g-forces and heading from a WitMotion WT9011DCL over Bluetooth LE.	Náklon, přetížení a směr z WitMotion WT9011DCL přes Bluetooth LE.
+Lean %1$s° right · %2$s g	Náklon %1$s° vpravo · %2$s g
+Lean %1$s° left · %2$s g	Náklon %1$s° vlevo · %2$s g
+Lean %1$s°	Náklon %1$s°
+Reconnecting to the sensor…	Znovu se připojuji k senzoru…
+Looking for a WT sensor…	Hledám senzor WT…
+Mount changed to %1$s, on edge.	Montáž změněna: %1$s, na hraně.
+Mount changed to %1$s, label up.	Montáž změněna: %1$s, štítkem nahoru.
+The old zero was cleared.	Stará nula byla smazána.
+Switching the sensor to the vertical installation direction…	Přepínám senzor na svislý směr instalace…
+The installation direction is written on the next connection.	Směr instalace se zapíše při příštím připojení.
+Tap ZERO with the bike upright once it streams again.	Až senzor znovu vysílá, klepněte na NULA s motorkou ve svislé poloze.
+Ride	Jízda
+Heading	Směr
+Forward	Podélně
+Lateral	Příčně
+Vertical	Svisle
+Link	Spojení
+Status	Stav
+Sensor	Senzor
+Frames	Rámce
+%1$s per second	%1$s za sekundu
+Last frame	Poslední rámec
+Frames received	Přijaté rámce
+Reconnect	Znovu připojit
+Connect	Připojit
+Drop the link and look for the sensor again.	Přeruší spojení a znovu vyhledá senzor.
+Look for a WT sensor and subscribe.	Vyhledá senzor WT a přihlásí se k jeho datům.
+Reconnecting…	Znovu se připojuji…
+Disconnect	Odpojit
+Stop the link; nothing reconnects until Connect.	Zastaví spojení; nic se nepřipojí, dokud neklepnete na Připojit.
+Disconnected.	Odpojeno.
+Forget this sensor	Zapomenout tento senzor
+Only %1$s is used. Tap to forget it, then tap Connect for the new sensor.	Používá se pouze %1$s. Klepnutím ho zapomenete, pak klepněte na Připojit pro nový senzor.
+Zero and set-up	Nula a nastavení
+Clear zero	Smazat nulu
+Throw the captured attitude away.	Zahodí zachycenou polohu.
+Send set-up	Odeslat nastavení
+Rewrite rate, bandwidth, 9-axis and installation direction.	Znovu zapíše frekvenci, šířku pásma, 9 os a směr instalace.
+Write the set-up block now instead of waiting for the next connection.	Zapíše blok nastavení hned, místo čekání na příští připojení.
+Power and health	Napájení a stav
+Battery	Baterie
+Battery raw	Baterie (surová hodnota)
+Temperature	Teplota
+Auto-connect	Automatické připojení
+on	zapnuto
+off	vypnuto
+Recent	Poslední události
+Nothing yet.	Zatím nic.
+CONNECT	PŘIPOJIT
+ZERO	NULA
+No sensor	Žádný senzor
+Not zeroed — tap ZERO with the bike upright.	Bez nuly — klepněte na NULA s motorkou ve svislé poloze.
+Zeroed at lean %1$s°, pitch %2$s°.	Vynulováno při náklonu %1$s°, sklonu %2$s°.
+MAX L	MAX L
+PITCH	SKLON
+MAX R	MAX P
+R	P
+L	L
+ACCEL	ZRYCHL.
+BRAKE	BRZDĚNÍ
+RESET PEAKS	VYNULOVAT ŠPIČKY
+MOUNTING	MONTÁŽ
+Flat · label up	Naplocho · štítkem nahoru
+On edge · label face (+Y up, USB down)	Na hraně · strana se štítkem (+Y nahoru, USB dolů)
+Advanced	Pokročilé
+%1$s° magnetic	%1$s° magnetický
+%1$s ms ago	před %1$s ms
+%1$s s ago	před %1$s s
+Front	Vpředu
+Right	Vpravo
+Back	Vzadu
+Left	Vlevo
+%1$s · on edge	%1$s · na hraně
+%1$s · Label up	%1$s · Štítkem nahoru
+%1$s · Label down	%1$s · Štítkem dolů
+Idle	Nečinný
+Turn the sensor on, then tap Connect.	Zapněte senzor a pak klepněte na Připojit.
+Disconnected. Tap Connect to use the sensor.	Odpojeno. Klepněte na Připojit pro použití senzoru.
+Sensor forgotten. Turn the new one on, then tap Connect.	Senzor zapomenut. Zapněte nový a pak klepněte na Připojit.
+Sensor forgotten and zero cleared. Turn the new sensor on, then tap Connect.	Senzor zapomenut a nula smazána. Zapněte nový senzor a pak klepněte na Připojit.
+Disconnected	Odpojeno
+No link - connect the sensor first.	Žádné spojení - nejprve připojte senzor.
+No sample yet - is the sensor streaming?	Zatím žádný vzorek - vysílá senzor?
+No fresh sample - wait for the sensor to stream before zeroing.	Žádný čerstvý vzorek - před nulováním počkejte, až senzor začne vysílat.
+That sample cannot be a zero - try again when the bike is still.	Tento vzorek nemůže být nulou - zkuste to znovu, až motorka stojí v klidu.
+Zero cleared - readings are the sensor's own again.	Nula smazána - hodnoty jsou opět vlastní hodnoty senzoru.
+Peaks reset.	Špičky vynulovány.
+Connect first - configuration needs a live link.	Nejprve se připojte - nastavení potřebuje aktivní spojení.
+Set-up sent. The sensor stops streaming for about a second.	Nastavení odesláno. Senzor přestane asi na sekundu vysílat.
+This phone reports no Bluetooth adapter.	Tento telefon nehlásí žádný Bluetooth adaptér.
+Bluetooth permission is not granted to MOTO-HUB.	MOTO-HUB nemá oprávnění k Bluetooth.
+Bluetooth is off.	Bluetooth je vypnutý.
+This phone has no BLE scanner.	Tento telefon nemá BLE skener.
+Bluetooth permission was refused.	Oprávnění k Bluetooth bylo odepřeno.
+Searching for the sensor (attempt %1$s of %2$s)…	Hledám senzor (pokus %1$s z %2$s)…
+Searching for a WT sensor (attempt %1$s of %2$s)…	Hledám senzor WT (pokus %1$s z %2$s)…
+Searching for the sensor…	Hledám senzor…
+No WT sensor answered.	Žádný senzor WT neodpověděl.
+Sensor not in range. Looking again every %1$s s.	Senzor mimo dosah. Další hledání každých %1$s s.
+No WT sensor found. Turn it on, then tap Connect.	Žádný senzor WT nenalezen. Zapněte ho a pak klepněte na Připojit.
+the sensor	senzor
+Scan failed (code %1$s).	Hledání selhalo (kód %1$s).
+Connecting to %1$s…	Připojuji k %1$s…
+Connecting to the sensor…	Připojuji k senzoru…
+Could not open the Bluetooth link.	Nelze otevřít spojení Bluetooth.
+Connecting timed out.	Časový limit připojení vypršel.
+Discovering services…	Zjišťuji služby…
+Service discovery would not start.	Zjišťování služeb se nespustilo.
+Service discovery failed (status %1$s).	Zjišťování služeb selhalo (stav %1$s).
+That device has no WT sensor service - it is not the IMU.	Toto zařízení nemá službu senzoru WT - není to IMU.
+The WT service is missing its data or command characteristic.	Službě WT chybí datová nebo příkazová charakteristika.
+The data characteristic has no notification descriptor.	Datová charakteristika nemá deskriptor oznámení.
+Could not subscribe to the data characteristic.	Nelze se přihlásit k datové charakteristice.
+Subscribing…	Přihlašuji…
+The sensor refused the notification subscription (%1$s).	Senzor odmítl přihlášení k oznámením (%1$s).
+Listening	Naslouchám
+Link lost (status %1$s).	Spojení ztraceno (stav %1$s).
+Could not connect.	Nelze se připojit.
+No data for %1$s s.	Žádná data po dobu %1$s s.
+Hold the bike still: gravity reads %1$s g, expected 1.00 g	Držte motorku v klidu: gravitace ukazuje %1$s g, očekáváno 1.00 g
+Sensor is not upright: vertical axis reads %1$s g (bench test T1)	Senzor není ve svislé poloze: svislá osa ukazuje %1$s g (test na stole T1)
+battery %1$s%%	baterie %1$s%%
+Connected	Připojeno
+Waiting for data	Čekám na data
+Not connected	Nepřipojeno
+Last sensor: %1$s	Poslední senzor: %1$s

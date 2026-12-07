@@ -13,6 +13,7 @@ import io.motohub.android.module.ModuleRideShortcut
 import io.motohub.paddock.engine.EngineStage
 import io.motohub.paddock.engine.PaddockController
 import io.motohub.paddock.engine.QuickKind
+import io.motohub.paddock.ui.tr
 import java.io.File
 
 /**
@@ -32,23 +33,23 @@ internal class RideShortcut(
 
     override fun shown(): Boolean = true
 
-    override fun title() = "Go to your Paddock"
+    override fun title() = tr("Go to your Paddock")
 
     override fun subtitle(): String {
-        if (controller.disconnected.value) return "Disconnected · open to connect"
+        if (controller.disconnected.value) return tr("Disconnected · open to connect")
         val state = controller.state.value
-        state.riding?.let { return "Riding with ${it.name}" }
+        state.riding?.let { return tr("Riding with %1\$s", it.name) }
         val count = state.rooms.size.takeIf { it > 0 } ?: roomsOnDisk()
         val rooms = when (count) {
-            0 -> "Create or join a room"
-            1 -> "1 room"
-            else -> "$count rooms"
+            0 -> tr("Create or join a room")
+            1 -> tr("1 room")
+            else -> tr("%1\$s rooms", count)
         }
         val link = when {
-            state.stage == EngineStage.RUNNING && state.online -> "Online"
-            state.stage == EngineStage.RUNNING && state.standby -> "Standby"
-            state.stage == EngineStage.RUNNING || state.stage == EngineStage.STARTING -> "Connecting"
-            else -> "Offline"
+            state.stage == EngineStage.RUNNING && state.online -> tr("Online")
+            state.stage == EngineStage.RUNNING && state.standby -> tr("Standby")
+            state.stage == EngineStage.RUNNING || state.stage == EngineStage.STARTING -> tr("Connecting")
+            else -> tr("Offline")
         }
         return "$link · $rooms"
     }
@@ -63,7 +64,7 @@ internal class RideShortcut(
         }.maxByOrNull { it.atMillis }
     }
 
-    override fun alert(): String? = latestQuick()?.let { "${it.name}: ${it.text}" }
+    override fun alert(): String? = latestQuick()?.let { "${it.name}: ${tr(it.text)}" }
 
     override fun alertUrgent(): Boolean = latestQuick()?.text == QuickKind.EMERGENCY.label
 

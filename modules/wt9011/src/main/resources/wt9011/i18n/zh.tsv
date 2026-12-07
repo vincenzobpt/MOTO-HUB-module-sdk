@@ -1,0 +1,128 @@
+# WT9011 IMU, zh-CN: English<TAB>translation, one per line
+Lean, g-forces and heading from a WitMotion WT9011DCL over Bluetooth LE.	通过 Bluetooth LE 从 WitMotion WT9011DCL 获取倾角、重力加速度和航向。
+Lean %1$s° right · %2$s g	倾角 %1$s° 右 · %2$s g
+Lean %1$s° left · %2$s g	倾角 %1$s° 左 · %2$s g
+Lean %1$s°	倾角 %1$s°
+Reconnecting to the sensor…	正在重新连接传感器…
+Looking for a WT sensor…	正在寻找 WT 传感器…
+Mount changed to %1$s, on edge.	安装方式已改为%1$s，侧立。
+Mount changed to %1$s, label up.	安装方式已改为%1$s，标签朝上。
+The old zero was cleared.	旧的零点已清除。
+Switching the sensor to the vertical installation direction…	正在将传感器切换为竖直安装方向…
+The installation direction is written on the next connection.	安装方向将在下次连接时写入。
+Tap ZERO with the bike upright once it streams again.	传感器恢复传输数据后，请在车辆直立时点按“置零”。
+Ride	骑行
+Heading	航向
+Forward	纵向
+Lateral	横向
+Vertical	垂直
+Link	连接
+Status	状态
+Sensor	传感器
+Frames	数据帧
+%1$s per second	每秒 %1$s
+Last frame	最后一帧
+Frames received	已接收帧数
+Reconnect	重新连接
+Connect	连接
+Drop the link and look for the sensor again.	断开连接并重新寻找传感器。
+Look for a WT sensor and subscribe.	寻找 WT 传感器并订阅其数据。
+Reconnecting…	正在重新连接…
+Disconnect	断开连接
+Stop the link; nothing reconnects until Connect.	停止连接；在点按“连接”之前不会自动重连。
+Disconnected.	已断开连接。
+Forget this sensor	忘记此传感器
+Only %1$s is used. Tap to forget it, then tap Connect for the new sensor.	仅使用 %1$s。点按以忘记它，然后点按“连接”使用新传感器。
+Zero and set-up	零点和设置
+Clear zero	清除零点
+Throw the captured attitude away.	丢弃已记录的姿态。
+Send set-up	发送设置
+Rewrite rate, bandwidth, 9-axis and installation direction.	重新写入频率、带宽、9 轴和安装方向。
+Write the set-up block now instead of waiting for the next connection.	立即写入设置块，而不是等待下次连接。
+Power and health	电源和状态
+Battery	电池
+Battery raw	电池原始值
+Temperature	温度
+Auto-connect	自动连接
+on	开
+off	关
+Recent	最近
+Nothing yet.	暂无内容。
+CONNECT	连接
+ZERO	置零
+No sensor	无传感器
+Not zeroed — tap ZERO with the bike upright.	未置零 — 请在车辆直立时点按“置零”。
+Zeroed at lean %1$s°, pitch %2$s°.	已在倾角 %1$s°、俯仰 %2$s° 时置零。
+MAX L	最大 左
+PITCH	俯仰
+MAX R	最大 右
+R	右
+L	左
+ACCEL	加速
+BRAKE	制动
+RESET PEAKS	重置峰值
+MOUNTING	安装
+Flat · label up	平放 · 标签朝上
+On edge · label face (+Y up, USB down)	侧立 · 标签面 (+Y 朝上，USB 朝下)
+Advanced	高级
+%1$s° magnetic	磁北 %1$s°
+%1$s ms ago	%1$s 毫秒前
+%1$s s ago	%1$s 秒前
+Front	前
+Right	右
+Back	后
+Left	左
+%1$s · on edge	%1$s · 侧立
+%1$s · Label up	%1$s · 标签朝上
+%1$s · Label down	%1$s · 标签朝下
+Idle	空闲
+Turn the sensor on, then tap Connect.	请打开传感器，然后点按“连接”。
+Disconnected. Tap Connect to use the sensor.	已断开连接。点按“连接”以使用传感器。
+Sensor forgotten. Turn the new one on, then tap Connect.	已忘记传感器。请打开新传感器，然后点按“连接”。
+Sensor forgotten and zero cleared. Turn the new sensor on, then tap Connect.	已忘记传感器并清除零点。请打开新传感器，然后点按“连接”。
+Disconnected	已断开连接
+No link - connect the sensor first.	没有连接 - 请先连接传感器。
+No sample yet - is the sensor streaming?	还没有采样 - 传感器在传输数据吗？
+No fresh sample - wait for the sensor to stream before zeroing.	没有最新采样 - 请等传感器传输数据后再置零。
+That sample cannot be a zero - try again when the bike is still.	该采样不能作为零点 - 请在车辆静止时重试。
+Zero cleared - readings are the sensor's own again.	零点已清除 - 读数恢复为传感器自身的数值。
+Peaks reset.	峰值已重置。
+Connect first - configuration needs a live link.	请先连接 - 设置需要有效连接。
+Set-up sent. The sensor stops streaming for about a second.	设置已发送。传感器将停止传输约一秒。
+This phone reports no Bluetooth adapter.	此手机没有蓝牙适配器。
+Bluetooth permission is not granted to MOTO-HUB.	MOTO-HUB 没有蓝牙权限。
+Bluetooth is off.	蓝牙已关闭。
+This phone has no BLE scanner.	此手机没有 BLE 扫描器。
+Bluetooth permission was refused.	蓝牙权限被拒绝。
+Searching for the sensor (attempt %1$s of %2$s)…	正在寻找传感器（第 %1$s 次，共 %2$s 次）…
+Searching for a WT sensor (attempt %1$s of %2$s)…	正在寻找 WT 传感器（第 %1$s 次，共 %2$s 次）…
+Searching for the sensor…	正在寻找传感器…
+No WT sensor answered.	没有 WT 传感器响应。
+Sensor not in range. Looking again every %1$s s.	传感器不在范围内。每 %1$s 秒重新寻找一次。
+No WT sensor found. Turn it on, then tap Connect.	未找到 WT 传感器。请打开它，然后点按“连接”。
+the sensor	传感器
+Scan failed (code %1$s).	扫描失败（代码 %1$s）。
+Connecting to %1$s…	正在连接 %1$s…
+Connecting to the sensor…	正在连接传感器…
+Could not open the Bluetooth link.	无法打开蓝牙连接。
+Connecting timed out.	连接超时。
+Discovering services…	正在发现服务…
+Service discovery would not start.	服务发现未能启动。
+Service discovery failed (status %1$s).	服务发现失败（状态 %1$s）。
+That device has no WT sensor service - it is not the IMU.	该设备没有 WT 传感器服务 - 它不是 IMU。
+The WT service is missing its data or command characteristic.	WT 服务缺少数据或命令特征。
+The data characteristic has no notification descriptor.	数据特征没有通知描述符。
+Could not subscribe to the data characteristic.	无法订阅数据特征。
+Subscribing…	正在订阅…
+The sensor refused the notification subscription (%1$s).	传感器拒绝了通知订阅（%1$s）。
+Listening	正在接收
+Link lost (status %1$s).	连接中断（状态 %1$s）。
+Could not connect.	无法连接。
+No data for %1$s s.	已 %1$s 秒没有数据。
+Hold the bike still: gravity reads %1$s g, expected 1.00 g	请保持车辆静止：重力读数为 %1$s g，应为 1.00 g
+Sensor is not upright: vertical axis reads %1$s g (bench test T1)	传感器未直立：垂直轴读数为 %1$s g（台架测试 T1）
+battery %1$s%%	电池 %1$s%%
+Connected	已连接
+Waiting for data	等待数据
+Not connected	未连接
+Last sensor: %1$s	上次的传感器：%1$s

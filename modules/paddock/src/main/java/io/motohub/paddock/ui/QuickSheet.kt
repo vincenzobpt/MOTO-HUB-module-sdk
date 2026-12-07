@@ -54,8 +54,8 @@ private const val HOLD_NANOS = 2_000_000_000L
 @Composable
 @ComposableTarget(ModuleUi.UI_APPLIER)
 internal fun QuickSheet(visible: Boolean, slot: BackSlot, roomName: String, onSend: (QuickKind) -> Unit, onDismiss: () -> Unit) {
-    Sheet(visible, slot, "Quick messages", onDismiss) {
-        Txt("One tap, sent to everyone in $roomName", Ty.SMALL, P.dim, Modifier.padding(bottom = 16.dp))
+    Sheet(visible, slot, tr("Quick messages"), onDismiss) {
+        Txt(tr("One tap, sent to everyone in %1\$s", roomName), Ty.SMALL, P.dim, Modifier.padding(bottom = 16.dp))
         Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
             for (row in 0..2) {
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -78,7 +78,7 @@ private fun QuickTile(kind: QuickKind, modifier: Modifier, onClick: () -> Unit) 
         verticalArrangement = Arrangement.SpaceBetween
     ) {
         PIcon(quickIcon(kind), quickTint(kind), 30.dp)
-        Txt(kind.label, Ty.HEADING, P.text, maxLines = 1)
+        Txt(tr(kind.label), Ty.HEADING, P.text, maxLines = 1)
     }
 }
 
@@ -99,7 +99,7 @@ private fun EmergencyTile(onSend: () -> Unit) {
     val shape = RoundedCornerShape(22.dp)
     Box(
         Modifier.fillMaxWidth().height(80.dp).clip(shape).background(P.dangerSoft).border(1.dp, P.danger.copy(alpha = 0.6f), shape)
-            .semantics { contentDescription = "Emergency. Hold for 2 seconds to send it with your position." }
+            .semantics { contentDescription = tr("Emergency. Hold for 2 seconds to send it with your position.") }
             .pointerInput(Unit) {
                 detectTapGestures(onPress = {
                     var sent = false
@@ -133,12 +133,12 @@ private fun EmergencyTile(onSend: () -> Unit) {
         ) {
             PIcon(PI.WARNING, P.dangerText, 30.dp)
             Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                Txt("Emergency", Ty.HEADING, P.dangerText)
+                Txt(tr("Emergency"), Ty.HEADING, P.dangerText)
                 Txt(
                     when {
-                        hint -> "Hold to send"
-                        hold > 0f -> "Keep holding…"
-                        else -> "Hold 2 seconds · adds your position when the GPS has one"
+                        hint -> tr("Hold to send")
+                        hold > 0f -> tr("Keep holding…")
+                        else -> tr("Hold 2 seconds · adds your position when the GPS has one")
                     },
                     Ty.SMALL, P.dangerText
                 )

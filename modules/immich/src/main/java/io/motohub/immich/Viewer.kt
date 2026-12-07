@@ -89,7 +89,7 @@ internal fun PhotoViewer(host: MotoHubModuleHost, server: ImmichServer, spot: Sp
     if (spot == null) {
         host.ui.Backdrop(onBack) {
             Box(Modifier.fillMaxSize().background(Ink.Ground), contentAlignment = Alignment.Center) {
-                Txt("Tap a photo on the NAV map to open it here.", 16.sp, Ink.Muted, FontWeight.Medium, Modifier.padding(32.dp), 3)
+                Txt(tr("Tap a photo on the NAV map to open it here."), 16.sp, Ink.Muted, FontWeight.Medium, Modifier.padding(32.dp), 3)
             }
         }
         return
@@ -138,7 +138,7 @@ internal fun PhotoViewer(host: MotoHubModuleHost, server: ImmichServer, spot: Sp
         try {
             details[current] = withContext(Dispatchers.IO) { server.details(current) }
         } catch (e: Exception) {
-            problems[current] = e.message ?: "Immich did not answer."
+            problems[current] = e.message ?: tr("Immich did not answer.")
         }
     }
 
@@ -222,8 +222,8 @@ private fun Gallery(server: ImmichServer, spot: Spot, onBack: () -> Unit, onPick
             GlassKey("‹", false, onBack)
             Spacer(Modifier.width(8.dp))
             Column(Modifier.weight(1f)) {
-                Txt(place.ifEmpty { "Photos here" }, 22.sp, Ink.Text, FontWeight.Bold, Modifier, 1)
-                Txt("${spot.ids.size} photos taken here", 14.sp, Ink.Muted, FontWeight.Medium, Modifier, 1)
+                Txt(place.ifEmpty { tr("Photos here") }, 22.sp, Ink.Text, FontWeight.Bold, Modifier, 1)
+                Txt(tr("%1\$s photos taken here", spot.ids.size), 14.sp, Ink.Muted, FontWeight.Medium, Modifier, 1)
             }
         }
         LazyColumn(
@@ -268,7 +268,7 @@ private fun TopBar(
         GlassKey("‹", false, onBack)
         Column(Modifier.weight(1f).padding(horizontal = 8.dp)) {
             val day = details?.takenAt?.let { Words.day(it) }
-            Txt(day ?: fallbackPlace.ifEmpty { "Photo" }, 16.sp, Color.White, FontWeight.Bold, Modifier, 1)
+            Txt(day ?: fallbackPlace.ifEmpty { tr("Photo") }, 16.sp, Color.White, FontWeight.Bold, Modifier, 1)
             val sub = listOfNotNull(details?.takenAt?.let { Words.time(it) }, details?.place ?: fallbackPlace.ifEmpty { null }).joinToString(" · ")
             if (sub.isNotEmpty()) Txt(sub, 13.sp, Color(0xCCFFFFFF), FontWeight.Medium, Modifier, 1)
         }
@@ -492,7 +492,7 @@ private fun Page(
         if (shown != null) {
             Image(shown, contentDescription = null, contentScale = ContentScale.Fit, modifier = Modifier.fillMaxSize())
         } else {
-            Txt("Loading…", 14.sp, Ink.Faint, FontWeight.Medium, Modifier, 1)
+            Txt(tr("Loading…"), 14.sp, Ink.Faint, FontWeight.Medium, Modifier, 1)
         }
         if (player != null) {
             val ratio = player.ratio ?: shown?.let { it.width.toFloat() / it.height }
@@ -507,7 +507,7 @@ private fun Page(
             problem != null -> Txt(problem, 15.sp, Color.White, FontWeight.Medium,
                 Modifier.clip(RoundedCornerShape(14.dp)).background(Color(0x99000000)).padding(16.dp), 3)
             player != null && (player.buffering || (player.playing && !player.drawn)) ->
-                Txt("Loading…", 14.sp, Color.White, FontWeight.Medium,
+                Txt(tr("Loading…"), 14.sp, Color.White, FontWeight.Medium,
                     Modifier.clip(RoundedCornerShape(50)).background(Color(0x99000000)).padding(horizontal = 14.dp, vertical = 8.dp), 1)
             video && (player == null || !player.playing) ->
                 Box(

@@ -1,0 +1,110 @@
+# Dawarich module, th: English<TAB>translation, one per line
+Recording started	เริ่มบันทึกแล้ว
+Recording stopped	หยุดบันทึกแล้ว
+Upload started	เริ่มอัปโหลดแล้ว
+Asked: start…	ขอแล้ว: เริ่ม…
+Asked: stop…	ขอแล้ว: หยุด…
+Asked: upload…	ขอแล้ว: อัปโหลด…
+Could not open the Dawarich app: %1$s	เปิดแอป Dawarich ไม่ได้: %1$s
+The Dawarich app refused the command: %1$s	แอป Dawarich ปฏิเสธคำสั่ง: %1$s
+Could not reach the Dawarich app. Is it installed?	ติดต่อแอป Dawarich ไม่ได้ ติดตั้งไว้หรือยัง?
+The Dawarich app has no location permission: open it and allow location all the time.	แอป Dawarich ไม่มีสิทธิ์เข้าถึงตำแหน่ง: เปิดแอปแล้วอนุญาตตำแหน่งตลอดเวลา
+Android did not let the Dawarich app start recording in the background: open it once.	Android ไม่อนุญาตให้แอป Dawarich เริ่มบันทึกในพื้นหลัง: เปิดแอปหนึ่งครั้ง
+Automation is off in the Dawarich app: turn it on in its Settings > Android automation.	ระบบอัตโนมัติปิดอยู่ในแอป Dawarich: เปิดได้ที่ Settings > Android automation
+The Dawarich app did not say why it refused.	แอป Dawarich ไม่ได้บอกเหตุผลที่ปฏิเสธ
+The Dawarich app answered with error %1$s.	แอป Dawarich ตอบกลับด้วยข้อผิดพลาด %1$s
+Records your rides to your own Dawarich server	บันทึกการขี่ของคุณไปยังเซิร์ฟเวอร์ Dawarich ของคุณเอง
+Server settings	การตั้งค่าเซิร์ฟเวอร์
+Address, API key, connection test	ที่อยู่ คีย์ API ทดสอบการเชื่อมต่อ
+Status	สถานะ
+What is waiting, what was sent, permissions	สิ่งที่รอส่ง สิ่งที่ส่งแล้ว สิทธิ์
+Send to Dawarich	ส่งไปยัง Dawarich
+Sends this ride's track to your Dawarich server	ส่งเส้นทางของการขี่นี้ไปยังเซิร์ฟเวอร์ Dawarich ของคุณ
+Open this from a recorded ride.	เปิดจากการขี่ที่บันทึกไว้
+Ride	การขี่
+Distance	ระยะทาง
+ALREADY SENT	ส่งแล้ว
+Sent on	ส่งเมื่อ
+Points	จุด
+To	ไปยัง
+This ride is already on your server. Send it again only if you deleted it there: points the server already has are ignored.	การขี่นี้อยู่บนเซิร์ฟเวอร์ของคุณแล้ว ส่งอีกครั้งเฉพาะเมื่อคุณลบออกจากที่นั่นแล้ว: จุดที่เซิร์ฟเวอร์มีอยู่แล้วจะถูกข้าม
+It went to a different server than the one set now. Send it again to put it on this one too.	ส่งไปยังเซิร์ฟเวอร์อื่นที่ไม่ใช่เซิร์ฟเวอร์ที่ตั้งไว้ตอนนี้ ส่งอีกครั้งเพื่อให้อยู่บนเซิร์ฟเวอร์นี้ด้วย
+ALREADY ON YOUR SERVER	อยู่บนเซิร์ฟเวอร์ของคุณแล้ว
+Points in this ride's time	จุดในช่วงเวลาของการขี่นี้
+Your server already has points from this ride, sent earlier or by live tracking. Send it again only to fill gaps: points the server already has are ignored.	เซิร์ฟเวอร์ของคุณมีจุดจากการขี่นี้อยู่แล้ว ซึ่งส่งไว้ก่อนหน้าหรือจากการติดตามสด ส่งอีกครั้งเฉพาะเพื่อเติมช่วงที่ขาด: จุดที่เซิร์ฟเวอร์มีอยู่แล้วจะถูกข้าม
+Fills any gap live tracking left. Points the server already has are ignored, so sending a ride twice is harmless.	เติมช่วงที่การติดตามสดขาดไป จุดที่เซิร์ฟเวอร์มีอยู่แล้วจะถูกข้าม ดังนั้นการส่งการขี่ซ้ำสองครั้งไม่เป็นปัญหา
+Server	เซิร์ฟเวอร์
+Checking whether it has this ride…	กำลังตรวจสอบว่ามีการขี่นี้หรือไม่…
+Set the server address and API key on the Dawarich page first.	ตั้งที่อยู่เซิร์ฟเวอร์และคีย์ API ในหน้า Dawarich ก่อน
+Send this ride again?	ส่งการขี่นี้อีกครั้งไหม?
+Sending…	กำลังส่ง…
+Send	ส่ง
+Yes, send it again	ใช่ ส่งอีกครั้ง
+Send again…	ส่งอีกครั้ง…
+Reading the ride…	กำลังอ่านการขี่…
+This ride no longer exists.	การขี่นี้ไม่มีอยู่แล้ว
+Sent %1$s of %2$s	ส่งแล้ว %1$s จาก %2$s
+Failed: %1$s	ล้มเหลว: %1$s
+Recording	กำลังบันทึก
+Not recording	ไม่ได้บันทึก
+With the Dawarich app · %1$s	ผ่านแอป Dawarich · %1$s
+Nothing sent yet	ยังไม่ได้ส่งอะไร
+With MOTO-HUB · %1$s points sent	ผ่าน MOTO-HUB · ส่งแล้ว %1$s จุด
+Set your server first: Server settings, below	ตั้งเซิร์ฟเวอร์ก่อน: การตั้งค่าเซิร์ฟเวอร์ ด้านล่าง
+With MOTO-HUB	ผ่าน MOTO-HUB
+Stop recording	หยุดบันทึก
+Start recording	เริ่มบันทึก
+WHO RECORDS	ใครเป็นผู้บันทึก
+Follows the GPS itself and sends it to your server	ติดตาม GPS เองและส่งไปยังเซิร์ฟเวอร์ของคุณ
+The Dawarich app	แอป Dawarich
+MOTO-HUB starts and stops the Dawarich app	MOTO-HUB เริ่มและหยุดแอป Dawarich
+Install the Dawarich app to choose it	ติดตั้งแอป Dawarich เพื่อเลือกตัวเลือกนี้
+Allow MOTO-HUB in the Dawarich app	อนุญาต MOTO-HUB ในแอป Dawarich
+Once: turn on Android automation there	ครั้งเดียว: เปิดระบบอัตโนมัติของ Android ในแอปนั้น
+AUTOMATIC	อัตโนมัติ
+Start with the ride: on	เริ่มพร้อมการขี่: เปิด
+Start with the ride: off	เริ่มพร้อมการขี่: ปิด
+Records whenever MOTO-HUB is connected to the motorcycle	บันทึกทุกครั้งที่ MOTO-HUB เชื่อมต่อกับรถจักรยานยนต์
+MORE	เพิ่มเติม
+Your own Dawarich server. MOTO-HUB sends rides here, and its own recording when it records.	เซิร์ฟเวอร์ Dawarich ของคุณเอง MOTO-HUB ส่งการขี่มาที่นี่ และส่งการบันทึกของตัวเองเมื่อเป็นผู้บันทึก
+Address (https://…)	ที่อยู่ (https://…)
+API key	คีย์ API
+Test connection	ทดสอบการเชื่อมต่อ
+Asks the server whether it accepts this key	ถามเซิร์ฟเวอร์ว่ายอมรับคีย์นี้หรือไม่
+Testing…	กำลังทดสอบ…
+Connection	การเชื่อมต่อ
+WHEN MOTO-HUB RECORDS	เมื่อ MOTO-HUB บันทึก
+Send each point at once: on	ส่งแต่ละจุดทันที: เปิด
+Send each point at once: off	ส่งแต่ละจุดทันที: ปิด
+Each point goes out the moment it arrives	แต่ละจุดจะถูกส่งทันทีที่ได้รับ
+Points go out together every 20 seconds	จุดจะถูกส่งพร้อมกันทุก 20 วินาที
+Dawarich app	แอป Dawarich
+Following the GPS	กำลังติดตาม GPS
+yes	ใช่
+no	ไม่
+Location permission	สิทธิ์เข้าถึงตำแหน่ง
+granted	อนุญาตแล้ว
+missing: grant it to MOTO-HUB in Android settings	ขาดหาย: อนุญาตให้ MOTO-HUB ในการตั้งค่า Android
+Waiting to send	รอส่ง
+Sent	ส่งแล้ว
+Last upload	อัปโหลดล่าสุด
+shown	แสดง
+hidden	ซ่อน
+Hide the key	ซ่อนคีย์
+Show the key	แสดงคีย์
+The key has characters a key cannot have.	คีย์มีอักขระที่คีย์ไม่สามารถมีได้
+Enter the address and the API key first.	ใส่ที่อยู่และคีย์ API ก่อน
+The server address must start with https://	ที่อยู่เซิร์ฟเวอร์ต้องขึ้นต้นด้วย https://
+Connected: the server accepts this key.	เชื่อมต่อแล้ว: เซิร์ฟเวอร์ยอมรับคีย์นี้
+The server refused the API key (%1$s).	เซิร์ฟเวอร์ปฏิเสธคีย์ API (%1$s)
+The server answers 404: check the address, or this version cannot check the key.	เซิร์ฟเวอร์ตอบ 404: ตรวจสอบที่อยู่ หรือเวอร์ชันนี้ตรวจสอบคีย์ไม่ได้
+The server answered %1$s.	เซิร์ฟเวอร์ตอบกลับ %1$s
+Cannot reach the server: %1$s	ติดต่อเซิร์ฟเวอร์ไม่ได้: %1$s
+Stopped after %1$s of %2$s points: %3$s	หยุดหลังจาก %1$s จาก %2$s จุด: %3$s
+Sent %1$s points; the server refused %2$s.	ส่งแล้ว %1$s จุด เซิร์ฟเวอร์ปฏิเสธ %2$s จุด
+Sent %1$s points.	ส่งแล้ว %1$s จุด
+Sent at %1$s	ส่งเมื่อ %1$s
+Server refused the API key (%1$s)	เซิร์ฟเวอร์ปฏิเสธคีย์ API (%1$s)
+Server rejected a batch (%1$s), dropped it	เซิร์ฟเวอร์ปฏิเสธชุดข้อมูล (%1$s) จึงทิ้งไป
+Server answered %1$s, will retry	เซิร์ฟเวอร์ตอบกลับ %1$s จะลองใหม่
+No connection, will retry	ไม่มีการเชื่อมต่อ จะลองใหม่

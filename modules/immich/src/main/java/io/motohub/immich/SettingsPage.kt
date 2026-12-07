@@ -89,9 +89,9 @@ internal fun SettingsPage(host: MotoHubModuleHost, server: ImmichServer, onBack:
             Spacer(Modifier.height(14.dp))
             Hero(server, busy || counting)
 
-            Eyebrow("Server", Modifier)
+            Eyebrow(tr("Server"), Modifier)
             Column(Modifier.fillMaxWidth().card().padding(18.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
-                Field("Address", "https://photos.example.com", url, false) {
+                Field(tr("Address"), "https://photos.example.com", url, false) {
                     url = it
                     val before = server.base
                     server.serverUrl = it
@@ -101,7 +101,7 @@ internal fun SettingsPage(host: MotoHubModuleHost, server: ImmichServer, onBack:
                     tested = false
                     version++
                 }
-                Field("API key", "Paste the key made in Immich", key, true) {
+                Field(tr("API key"), tr("Paste the key made in Immich"), key, true) {
                     key = it
                     val before = server.apiKey.trim()
                     server.apiKey = it
@@ -110,7 +110,7 @@ internal fun SettingsPage(host: MotoHubModuleHost, server: ImmichServer, onBack:
                     tested = false
                     version++
                 }
-                SideButton(if (testing) "Testing…" else "Test connection", !testing && server.configured, Modifier.fillMaxWidth()) {
+                SideButton(if (testing) tr("Testing…") else tr("Test connection"), !testing && server.configured, Modifier.fillMaxWidth()) {
                     testing = true
                     Thread {
                         testProblem = server.check()
@@ -125,23 +125,25 @@ internal fun SettingsPage(host: MotoHubModuleHost, server: ImmichServer, onBack:
                         Txt(if (problem == null) "✓" else "✕", 18.sp, if (problem == null) Ink.Good else Ink.Bad, FontWeight.Bold, Modifier, 1)
                         Spacer(Modifier.width(10.dp))
                         Txt(
-                            problem ?: "The server accepts this key.",
+                            problem ?: tr("The server accepts this key."),
                             14.sp, if (problem == null) Ink.Good else Ink.Bad, FontWeight.Medium, Modifier.weight(1f), 4
                         )
                     }
                 }
             }
 
-            Eyebrow("Photos on the map", Modifier)
+            Eyebrow(tr("Photos on the map"), Modifier)
             Column(Modifier.fillMaxWidth().card().padding(18.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 Txt(
-                    "Every photo that carries a position becomes a pin on the NAV map; new ones come in by themselves. " +
-                        "Switch them on or off there: Layers, Immich photos.",
+                    tr(
+                        "Every photo that carries a position becomes a pin on the NAV map; new ones come in by themselves. " +
+                            "Switch them on or off there: Layers, Immich photos."
+                    ),
                     14.sp, Ink.Muted, FontWeight.Normal, Modifier, 4
                 )
                 server.lastError?.let { Txt(it, 14.sp, Ink.Bad, FontWeight.Medium, Modifier, 4) }
                 MainButton(
-                    if (busy) "Downloading…" else if (server.held() == null) "Download the photos" else "Update the photos",
+                    if (busy) tr("Downloading…") else if (server.held() == null) tr("Download the photos") else tr("Update the photos"),
                     !busy && server.configured && server.base != null,
                     Modifier.fillMaxWidth()
                 ) {
@@ -155,7 +157,7 @@ internal fun SettingsPage(host: MotoHubModuleHost, server: ImmichServer, onBack:
                 }
             }
 
-            Eyebrow("What the map shows", Modifier)
+            Eyebrow(tr("What the map shows"), Modifier)
             MapFilterCard(server) {
                 counting = true
                 version++
@@ -166,13 +168,15 @@ internal fun SettingsPage(host: MotoHubModuleHost, server: ImmichServer, onBack:
                 }.start()
             }
 
-            Eyebrow("On this phone", Modifier)
+            Eyebrow(tr("On this phone"), Modifier)
             Row(Modifier.fillMaxWidth().card().padding(18.dp), verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
-                    Txt("Saved images", 16.sp, Ink.Text, FontWeight.SemiBold, Modifier, 1)
+                    Txt(tr("Saved images"), 16.sp, Ink.Text, FontWeight.SemiBold, Modifier, 1)
                     Txt(
-                        Words.bytes(server.imageCacheBytes()) + " of " + Words.bytes(ImmichServer.IMAGE_CACHE_BYTES) +
-                            " kept so photos open at once; the oldest go first",
+                        tr(
+                            "%1\$s of %2\$s kept so photos open at once; the oldest go first",
+                            Words.bytes(server.imageCacheBytes()), Words.bytes(ImmichServer.IMAGE_CACHE_BYTES)
+                        ),
                         13.sp, Ink.Muted, FontWeight.Normal, Modifier, 2
                     )
                 }
@@ -181,10 +185,10 @@ internal fun SettingsPage(host: MotoHubModuleHost, server: ImmichServer, onBack:
                     Modifier.clip(RoundedCornerShape(12.dp)).background(Ink.PanelHigh)
                         .clickable { server.clearImages(); Bitmaps.clear(); version++ }
                         .padding(horizontal = 16.dp, vertical = 10.dp)
-                ) { Txt("Clear", 15.sp, Ink.Accent, FontWeight.Bold, Modifier, 1) }
+                ) { Txt(tr("Clear"), 15.sp, Ink.Accent, FontWeight.Bold, Modifier, 1) }
             }
 
-            Eyebrow("The key", Modifier)
+            Eyebrow(tr("The key"), Modifier)
             KeyHelp()
             Spacer(Modifier.height(28.dp))
         }
@@ -211,16 +215,16 @@ private fun Hero(server: ImmichServer, busy: Boolean) {
             // An address and a key that are saved but not asked yet are neither: the account is only
             // known after Test connection, so "not connected" would contradict the photos below.
             val status = when {
-                connected -> "CONNECTED"
-                server.configured -> "NOT CHECKED YET"
-                else -> "NOT CONNECTED"
+                connected -> tr("CONNECTED")
+                server.configured -> tr("NOT CHECKED YET")
+                else -> tr("NOT CONNECTED")
             }
             Txt(status, 12.sp, Color(0xD9FFFFFF), FontWeight.Bold, Modifier, 1)
         }
         Spacer(Modifier.height(10.dp))
-        Txt(who?.user ?: "Your Immich", 28.sp, Color.White, FontWeight.Bold, Modifier, 1)
+        Txt(who?.user ?: tr("Your Immich"), 28.sp, Color.White, FontWeight.Bold, Modifier, 1)
         val line = listOfNotNull(who?.version?.let { "Immich $it" }, server.base?.removePrefix("https://")).joinToString(" · ")
-        Txt(line.ifEmpty { "Enter the address and the key below" }, 14.sp, Color(0xCCFFFFFF), FontWeight.Medium, Modifier, 2)
+        Txt(line.ifEmpty { tr("Enter the address and the key below") }, 14.sp, Color(0xCCFFFFFF), FontWeight.Medium, Modifier, 2)
         Spacer(Modifier.height(20.dp))
         Row(verticalAlignment = Alignment.Bottom) {
             Txt(
@@ -233,9 +237,9 @@ private fun Hero(server: ImmichServer, busy: Boolean) {
             )
             Spacer(Modifier.width(10.dp))
             Column(Modifier.padding(bottom = 7.dp)) {
-                Txt("photos on the map", 14.sp, Color(0xE6FFFFFF), FontWeight.SemiBold, Modifier, 1)
-                val of = if (held != null && filtered) "of " + NumberFormat.getIntegerInstance().format(held.size) else null
-                val at = if (held != null && server.lastRefresh > 0) "updated " + updated(server.lastRefresh) else null
+                Txt(tr("photos on the map"), 14.sp, Color(0xE6FFFFFF), FontWeight.SemiBold, Modifier, 1)
+                val of = if (held != null && filtered) tr("of %1\$s", NumberFormat.getIntegerInstance().format(held.size)) else null
+                val at = if (held != null && server.lastRefresh > 0) tr("updated %1\$s", updated(server.lastRefresh)) else null
                 listOfNotNull(of, at).joinToString(" · ").takeIf { it.isNotEmpty() }?.let {
                     Txt(it, 12.sp, Color(0xB3FFFFFF), FontWeight.Normal, Modifier, 2)
                 }
@@ -248,11 +252,11 @@ private fun Hero(server: ImmichServer, busy: Boolean) {
 @ComposableTarget(ModuleUi.UI_APPLIER)
 private fun KeyHelp() {
     Column(Modifier.fillMaxWidth().card().padding(18.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Txt("Make it in Immich: Account settings, API keys, New API key. Give it these permissions:", 14.sp, Ink.Muted, FontWeight.Normal, Modifier, 4)
+        Txt(tr("Make it in Immich: Account settings, API keys, New API key. Give it these permissions:"), 14.sp, Ink.Muted, FontWeight.Normal, Modifier, 4)
         Flow {
             listOf("map.read", "asset.read", "asset.view", "album.read", "user.read").forEach { Chip(it, Ink.Accent, Ink.PanelHigh) }
         }
-        Txt("MOTO-HUB only reads: it never changes your library. The key stays on this phone, sealed.", 13.sp, Ink.Faint, FontWeight.Normal, Modifier, 3)
+        Txt(tr("MOTO-HUB only reads: it never changes your library. The key stays on this phone, sealed."), 13.sp, Ink.Faint, FontWeight.Normal, Modifier, 3)
     }
 }
 
@@ -280,7 +284,7 @@ private fun Field(label: String, hint: String, value: String, secret: Boolean, o
             }
             if (secret) {
                 Box(Modifier.clickable { shown = !shown }.padding(horizontal = 16.dp, vertical = 15.dp)) {
-                    Txt(if (shown) "Hide" else "Show", 14.sp, Ink.Accent, FontWeight.Bold, Modifier, 1)
+                    Txt(if (shown) tr("Hide") else tr("Show"), 14.sp, Ink.Accent, FontWeight.Bold, Modifier, 1)
                 }
             } else {
                 Spacer(Modifier.width(16.dp))

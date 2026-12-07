@@ -1,0 +1,518 @@
+# Paddock, th-TH: English<TAB>translation, one per line
+Ride together, privately	ขี่ด้วยกันแบบส่วนตัว
+Paddock room	ห้อง Paddock
+A room in Paddock	ห้องใน Paddock
+Paddock chat	แชต Paddock
+A room's chat in Paddock	แชตของห้องใน Paddock
+Paddock call	การโทร Paddock
+A call in a Paddock room	การโทรในห้อง Paddock
+Open Paddock	เปิด Paddock
+Your room, its QR code and the riders	ห้องของคุณ รหัส QR ของห้อง และไรเดอร์
+Calling…	กำลังโทร…
+Ringing…	กำลังเรียกสาย…
+Connected	เชื่อมต่อแล้ว
+%1$s muted their microphone	%1$s ปิดไมโครโฟนแล้ว
+On your headset	บนชุดหูฟังของคุณ
+Decline	ปฏิเสธ
+Answer	รับสาย
+Unmute	เปิดเสียง
+Mute	ปิดเสียง
+Speaker on	ลำโพงเปิดอยู่
+Speaker	ลำโพง
+Hang up	วางสาย
+Cancel	ยกเลิก
+Riding with this room · end-to-end encrypted	กำลังขี่กับห้องนี้ · เข้ารหัสต้นทางถึงปลายทาง
+End-to-end encrypted	เข้ารหัสต้นทางถึงปลายทาง
+Fetching the new message…	กำลังดึงข้อความใหม่…
+From %1$s's phone	จากโทรศัพท์ของ %1$s
+Not here yet: %1$s's phone is offline. The message arrives when their Paddock connects again, or from the mailbox if they left it there.	ยังไม่ถึง: โทรศัพท์ของ %1$s ออฟไลน์อยู่ ข้อความจะไปถึงเมื่อ Paddock ของเขาเชื่อมต่ออีกครั้ง หรือจากกล่องจดหมายหากฝากไว้ที่นั่น
+%1$s sent to %2$s	%1$s ส่งถึง %2$s
+Back	ย้อนกลับ
+1 rider	ไรเดอร์ 1 คน
+%1$s riders	ไรเดอร์ %1$s คน
+%1$s · %2$s online	%1$s · ออนไลน์ %2$s
+No messages yet	ยังไม่มีข้อความ
+Messages go only to the riders of %1$s, end-to-end encrypted. A rider who is offline gets them when their phone is back.	ข้อความจะส่งถึงเฉพาะไรเดอร์ของ %1$s และเข้ารหัสต้นทางถึงปลายทาง ไรเดอร์ที่ออฟไลน์จะได้รับเมื่อโทรศัพท์กลับมาออนไลน์
+Loading earlier messages…	กำลังโหลดข้อความก่อนหน้า…
+%1$s · replaced by a newer route	%1$s · ถูกแทนที่ด้วยเส้นทางที่ใหม่กว่า
+%1$s from you	ห่างจากคุณ %1$s
+My spot	จุดของฉัน
+Show on map	แสดงบนแผนที่
+You · quick message	คุณ · ข้อความด่วน
+quick message	ข้อความด่วน
+No rider can receive it yet	ยังไม่มีไรเดอร์ที่รับได้
+No other rider in the room yet	ยังไม่มีไรเดอร์คนอื่นในห้อง
+Delivered	ส่งถึงแล้ว
+Delivered to everyone	ส่งถึงทุกคนแล้ว
+Sending…	กำลังส่ง…
+Delivered to %1$s of %2$s	ส่งถึง %1$s จาก %2$s คน
+Offline, sent when they are back	ออฟไลน์ จะส่งเมื่อกลับมาออนไลน์
+Sending	กำลังส่ง
+Not delivered, left the room	ส่งไม่ถึง ออกจากห้องแล้ว
+Quick messages	ข้อความด่วน
+Message %1$s	ส่งข้อความถึง %1$s
+Send	ส่ง
+Close	ปิด
+Create a room	สร้างห้อง
+Creating the room…	กำลังสร้างห้อง…
+Your phone is creating the room and its QR code.	โทรศัพท์ของคุณกำลังสร้างห้องและรหัส QR ของห้อง
+Create room	สร้างห้อง
+Name the group	ตั้งชื่อกลุ่ม
+A room is a group you ride with again and again. Every rider in it sees its name.	ห้องคือกลุ่มที่คุณขี่ด้วยกันเป็นประจำ ไรเดอร์ทุกคนในห้องจะเห็นชื่อนี้
+Room name	ชื่อห้อง
+Sunday group	กลุ่มวันอาทิตย์
+Protection	การป้องกัน
+Post-quantum security activated	เปิดใช้ความปลอดภัยหลังควอนตัมแล้ว
+Classic room	ห้องแบบดั้งเดิม
+Every rider needs Paddock 0.5.26 or newer	ไรเดอร์ทุกคนต้องใช้ Paddock 0.5.26 ขึ้นไป
+Also older Paddocks can join, without the post-quantum seal	Paddock รุ่นเก่าก็เข้าร่วมได้ แต่ไม่มีการปิดผนึกหลังควอนตัม
+Turn it off only if a rider of the group cannot update Paddock.	ปิดเฉพาะเมื่อมีไรเดอร์ในกลุ่มที่อัปเดต Paddock ไม่ได้
+What happens next	ขั้นตอนต่อไป
+Your phone makes the room and its QR code.	โทรศัพท์ของคุณจะสร้างห้องและรหัส QR ของห้อง
+Your riders scan it with Paddock, and your phone lets them in. It must be online when they scan.	ไรเดอร์ของคุณสแกนด้วย Paddock แล้วโทรศัพท์ของคุณจะให้เข้าห้อง โทรศัพท์ของคุณต้องออนไลน์ขณะที่เขาสแกน
+The room stays on every rider's phone. When you ride together, tap Start ride: positions go to this room until you stop.	ห้องจะอยู่ในโทรศัพท์ของไรเดอร์ทุกคน เมื่อขี่ด้วยกัน ให้แตะ “เริ่มขี่”: ตำแหน่งจะส่งไปยังห้องนี้จนกว่าคุณจะหยุด
+%1$s group	กลุ่ม%1$s
+The room was closed by %1$s.	%1$s ปิดห้องแล้ว
+%1$s left the room.	%1$s ออกจากห้องแล้ว
+You were removed from %1$s.	คุณถูกนำออกจาก %1$s
+%1$s joined the room.	%1$s เข้าร่วมห้องแล้ว
+You joined %1$s.	คุณเข้าร่วม %1$s แล้ว
+The room is now called %1$s.	ตอนนี้ห้องชื่อ %1$s
+%1$s was removed from the room.	%1$s ถูกนำออกจากห้องแล้ว
+%1$s answered.	%1$s รับสายแล้ว
+%1$s is calling.	%1$s กำลังโทรมา
+%1$s cannot be reached: MOTO-HUB may be closed on their phone.	ติดต่อ %1$s ไม่ได้: MOTO-HUB อาจปิดอยู่บนโทรศัพท์ของเขา
+%1$s cannot be reached.	ติดต่อ %1$s ไม่ได้
+%1$s did not answer the network.	%1$s ไม่ตอบสนองต่อเครือข่าย
+No answer from %1$s.	%1$s ไม่รับสาย
+Missed call from %1$s.	สายที่ไม่ได้รับจาก %1$s
+%1$s declined the call.	%1$s ปฏิเสธสาย
+%1$s is in another call.	%1$s ติดสายอื่นอยู่
+%1$s hung up.	%1$s วางสายแล้ว
+Paddock is connected to 1 relay. A room needs at least %1$s, so your riders can always reach you: it is connecting to more. Try again in a few seconds.	Paddock เชื่อมต่อกับรีเลย์ 1 ตัว ห้องต้องมีอย่างน้อย %1$s ตัว เพื่อให้ไรเดอร์ของคุณติดต่อคุณได้เสมอ: กำลังเชื่อมต่อเพิ่ม ลองอีกครั้งในอีกไม่กี่วินาที
+Paddock is connected to %1$s relays. A room needs at least %2$s, so your riders can always reach you: it is connecting to more. Try again in a few seconds.	Paddock เชื่อมต่อกับรีเลย์ %1$s ตัว ห้องต้องมีอย่างน้อย %2$s ตัว เพื่อให้ไรเดอร์ของคุณติดต่อคุณได้เสมอ: กำลังเชื่อมต่อเพิ่ม ลองอีกครั้งในอีกไม่กี่วินาที
+Route: %1$s	เส้นทาง: %1$s
+Automatic: %1$s	อัตโนมัติ: %1$s
+Paddock could not start: %1$s	Paddock เริ่มทำงานไม่ได้: %1$s
+Settings	การตั้งค่า
+Reaching the relays…	กำลังติดต่อรีเลย์…
+No relay answers yet. Paddock keeps trying others: see Settings ▸ Relays. If it lasts, check that the phone is online.	ยังไม่มีรีเลย์ตอบกลับ Paddock จะลองรีเลย์อื่นต่อไป: ดูที่ “การตั้งค่า ▸ รีเลย์” หากยังเป็นอยู่ ให้ตรวจสอบว่าโทรศัพท์ออนไลน์
+A group you lead. Your riders join by scanning its code.	กลุ่มที่คุณเป็นหัวหน้า ไรเดอร์ของคุณเข้าร่วมได้โดยสแกนรหัสของห้อง
+Scan a QR code	สแกนรหัส QR
+Point the camera at the room's code on another rider's phone.	เล็งกล้องไปที่รหัสของห้องบนโทรศัพท์ของไรเดอร์อีกคน
+Paste a link	วางลิงก์
+Use a room link a rider sent you in a message.	ใช้ลิงก์ห้องที่ไรเดอร์ส่งมาให้คุณในข้อความ
+Paddock could not start.	Paddock เริ่มทำงานไม่ได้
+Privacy & how it works	ความเป็นส่วนตัวและวิธีการทำงาน
+What is shared, with whom, and what the relay sees	อะไรถูกแชร์ แชร์กับใคร และรีเลย์เห็นอะไร
+Riding with %1$s	กำลังขี่กับ %1$s
+1 new message	ข้อความใหม่ 1 ข้อความ
+%1$s new messages	ข้อความใหม่ %1$s ข้อความ
+Your position goes to this room every 10 s. Tap to open it.	ตำแหน่งของคุณส่งไปยังห้องนี้ทุก 10 วินาที แตะเพื่อเปิด
+You	คุณ
+Your rooms	ห้องของคุณ
+No rooms yet	ยังไม่มีห้อง
+A room is a group you ride with again and again: your Sunday group, track days, a trip to the mountains. Create one and invite your riders, or join one with its QR code. Rooms keep their chat and stay on this phone until you leave them.	ห้องคือกลุ่มที่คุณขี่ด้วยกันเป็นประจำ: กลุ่มวันอาทิตย์ วันลงสนาม ทริปขึ้นเขา สร้างห้องแล้วเชิญไรเดอร์ของคุณ หรือเข้าร่วมห้องด้วยรหัส QR ห้องจะเก็บแชตไว้และอยู่ในโทรศัพท์เครื่องนี้จนกว่าคุณจะออก
+Rooms you lead	ห้องที่คุณเป็นหัวหน้า
+Rooms you joined	ห้องที่คุณเข้าร่วม
+Messages sent while you were away wait, encrypted, in a public mailbox. They arrive when you open Paddock.	ข้อความที่ส่งมาตอนคุณไม่อยู่จะรออยู่ในกล่องจดหมายสาธารณะแบบเข้ารหัส และจะมาถึงเมื่อคุณเปิด Paddock
+Riding	กำลังขี่
+Joining…	กำลังเข้าร่วม…
+No bike added	ยังไม่ได้เพิ่มมอเตอร์ไซค์
+Private · end-to-end encrypted	ส่วนตัว · เข้ารหัสต้นทางถึงปลายทาง
+Disconnect	ยกเลิกการเชื่อมต่อ
+You are disconnected	คุณยกเลิกการเชื่อมต่อแล้ว
+Paddock does not connect, not even when MOTO-HUB starts, until you tap Connect. Your rooms are kept.	Paddock จะไม่เชื่อมต่อ แม้ตอนที่ MOTO-HUB เริ่มทำงาน จนกว่าคุณจะแตะ “เชื่อมต่อ” ห้องของคุณยังอยู่ครบ
+Connect	เชื่อมต่อ
+Disconnected	ไม่ได้เชื่อมต่อ
+Relay online · %1$s	รีเลย์ออนไลน์ · %1$s
+Relay offline	รีเลย์ออฟไลน์
+Relay offline · %1$s	รีเลย์ออฟไลน์ · %1$s
+Not started	ยังไม่เริ่ม
+Starting…	กำลังเริ่ม…
+Getting Paddock ready	กำลังเตรียม Paddock
+Paddock starts its own encrypted connection on this phone. The first start takes a little longer.	Paddock เริ่มการเชื่อมต่อที่เข้ารหัสของตัวเองบนโทรศัพท์เครื่องนี้ การเริ่มครั้งแรกจะใช้เวลานานขึ้นเล็กน้อย
+Getting ready	กำลังเตรียม
+Restart MOTO-HUB to continue	รีสตาร์ท MOTO-HUB เพื่อดำเนินการต่อ
+Paddock could not start	Paddock เริ่มทำงานไม่ได้
+Restart MOTO-HUB	รีสตาร์ท MOTO-HUB
+Try again	ลองอีกครั้ง
+Back up my rider ID	สำรอง ID ไรเดอร์ของฉัน
+This text is your rider ID	ข้อความนี้คือ ID ไรเดอร์ของคุณ
+Move it, or get it back	ย้ายเครื่อง หรือกู้คืน
+With it you can use your rider ID on a new phone, or get it back after a reset.	ใช้ข้อความนี้เพื่อใช้ ID ไรเดอร์ของคุณบนโทรศัพท์เครื่องใหม่ หรือกู้คืนหลังรีเซ็ต
+Keep it like a password	เก็บไว้เหมือนรหัสผ่าน
+Anyone who has this text can act as you in Paddock. Keep it in a password manager, and never post it.	ใครก็ตามที่มีข้อความนี้สามารถทำการแทนคุณใน Paddock ได้ เก็บไว้ในตัวจัดการรหัสผ่าน และอย่าโพสต์เด็ดขาด
+Already in MOTO-HUB's backup	อยู่ในข้อมูลสำรองของ MOTO-HUB แล้ว
+MOTO-HUB's own backup file (.mhb) contains your rider ID too.	ไฟล์สำรองของ MOTO-HUB เอง (.mhb) ก็มี ID ไรเดอร์ของคุณด้วย
+Show my rider ID	แสดง ID ไรเดอร์ของฉัน
+There is no rider ID on this phone yet. Paddock makes it the first time it starts.	ยังไม่มี ID ไรเดอร์ในโทรศัพท์เครื่องนี้ Paddock จะสร้างให้เมื่อเริ่มทำงานครั้งแรก
+Your rider ID	ID ไรเดอร์ของคุณ
+The spaces are only there to make it easier to read: Paddock ignores them when you restore.	ช่องว่างมีไว้เพื่อให้อ่านง่ายเท่านั้น: Paddock จะข้ามช่องว่างเมื่อคุณกู้คืน
+Copy	คัดลอก
+Copied. Paste it somewhere safe, then clear your clipboard.	คัดลอกแล้ว วางไว้ในที่ปลอดภัย แล้วล้างคลิปบอร์ด
+Share	แชร์
+Restore a rider ID	กู้คืน ID ไรเดอร์
+Restore	กู้คืน
+Bring back a saved rider ID	นำ ID ไรเดอร์ที่บันทึกไว้กลับมา
+Paste the text you saved with Back up my rider ID. Paddock reads it on this phone and sends it nowhere.	วางข้อความที่คุณบันทึกไว้ด้วย “สำรอง ID ไรเดอร์ของฉัน” Paddock อ่านข้อความบนโทรศัพท์เครื่องนี้และไม่ส่งไปที่ใด
+This replaces the rider ID on this phone, and removes from it the rooms of the old ID. The rooms themselves stay as they are for their other riders.	การดำเนินการนี้จะแทนที่ ID ไรเดอร์บนโทรศัพท์เครื่องนี้ และนำห้องของ ID เก่าออกจากเครื่อง ตัวห้องยังคงอยู่ตามเดิมสำหรับไรเดอร์คนอื่น
+Rider ID	ID ไรเดอร์
+Paste the rider ID text	วางข้อความ ID ไรเดอร์
+Paste	วาง
+Then close MOTO-HUB completely and open it again: Paddock starts with the restored rider ID.	จากนั้นปิด MOTO-HUB ให้สนิทแล้วเปิดใหม่: Paddock จะเริ่มด้วย ID ไรเดอร์ที่กู้คืน
+Next, you choose the name, colour and bike that riders see: they are not part of the rider ID.	ต่อไป เลือกชื่อ สี และมอเตอร์ไซค์ที่ไรเดอร์คนอื่นเห็น: สิ่งเหล่านี้ไม่ได้เป็นส่วนหนึ่งของ ID ไรเดอร์
+Replace your rider ID?	แทนที่ ID ไรเดอร์ของคุณ?
+The rider ID on this phone is replaced by the one you pasted. Without a backup, the current one cannot be brought back, and you leave your rooms.	ID ไรเดอร์บนโทรศัพท์เครื่องนี้จะถูกแทนที่ด้วย ID ที่คุณวาง หากไม่มีข้อมูลสำรอง ID ปัจจุบันจะกู้คืนไม่ได้ และคุณจะออกจากห้องของคุณ
+Replace	แทนที่
+My Paddock rider ID	ID ไรเดอร์ Paddock ของฉัน
+Save your rider ID	บันทึก ID ไรเดอร์ของคุณ
+Your phone	โทรศัพท์ของคุณ
+holds your keys	เก็บกุญแจของคุณ
+Public relay	รีเลย์สาธารณะ
+passes it on, cannot read it	ส่งต่อ อ่านไม่ได้
+A rider's phone	โทรศัพท์ของไรเดอร์
+holds their keys	เก็บกุญแจของเขา
+That's not a Paddock room code. Ask for the code on the room's Invite riders screen in Paddock.	นี่ไม่ใช่รหัสห้อง Paddock ขอรหัสจากหน้า “เชิญไรเดอร์” ของห้องใน Paddock
+Paste a room link	วางลิงก์ห้อง
+Room link read. Joining…	อ่านลิงก์ห้องแล้ว กำลังเข้าร่วม…
+Paddock is contacting the room's leader.	Paddock กำลังติดต่อหัวหน้ากลุ่มของห้อง
+Join a room	เข้าร่วมห้อง
+Room code read. Joining…	อ่านรหัสห้องแล้ว กำลังเข้าร่วม…
+This phone has no camera Paddock can use. Paste the room link instead.	โทรศัพท์เครื่องนี้ไม่มีกล้องที่ Paddock ใช้ได้ วางลิงก์ห้องแทน
+The camera could not start. Another app may be using it.	เปิดกล้องไม่ได้ อาจมีแอปอื่นใช้อยู่
+Try the camera again	ลองเปิดกล้องอีกครั้ง
+Starting the camera…	กำลังเปิดกล้อง…
+Point the camera at the room's QR code.	เล็งกล้องไปที่รหัส QR ของห้อง
+Paste a link instead	วางลิงก์แทน
+Ask a rider of the room to open Invite riders, tap Share link and send it to you. Copy the whole message and paste it here.	ขอให้ไรเดอร์ในห้องเปิด “เชิญไรเดอร์” แตะ “แชร์ลิงก์” แล้วส่งมาให้คุณ คัดลอกข้อความทั้งหมดแล้ววางที่นี่
+Room link	ลิงก์ห้อง
+Join	เข้าร่วม
+Allow the camera	อนุญาตกล้อง
+Paddock uses the camera only to read the room's QR code. The picture is read on this phone, and it is never recorded or sent.	Paddock ใช้กล้องเพื่ออ่านรหัส QR ของห้องเท่านั้น ภาพจะถูกอ่านบนโทรศัพท์เครื่องนี้ และจะไม่ถูกบันทึกหรือส่งไปไหน
+Allow camera	อนุญาตกล้อง
+Open app settings	เปิดการตั้งค่าแอป
+If Android does not ask, open the app settings, tap Permissions, then Camera, and choose Allow only while using the app.	หาก Android ไม่ถาม ให้เปิดการตั้งค่าแอป แตะ “สิทธิ์” แล้วแตะ “กล้อง” และเลือก “อนุญาตเฉพาะขณะใช้แอป”
+Rider ID restored. Now choose how riders see you.	กู้คืน ID ไรเดอร์แล้ว ตอนนี้เลือกว่าไรเดอร์คนอื่นจะเห็นคุณอย่างไร
+Rider ID restored.	กู้คืน ID ไรเดอร์แล้ว
+Let calls ring like a phone call	ให้สายเรียกเข้าดังเหมือนโทรศัพท์
+When a rider of your rooms calls you, Paddock rings your phone and shows the call on the whole screen, also when it is locked or in your pocket. Android blocks that for MOTO-HUB now, so a call would only be a small notification you may not see.\n\nTap Allow, then turn on full-screen notifications for MOTO-HUB.	เมื่อไรเดอร์ในห้องของคุณโทรหาคุณ Paddock จะให้โทรศัพท์ดังและแสดงสายเต็มหน้าจอ แม้ล็อกอยู่หรืออยู่ในกระเป๋า ตอนนี้ Android บล็อกสิ่งนี้สำหรับ MOTO-HUB สายเรียกเข้าจึงเป็นแค่การแจ้งเตือนเล็ก ๆ ที่คุณอาจไม่เห็น\n\nแตะ “อนุญาต” แล้วเปิดการแจ้งเตือนแบบเต็มหน้าจอให้ MOTO-HUB
+Allow	อนุญาต
+What post-quantum means	หลังควอนตัมหมายถึงอะไร
+Messages, quick messages and positions in this room are sealed with the room's own key before Reticulum encrypts them again. The key travels only in the room's code and link, never through Reticulum: even a future quantum computer that breaks today's encryption finds a sealed message.\n\nSo the code is the room's password: show it and send the link only to your riders. Calls are not covered, and who talks to whom stays visible to the relays as before.	ข้อความ ข้อความด่วน และตำแหน่งในห้องนี้จะถูกปิดผนึกด้วยกุญแจของห้องเองก่อนที่ Reticulum จะเข้ารหัสซ้ำอีกชั้น กุญแจเดินทางไปกับรหัสและลิงก์ของห้องเท่านั้น ไม่เคยผ่าน Reticulum: แม้คอมพิวเตอร์ควอนตัมในอนาคตจะเจาะการเข้ารหัสในปัจจุบันได้ ก็จะพบเพียงข้อความที่ปิดผนึกไว้\n\nดังนั้นรหัสจึงเป็นรหัสผ่านของห้อง: แสดงรหัสและส่งลิงก์ให้เฉพาะไรเดอร์ของคุณ การโทรไม่ได้รับการคุ้มครองนี้ และรีเลย์ยังเห็นว่าใครคุยกับใครเหมือนเดิม
+Your rides stay between your riders	การขี่ของคุณอยู่แค่ในหมู่ไรเดอร์ของคุณ
+Paddock has no account. The riders' phones send each other end-to-end encrypted messages through a public Reticulum relay. MOTO-HUB's only part is a doorbell for riders whose app is in the background.	Paddock ไม่มีบัญชี โทรศัพท์ของไรเดอร์ส่งข้อความที่เข้ารหัสต้นทางถึงปลายทางหากันผ่านรีเลย์ Reticulum สาธารณะ บทบาทเดียวของ MOTO-HUB คือเป็นกริ่งสำหรับไรเดอร์ที่แอปอยู่ในเบื้องหลัง
+What is shared, and with whom	อะไรถูกแชร์ และแชร์กับใคร
+Your name, colour and bike go only to the riders of your rooms, and a chat message only to the riders of its room. Your position goes only to the one room you ride with, every 10 seconds, and only from Start ride to Stop ride. Other rooms get nothing.	ชื่อ สี และมอเตอร์ไซค์ของคุณส่งถึงเฉพาะไรเดอร์ในห้องของคุณ และข้อความแชตส่งถึงเฉพาะไรเดอร์ในห้องนั้น ตำแหน่งของคุณส่งไปยังห้องเดียวที่คุณกำลังขี่ด้วยเท่านั้น ทุก 10 วินาที และเฉพาะตั้งแต่ “เริ่มขี่” จนถึง “หยุดขี่” ห้องอื่นไม่ได้รับอะไรเลย
+What is kept, and where	อะไรถูกเก็บไว้ และเก็บที่ไหน
+On this phone: your rider ID, your profile, the relay you chose, and your rooms with their riders. A MOTO-HUB backup file (.mhb) you make includes your rider ID and your rooms' keys too: keep it like a password. When you leave a room or its leader deletes it, Paddock deletes it with its riders' names, bikes and positions; Reticulum's routing cache keeps only their Paddock addresses (random codes, no names) until you forget your rider ID.	บนโทรศัพท์เครื่องนี้: ID ไรเดอร์ โปรไฟล์ของคุณ รีเลย์ที่คุณเลือก และห้องของคุณพร้อมไรเดอร์ในห้อง ไฟล์สำรอง MOTO-HUB (.mhb) ที่คุณสร้างก็มี ID ไรเดอร์และกุญแจของห้องด้วย: เก็บไว้เหมือนรหัสผ่าน เมื่อคุณออกจากห้องหรือหัวหน้ากลุ่มลบห้อง Paddock จะลบห้องพร้อมชื่อ มอเตอร์ไซค์ และตำแหน่งของไรเดอร์ในห้อง แคชการกำหนดเส้นทางของ Reticulum เก็บไว้เพียงที่อยู่ Paddock ของพวกเขา (รหัสสุ่ม ไม่มีชื่อ) จนกว่าคุณจะลืม ID ไรเดอร์
+The doorbell	กริ่งประตู
+When a rider cannot be reached because MOTO-HUB is in the background on their phone, MOTO-HUB's push service asks Google to ring it: "a message", "a call" or "a rider asking to join", with a random room code. No names, no text, no positions, and it keeps nothing. Your phone's push code goes only to the riders of your rooms and, if you lead a room, into its QR code and link.	เมื่อติดต่อไรเดอร์ไม่ได้เพราะ MOTO-HUB อยู่ในเบื้องหลังบนโทรศัพท์ของเขา บริการพุชของ MOTO-HUB จะขอให้ Google ส่งเสียงเรียกโทรศัพท์นั้น: “มีข้อความ” “มีสายเรียกเข้า” หรือ “มีไรเดอร์ขอเข้าร่วม” พร้อมรหัสห้องแบบสุ่ม ไม่มีชื่อ ไม่มีข้อความ ไม่มีตำแหน่ง และไม่เก็บอะไรไว้ รหัสพุชของโทรศัพท์คุณส่งถึงเฉพาะไรเดอร์ในห้องของคุณ และหากคุณเป็นหัวหน้ากลุ่มของห้อง ก็จะอยู่ในรหัส QR และลิงก์ของห้องด้วย
+What the relay sees	รีเลย์เห็นอะไร
+The relay forwards encrypted messages that it cannot read: it never sees names, bikes or positions. Like any internet service, it does see your phone's IP address and that some traffic is flowing.	รีเลย์ส่งต่อข้อความที่เข้ารหัสซึ่งตัวมันอ่านไม่ได้: ไม่เคยเห็นชื่อ มอเตอร์ไซค์ หรือตำแหน่ง เช่นเดียวกับบริการอินเทอร์เน็ตทั่วไป รีเลย์เห็นที่อยู่ IP ของโทรศัพท์คุณ และเห็นว่ามีการรับส่งข้อมูลอยู่
+Messages for riders who are offline	ข้อความสำหรับไรเดอร์ที่ออฟไลน์
+A chat message a rider could not receive straight away waits on a public propagation node, encrypted so that only that rider can read it. The node sees who it is for, its size and when it arrived, not the text. A route the leader shares from the NAV travels the same way.	ข้อความแชตที่ไรเดอร์รับทันทีไม่ได้จะรออยู่บนโหนดกระจายข้อความสาธารณะ โดยเข้ารหัสไว้ให้ไรเดอร์คนนั้นอ่านได้คนเดียว โหนดเห็นว่าข้อความถึงใคร ขนาดเท่าไร และมาถึงเมื่อไร แต่ไม่เห็นเนื้อหา เส้นทางที่หัวหน้ากลุ่มแชร์จาก NAV ก็เดินทางแบบเดียวกัน
+Who can join	ใครเข้าร่วมได้
+Anyone who has a room's QR code or link can ask to join it, so show it only to the people you ride with. The leader's phone lets them in. The leader can delete the room at any time, and then the code stops working.	ใครก็ตามที่มีรหัส QR หรือลิงก์ของห้องสามารถขอเข้าร่วมได้ ดังนั้นให้แสดงเฉพาะกับคนที่คุณขี่ด้วย โทรศัพท์ของหัวหน้ากลุ่มจะให้เข้าห้อง หัวหน้ากลุ่มลบห้องได้ทุกเมื่อ แล้วรหัสจะใช้ไม่ได้อีก
+A pair of keys made on this phone. The public key goes to your rooms, so riders know a message really comes from you. Paddock never sends the secret key anywhere: it leaves this phone only if you back it up yourself, in Settings, where Forget my rider ID also deletes it.	กุญแจหนึ่งคู่ที่สร้างบนโทรศัพท์เครื่องนี้ กุญแจสาธารณะส่งไปยังห้องของคุณ เพื่อให้ไรเดอร์รู้ว่าข้อความมาจากคุณจริง Paddock ไม่เคยส่งกุญแจลับไปที่ใด: กุญแจจะออกจากโทรศัพท์เครื่องนี้ก็ต่อเมื่อคุณสำรองเองในการตั้งค่า ซึ่งที่นั่น “ลืม ID ไรเดอร์ของฉัน” ก็จะลบกุญแจนี้ด้วย
+The cryptography	วิทยาการเข้ารหัส
+Keys are agreed with X25519, messages are encrypted with AES-256 and signed with Ed25519: the cryptography of Reticulum and LXMF.\n\nIn a post-quantum room (the default) every message, quick message and position is first sealed with the room's own key (AES-256 with HMAC-SHA256). That key is made on the leader's phone and travels only in the room's code and link, never through Reticulum, so a future quantum computer that breaks X25519 still finds a sealed message. Calls are not sealed this way.	กุญแจตกลงกันด้วย X25519 ข้อความเข้ารหัสด้วย AES-256 และลงนามด้วย Ed25519: วิทยาการเข้ารหัสของ Reticulum และ LXMF\n\nในห้องหลังควอนตัม (ค่าเริ่มต้น) ทุกข้อความ ข้อความด่วน และตำแหน่งจะถูกปิดผนึกด้วยกุญแจของห้องเองก่อน (AES-256 กับ HMAC-SHA256) กุญแจนี้สร้างบนโทรศัพท์ของหัวหน้ากลุ่มและเดินทางไปกับรหัสและลิงก์ของห้องเท่านั้น ไม่เคยผ่าน Reticulum ดังนั้นแม้คอมพิวเตอร์ควอนตัมในอนาคตจะเจาะ X25519 ได้ ก็จะพบเพียงข้อความที่ปิดผนึกไว้ การโทรไม่ได้ปิดผนึกด้วยวิธีนี้
+Built on open source	สร้างบนโอเพนซอร์ส
+Paddock builds on Reticulum and LXMF by Mark Qvist, and on Columba by torlando-tech. Thank you. Paddock itself is free software under the Mozilla Public License 2.0.	Paddock สร้างบน Reticulum และ LXMF โดย Mark Qvist และบน Columba โดย torlando-tech ขอบคุณ ตัว Paddock เองเป็นซอฟต์แวร์เสรีภายใต้ Mozilla Public License 2.0
+Edit profile	แก้ไขโปรไฟล์
+Save and continue	บันทึกและดำเนินการต่อ
+Save changes	บันทึกการเปลี่ยนแปลง
+Your name	ชื่อของคุณ
+Your bike	มอเตอร์ไซค์ของคุณ
+Name	ชื่อ
+Your first name or nickname	ชื่อจริงหรือชื่อเล่นของคุณ
+Shown to the riders of your rooms.	แสดงให้ไรเดอร์ในห้องของคุณเห็น
+Your colour on the map	สีของคุณบนแผนที่
+Bike (optional)	มอเตอร์ไซค์ (ไม่บังคับ)
+Your rider ID is a pair of keys made on this phone.	ID ไรเดอร์ของคุณคือกุญแจหนึ่งคู่ที่สร้างบนโทรศัพท์เครื่องนี้
+Paddock never sends the secret key anywhere; only you can back it up. There is no account: your name, colour and bike are sent only to the riders of your rooms, encrypted.	Paddock ไม่เคยส่งกุญแจลับไปที่ใด มีเพียงคุณที่สำรองได้ ไม่มีบัญชี: ชื่อ สี และมอเตอร์ไซค์ของคุณส่งถึงเฉพาะไรเดอร์ในห้องของคุณแบบเข้ารหัส
+Colour	สี
+%1$s, chosen	%1$s เลือกแล้ว
+One tap, sent to everyone in %1$s	แตะครั้งเดียว ส่งถึงทุกคนใน %1$s
+Emergency. Hold for 2 seconds to send it with your position.	ฉุกเฉิน กดค้าง 2 วินาทีเพื่อส่งพร้อมตำแหน่งของคุณ
+Emergency	ฉุกเฉิน
+Hold to send	กดค้างเพื่อส่ง
+Keep holding…	กดค้างไว้…
+Hold 2 seconds · adds your position when the GPS has one	กดค้าง 2 วินาที · แนบตำแหน่งของคุณเมื่อ GPS จับได้
+Relays	รีเลย์
+Paddock reaches the other riders through public relays: computers on the internet that pass on messages they cannot read.	Paddock ติดต่อไรเดอร์คนอื่นผ่านรีเลย์สาธารณะ: คอมพิวเตอร์บนอินเทอร์เน็ตที่ส่งต่อข้อความซึ่งตัวมันอ่านไม่ได้
+It picks the fastest ones by itself.	เลือกตัวที่เร็วที่สุดให้เอง
+You chose one relay below.	คุณเลือกรีเลย์หนึ่งตัวด้านล่าง
+Riders of a room also connect to the relays its leader shares in the room's code.	ไรเดอร์ของห้องจะเชื่อมต่อกับรีเลย์ที่หัวหน้ากลุ่มแชร์ไว้ในรหัสของห้องด้วย
+Other relays	รีเลย์อื่น
+Connected · %1$s	เชื่อมต่อแล้ว · %1$s
+Connecting…	กำลังเชื่อมต่อ…
+Not connected to any relay yet.	ยังไม่ได้เชื่อมต่อกับรีเลย์ใด
+Connected · shared by your room's leader	เชื่อมต่อแล้ว · หัวหน้ากลุ่มของห้องแชร์ไว้
+Connected · found on the network	เชื่อมต่อแล้ว · พบในเครือข่าย
+Connected · one of the fastest from here	เชื่อมต่อแล้ว · หนึ่งในตัวที่เร็วที่สุดจากที่นี่
+%1$s does not answer now. Paddock keeps trying.	%1$s ไม่ตอบสนองตอนนี้ Paddock จะลองต่อไป
+%1$s do not answer now. Paddock keeps trying.	%1$s ไม่ตอบสนองตอนนี้ Paddock จะลองต่อไป
+Other relays · %1$s	รีเลย์อื่น · %1$s
+Relays tell the network about themselves now and then. They appear here, and on the map, as Paddock hears of them.	รีเลย์จะแจ้งข้อมูลของตัวเองให้เครือข่ายทราบเป็นระยะ รีเลย์จะปรากฏที่นี่และบนแผนที่เมื่อ Paddock ได้ยินถึง
+Paddock can switch to these by itself if the connected ones stop answering.	Paddock สลับไปใช้รีเลย์เหล่านี้เองได้หากตัวที่เชื่อมต่ออยู่หยุดตอบสนอง
+Heard of recently	ได้ยินถึงเมื่อเร็ว ๆ นี้
+Not heard of for a day or more	ไม่ได้ยินถึงมาหนึ่งวันขึ้นไป
+Use one relay of your own	ใช้รีเลย์ของคุณเอง
+Relay (host:port)	รีเลย์ (host:port)
+Use only this relay	ใช้เฉพาะรีเลย์นี้
+Back to automatic	กลับไปใช้อัตโนมัติ
+%1$s from the next start of MOTO-HUB.	%1$s ตั้งแต่ MOTO-HUB เริ่มครั้งถัดไป
+Automatic	อัตโนมัติ
+near you	ใกล้คุณ
+Rename room	เปลี่ยนชื่อห้อง
+Every rider in the room sees the new name.	ไรเดอร์ทุกคนในห้องจะเห็นชื่อใหม่
+Save name	บันทึกชื่อ
+Post-quantum room	ห้องหลังควอนตัม
+Remove %1$s from %2$s?	นำ %1$s ออกจาก %2$s?
+rider	ไรเดอร์
+The room disappears from their phone, and they stop getting its messages and positions. They can come back only with the room's code or link.	ห้องจะหายไปจากโทรศัพท์ของเขา และเขาจะไม่ได้รับข้อความและตำแหน่งของห้องอีก จะกลับมาได้ด้วยรหัสหรือลิงก์ของห้องเท่านั้น
+Remove	นำออก
+Ride with %1$s instead?	ขี่กับ %1$s แทนไหม?
+You are riding with %1$s. Starting this ride stops sharing your position with %2$s: from now on it goes only to %3$s.	คุณกำลังขี่กับ %1$s การเริ่มขี่ครั้งนี้จะหยุดแชร์ตำแหน่งของคุณกับ %2$s: จากนี้ไปตำแหน่งจะส่งไปยัง %3$s เท่านั้น
+Start ride	เริ่มขี่
+Delete %1$s for everyone?	ลบ %1$s สำหรับทุกคน?
+The room disappears from every rider's phone, and its code stops working. This cannot be undone.	ห้องจะหายไปจากโทรศัพท์ของไรเดอร์ทุกคน และรหัสจะใช้ไม่ได้อีก ไม่สามารถย้อนกลับได้
+Delete room	ลบห้อง
+Leave %1$s?	ออกจาก %1$s?
+The room disappears from this phone and you stop receiving its riders' positions. To come back you need its code or link again, and the leader's phone must be online to let you in.	ห้องจะหายไปจากโทรศัพท์เครื่องนี้ และคุณจะไม่ได้รับตำแหน่งของไรเดอร์ในห้องอีก หากจะกลับมา คุณต้องมีรหัสหรือลิงก์อีกครั้ง และโทรศัพท์ของหัวหน้ากลุ่มต้องออนไลน์เพื่อให้คุณเข้า
+Leave room	ออกจากห้อง
+Asking to join	กำลังขอเข้าร่วม
+Asking the leader of %1$s to let you in…	กำลังขอให้หัวหน้ากลุ่มของ %1$s ให้คุณเข้า…
+If the leader's MOTO-HUB is in the background, Paddock rings their phone. You can leave this screen or close MOTO-HUB: a notification tells you when you are in.	หาก MOTO-HUB ของหัวหน้ากลุ่มอยู่ในเบื้องหลัง Paddock จะส่งเสียงเรียกโทรศัพท์ของเขา คุณออกจากหน้านี้หรือปิด MOTO-HUB ได้: จะมีการแจ้งเตือนเมื่อคุณเข้าห้องแล้ว
+You lead this room	คุณเป็นหัวหน้ากลุ่มของห้องนี้
+Member	สมาชิก
+Led by %1$s	หัวหน้ากลุ่ม: %1$s
+Starting the ride…	กำลังเริ่มขี่…
+Paddock starts sending your position to this room.	Paddock เริ่มส่งตำแหน่งของคุณไปยังห้องนี้
+Stopping the ride…	กำลังหยุดขี่…
+Your position stops going to this room.	ตำแหน่งของคุณจะหยุดส่งไปยังห้องนี้
+Riding with this room	กำลังขี่กับห้องนี้
+Your position is shared every 10 s, also when this page is closed.	ตำแหน่งของคุณถูกแชร์ทุก 10 วินาที แม้ปิดหน้านี้แล้ว
+Stop ride	หยุดขี่
+Start ride with this room	เริ่มขี่กับห้องนี้
+Your position goes only to this room, end-to-end encrypted, and only while you ride with it. Other rooms get nothing, and Paddock does not use the GPS when you are not riding.	ตำแหน่งของคุณส่งไปยังห้องนี้เท่านั้น เข้ารหัสต้นทางถึงปลายทาง และเฉพาะขณะที่คุณขี่กับห้องนี้ ห้องอื่นไม่ได้รับอะไรเลย และ Paddock ไม่ใช้ GPS เมื่อคุณไม่ได้ขี่
+More	เพิ่มเติม
+Invite riders	เชิญไรเดอร์
+Show the room's QR code or share its link	แสดงรหัส QR ของห้องหรือแชร์ลิงก์
+Share the room's code. The leader's phone must be online to let them in.	แชร์รหัสของห้อง โทรศัพท์ของหัวหน้ากลุ่มต้องออนไลน์เพื่อให้เขาเข้า
+Riders	ไรเดอร์
+The others appear here as they join.	คนอื่น ๆ จะปรากฏที่นี่เมื่อเข้าร่วม
+Show riders on the map	แสดงไรเดอร์บนแผนที่
+Riders appear on the NAV map, in the Paddock riders layer, when they ride with this room.	ไรเดอร์จะปรากฏบนแผนที่ NAV ในเลเยอร์ไรเดอร์ Paddock เมื่อขี่กับห้องนี้
+Deleting the room…	กำลังลบห้อง…
+Telling every rider that the room is deleted.	กำลังแจ้งไรเดอร์ทุกคนว่าห้องถูกลบแล้ว
+Leaving the room…	กำลังออกจากห้อง…
+Telling the leader that you are leaving.	กำลังแจ้งหัวหน้ากลุ่มว่าคุณจะออก
+Delete room for everyone	ลบห้องสำหรับทุกคน
+Leader	หัวหน้ากลุ่ม
+Call %1$s	โทรหา %1$s
+Remove %1$s from the room	นำ %1$s ออกจากห้อง
+Sharing	กำลังแชร์
+Not riding	ไม่ได้ขี่
+Live	สด
+Offline · gets messages later	ออฟไลน์ · รับข้อความภายหลัง
+Online	ออนไลน์
+Last seen	เห็นล่าสุด
+%1$s min ago	%1$s นาทีที่แล้ว
+%1$s h ago	%1$s ชม. ที่แล้ว
+%1$s days ago	%1$s วันที่แล้ว
+Show this to your riders. Anyone with this code can join.	แสดงสิ่งนี้ให้ไรเดอร์ของคุณ ใครก็ตามที่มีรหัสนี้เข้าร่วมได้
+Show this to a rider you want in the room. Anyone with this code can ask to join.	แสดงสิ่งนี้ให้ไรเดอร์ที่คุณอยากให้เข้าห้อง ใครก็ตามที่มีรหัสนี้ขอเข้าร่วมได้
+Your phone lets them in, so it must be online when they scan.	โทรศัพท์ของคุณจะให้เขาเข้า จึงต้องออนไลน์ขณะที่เขาสแกน
+The leader lets them in, so the leader's phone must be online when they scan.	หัวหน้ากลุ่มจะให้เขาเข้า โทรศัพท์ของหัวหน้ากลุ่มจึงต้องออนไลน์ขณะที่เขาสแกน
+The code carries the room key: keep it among your riders.	รหัสนี้มีกุญแจของห้อง: เก็บไว้ในหมู่ไรเดอร์ของคุณ
+Share link	แชร์ลิงก์
+For a rider who is not with you: send the link in a private message.	สำหรับไรเดอร์ที่ไม่ได้อยู่กับคุณ: ส่งลิงก์ทางข้อความส่วนตัว
+Chat	แชต
+%1$s new	ใหม่ %1$s
+No messages yet. Say hello, or send a quick message while you ride.	ยังไม่มีข้อความ ทักทายกัน หรือส่งข้อความด่วนขณะขี่
+Your position stops when the phone is locked	ตำแหน่งของคุณหยุดส่งเมื่อล็อกโทรศัพท์
+Android gives MOTO-HUB your location only while the app is open. Allow location "All the time" so the room keeps seeing you with the phone in your pocket.	Android ให้ตำแหน่งของคุณกับ MOTO-HUB เฉพาะขณะที่แอปเปิดอยู่ อนุญาตตำแหน่ง “ตลอดเวลา” เพื่อให้ห้องยังเห็นคุณขณะโทรศัพท์อยู่ในกระเป๋า
+Allow all the time	อนุญาตตลอดเวลา
+Route	เส้นทาง
+Sending the route…	กำลังส่งเส้นทาง…
+Reading it from the NAV and sending it to the room.	กำลังอ่านจาก NAV และส่งไปยังห้อง
+shared with the room	แชร์กับห้องแล้ว
+from the leader	จากหัวหน้ากลุ่ม
+Share a route	แชร์เส้นทาง
+Send one of your NAV routes to every rider	ส่งเส้นทาง NAV ของคุณหนึ่งเส้นให้ไรเดอร์ทุกคน
+Share another route	แชร์เส้นทางอื่น
+It replaces this one on every rider's phone	จะแทนที่เส้นทางนี้บนโทรศัพท์ของไรเดอร์ทุกคน
+Needs a newer Paddock to receive routes: %1$s	ต้องใช้ Paddock รุ่นใหม่กว่าเพื่อรับเส้นทาง: %1$s
+Update MOTO-HUB SOLO to open this route in the NAV.	อัปเดต MOTO-HUB SOLO เพื่อเปิดเส้นทางนี้ใน NAV
+Open in NAV	เปิดใน NAV
+Saved in your NAV routes in place of this room's earlier one. Start it from the NAV.	บันทึกในเส้นทาง NAV ของคุณแทนเส้นทางเดิมของห้องนี้แล้ว เริ่มได้จาก NAV
+Reading your NAV routes…	กำลังอ่านเส้นทาง NAV ของคุณ…
+No routes in the NAV yet. Plan one or import a GPX file in the NAV, then come back.	ยังไม่มีเส้นทางใน NAV วางแผนเส้นทางหรือนำเข้าไฟล์ GPX ใน NAV แล้วกลับมาที่นี่
+Share with %1$s?	แชร์กับ %1$s?
+Every rider in the room gets "%1$s".	ไรเดอร์ทุกคนในห้องจะได้รับ “%1$s”
+It replaces "%1$s".	จะแทนที่ “%1$s”
+Share route	แชร์เส้นทาง
+The route on the NAV now	เส้นทางที่อยู่บน NAV ตอนนี้
+saved %1$s	บันทึกเมื่อ %1$s
+Edit name, colour and bike	แก้ไขชื่อ สี และมอเตอร์ไซค์
+Keep it to move to a new phone, or to get it back after a reset	เก็บไว้เพื่อย้ายไปโทรศัพท์เครื่องใหม่ หรือกู้คืนหลังรีเซ็ต
+Replace this phone's rider ID with one you saved	แทนที่ ID ไรเดอร์ของโทรศัพท์เครื่องนี้ด้วย ID ที่คุณบันทึกไว้
+Your Paddock address: %1$s	ที่อยู่ Paddock ของคุณ: %1$s
+Connection	การเชื่อมต่อ
+Always on	เปิดตลอด
+On: always reachable, uses more battery	เปิด: ติดต่อได้เสมอ ใช้แบตเตอรี่มากขึ้น
+Off: connected only when needed	ปิด: เชื่อมต่อเฉพาะเมื่อจำเป็น
+Paddock stays connected to the relays all the time, also with the screen off and MOTO-HUB closed. Messages, room invites and calls reach you at once.\n\nPaddock is a decentralised network with no central server: to stay reachable your phone keeps its connections to the relays open, and the relays keep sending it news from the whole network. This uses battery every hour, also when you are not riding. Turn it off if your battery drops too fast.	Paddock เชื่อมต่อกับรีเลย์ตลอดเวลา แม้ปิดหน้าจอและปิด MOTO-HUB แล้ว ข้อความ คำเชิญเข้าห้อง และสายเรียกเข้าจะถึงคุณทันที\n\nPaddock เป็นเครือข่ายแบบกระจายศูนย์ที่ไม่มีเซิร์ฟเวอร์กลาง: เพื่อให้ติดต่อได้ โทรศัพท์ของคุณต้องเปิดการเชื่อมต่อกับรีเลย์ไว้ และรีเลย์จะส่งข่าวสารจากทั้งเครือข่ายมาให้อยู่เรื่อย ๆ จึงใช้แบตเตอรี่ทุกชั่วโมง แม้ตอนที่คุณไม่ได้ขี่ ปิดตัวเลือกนี้หากแบตเตอรี่ลดเร็วเกินไป
+Paddock connects to the relays only when it is needed: while you ride with a room, during a Paddock call, and while MOTO-HUB is on screen (and for one minute after you leave it). The rest of the time it uses almost no battery.\n\nMeanwhile a rider who writes, calls or asks to join your room rings your phone: tap the notification and the message, the call or the rider comes in.	Paddock เชื่อมต่อกับรีเลย์เฉพาะเมื่อจำเป็น: ขณะที่คุณขี่กับห้อง ระหว่างการโทร Paddock และขณะที่ MOTO-HUB อยู่บนหน้าจอ (และอีกหนึ่งนาทีหลังจากออก) เวลาที่เหลือแทบไม่ใช้แบตเตอรี่\n\nในระหว่างนั้น ไรเดอร์ที่เขียนข้อความ โทร หรือขอเข้าร่วมห้องของคุณจะทำให้โทรศัพท์คุณดัง: แตะการแจ้งเตือน แล้วข้อความ สาย หรือไรเดอร์จะเข้ามา
+Calls	การโทร
+Let calls light up the screen	ให้สายเรียกเข้าเปิดหน้าจอ
+Android blocks it now. Tap, then allow full-screen notifications for MOTO-HUB	ตอนนี้ Android บล็อกอยู่ แตะ แล้วอนุญาตการแจ้งเตือนแบบเต็มหน้าจอให้ MOTO-HUB
+on a map, and every relay heard of	บนแผนที่ และทุกรีเลย์ที่ได้ยินถึง
+Start over	เริ่มต้นใหม่
+Forget my rider ID	ลืม ID ไรเดอร์ของฉัน
+Deletes your keys, your profile and any room from this phone.	ลบกุญแจ โปรไฟล์ และห้องทั้งหมดของคุณออกจากโทรศัพท์เครื่องนี้
+Available once Paddock has started.	ใช้ได้เมื่อ Paddock เริ่มทำงานแล้ว
+Paddock · free software under the Mozilla Public License 2.0	Paddock · ซอฟต์แวร์เสรีภายใต้ Mozilla Public License 2.0
+Forget your rider ID?	ลืม ID ไรเดอร์ของคุณ?
+Paddock deletes your keys, your profile and your rooms from this phone. It tells the riders: rooms you lead close for them, and you leave the others. Riders it cannot reach before you close MOTO-HUB keep the room. This cannot be undone. Then close MOTO-HUB completely and open it again to make a new rider ID.	Paddock จะลบกุญแจ โปรไฟล์ และห้องของคุณออกจากโทรศัพท์เครื่องนี้ และแจ้งไรเดอร์: ห้องที่คุณเป็นหัวหน้ากลุ่มจะถูกปิดสำหรับพวกเขา และคุณจะออกจากห้องอื่น ไรเดอร์ที่ติดต่อไม่ได้ก่อนคุณปิด MOTO-HUB จะยังมีห้องอยู่ ไม่สามารถย้อนกลับได้ จากนั้นปิด MOTO-HUB ให้สนิทแล้วเปิดใหม่เพื่อสร้าง ID ไรเดอร์ใหม่
+Forget rider ID	ลืม ID ไรเดอร์
+active just now	ใช้งานเมื่อครู่นี้
+active %1$s min ago	ใช้งานเมื่อ %1$s นาทีที่แล้ว
+active %1$s h ago	ใช้งานเมื่อ %1$s ชม. ที่แล้ว
+active yesterday	ใช้งานเมื่อวาน
+active %1$s days ago	ใช้งานเมื่อ %1$s วันที่แล้ว
+You asked everyone to stop	คุณขอให้ทุกคนหยุด
+%1$s asks everyone to stop	%1$s ขอให้ทุกคนหยุด
+You need fuel	คุณต้องเติมน้ำมัน
+%1$s needs fuel	%1$s ต้องเติมน้ำมัน
+You asked to slow down	คุณขอให้ชะลอความเร็ว
+%1$s asks to slow down	%1$s ขอให้ชะลอความเร็ว
+You asked the others to wait	คุณขอให้คนอื่นรอ
+%1$s asks you to wait	%1$s ขอให้คุณรอ
+You asked for a photo stop	คุณขอจอดถ่ายรูป
+%1$s wants a photo stop	%1$s อยากจอดถ่ายรูป
+You shared your spot	คุณแชร์จุดของคุณแล้ว
+%1$s shared their spot	%1$s แชร์จุดของเขาแล้ว
+You sent an emergency	คุณส่งเหตุฉุกเฉินแล้ว
+%1$s needs help	%1$s ต้องการความช่วยเหลือ
+Yesterday	เมื่อวาน
+Today	วันนี้
+Ride together, privately.	ขี่ด้วยกันแบบส่วนตัว
+Keep a room for each group you ride with, and see each other on the NAV map while you ride.	มีห้องสำหรับแต่ละกลุ่มที่คุณขี่ด้วย และเห็นกันบนแผนที่ NAV ขณะขี่
+No account	ไม่มีบัญชี
+No email, no phone number, no password. Your rider ID is made on this phone.	ไม่ต้องใช้อีเมล เบอร์โทรศัพท์ หรือรหัสผ่าน ID ไรเดอร์ของคุณสร้างบนโทรศัพท์เครื่องนี้
+Phones talk to each other	โทรศัพท์คุยกันเอง
+Messages go from phone to phone, encrypted. MOTO-HUB only rings a rider's phone when their app is asleep, and never sees names, messages or positions.	ข้อความเดินทางจากโทรศัพท์ถึงโทรศัพท์แบบเข้ารหัส MOTO-HUB แค่ส่งเสียงเรียกโทรศัพท์ของไรเดอร์เมื่อแอปหลับอยู่ และไม่เคยเห็นชื่อ ข้อความ หรือตำแหน่ง
+Only the riders of your rooms can read your name and bike, and only the room you ride with sees where you are.	เฉพาะไรเดอร์ในห้องของคุณที่อ่านชื่อและมอเตอร์ไซค์ของคุณได้ และเฉพาะห้องที่คุณขี่ด้วยที่เห็นว่าคุณอยู่ที่ไหน
+A public community network	เครือข่ายชุมชนสาธารณะ
+Messages travel over Reticulum, an open network. Its relays pass on encrypted data they cannot read.	ข้อความเดินทางผ่าน Reticulum ซึ่งเป็นเครือข่ายเปิด รีเลย์ของเครือข่ายส่งต่อข้อมูลที่เข้ารหัสซึ่งตัวมันอ่านไม่ได้
+Make my rider ID	สร้าง ID ไรเดอร์ของฉัน
+I already have a rider ID	ฉันมี ID ไรเดอร์อยู่แล้ว
+How it works	วิธีการทำงาน
+Go to your Paddock	ไปที่ Paddock ของคุณ
+Disconnected · open to connect	ไม่ได้เชื่อมต่อ · เปิดเพื่อเชื่อมต่อ
+Create or join a room	สร้างหรือเข้าร่วมห้อง
+1 room	1 ห้อง
+%1$s rooms	%1$s ห้อง
+Standby	สแตนด์บาย
+Connecting	กำลังเชื่อมต่อ
+Offline	ออฟไลน์
+Paddock riders	ไรเดอร์ Paddock
+Paddock rooms	ห้อง Paddock
+Riders joining your Paddock rooms	ไรเดอร์ที่เข้าร่วมห้อง Paddock ของคุณ
+Paddock messages	ข้อความ Paddock
+Chat messages in your Paddock rooms	ข้อความแชตในห้อง Paddock ของคุณ
+%1$s unread	ยังไม่อ่าน %1$s
+%1$s sent you a message. Open it to read it.	%1$s ส่งข้อความถึงคุณ เปิดเพื่ออ่าน
+Paddock incoming calls	สายเรียกเข้า Paddock
+Rings when a rider of your Paddock rooms calls while MOTO-HUB is in the background	ดังเมื่อไรเดอร์ในห้อง Paddock ของคุณโทรมาขณะที่ MOTO-HUB อยู่ในเบื้องหลัง
+%1$s is calling	%1$s กำลังโทรมา
+Paddock · %1$s. Open to answer.	Paddock · %1$s เปิดเพื่อรับสาย
+Someone who is not in this room tried to ring you. Paddock ignored it.	มีคนที่ไม่ได้อยู่ในห้องนี้พยายามเรียกคุณ Paddock ไม่สนใจคำเรียกนั้น
+Paddock ignored rings	การเรียกที่ Paddock ไม่สนใจ
+Rings from riders who are no longer in your rooms	การเรียกจากไรเดอร์ที่ไม่ได้อยู่ในห้องของคุณแล้ว
+The call could not be answered.	รับสายไม่ได้
+Unknown message.	ข้อความที่ไม่รู้จัก
+Paddock is not running.	Paddock ไม่ได้ทำงานอยู่
+Start a ride with a room in Paddock first.	เริ่มขี่กับห้องใน Paddock ก่อน
+The room could not be created.	สร้างห้องไม่ได้
+That room code is not valid.	รหัสห้องนั้นไม่ถูกต้อง
+The room could not be renamed.	เปลี่ยนชื่อห้องไม่ได้
+The rider could not be removed.	นำไรเดอร์ออกไม่ได้
+The message could not be sent.	ส่งข้อความไม่ได้
+MOTO-HUB may not use the microphone. Allow it to call.	MOTO-HUB ไม่ได้รับอนุญาตให้ใช้ไมโครโฟน อนุญาตเพื่อโทร
+The call could not start.	เริ่มการโทรไม่ได้
+This route is no longer in the NAV.	เส้นทางนี้ไม่อยู่ใน NAV แล้ว
+The route could not be shared.	แชร์เส้นทางไม่ได้
+The route could not be opened.	เปิดเส้นทางไม่ได้
+MOTO-HUB could not open this route.	MOTO-HUB เปิดเส้นทางนี้ไม่ได้
+The ride could not start.	เริ่มขี่ไม่ได้
+Paddock: riding with your room	Paddock: กำลังขี่กับห้องของคุณ
+Paddock: delivering your message	Paddock: กำลังส่งข้อความของคุณ
+Paddock: call in progress	Paddock: อยู่ระหว่างการโทร
+MOTO-HUB may not use your location, so your position cannot be shared. Allow precise location for MOTO-HUB in Android settings.	MOTO-HUB ไม่ได้รับอนุญาตให้ใช้ตำแหน่งของคุณ จึงแชร์ตำแหน่งไม่ได้ อนุญาตตำแหน่งที่แม่นยำให้ MOTO-HUB ในการตั้งค่า Android
+Paddock room: %1$s	ห้อง Paddock: %1$s
+Join my Paddock room "%1$s" in MOTO-HUB. Open Paddock, tap Join and paste this link:\n%2$s	เข้าร่วมห้อง Paddock “%1$s” ของฉันใน MOTO-HUB เปิด Paddock แตะ “เข้าร่วม” แล้ววางลิงก์นี้:\n%2$s
+Share the room link	แชร์ลิงก์ห้อง
+No rider has shared a position yet. They appear on the NAV map as soon as they do.	ยังไม่มีไรเดอร์แชร์ตำแหน่ง ไรเดอร์จะปรากฏบนแผนที่ NAV ทันทีที่แชร์
+That relay address is not valid.	ที่อยู่รีเลย์นั้นไม่ถูกต้อง
+That is not a rider ID. Paste the whole text you saved, nothing more.	นี่ไม่ใช่ ID ไรเดอร์ วางข้อความทั้งหมดที่คุณบันทึกไว้ ไม่ต้องมีอะไรเพิ่ม
+Paddock is still starting. Try again in a moment.	Paddock ยังเริ่มทำงานอยู่ ลองอีกครั้งในอีกสักครู่
+Something went wrong: %1$s	เกิดข้อผิดพลาด: %1$s
+A ring for a room that is not on this phone. Paddock ignored it.	การเรียกสำหรับห้องที่ไม่ได้อยู่ในโทรศัพท์เครื่องนี้ Paddock ไม่สนใจคำเรียกนั้น
+A rider is asking to join %1$s. Open Paddock to let them in.	มีไรเดอร์ขอเข้าร่วม %1$s เปิด Paddock เพื่อให้เข้า
+Open Paddock and tap Connect	เปิด Paddock แล้วแตะ “เชื่อมต่อ”
+Connects when you open Paddock	เชื่อมต่อเมื่อคุณเปิด Paddock
+Connects when you go to your Paddock	เชื่อมต่อเมื่อคุณไปที่ Paddock ของคุณ
+Not working	ไม่ทำงาน
+Connects again when you open MOTO-HUB	เชื่อมต่ออีกครั้งเมื่อคุณเปิด MOTO-HUB
+Reaching the relay	กำลังติดต่อรีเลย์
+No room yet	ยังไม่มีห้อง
+Calling %1$s…	กำลังโทรหา %1$s…
+In a call with %1$s	กำลังคุยกับ %1$s
+Paddock calls	การโทร Paddock
+Calls from riders in your Paddock rooms	สายจากไรเดอร์ในห้อง Paddock ของคุณ
+Stop	หยุด
+Fuel	น้ำมัน
+Slow down	ชะลอ
+Wait for me	รอด้วย
+Photo stop	จอดถ่ายรูป
+Share my spot	แชร์จุดของฉัน
+Orange	ส้ม
+Yellow	เหลือง
+Green	เขียว
+Sky blue	ฟ้า
+Blue	น้ำเงิน
+Purple	ม่วง
+Pink	ชมพู
+White	ขาว
+Unpacking Paddock (first time only)	กำลังแตกไฟล์ Paddock (ครั้งแรกเท่านั้น)
+Starting the secure engine	กำลังเริ่มเอนจินที่ปลอดภัย
+Connecting to the relay	กำลังเชื่อมต่อกับรีเลย์
+Paddock was updated or restarted while MOTO-HUB was running. Close MOTO-HUB completely and open it again.	Paddock ถูกอัปเดตหรือรีสตาร์ทขณะที่ MOTO-HUB ทำงานอยู่ ปิด MOTO-HUB ให้สนิทแล้วเปิดใหม่
+Your rider ID is deleted. Close MOTO-HUB completely and open it again to make a new one.	ลบ ID ไรเดอร์ของคุณแล้ว ปิด MOTO-HUB ให้สนิทแล้วเปิดใหม่เพื่อสร้าง ID ใหม่
+Rider ID restored. Close MOTO-HUB completely and open it again to use it.	กู้คืน ID ไรเดอร์แล้ว ปิด MOTO-HUB ให้สนิทแล้วเปิดใหม่เพื่อใช้งาน
+Not started.	ยังไม่เริ่ม
+This room needs a newer Paddock: update it in Modules.	ห้องนี้ต้องใช้ Paddock รุ่นใหม่กว่า: อัปเดตใน “โมดูล”
+This is not a Paddock room link.	นี่ไม่ใช่ลิงก์ห้อง Paddock
+This is your own room.	นี่คือห้องของคุณเอง
+You are already in this room.	คุณอยู่ในห้องนี้แล้ว
+You are already in this room. Paddock now also uses its leader's relays.	คุณอยู่ในห้องนี้แล้ว ตอนนี้ Paddock ใช้รีเลย์ของหัวหน้ากลุ่มด้วย
+Only the leader can rename a room.	เฉพาะหัวหน้ากลุ่มที่เปลี่ยนชื่อห้องได้
+This room is not ready yet.	ห้องนี้ยังไม่พร้อม
+This rider is not in the room.	ไรเดอร์คนนี้ไม่ได้อยู่ในห้อง
+This rider is not in the room any more.	ไรเดอร์คนนี้ไม่ได้อยู่ในห้องแล้ว
+Write something first.	เขียนอะไรสักอย่างก่อน
+Unknown quick message.	ข้อความด่วนที่ไม่รู้จัก
+Only the leader can remove a rider.	เฉพาะหัวหน้ากลุ่มที่นำไรเดอร์ออกได้
+This route cannot be shared: it is empty, damaged or too long.	แชร์เส้นทางนี้ไม่ได้: ว่างเปล่า เสียหาย หรือยาวเกินไป
+Only the leader can share a route.	เฉพาะหัวหน้ากลุ่มที่แชร์เส้นทางได้
+This room has no route.	ห้องนี้ไม่มีเส้นทาง
+You are already in a call.	คุณกำลังอยู่ในสายแล้ว
+This rider's key is not valid.	กุญแจของไรเดอร์คนนี้ไม่ถูกต้อง
+There is no call to answer.	ไม่มีสายให้รับ
+The call was lost.	สายหลุด
+Call declined.	ปฏิเสธสายแล้ว
+Call ended.	วางสายแล้ว

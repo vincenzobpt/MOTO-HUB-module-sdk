@@ -65,15 +65,15 @@ internal class MapboxAccount(private val host: MotoHubModuleHost) : ModuleMapbox
             try {
                 when (c.responseCode) {
                     200 -> null
-                    401 -> "Mapbox does not know this token."
-                    403 -> "Mapbox refused this token. If it has URL restrictions, remove them: an app has no URL."
-                    else -> "Mapbox answered ${c.responseCode}. Try again in a moment."
+                    401 -> tr("Mapbox does not know this token.")
+                    403 -> tr("Mapbox refused this token. If it has URL restrictions, remove them: an app has no URL.")
+                    else -> tr("Mapbox answered %1\$s. Try again in a moment.", c.responseCode)
                 }
             } finally {
                 c.disconnect()
             }
         } catch (e: Exception) {
-            "Mapbox could not be reached. Are you online?"
+            tr("Mapbox could not be reached. Are you online?")
         }
     }
 
@@ -101,10 +101,10 @@ internal class MapboxAccount(private val host: MotoHubModuleHost) : ModuleMapbox
 internal fun tokenProblem(candidate: String): String? {
     val t = candidate.trim()
     return when {
-        t.isEmpty() -> "Paste your Mapbox token first."
-        t.startsWith("sk.") -> "That is a secret token. Use a public one: it starts with pk."
-        !t.startsWith("pk.") -> "A Mapbox public token starts with pk."
-        t.any { it.isWhitespace() || it.code < 0x21 || it.code > 0x7E } -> "The token has characters a token cannot have."
+        t.isEmpty() -> tr("Paste your Mapbox token first.")
+        t.startsWith("sk.") -> tr("That is a secret token. Use a public one: it starts with pk.")
+        !t.startsWith("pk.") -> tr("A Mapbox public token starts with pk.")
+        t.any { it.isWhitespace() || it.code < 0x21 || it.code > 0x7E } -> tr("The token has characters a token cannot have.")
         else -> null
     }
 }

@@ -46,7 +46,7 @@ private class ImmichModule(private val host: MotoHubModuleHost) : MotoHubModule 
 /** The photos as pins on the NAV map; a tap opens the photo's page. */
 private class PhotoMap(private val host: MotoHubModuleHost, private val server: ImmichServer) : ModuleMapLayer {
 
-    override val title = "Immich photos"
+    override val title: String get() = tr("Immich photos")
 
     // The spots of the last answer, by pin id: what a tap is looked up in.
     @Volatile private var spots: Map<String, Spot> = emptyMap()
@@ -101,14 +101,14 @@ private class ImmichFeatures(
         ModuleFeature(
             id = "immich-settings",
             title = "Immich",
-            description = "Your Immich server and its photos on the NAV map",
+            description = tr("Your Immich server and its photos on the NAV map"),
             placement = ModuleFeaturePlacement.MODULES,
             screen = { onBack -> SettingsPage(host, server, onBack) }
         ),
         ModuleFeature(
             id = PHOTO_FEATURE,
-            title = "Photo",
-            description = "A photo from Immich",
+            title = tr("Photo"),
+            description = tr("A photo from Immich"),
             placement = ModuleFeaturePlacement.NONE,
             screen = { onBack -> PhotoViewer(host, server, photos.open, onBack) }
         )

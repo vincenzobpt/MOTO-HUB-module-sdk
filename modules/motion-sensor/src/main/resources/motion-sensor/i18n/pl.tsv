@@ -1,0 +1,67 @@
+# Motion sensor, pl-PL: English<TAB>translation, one per line
+Motion sensor	Czujnik ruchu
+Live values from the sensor and its commands	Wartości na żywo z czujnika i jego polecenia
+SENSOR	CZUJNIK
+Status	Stan
+Device	Urządzenie
+MOTO-HUB needs the Nearby devices permission to find the sensor.	MOTO-HUB potrzebuje uprawnienia Urządzenia w pobliżu, aby znaleźć czujnik.
+Open MOTO-HUB's app settings	Otwórz ustawienia aplikacji MOTO-HUB
+Permissions ▸ Nearby devices ▸ Allow	Uprawnienia ▸ Urządzenia w pobliżu ▸ Zezwalaj
+The sensor only shows itself while nothing else is connected to it. Close nRF Connect (or tap Disconnect there), make sure the ESP32 is powered, then tap Connect.	Czujnik jest widoczny tylko wtedy, gdy nic innego nie jest z nim połączone. Zamknij nRF Connect (albo dotknij tam Disconnect), upewnij się, że ESP32 ma zasilanie, a potem dotknij Połącz.
+Disconnect	Rozłącz
+Connect	Połącz
+LIVE	NA ŻYWO
+Lean	Pochylenie
+Pitch	Pochylenie wzdłużne
+Acceleration / braking	Przyspieszanie / hamowanie
+Sideways	Na boki
+Vertical	Pionowo
+Heading	Kurs
+LINK	ŁĄCZE
+Packets per second	Pakiety na sekundę
+Received / lost	Odebrane / utracone
+Sensor	Czujnik
+No data from the sensor	Brak danych z czujnika
+Fall alert	Alarm upadku
+ALERT	ALARM
+Watching	Czuwa
+No	Nie
+Packet version	Wersja pakietu
+Sensor clock	Zegar czujnika
+COMMANDS	POLECENIA
+Calibrate	Kalibruj
+Bike upright and still. Zeroes lean, pitch and g-forces; also resets the statistics. %1$s	Motocykl prosto i nieruchomo. Zeruje pochylenie, pochylenie wzdłużne i przeciążenia g; zeruje też statystyki. %1$s
+Last: %1$s	Ostatnio: %1$s
+Not calibrated yet: sideways g includes the box's tilt.	Jeszcze nie skalibrowano: boczne g obejmuje przechył obudowy.
+Cancel the fall alert	Anuluj alarm upadku
+Tells the sensor the rider is fine	Informuje czujnik, że z motocyklistą wszystko w porządku
+Reset the statistics	Wyzeruj statystyki
+Maximum lean and alert count back to zero	Maksymalne pochylenie i liczba alarmów wracają do zera
+Read the statistics	Odczytaj statystyki
+Maximum lean each side, alerts, time on	Maksymalne pochylenie na każdą stronę, alarmy, czas pracy
+RECENT EVENTS	OSTATNIE ZDARZENIA
+Nothing yet.	Jeszcze nic.
+Everything above is also in MOTO-HUB's diagnostics report.	Wszystko powyżej jest też w raporcie diagnostycznym MOTO-HUB.
+MOUNTING	MONTAŻ
+If tilting the nose up shows "nose down", or leaning right shows "left", switch the matching row on.	Jeśli uniesienie przodu pokazuje "przód w dół" albo pochylenie w prawo pokazuje "w lewo", włącz odpowiedni wiersz.
+Nose up reads as down	Przód w górę czytany jako w dół
+On: pitch and acceleration are flipped	Wł.: pochylenie wzdłużne i przyspieszenie odwrócone
+Off	Wył.
+Right reads as left	Prawo czytane jako lewo
+On: lean and sideways are flipped	Wł.: pochylenie i ruch na boki odwrócone
+%1$s° right	%1$s° w prawo
+%1$s° left	%1$s° w lewo
+%1$s° nose up	%1$s° przód w górę
+%1$s° nose down	%1$s° przód w dół
+Bluetooth scan failed (%1$s)	Wyszukiwanie Bluetooth nie powiodło się (%1$s)
+Disconnected (status %1$s)	Rozłączono (stan %1$s)
+Not connected	Nie połączono
+Nearby devices permission missing	Brak uprawnienia Urządzenia w pobliżu
+Bluetooth is off	Bluetooth jest wyłączony
+Looking for the sensor…	Szukanie czujnika…
+Calibrating: keep the bike upright and still…	Kalibracja: trzymaj motocykl prosto i nieruchomo…
+Connected	Połączono
+Sensor not found	Nie znaleziono czujnika
+Connecting…	Łączenie…
+Reading the sensor's services…	Odczytywanie usług czujnika…
+Connected, but no packet characteristic: the firmware is older than V6	Połączono, ale brak charakterystyki pakietów: firmware jest starszy niż V6

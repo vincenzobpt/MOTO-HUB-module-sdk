@@ -115,7 +115,7 @@ internal fun Page(
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(12.dp)
         ) {
-            RoundIconButton(backIcon, if (backIcon == PI.CLOSE) "Close" else "Back", onBack)
+            RoundIconButton(backIcon, if (backIcon == PI.CLOSE) tr("Close") else tr("Back"), onBack)
             Txt(title, Ty.TITLE, P.text, Modifier.weight(1f), maxLines = 1)
             if (trailing != null) trailing()
         }
@@ -419,7 +419,7 @@ internal fun Sheet(
                 }
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     Txt(title, Ty.TITLE, P.text, Modifier.weight(1f))
-                    RoundIconButton(PI.CLOSE, "Close", { dismiss() })
+                    RoundIconButton(PI.CLOSE, tr("Close"), { dismiss() })
                 }
                 Spacer(Modifier.height(12.dp))
                 content()
@@ -451,7 +451,7 @@ internal fun ConfirmSheet(
         Txt(body, Ty.BODY, P.text2)
         Spacer(Modifier.height(22.dp))
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            SecondaryButton("Cancel", null, modifier = Modifier.weight(1f), onClick = onDismiss)
+            SecondaryButton(tr("Cancel"), null, modifier = Modifier.weight(1f), onClick = onDismiss)
             if (danger) DangerButton(confirm, null, filled = true, modifier = Modifier.weight(1f), onClick = onConfirm)
             else PrimaryButton(confirm, null, true, Modifier.weight(1f), onConfirm)
         }
@@ -462,14 +462,14 @@ internal fun ConfirmSheet(
 internal class ToastMessage(val text: String, val icon: PI, val tint: Color)
 
 internal fun toastFor(e: PaddockEvent): ToastMessage = when (e) {
-    is PaddockEvent.RoomJoined -> ToastMessage(e.text, PI.CHECK, P.ok)
-    is PaddockEvent.MemberJoined -> ToastMessage(e.text, PI.USERS, P.ok)
-    is PaddockEvent.MemberLeft -> ToastMessage(e.text, PI.USERS, P.text2)
-    is PaddockEvent.RoomClosed -> ToastMessage(e.text, PI.FLAG, P.warn)
-    is PaddockEvent.RoomRenamed -> ToastMessage(e.text, PI.PEN, P.text2)
-    is PaddockEvent.CallIncoming -> ToastMessage(e.text, PI.CALL, P.ok)
-    is PaddockEvent.CallEnded -> ToastMessage(e.text, PI.HANG_UP, P.text2)
-    is PaddockEvent.JoinFailed, is PaddockEvent.Error, is PaddockEvent.Warning -> ToastMessage(e.text, PI.WARNING, P.warn)
+    is PaddockEvent.RoomJoined -> ToastMessage(trEngine(e.text), PI.CHECK, P.ok)
+    is PaddockEvent.MemberJoined -> ToastMessage(trEngine(e.text), PI.USERS, P.ok)
+    is PaddockEvent.MemberLeft -> ToastMessage(trEngine(e.text), PI.USERS, P.text2)
+    is PaddockEvent.RoomClosed -> ToastMessage(trEngine(e.text), PI.FLAG, P.warn)
+    is PaddockEvent.RoomRenamed -> ToastMessage(trEngine(e.text), PI.PEN, P.text2)
+    is PaddockEvent.CallIncoming -> ToastMessage(trEngine(e.text), PI.CALL, P.ok)
+    is PaddockEvent.CallEnded -> ToastMessage(trEngine(e.text), PI.HANG_UP, P.text2)
+    is PaddockEvent.JoinFailed, is PaddockEvent.Error, is PaddockEvent.Warning -> ToastMessage(trEngine(e.text), PI.WARNING, P.warn)
 }
 
 /** A notice from the top; it goes by itself, or with a tap. */

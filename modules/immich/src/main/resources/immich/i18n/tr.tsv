@@ -1,0 +1,117 @@
+# Immich module, tr-TR: English<TAB>translation, one per line
+Normal	Normal
+Upside down	Baş aşağı
+Turned right	Sağa döndürülmüş
+Turned left	Sola döndürülmüş
+Mirrored (%1$s)	Aynalanmış (%1$s)
+Immich photos	Immich fotoğrafları
+Your Immich server and its photos on the NAV map	Immich sunucunuz ve fotoğrafları NAV haritasında
+Photo	Fotoğraf
+A photo from Immich	Immich'ten bir fotoğraf
+Enter the address and the API key first.	Önce adresi ve API anahtarını girin.
+The address must start with https://	Adres https:// ile başlamalıdır
+No answer.	Yanıt yok.
+This address answers, but not as an Immich server.	Bu adres yanıt veriyor ama bir Immich sunucusu olarak değil.
+Not an Immich album.	Bir Immich albümü değil.
+Not an Immich photo.	Bir Immich fotoğrafı değil.
+Could not save %1$s.	%1$s kaydedilemedi.
+The key has characters a key cannot have.	Anahtar, bir anahtarda olamayacak karakterler içeriyor.
+Immich did not answer in time.	Immich zamanında yanıt vermedi.
+Immich is not reachable at %1$s.	Immich'e %1$s adresinden ulaşılamıyor.
+Immich refused the key.	Immich anahtarı reddetti.
+The key is not allowed to do this; give it the permission in Immich.	Anahtarın bunu yapma izni yok; Immich'te ona izni verin.
+Immich does not know this address. Is it the one of the web page?	Immich bu adresi tanımıyor. Web sayfasının adresi bu mu?
+Immich answered %1$s.	Immich %1$s yanıtını verdi.
+Asking Immich…	Immich'e soruluyor…
+Navigate here	Buraya git
+Preparing…	Hazırlanıyor…
+Share	Paylaş
+Open in Immich	Immich'te aç
+Video	Video
+Favourite	Favori
+Live photo	Canlı fotoğraf
+Panorama	Panorama
+Edited	Düzenlenmiş
+Archived	Arşivlenmiş
+In the trash	Çöp kutusunda
+Where	Nerede
+Place	Yer
+Coordinates	Koordinatlar
+Position	Konum
+The photo carries none	Fotoğrafta konum yok
+Aperture	Diyafram
+Shutter	Enstantane
+Focal length	Odak uzaklığı
+Camera	Kamera
+People	Kişiler
+Albums	Albümler
+Tags	Etiketler
+File	Dosya
+Name	Ad
+Resolution	Çözünürlük
+Size	Boyut
+Format	Biçim
+Orientation	Yön
+Taken	Çekildi
+Uploaded	Yüklendi
+File changed	Dosya değişti
+Owner	Sahip
+Visibility	Görünürlük
+On the server	Sunucuda
+Id	ID
+The map is not available	Harita kullanılamıyor
+Untitled	Adsız
+Immich did not list the albums.	Immich albümleri listelemedi.
+Favourites only	Yalnızca favoriler
+The photos with a heart in Immich	Immich'te kalpli fotoğraflar
+When	Ne zaman
+Any time	Her zaman
+Last 12 months	Son 12 ay
+Album	Albüm
+Any album	Herhangi bir albüm
+Close	Kapat
+Choose	Seç
+Asking Immich for the albums…	Immich'ten albümler isteniyor…
+Server	Sunucu
+Address	Adres
+API key	API anahtarı
+Paste the key made in Immich	Immich'te oluşturulan anahtarı yapıştırın
+Testing…	Test ediliyor…
+Test connection	Bağlantıyı test et
+The server accepts this key.	Sunucu bu anahtarı kabul ediyor.
+Photos on the map	Haritadaki fotoğraflar
+Every photo that carries a position becomes a pin on the NAV map; new ones come in by themselves. Switch them on or off there: Layers, Immich photos.	Konum taşıyan her fotoğraf NAV haritasında bir iğneye dönüşür; yenileri kendiliğinden gelir. Onları orada açıp kapatın: Katmanlar, Immich fotoğrafları.
+Downloading…	İndiriliyor…
+Download the photos	Fotoğrafları indir
+Update the photos	Fotoğrafları güncelle
+What the map shows	Haritanın gösterdikleri
+On this phone	Bu telefonda
+Saved images	Kaydedilen görüntüler
+%1$s of %2$s kept so photos open at once; the oldest go first	Fotoğraflar hemen açılsın diye %2$s içinden %1$s tutuluyor; önce en eskiler silinir
+Clear	Temizle
+The key	Anahtar
+CONNECTED	BAĞLI
+NOT CHECKED YET	HENÜZ KONTROL EDİLMEDİ
+NOT CONNECTED	BAĞLI DEĞİL
+Your Immich	Immich'iniz
+Enter the address and the key below	Adresi ve anahtarı aşağıya girin
+photos on the map	haritadaki fotoğraf
+of %1$s	toplam %1$s
+updated %1$s	güncellendi: %1$s
+Make it in Immich: Account settings, API keys, New API key. Give it these permissions:	Immich'te oluşturun: Hesap ayarları, API anahtarları, Yeni API anahtarı. Ona şu izinleri verin:
+MOTO-HUB only reads: it never changes your library. The key stays on this phone, sealed.	MOTO-HUB yalnızca okur: kitaplığınızı asla değiştirmez. Anahtar bu telefonda şifreli olarak kalır.
+Hide	Gizle
+Show	Göster
+Immich did not send the photo.	Immich fotoğrafı göndermedi.
+Check the address in the module's settings.	Modül ayarlarında adresi kontrol edin.
+This phone has nothing to share with.	Bu telefonda paylaşım için bir uygulama yok.
+This video could not be played.	Bu video oynatılamadı.
+The key may not play videos: give it asset.view in Immich.	Anahtar video oynatamaz: Immich'te ona asset.view verin.
+Check the address and the key in the module's settings.	Modül ayarlarında adresi ve anahtarı kontrol edin.
+Sound	Ses
+Mute	Sessiz
+Tap a photo on the NAV map to open it here.	Burada açmak için NAV haritasında bir fotoğrafa dokunun.
+Immich did not answer.	Immich yanıt vermedi.
+Photos here	Buradaki fotoğraflar
+%1$s photos taken here	Burada çekilen fotoğraflar: %1$s
+Loading…	Yükleniyor…

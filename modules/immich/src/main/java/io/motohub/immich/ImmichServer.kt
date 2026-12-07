@@ -158,8 +158,8 @@ class ImmichServer(private val host: MotoHubModuleHost) {
 
     /** Asks the server who the key belongs to: null when it answered, or why not. */
     fun check(): String? {
-        if (!configured) return "Enter the address and the API key first."
-        if (base == null) return "The address must start with https://"
+        if (!configured) return tr("Enter the address and the API key first.")
+        if (base == null) return tr("The address must start with https://")
         return try {
             val me = JSONObject(String(get("/api/users/me")))
             val version = runCatching {
@@ -170,10 +170,10 @@ class ImmichServer(private val host: MotoHubModuleHost) {
             save()
             null
         } catch (e: IOException) {
-            e.message ?: "No answer."
+            e.message ?: tr("No answer.")
         } catch (e: org.json.JSONException) {
             // A web page where the server should be - a typo, a parked domain, a login wall.
-            "This address answers, but not as an Immich server."
+            tr("This address answers, but not as an Immich server.")
         }
     }
 
@@ -298,7 +298,7 @@ class ImmichServer(private val host: MotoHubModuleHost) {
 
     /** The ids of the photos in one album: Immich 3 gives their markers, older ones the album with its photos. */
     private fun albumIds(id: String): Set<String> {
-        if (!SAFE_ID.matches(id)) throw IOException("Not an Immich album.")
+        if (!SAFE_ID.matches(id)) throw IOException(tr("Not an Immich album."))
         return try {
             Markers.parse(String(get("/api/albums/$id/map-markers"))).mapTo(HashSet()) { it.id }
         } catch (e: HttpProblem) {
@@ -318,7 +318,7 @@ class ImmichServer(private val host: MotoHubModuleHost) {
 
     /** The whole of one photo, and the albums that hold it (left out when the key may not read albums). */
     fun details(id: String): PhotoDetails {
-        if (!SAFE_ID.matches(id)) throw IOException("Not an Immich photo.")
+        if (!SAFE_ID.matches(id)) throw IOException(tr("Not an Immich photo."))
         val a = JSONObject(String(get("/api/assets/$id")))
         val albums = runCatching { PhotoDetails.albums(String(get("/api/albums?assetId=$id"))) }.getOrDefault(emptyList())
         return PhotoDetails.parse(a, albums)
@@ -377,12 +377,12 @@ class ImmichServer(private val host: MotoHubModuleHost) {
         file.parentFile?.mkdirs()
         val tmp = File(file.parentFile, file.name + ".tmp")
         tmp.writeText(text)
-        if (!tmp.renameTo(file)) throw IOException("Could not save ${file.name}.")
+        if (!tmp.renameTo(file)) throw IOException(tr("Could not save %1\$s.", file.name))
     }
 
     private fun get(path: String, wanted: () -> Boolean = { true }): ByteArray {
-        val root = base ?: throw IOException("The address must start with https://")
-        if (apiKey.any { it.isWhitespace() || it.code < 0x21 || it.code > 0x7E }) throw IOException("The key has characters a key cannot have.")
+        val root = base ?: throw IOException(tr("The address must start with https://"))
+        if (apiKey.any { it.isWhitespace() || it.code < 0x21 || it.code > 0x7E }) throw IOException(tr("The key has characters a key cannot have."))
         // Polled, not a plain acquire: a flung grid must not leave threads parked for tiles no one sees.
         while (!gate.tryAcquire(200, TimeUnit.MILLISECONDS)) if (!wanted()) throw IOException("No longer wanted.")
         try {
@@ -402,11 +402,11 @@ class ImmichServer(private val host: MotoHubModuleHost) {
                 c.disconnect()
             }
         } catch (e: java.net.SocketTimeoutException) {
-            throw IOException("Immich did not answer in time.")
+            throw IOException(tr("Immich did not answer in time."))
         } catch (e: java.net.UnknownHostException) {
-            throw IOException("Immich is not reachable at $root.")
+            throw IOException(tr("Immich is not reachable at %1\$s.", root))
         } catch (e: java.net.ConnectException) {
-            throw IOException("Immich is not reachable at $root.")
+            throw IOException(tr("Immich is not reachable at %1\$s.", root))
         } finally {
             gate.release()
         }
@@ -415,10 +415,10 @@ class ImmichServer(private val host: MotoHubModuleHost) {
     private class HttpProblem(val status: Int, message: String) : IOException(message)
 
     private fun problem(status: Int) = when (status) {
-        401 -> "Immich refused the key."
-        403 -> "The key is not allowed to do this; give it the permission in Immich."
-        404 -> "Immich does not know this address. Is it the one of the web page?"
-        else -> "Immich answered $status."
+        401 -> tr("Immich refused the key.")
+        403 -> tr("The key is not allowed to do this; give it the permission in Immich.")
+        404 -> tr("Immich does not know this address. Is it the one of the web page?")
+        else -> tr("Immich answered %1\$s.", status)
     }
 
     companion object {

@@ -1,0 +1,518 @@
+# Paddock, tr-TR: English<TAB>translation, one per line
+Ride together, privately	Birlikte, gizlice sürün
+Paddock room	Paddock odası
+A room in Paddock	Paddock'ta bir oda
+Paddock chat	Paddock sohbeti
+A room's chat in Paddock	Paddock'ta bir odanın sohbeti
+Paddock call	Paddock araması
+A call in a Paddock room	Bir Paddock odasında arama
+Open Paddock	Paddock'u aç
+Your room, its QR code and the riders	Odanız, QR kodu ve sürücüler
+Calling…	Aranıyor…
+Ringing…	Çalıyor…
+Connected	Bağlı
+%1$s muted their microphone	%1$s mikrofonunu kapattı
+On your headset	Kulaklığınızda
+Decline	Reddet
+Answer	Yanıtla
+Unmute	Sesi aç
+Mute	Sessiz
+Speaker on	Hoparlör açık
+Speaker	Hoparlör
+Hang up	Aramayı bitir
+Cancel	İptal
+Riding with this room · end-to-end encrypted	Bu odayla sürüş · uçtan uca şifreli
+End-to-end encrypted	Uçtan uca şifreli
+Fetching the new message…	Yeni mesaj alınıyor…
+From %1$s's phone	%1$s adlı sürücünün telefonundan
+Not here yet: %1$s's phone is offline. The message arrives when their Paddock connects again, or from the mailbox if they left it there.	Henüz ulaşmadı: %1$s adlı sürücünün telefonu çevrimdışı. Mesaj, onun Paddock'u yeniden bağlandığında ya da orada bırakıldıysa posta kutusundan ulaşır.
+%1$s sent to %2$s	%1$s, %2$s odasına gönderildi
+Back	Geri
+1 rider	1 sürücü
+%1$s riders	%1$s sürücü
+%1$s · %2$s online	%1$s · %2$s çevrimiçi
+No messages yet	Henüz mesaj yok
+Messages go only to the riders of %1$s, end-to-end encrypted. A rider who is offline gets them when their phone is back.	Mesajlar yalnızca %1$s odasının sürücülerine, uçtan uca şifreli olarak gider. Çevrimdışı bir sürücü, telefonu yeniden bağlandığında onları alır.
+Loading earlier messages…	Önceki mesajlar yükleniyor…
+%1$s · replaced by a newer route	%1$s · daha yeni bir rotayla değiştirildi
+%1$s from you	size %1$s uzaklıkta
+My spot	Konumum
+Show on map	Haritada göster
+You · quick message	Siz · hızlı mesaj
+quick message	hızlı mesaj
+No rider can receive it yet	Henüz hiçbir sürücü alamıyor
+No other rider in the room yet	Odada henüz başka sürücü yok
+Delivered	İletildi
+Delivered to everyone	Herkese iletildi
+Sending…	Gönderiliyor…
+Delivered to %1$s of %2$s	%2$s kişiden %1$s kişiye iletildi
+Offline, sent when they are back	Çevrimdışı, geri geldiklerinde gönderilecek
+Sending	Gönderiliyor
+Not delivered, left the room	İletilmedi, odadan ayrıldı
+Quick messages	Hızlı mesajlar
+Message %1$s	%1$s odasına mesaj
+Send	Gönder
+Close	Kapat
+Create a room	Oda oluştur
+Creating the room…	Oda oluşturuluyor…
+Your phone is creating the room and its QR code.	Telefonunuz odayı ve QR kodunu oluşturuyor.
+Create room	Oda oluştur
+Name the group	Gruba ad verin
+A room is a group you ride with again and again. Every rider in it sees its name.	Oda, tekrar tekrar birlikte sürdüğünüz bir gruptur. İçindeki her sürücü adını görür.
+Room name	Oda adı
+Sunday group	Pazar grubu
+Protection	Koruma
+Post-quantum security activated	Kuantum sonrası güvenlik etkin
+Classic room	Klasik oda
+Every rider needs Paddock 0.5.26 or newer	Her sürücünün Paddock 0.5.26 veya daha yeni bir sürümü olmalı
+Also older Paddocks can join, without the post-quantum seal	Eski Paddock sürümleri de katılabilir, kuantum sonrası mühür olmadan
+Turn it off only if a rider of the group cannot update Paddock.	Yalnızca gruptan bir sürücü Paddock'u güncelleyemiyorsa kapatın.
+What happens next	Sırada ne var
+Your phone makes the room and its QR code.	Telefonunuz odayı ve QR kodunu oluşturur.
+Your riders scan it with Paddock, and your phone lets them in. It must be online when they scan.	Sürücüleriniz kodu Paddock ile tarar ve telefonunuz onları içeri alır. Taradıkları sırada telefonunuz çevrimiçi olmalı.
+The room stays on every rider's phone. When you ride together, tap Start ride: positions go to this room until you stop.	Oda her sürücünün telefonunda kalır. Birlikte sürdüğünüzde Sürüşü başlat'a dokunun: konumlar siz durdurana kadar bu odaya gider.
+%1$s group	%1$s grubu
+The room was closed by %1$s.	Oda %1$s tarafından kapatıldı.
+%1$s left the room.	%1$s odadan ayrıldı.
+You were removed from %1$s.	%1$s odasından çıkarıldınız.
+%1$s joined the room.	%1$s odaya katıldı.
+You joined %1$s.	%1$s odasına katıldınız.
+The room is now called %1$s.	Odanın yeni adı: %1$s.
+%1$s was removed from the room.	%1$s odadan çıkarıldı.
+%1$s answered.	%1$s yanıtladı.
+%1$s is calling.	%1$s arıyor.
+%1$s cannot be reached: MOTO-HUB may be closed on their phone.	%1$s şu an ulaşılamaz durumda: telefonunda MOTO-HUB kapalı olabilir.
+%1$s cannot be reached.	%1$s şu an ulaşılamaz durumda.
+%1$s did not answer the network.	%1$s ağa yanıt vermedi.
+No answer from %1$s.	Yanıt yok: %1$s.
+Missed call from %1$s.	Cevapsız arama: %1$s.
+%1$s declined the call.	%1$s aramayı reddetti.
+%1$s is in another call.	%1$s başka bir görüşmede.
+%1$s hung up.	%1$s aramayı kapattı.
+Paddock is connected to 1 relay. A room needs at least %1$s, so your riders can always reach you: it is connecting to more. Try again in a few seconds.	Paddock 1 röleye bağlı. Sürücülerinizin size her zaman ulaşabilmesi için bir odanın en az %1$s röleye ihtiyacı var: daha fazlasına bağlanıyor. Birkaç saniye sonra yeniden deneyin.
+Paddock is connected to %1$s relays. A room needs at least %2$s, so your riders can always reach you: it is connecting to more. Try again in a few seconds.	Paddock %1$s röleye bağlı. Sürücülerinizin size her zaman ulaşabilmesi için bir odanın en az %2$s röleye ihtiyacı var: daha fazlasına bağlanıyor. Birkaç saniye sonra yeniden deneyin.
+Route: %1$s	Rota: %1$s
+Automatic: %1$s	Otomatik: %1$s
+Paddock could not start: %1$s	Paddock başlatılamadı: %1$s
+Settings	Ayarlar
+Reaching the relays…	Rölelere ulaşılıyor…
+No relay answers yet. Paddock keeps trying others: see Settings ▸ Relays. If it lasts, check that the phone is online.	Henüz hiçbir röle yanıt vermiyor. Paddock başkalarını denemeye devam ediyor: Ayarlar ▸ Röleler bölümüne bakın. Sürerse telefonun çevrimiçi olduğunu kontrol edin.
+A group you lead. Your riders join by scanning its code.	Lideri olduğunuz bir grup. Sürücüleriniz kodunu tarayarak katılır.
+Scan a QR code	QR kodu tara
+Point the camera at the room's code on another rider's phone.	Kamerayı başka bir sürücünün telefonundaki oda koduna tutun.
+Paste a link	Bağlantı yapıştır
+Use a room link a rider sent you in a message.	Bir sürücünün size mesajla gönderdiği oda bağlantısını kullanın.
+Paddock could not start.	Paddock başlatılamadı.
+Privacy & how it works	Gizlilik ve nasıl çalışır
+What is shared, with whom, and what the relay sees	Ne paylaşılır, kiminle ve röle neyi görür
+Riding with %1$s	%1$s ile sürüşte
+1 new message	1 yeni mesaj
+%1$s new messages	%1$s yeni mesaj
+Your position goes to this room every 10 s. Tap to open it.	Konumunuz 10 sn'de bir bu odaya gider. Açmak için dokunun.
+You	Siz
+Your rooms	Odalarınız
+No rooms yet	Henüz oda yok
+A room is a group you ride with again and again: your Sunday group, track days, a trip to the mountains. Create one and invite your riders, or join one with its QR code. Rooms keep their chat and stay on this phone until you leave them.	Oda, tekrar tekrar birlikte sürdüğünüz bir gruptur: Pazar grubunuz, pist günleri, dağlara bir gezi. Bir oda oluşturup sürücülerinizi davet edin ya da QR koduyla bir odaya katılın. Odalar sohbetlerini korur ve siz ayrılana kadar bu telefonda kalır.
+Rooms you lead	Lideri olduğunuz odalar
+Rooms you joined	Katıldığınız odalar
+Messages sent while you were away wait, encrypted, in a public mailbox. They arrive when you open Paddock.	Siz yokken gönderilen mesajlar, şifreli olarak herkese açık bir posta kutusunda bekler. Paddock'u açtığınızda ulaşır.
+Riding	Sürüşte
+Joining…	Katılınıyor…
+No bike added	Motosiklet eklenmedi
+Private · end-to-end encrypted	Özel · uçtan uca şifreli
+Disconnect	Bağlantıyı kes
+You are disconnected	Bağlantınız kesildi
+Paddock does not connect, not even when MOTO-HUB starts, until you tap Connect. Your rooms are kept.	Bağlan'a dokunana kadar Paddock bağlanmaz, MOTO-HUB açıldığında bile. Odalarınız korunur.
+Connect	Bağlan
+Disconnected	Bağlantı kesildi
+Relay online · %1$s	Röle çevrimiçi · %1$s
+Relay offline	Röle çevrimdışı
+Relay offline · %1$s	Röle çevrimdışı · %1$s
+Not started	Başlatılmadı
+Starting…	Başlatılıyor…
+Getting Paddock ready	Paddock hazırlanıyor
+Paddock starts its own encrypted connection on this phone. The first start takes a little longer.	Paddock bu telefonda kendi şifreli bağlantısını başlatır. İlk başlatma biraz daha uzun sürer.
+Getting ready	Hazırlanıyor
+Restart MOTO-HUB to continue	Devam etmek için MOTO-HUB'u yeniden başlatın
+Paddock could not start	Paddock başlatılamadı
+Restart MOTO-HUB	MOTO-HUB'u yeniden başlat
+Try again	Yeniden dene
+Back up my rider ID	Sürücü kimliğimi yedekle
+This text is your rider ID	Bu metin sürücü kimliğinizdir
+Move it, or get it back	Taşıyın ya da geri alın
+With it you can use your rider ID on a new phone, or get it back after a reset.	Bununla sürücü kimliğinizi yeni bir telefonda kullanabilir ya da bir sıfırlamadan sonra geri alabilirsiniz.
+Keep it like a password	Bir parola gibi saklayın
+Anyone who has this text can act as you in Paddock. Keep it in a password manager, and never post it.	Bu metne sahip olan herkes Paddock'ta sizin yerinize hareket edebilir. Bir parola yöneticisinde saklayın ve asla paylaşmayın.
+Already in MOTO-HUB's backup	Zaten MOTO-HUB yedeğinde
+MOTO-HUB's own backup file (.mhb) contains your rider ID too.	MOTO-HUB'un kendi yedek dosyası (.mhb) da sürücü kimliğinizi içerir.
+Show my rider ID	Sürücü kimliğimi göster
+There is no rider ID on this phone yet. Paddock makes it the first time it starts.	Bu telefonda henüz sürücü kimliği yok. Paddock onu ilk başlatıldığında oluşturur.
+Your rider ID	Sürücü kimliğiniz
+The spaces are only there to make it easier to read: Paddock ignores them when you restore.	Boşluklar yalnızca okumayı kolaylaştırmak için var: Paddock geri yüklerken onları yok sayar.
+Copy	Kopyala
+Copied. Paste it somewhere safe, then clear your clipboard.	Kopyalandı. Güvenli bir yere yapıştırın, sonra panonuzu temizleyin.
+Share	Paylaş
+Restore a rider ID	Sürücü kimliğini geri yükle
+Restore	Geri yükle
+Bring back a saved rider ID	Kaydedilmiş bir sürücü kimliğini geri getirin
+Paste the text you saved with Back up my rider ID. Paddock reads it on this phone and sends it nowhere.	Sürücü kimliğimi yedekle ile kaydettiğiniz metni yapıştırın. Paddock onu bu telefonda okur ve hiçbir yere göndermez.
+This replaces the rider ID on this phone, and removes from it the rooms of the old ID. The rooms themselves stay as they are for their other riders.	Bu işlem bu telefondaki sürücü kimliğini değiştirir ve eski kimliğin odalarını telefondan kaldırır. Odaların kendisi diğer sürücüleri için olduğu gibi kalır.
+Rider ID	Sürücü kimliği
+Paste the rider ID text	Sürücü kimliği metnini yapıştırın
+Paste	Yapıştır
+Then close MOTO-HUB completely and open it again: Paddock starts with the restored rider ID.	Sonra MOTO-HUB'u tamamen kapatıp yeniden açın: Paddock geri yüklenen sürücü kimliğiyle başlar.
+Next, you choose the name, colour and bike that riders see: they are not part of the rider ID.	Ardından sürücülerin göreceği adı, rengi ve motosikleti seçersiniz: bunlar sürücü kimliğinin parçası değildir.
+Replace your rider ID?	Sürücü kimliğiniz değiştirilsin mi?
+The rider ID on this phone is replaced by the one you pasted. Without a backup, the current one cannot be brought back, and you leave your rooms.	Bu telefondaki sürücü kimliği, yapıştırdığınız kimlikle değiştirilir. Yedek yoksa mevcut kimlik geri getirilemez ve odalarınızdan ayrılırsınız.
+Replace	Değiştir
+My Paddock rider ID	Paddock sürücü kimliğim
+Save your rider ID	Sürücü kimliğinizi kaydedin
+Your phone	Telefonunuz
+holds your keys	anahtarlarınızı tutar
+Public relay	Herkese açık röle
+passes it on, cannot read it	iletir, okuyamaz
+A rider's phone	Bir sürücünün telefonu
+holds their keys	onun anahtarlarını tutar
+That's not a Paddock room code. Ask for the code on the room's Invite riders screen in Paddock.	Bu bir Paddock oda kodu değil. Kodu, Paddock'ta odanın Sürücüleri davet et ekranından isteyin.
+Paste a room link	Oda bağlantısı yapıştır
+Room link read. Joining…	Oda bağlantısı okundu. Katılınıyor…
+Paddock is contacting the room's leader.	Paddock odanın lideriyle iletişim kuruyor.
+Join a room	Odaya katıl
+Room code read. Joining…	Oda kodu okundu. Katılınıyor…
+This phone has no camera Paddock can use. Paste the room link instead.	Bu telefonda Paddock'un kullanabileceği bir kamera yok. Bunun yerine oda bağlantısını yapıştırın.
+The camera could not start. Another app may be using it.	Kamera başlatılamadı. Başka bir uygulama kullanıyor olabilir.
+Try the camera again	Kamerayı yeniden dene
+Starting the camera…	Kamera başlatılıyor…
+Point the camera at the room's QR code.	Kamerayı odanın QR koduna tutun.
+Paste a link instead	Bunun yerine bağlantı yapıştır
+Ask a rider of the room to open Invite riders, tap Share link and send it to you. Copy the whole message and paste it here.	Odadaki bir sürücüden Sürücüleri davet et'i açıp Bağlantıyı paylaş'a dokunmasını ve size göndermesini isteyin. Mesajın tamamını kopyalayıp buraya yapıştırın.
+Room link	Oda bağlantısı
+Join	Katıl
+Allow the camera	Kameraya izin verin
+Paddock uses the camera only to read the room's QR code. The picture is read on this phone, and it is never recorded or sent.	Paddock kamerayı yalnızca odanın QR kodunu okumak için kullanır. Görüntü bu telefonda okunur, asla kaydedilmez ya da gönderilmez.
+Allow camera	Kameraya izin ver
+Open app settings	Uygulama ayarlarını aç
+If Android does not ask, open the app settings, tap Permissions, then Camera, and choose Allow only while using the app.	Android sormazsa uygulama ayarlarını açın, İzinler'e, sonra Kamera'ya dokunun ve Yalnızca uygulamayı kullanırken izin ver'i seçin.
+Rider ID restored. Now choose how riders see you.	Sürücü kimliği geri yüklendi. Şimdi sürücülerin sizi nasıl göreceğini seçin.
+Rider ID restored.	Sürücü kimliği geri yüklendi.
+Let calls ring like a phone call	Aramalar telefon araması gibi çalsın
+When a rider of your rooms calls you, Paddock rings your phone and shows the call on the whole screen, also when it is locked or in your pocket. Android blocks that for MOTO-HUB now, so a call would only be a small notification you may not see.\n\nTap Allow, then turn on full-screen notifications for MOTO-HUB.	Odalarınızdaki bir sürücü sizi aradığında Paddock telefonunuzu çaldırır ve aramayı tam ekranda gösterir; telefon kilitliyken ya da cebinizdeyken de. Android şu an bunu MOTO-HUB için engelliyor, bu yüzden arama göremeyebileceğiniz küçük bir bildirim olarak kalır.\n\nİzin ver'e dokunun, sonra MOTO-HUB için tam ekran bildirimleri açın.
+Allow	İzin ver
+What post-quantum means	Kuantum sonrası ne demek
+Messages, quick messages and positions in this room are sealed with the room's own key before Reticulum encrypts them again. The key travels only in the room's code and link, never through Reticulum: even a future quantum computer that breaks today's encryption finds a sealed message.\n\nSo the code is the room's password: show it and send the link only to your riders. Calls are not covered, and who talks to whom stays visible to the relays as before.	Bu odadaki mesajlar, hızlı mesajlar ve konumlar, Reticulum onları yeniden şifrelemeden önce odanın kendi anahtarıyla mühürlenir. Anahtar yalnızca odanın kodu ve bağlantısıyla taşınır, asla Reticulum üzerinden geçmez: bugünün şifrelemesini kıran gelecekteki bir kuantum bilgisayar bile mühürlü bir mesaj bulur.\n\nYani kod, odanın parolasıdır: onu yalnızca sürücülerinize gösterin ve bağlantıyı yalnızca onlara gönderin. Aramalar bu kapsamda değildir ve kimin kiminle konuştuğu, eskisi gibi röleler tarafından görülebilir.
+Your rides stay between your riders	Sürüşleriniz sürücüleriniz arasında kalır
+Paddock has no account. The riders' phones send each other end-to-end encrypted messages through a public Reticulum relay. MOTO-HUB's only part is a doorbell for riders whose app is in the background.	Paddock'ta hesap yok. Sürücülerin telefonları birbirine, herkese açık bir Reticulum rölesi üzerinden uçtan uca şifreli mesajlar gönderir. MOTO-HUB'un tek rolü, uygulaması arka planda olan sürücüler için bir kapı zilidir.
+What is shared, and with whom	Ne paylaşılır, kiminle
+Your name, colour and bike go only to the riders of your rooms, and a chat message only to the riders of its room. Your position goes only to the one room you ride with, every 10 seconds, and only from Start ride to Stop ride. Other rooms get nothing.	Adınız, renginiz ve motosikletiniz yalnızca odalarınızın sürücülerine, bir sohbet mesajı da yalnızca o odanın sürücülerine gider. Konumunuz yalnızca birlikte sürdüğünüz tek odaya, 10 saniyede bir ve yalnızca Sürüşü başlat'tan Sürüşü durdur'a kadar gider. Diğer odalar hiçbir şey almaz.
+What is kept, and where	Ne saklanır, nerede
+On this phone: your rider ID, your profile, the relay you chose, and your rooms with their riders. A MOTO-HUB backup file (.mhb) you make includes your rider ID and your rooms' keys too: keep it like a password. When you leave a room or its leader deletes it, Paddock deletes it with its riders' names, bikes and positions; Reticulum's routing cache keeps only their Paddock addresses (random codes, no names) until you forget your rider ID.	Bu telefonda: sürücü kimliğiniz, profiliniz, seçtiğiniz röle ve sürücüleriyle birlikte odalarınız. Oluşturduğunuz bir MOTO-HUB yedek dosyası (.mhb) da sürücü kimliğinizi ve odalarınızın anahtarlarını içerir: onu bir parola gibi saklayın. Bir odadan ayrıldığınızda ya da lideri odayı sildiğinde, Paddock odayı sürücülerinin adları, motosikletleri ve konumlarıyla birlikte siler; Reticulum'un yönlendirme önbelleği, siz sürücü kimliğinizi unutana kadar yalnızca Paddock adreslerini (rastgele kodlar, ad yok) tutar.
+The doorbell	Kapı zili
+When a rider cannot be reached because MOTO-HUB is in the background on their phone, MOTO-HUB's push service asks Google to ring it: "a message", "a call" or "a rider asking to join", with a random room code. No names, no text, no positions, and it keeps nothing. Your phone's push code goes only to the riders of your rooms and, if you lead a room, into its QR code and link.	Bir sürücüye, telefonunda MOTO-HUB arka planda olduğu için ulaşılamadığında, MOTO-HUB'un push hizmeti Google'dan telefonu çaldırmasını ister: rastgele bir oda koduyla "bir mesaj", "bir arama" ya da "katılmak isteyen bir sürücü". Ad yok, metin yok, konum yok ve hiçbir şey saklanmaz. Telefonunuzun push kodu yalnızca odalarınızın sürücülerine ve, bir odanın lideriyseniz, o odanın QR koduna ve bağlantısına gider.
+What the relay sees	Röle neyi görür
+The relay forwards encrypted messages that it cannot read: it never sees names, bikes or positions. Like any internet service, it does see your phone's IP address and that some traffic is flowing.	Röle, okuyamadığı şifreli mesajları iletir: adları, motosikletleri ya da konumları asla görmez. Her internet hizmeti gibi telefonunuzun IP adresini ve bir miktar trafik aktığını görür.
+Messages for riders who are offline	Çevrimdışı sürücüler için mesajlar
+A chat message a rider could not receive straight away waits on a public propagation node, encrypted so that only that rider can read it. The node sees who it is for, its size and when it arrived, not the text. A route the leader shares from the NAV travels the same way.	Bir sürücünün hemen alamadığı sohbet mesajı, herkese açık bir yayılım düğümünde, yalnızca o sürücünün okuyabileceği şekilde şifreli olarak bekler. Düğüm mesajın kime olduğunu, boyutunu ve ne zaman geldiğini görür, metnini görmez. Liderin NAV'dan paylaştığı bir rota da aynı yoldan gider.
+Who can join	Kim katılabilir
+Anyone who has a room's QR code or link can ask to join it, so show it only to the people you ride with. The leader's phone lets them in. The leader can delete the room at any time, and then the code stops working.	Bir odanın QR koduna ya da bağlantısına sahip olan herkes katılmak isteyebilir; bu yüzden onu yalnızca birlikte sürdüğünüz kişilere gösterin. Onları liderin telefonu içeri alır. Lider odayı istediği zaman silebilir, o zaman kod çalışmaz olur.
+A pair of keys made on this phone. The public key goes to your rooms, so riders know a message really comes from you. Paddock never sends the secret key anywhere: it leaves this phone only if you back it up yourself, in Settings, where Forget my rider ID also deletes it.	Bu telefonda oluşturulan bir anahtar çifti. Açık anahtar odalarınıza gider, böylece sürücüler bir mesajın gerçekten sizden geldiğini bilir. Paddock gizli anahtarı asla bir yere göndermez: anahtar bu telefondan yalnızca siz onu Ayarlar'da kendiniz yedeklerseniz çıkar; Sürücü kimliğimi unut da onu orada siler.
+The cryptography	Kriptografi
+Keys are agreed with X25519, messages are encrypted with AES-256 and signed with Ed25519: the cryptography of Reticulum and LXMF.\n\nIn a post-quantum room (the default) every message, quick message and position is first sealed with the room's own key (AES-256 with HMAC-SHA256). That key is made on the leader's phone and travels only in the room's code and link, never through Reticulum, so a future quantum computer that breaks X25519 still finds a sealed message. Calls are not sealed this way.	Anahtarlar X25519 ile belirlenir, mesajlar AES-256 ile şifrelenir ve Ed25519 ile imzalanır: Reticulum ve LXMF'in kriptografisi.\n\nKuantum sonrası bir odada (varsayılan) her mesaj, hızlı mesaj ve konum önce odanın kendi anahtarıyla mühürlenir (AES-256 ile HMAC-SHA256). Bu anahtar liderin telefonunda oluşturulur ve yalnızca odanın kodu ve bağlantısıyla taşınır, asla Reticulum üzerinden geçmez; böylece X25519'u kıran gelecekteki bir kuantum bilgisayar bile mühürlü bir mesaj bulur. Aramalar bu şekilde mühürlenmez.
+Built on open source	Açık kaynak üzerine kurulu
+Paddock builds on Reticulum and LXMF by Mark Qvist, and on Columba by torlando-tech. Thank you. Paddock itself is free software under the Mozilla Public License 2.0.	Paddock, Mark Qvist'in Reticulum ve LXMF'i ile torlando-tech'in Columba'sı üzerine kuruludur. Teşekkürler. Paddock'un kendisi Mozilla Public License 2.0 altında özgür bir yazılımdır.
+Edit profile	Profili düzenle
+Save and continue	Kaydet ve devam et
+Save changes	Değişiklikleri kaydet
+Your name	Adınız
+Your bike	Motosikletiniz
+Name	Ad
+Your first name or nickname	Adınız ya da takma adınız
+Shown to the riders of your rooms.	Odalarınızın sürücülerine gösterilir.
+Your colour on the map	Haritadaki renginiz
+Bike (optional)	Motosiklet (isteğe bağlı)
+Your rider ID is a pair of keys made on this phone.	Sürücü kimliğiniz bu telefonda oluşturulan bir anahtar çiftidir.
+Paddock never sends the secret key anywhere; only you can back it up. There is no account: your name, colour and bike are sent only to the riders of your rooms, encrypted.	Paddock gizli anahtarı asla bir yere göndermez; onu yalnızca siz yedekleyebilirsiniz. Hesap yok: adınız, renginiz ve motosikletiniz yalnızca odalarınızın sürücülerine, şifreli olarak gönderilir.
+Colour	Renk
+%1$s, chosen	%1$s, seçili
+One tap, sent to everyone in %1$s	Tek dokunuş, %1$s odasındaki herkese gider
+Emergency. Hold for 2 seconds to send it with your position.	Acil durum. Konumunuzla birlikte göndermek için 2 saniye basılı tutun.
+Emergency	Acil durum
+Hold to send	Göndermek için basılı tut
+Keep holding…	Basılı tutmaya devam…
+Hold 2 seconds · adds your position when the GPS has one	2 saniye basılı tut · GPS konum bulduysa konumunuzu ekler
+Relays	Röleler
+Paddock reaches the other riders through public relays: computers on the internet that pass on messages they cannot read.	Paddock diğer sürücülere herkese açık röleler üzerinden ulaşır: okuyamadıkları mesajları ileten internetteki bilgisayarlar.
+It picks the fastest ones by itself.	En hızlılarını kendisi seçer.
+You chose one relay below.	Aşağıda bir röle seçtiniz.
+Riders of a room also connect to the relays its leader shares in the room's code.	Bir odanın sürücüleri, liderinin odanın kodunda paylaştığı rölelere de bağlanır.
+Other relays	Diğer röleler
+Connected · %1$s	Bağlı · %1$s
+Connecting…	Bağlanıyor…
+Not connected to any relay yet.	Henüz hiçbir röleye bağlı değil.
+Connected · shared by your room's leader	Bağlı · odanızın lideri paylaştı
+Connected · found on the network	Bağlı · ağda bulundu
+Connected · one of the fastest from here	Bağlı · buradan en hızlılardan biri
+%1$s does not answer now. Paddock keeps trying.	%1$s şu an yanıt vermiyor. Paddock denemeye devam ediyor.
+%1$s do not answer now. Paddock keeps trying.	%1$s şu an yanıt vermiyor. Paddock denemeye devam ediyor.
+Other relays · %1$s	Diğer röleler · %1$s
+Relays tell the network about themselves now and then. They appear here, and on the map, as Paddock hears of them.	Röleler zaman zaman ağa kendilerini duyurur. Paddock onları duydukça burada ve haritada görünürler.
+Paddock can switch to these by itself if the connected ones stop answering.	Bağlı olanlar yanıt vermeyi keserse Paddock kendiliğinden bunlara geçebilir.
+Heard of recently	Yakın zamanda duyuldu
+Not heard of for a day or more	Bir gün veya daha uzun süredir duyulmadı
+Use one relay of your own	Kendi rölenizi kullanın
+Relay (host:port)	Röle (host:port)
+Use only this relay	Yalnızca bu röleyi kullan
+Back to automatic	Otomatiğe dön
+%1$s from the next start of MOTO-HUB.	%1$s: MOTO-HUB bir sonraki açılışından itibaren.
+Automatic	Otomatik
+near you	yakınınızda
+Rename room	Odayı yeniden adlandır
+Every rider in the room sees the new name.	Odadaki her sürücü yeni adı görür.
+Save name	Adı kaydet
+Post-quantum room	Kuantum sonrası oda
+Remove %1$s from %2$s?	%1$s, %2$s odasından çıkarılsın mı?
+rider	sürücü
+The room disappears from their phone, and they stop getting its messages and positions. They can come back only with the room's code or link.	Oda onun telefonundan kaybolur ve odanın mesajlarını ve konumlarını almayı bırakır. Yalnızca odanın kodu ya da bağlantısıyla geri gelebilir.
+Remove	Çıkar
+Ride with %1$s instead?	Bunun yerine %1$s ile sürülsün mü?
+You are riding with %1$s. Starting this ride stops sharing your position with %2$s: from now on it goes only to %3$s.	%1$s ile sürüyorsunuz. Bu sürüşü başlatmak konumunuzun %2$s ile paylaşılmasını durdurur: bundan sonra konumunuz yalnızca %3$s odasına gider.
+Start ride	Sürüşü başlat
+Delete %1$s for everyone?	%1$s herkes için silinsin mi?
+The room disappears from every rider's phone, and its code stops working. This cannot be undone.	Oda her sürücünün telefonundan kaybolur ve kodu çalışmaz olur. Bu işlem geri alınamaz.
+Delete room	Odayı sil
+Leave %1$s?	%1$s odasından ayrılmak istiyor musunuz?
+The room disappears from this phone and you stop receiving its riders' positions. To come back you need its code or link again, and the leader's phone must be online to let you in.	Oda bu telefondan kaybolur ve sürücülerinin konumlarını almayı bırakırsınız. Geri gelmek için yeniden kodu ya da bağlantısı gerekir ve sizi içeri almak için liderin telefonu çevrimiçi olmalıdır.
+Leave room	Odadan ayrıl
+Asking to join	Katılma isteniyor
+Asking the leader of %1$s to let you in…	%1$s odasının liderinden giriş izni isteniyor…
+If the leader's MOTO-HUB is in the background, Paddock rings their phone. You can leave this screen or close MOTO-HUB: a notification tells you when you are in.	Liderin MOTO-HUB'u arka plandaysa Paddock onun telefonunu çaldırır. Bu ekrandan çıkabilir ya da MOTO-HUB'u kapatabilirsiniz: içeri alındığınızda bir bildirim size haber verir.
+You lead this room	Bu odanın lideri sizsiniz
+Member	Üye
+Led by %1$s	Lider: %1$s
+Starting the ride…	Sürüş başlatılıyor…
+Paddock starts sending your position to this room.	Paddock konumunuzu bu odaya göndermeye başlıyor.
+Stopping the ride…	Sürüş durduruluyor…
+Your position stops going to this room.	Konumunuz artık bu odaya gitmiyor.
+Riding with this room	Bu odayla sürüşte
+Your position is shared every 10 s, also when this page is closed.	Konumunuz 10 sn'de bir paylaşılır, bu sayfa kapalıyken de.
+Stop ride	Sürüşü durdur
+Start ride with this room	Bu odayla sürüşü başlat
+Your position goes only to this room, end-to-end encrypted, and only while you ride with it. Other rooms get nothing, and Paddock does not use the GPS when you are not riding.	Konumunuz yalnızca bu odaya, uçtan uca şifreli olarak ve yalnızca onunla sürerken gider. Diğer odalar hiçbir şey almaz ve sürmediğiniz zaman Paddock GPS'i kullanmaz.
+More	Daha fazla
+Invite riders	Sürücüleri davet et
+Show the room's QR code or share its link	Odanın QR kodunu göster ya da bağlantısını paylaş
+Share the room's code. The leader's phone must be online to let them in.	Odanın kodunu paylaşın. Onları içeri almak için liderin telefonu çevrimiçi olmalıdır.
+Riders	Sürücüler
+The others appear here as they join.	Diğerleri katıldıkça burada görünür.
+Show riders on the map	Sürücüleri haritada göster
+Riders appear on the NAV map, in the Paddock riders layer, when they ride with this room.	Sürücüler bu odayla sürdüklerinde NAV haritasında, Paddock sürücüleri katmanında görünür.
+Deleting the room…	Oda siliniyor…
+Telling every rider that the room is deleted.	Her sürücüye odanın silindiği bildiriliyor.
+Leaving the room…	Odadan ayrılınıyor…
+Telling the leader that you are leaving.	Lidere ayrıldığınız bildiriliyor.
+Delete room for everyone	Odayı herkes için sil
+Leader	Lider
+Call %1$s	Ara: %1$s
+Remove %1$s from the room	Odadan çıkar: %1$s
+Sharing	Paylaşılıyor
+Not riding	Sürmüyor
+Live	Canlı
+Offline · gets messages later	Çevrimdışı · mesajları sonra alır
+Online	Çevrimiçi
+Last seen	Son görülme
+%1$s min ago	%1$s dk önce
+%1$s h ago	%1$s sa önce
+%1$s days ago	%1$s gün önce
+Show this to your riders. Anyone with this code can join.	Bunu sürücülerinize gösterin. Bu koda sahip herkes katılabilir.
+Show this to a rider you want in the room. Anyone with this code can ask to join.	Bunu odaya almak istediğiniz sürücüye gösterin. Bu koda sahip herkes katılmak isteyebilir.
+Your phone lets them in, so it must be online when they scan.	Onları telefonunuz içeri alır, bu yüzden taradıkları sırada çevrimiçi olmalıdır.
+The leader lets them in, so the leader's phone must be online when they scan.	Onları lider içeri alır, bu yüzden taradıkları sırada liderin telefonu çevrimiçi olmalıdır.
+The code carries the room key: keep it among your riders.	Kod oda anahtarını taşır: onu sürücüleriniz arasında tutun.
+Share link	Bağlantıyı paylaş
+For a rider who is not with you: send the link in a private message.	Yanınızda olmayan bir sürücü için: bağlantıyı özel bir mesajla gönderin.
+Chat	Sohbet
+%1$s new	%1$s yeni
+No messages yet. Say hello, or send a quick message while you ride.	Henüz mesaj yok. Merhaba deyin ya da sürerken hızlı bir mesaj gönderin.
+Your position stops when the phone is locked	Telefon kilitlenince konumunuz durur
+Android gives MOTO-HUB your location only while the app is open. Allow location "All the time" so the room keeps seeing you with the phone in your pocket.	Android, MOTO-HUB'a konumunuzu yalnızca uygulama açıkken verir. Telefon cebinizdeyken de odanın sizi görmeye devam etmesi için konuma "Her zaman" izin verin.
+Allow all the time	Her zaman izin ver
+Route	Rota
+Sending the route…	Rota gönderiliyor…
+Reading it from the NAV and sending it to the room.	NAV'dan okunup odaya gönderiliyor.
+shared with the room	odayla paylaşıldı
+from the leader	liderden
+Share a route	Rota paylaş
+Send one of your NAV routes to every rider	NAV rotalarınızdan birini her sürücüye gönderin
+Share another route	Başka bir rota paylaş
+It replaces this one on every rider's phone	Her sürücünün telefonunda bunun yerini alır
+Needs a newer Paddock to receive routes: %1$s	Rota almak için daha yeni bir Paddock gerekiyor: %1$s
+Update MOTO-HUB SOLO to open this route in the NAV.	Bu rotayı NAV'da açmak için MOTO-HUB SOLO'yu güncelleyin.
+Open in NAV	NAV'da aç
+Saved in your NAV routes in place of this room's earlier one. Start it from the NAV.	Bu odanın önceki rotasının yerine NAV rotalarınıza kaydedildi. NAV'dan başlatın.
+Reading your NAV routes…	NAV rotalarınız okunuyor…
+No routes in the NAV yet. Plan one or import a GPX file in the NAV, then come back.	NAV'da henüz rota yok. NAV'da bir rota planlayın ya da bir GPX dosyası içe aktarın, sonra geri gelin.
+Share with %1$s?	%1$s ile paylaşılsın mı?
+Every rider in the room gets "%1$s".	Odadaki her sürücü "%1$s" rotasını alır.
+It replaces "%1$s".	"%1$s" rotasının yerini alır.
+Share route	Rotayı paylaş
+The route on the NAV now	Şu an NAV'daki rota
+saved %1$s	kaydedildi: %1$s
+Edit name, colour and bike	Adı, rengi ve motosikleti düzenle
+Keep it to move to a new phone, or to get it back after a reset	Yeni bir telefona geçmek ya da bir sıfırlamadan sonra geri almak için saklayın
+Replace this phone's rider ID with one you saved	Bu telefonun sürücü kimliğini kaydettiğiniz biriyle değiştirin
+Your Paddock address: %1$s	Paddock adresiniz: %1$s
+Connection	Bağlantı
+Always on	Her zaman açık
+On: always reachable, uses more battery	Açık: her zaman ulaşılabilir, daha fazla pil kullanır
+Off: connected only when needed	Kapalı: yalnızca gerektiğinde bağlı
+Paddock stays connected to the relays all the time, also with the screen off and MOTO-HUB closed. Messages, room invites and calls reach you at once.\n\nPaddock is a decentralised network with no central server: to stay reachable your phone keeps its connections to the relays open, and the relays keep sending it news from the whole network. This uses battery every hour, also when you are not riding. Turn it off if your battery drops too fast.	Paddock, ekran kapalıyken ve MOTO-HUB kapalıyken de rölelere her zaman bağlı kalır. Mesajlar, oda davetleri ve aramalar size anında ulaşır.\n\nPaddock merkezi sunucusu olmayan, merkeziyetsiz bir ağdır: ulaşılabilir kalmak için telefonunuz rölelere bağlantılarını açık tutar ve röleler ona tüm ağdan haber göndermeye devam eder. Bu, sürmediğiniz zamanlarda da her saat pil harcar. Piliniz çok hızlı azalıyorsa kapatın.
+Paddock connects to the relays only when it is needed: while you ride with a room, during a Paddock call, and while MOTO-HUB is on screen (and for one minute after you leave it). The rest of the time it uses almost no battery.\n\nMeanwhile a rider who writes, calls or asks to join your room rings your phone: tap the notification and the message, the call or the rider comes in.	Paddock rölelere yalnızca gerektiğinde bağlanır: bir odayla sürerken, bir Paddock araması sırasında ve MOTO-HUB ekrandayken (ve ondan çıktıktan sonra bir dakika boyunca). Geri kalan zamanda neredeyse hiç pil kullanmaz.\n\nBu arada odanıza yazan, sizi arayan ya da katılmak isteyen bir sürücü telefonunuzu çaldırır: bildirime dokunun, mesaj, arama ya da sürücü içeri gelir.
+Calls	Aramalar
+Let calls light up the screen	Aramalar ekranı açsın
+Android blocks it now. Tap, then allow full-screen notifications for MOTO-HUB	Android şu an bunu engelliyor. Dokunun, sonra MOTO-HUB için tam ekran bildirimlere izin verin
+on a map, and every relay heard of	harita üzerinde ve duyulan her röle
+Start over	Baştan başla
+Forget my rider ID	Sürücü kimliğimi unut
+Deletes your keys, your profile and any room from this phone.	Anahtarlarınızı, profilinizi ve tüm odaları bu telefondan siler.
+Available once Paddock has started.	Paddock başladıktan sonra kullanılabilir.
+Paddock · free software under the Mozilla Public License 2.0	Paddock · Mozilla Public License 2.0 altında özgür yazılım
+Forget your rider ID?	Sürücü kimliğiniz unutulsun mu?
+Paddock deletes your keys, your profile and your rooms from this phone. It tells the riders: rooms you lead close for them, and you leave the others. Riders it cannot reach before you close MOTO-HUB keep the room. This cannot be undone. Then close MOTO-HUB completely and open it again to make a new rider ID.	Paddock anahtarlarınızı, profilinizi ve odalarınızı bu telefondan siler. Sürücülere haber verir: lideri olduğunuz odalar onlar için kapanır, diğerlerinden ayrılırsınız. MOTO-HUB'u kapatmadan önce ulaşamadığı sürücüler odayı korur. Bu işlem geri alınamaz. Sonra yeni bir sürücü kimliği oluşturmak için MOTO-HUB'u tamamen kapatıp yeniden açın.
+Forget rider ID	Sürücü kimliğini unut
+active just now	az önce etkindi
+active %1$s min ago	%1$s dk önce etkindi
+active %1$s h ago	%1$s sa önce etkindi
+active yesterday	dün etkindi
+active %1$s days ago	%1$s gün önce etkindi
+You asked everyone to stop	Herkesten durmasını istediniz
+%1$s asks everyone to stop	%1$s herkesin durmasını istiyor
+You need fuel	Yakıt almanız gerekiyor
+%1$s needs fuel	%1$s yakıt almalı
+You asked to slow down	Yavaşlamayı istediniz
+%1$s asks to slow down	%1$s yavaşlamayı istiyor
+You asked the others to wait	Diğerlerinden beklemelerini istediniz
+%1$s asks you to wait	%1$s beklemenizi istiyor
+You asked for a photo stop	Fotoğraf molası istediniz
+%1$s wants a photo stop	%1$s fotoğraf molası istiyor
+You shared your spot	Konumunuzu paylaştınız
+%1$s shared their spot	%1$s konumunu paylaştı
+You sent an emergency	Acil durum gönderdiniz
+%1$s needs help	%1$s yardıma ihtiyaç duyuyor
+Yesterday	Dün
+Today	Bugün
+Ride together, privately.	Birlikte, gizlice sürün.
+Keep a room for each group you ride with, and see each other on the NAV map while you ride.	Birlikte sürdüğünüz her grup için bir oda tutun ve sürerken birbirinizi NAV haritasında görün.
+No account	Hesap yok
+No email, no phone number, no password. Your rider ID is made on this phone.	E-posta yok, telefon numarası yok, parola yok. Sürücü kimliğiniz bu telefonda oluşturulur.
+Phones talk to each other	Telefonlar birbiriyle konuşur
+Messages go from phone to phone, encrypted. MOTO-HUB only rings a rider's phone when their app is asleep, and never sees names, messages or positions.	Mesajlar telefondan telefona, şifreli gider. MOTO-HUB yalnızca uygulaması uykudaki bir sürücünün telefonunu çaldırır ve adları, mesajları ya da konumları asla görmez.
+Only the riders of your rooms can read your name and bike, and only the room you ride with sees where you are.	Adınızı ve motosikletinizi yalnızca odalarınızın sürücüleri okuyabilir; nerede olduğunuzu ise yalnızca birlikte sürdüğünüz oda görür.
+A public community network	Herkese açık bir topluluk ağı
+Messages travel over Reticulum, an open network. Its relays pass on encrypted data they cannot read.	Mesajlar açık bir ağ olan Reticulum üzerinden gider. Röleleri, okuyamadıkları şifreli verileri iletir.
+Make my rider ID	Sürücü kimliğimi oluştur
+I already have a rider ID	Zaten bir sürücü kimliğim var
+How it works	Nasıl çalışır
+Go to your Paddock	Paddock'unuza gidin
+Disconnected · open to connect	Bağlantı kesildi · bağlanmak için açın
+Create or join a room	Oda oluşturun ya da katılın
+1 room	1 oda
+%1$s rooms	%1$s oda
+Standby	Beklemede
+Connecting	Bağlanıyor
+Offline	Çevrimdışı
+Paddock riders	Paddock sürücüleri
+Paddock rooms	Paddock odaları
+Riders joining your Paddock rooms	Paddock odalarınıza katılan sürücüler
+Paddock messages	Paddock mesajları
+Chat messages in your Paddock rooms	Paddock odalarınızdaki sohbet mesajları
+%1$s unread	%1$s okunmamış
+%1$s sent you a message. Open it to read it.	%1$s size bir mesaj gönderdi. Okumak için açın.
+Paddock incoming calls	Paddock gelen aramaları
+Rings when a rider of your Paddock rooms calls while MOTO-HUB is in the background	MOTO-HUB arka plandayken Paddock odalarınızdaki bir sürücü aradığında çalar
+%1$s is calling	%1$s arıyor
+Paddock · %1$s. Open to answer.	Paddock · %1$s. Yanıtlamak için açın.
+Someone who is not in this room tried to ring you. Paddock ignored it.	Bu odada olmayan biri telefonunuzu çaldırmaya çalıştı. Paddock bunu yok saydı.
+Paddock ignored rings	Paddock'un yok saydığı çağrılar
+Rings from riders who are no longer in your rooms	Artık odalarınızda olmayan sürücülerden gelen çağrılar
+The call could not be answered.	Arama yanıtlanamadı.
+Unknown message.	Bilinmeyen mesaj.
+Paddock is not running.	Paddock çalışmıyor.
+Start a ride with a room in Paddock first.	Önce Paddock'ta bir odayla sürüş başlatın.
+The room could not be created.	Oda oluşturulamadı.
+That room code is not valid.	Bu oda kodu geçerli değil.
+The room could not be renamed.	Oda yeniden adlandırılamadı.
+The rider could not be removed.	Sürücü çıkarılamadı.
+The message could not be sent.	Mesaj gönderilemedi.
+MOTO-HUB may not use the microphone. Allow it to call.	MOTO-HUB mikrofonu kullanamıyor. Arama yapmak için izin verin.
+The call could not start.	Arama başlatılamadı.
+This route is no longer in the NAV.	Bu rota artık NAV'da yok.
+The route could not be shared.	Rota paylaşılamadı.
+The route could not be opened.	Rota açılamadı.
+MOTO-HUB could not open this route.	MOTO-HUB bu rotayı açamadı.
+The ride could not start.	Sürüş başlatılamadı.
+Paddock: riding with your room	Paddock: odanızla sürüşte
+Paddock: delivering your message	Paddock: mesajınız iletiliyor
+Paddock: call in progress	Paddock: arama sürüyor
+MOTO-HUB may not use your location, so your position cannot be shared. Allow precise location for MOTO-HUB in Android settings.	MOTO-HUB konumunuzu kullanamıyor, bu yüzden konumunuz paylaşılamaz. Android ayarlarında MOTO-HUB için hassas konuma izin verin.
+Paddock room: %1$s	Paddock odası: %1$s
+Join my Paddock room "%1$s" in MOTO-HUB. Open Paddock, tap Join and paste this link:\n%2$s	MOTO-HUB'da "%1$s" Paddock odama katıl. Paddock'u aç, Katıl'a dokun ve bu bağlantıyı yapıştır:\n%2$s
+Share the room link	Oda bağlantısını paylaş
+No rider has shared a position yet. They appear on the NAV map as soon as they do.	Henüz hiçbir sürücü konum paylaşmadı. Paylaştıkları anda NAV haritasında görünürler.
+That relay address is not valid.	Bu röle adresi geçerli değil.
+That is not a rider ID. Paste the whole text you saved, nothing more.	Bu bir sürücü kimliği değil. Kaydettiğiniz metnin tamamını yapıştırın, fazlasını değil.
+Paddock is still starting. Try again in a moment.	Paddock hâlâ başlıyor. Birazdan yeniden deneyin.
+Something went wrong: %1$s	Bir sorun oluştu: %1$s
+A ring for a room that is not on this phone. Paddock ignored it.	Bu telefonda olmayan bir oda için çağrı. Paddock bunu yok saydı.
+A rider is asking to join %1$s. Open Paddock to let them in.	Bir sürücü %1$s odasına katılmak istiyor. Onu içeri almak için Paddock'u açın.
+Open Paddock and tap Connect	Paddock'u açın ve Bağlan'a dokunun
+Connects when you open Paddock	Paddock'u açtığınızda bağlanır
+Connects when you go to your Paddock	Paddock'unuza gittiğinizde bağlanır
+Not working	Çalışmıyor
+Connects again when you open MOTO-HUB	MOTO-HUB'u açtığınızda yeniden bağlanır
+Reaching the relay	Röleye ulaşılıyor
+No room yet	Henüz oda yok
+Calling %1$s…	Aranıyor: %1$s…
+In a call with %1$s	%1$s ile görüşmede
+Paddock calls	Paddock aramaları
+Calls from riders in your Paddock rooms	Paddock odalarınızdaki sürücülerden gelen aramalar
+Stop	Dur
+Fuel	Yakıt
+Slow down	Yavaşla
+Wait for me	Beni bekleyin
+Photo stop	Fotoğraf molası
+Share my spot	Konumumu paylaş
+Orange	Turuncu
+Yellow	Sarı
+Green	Yeşil
+Sky blue	Gök mavisi
+Blue	Mavi
+Purple	Mor
+Pink	Pembe
+White	Beyaz
+Unpacking Paddock (first time only)	Paddock açılıyor (yalnızca ilk sefer)
+Starting the secure engine	Güvenli motor başlatılıyor
+Connecting to the relay	Röleye bağlanılıyor
+Paddock was updated or restarted while MOTO-HUB was running. Close MOTO-HUB completely and open it again.	MOTO-HUB çalışırken Paddock güncellendi ya da yeniden başlatıldı. MOTO-HUB'u tamamen kapatıp yeniden açın.
+Your rider ID is deleted. Close MOTO-HUB completely and open it again to make a new one.	Sürücü kimliğiniz silindi. Yeni bir tane oluşturmak için MOTO-HUB'u tamamen kapatıp yeniden açın.
+Rider ID restored. Close MOTO-HUB completely and open it again to use it.	Sürücü kimliği geri yüklendi. Kullanmak için MOTO-HUB'u tamamen kapatıp yeniden açın.
+Not started.	Başlatılmadı.
+This room needs a newer Paddock: update it in Modules.	Bu oda daha yeni bir Paddock gerektiriyor: Modüller'den güncelleyin.
+This is not a Paddock room link.	Bu bir Paddock oda bağlantısı değil.
+This is your own room.	Bu sizin kendi odanız.
+You are already in this room.	Zaten bu odadasınız.
+You are already in this room. Paddock now also uses its leader's relays.	Zaten bu odadasınız. Paddock artık liderinin rölelerini de kullanıyor.
+Only the leader can rename a room.	Odayı yalnızca lider yeniden adlandırabilir.
+This room is not ready yet.	Bu oda henüz hazır değil.
+This rider is not in the room.	Bu sürücü odada değil.
+This rider is not in the room any more.	Bu sürücü artık odada değil.
+Write something first.	Önce bir şey yazın.
+Unknown quick message.	Bilinmeyen hızlı mesaj.
+Only the leader can remove a rider.	Sürücüyü yalnızca lider çıkarabilir.
+This route cannot be shared: it is empty, damaged or too long.	Bu rota paylaşılamaz: boş, hasarlı ya da çok uzun.
+Only the leader can share a route.	Rotayı yalnızca lider paylaşabilir.
+This room has no route.	Bu odanın rotası yok.
+You are already in a call.	Zaten bir aramadasınız.
+This rider's key is not valid.	Bu sürücünün anahtarı geçerli değil.
+There is no call to answer.	Yanıtlanacak arama yok.
+The call was lost.	Arama koptu.
+Call declined.	Arama reddedildi.
+Call ended.	Arama sona erdi.

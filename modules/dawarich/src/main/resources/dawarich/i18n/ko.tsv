@@ -1,0 +1,110 @@
+# Dawarich module, ko: English<TAB>translation, one per line
+Recording started	기록 시작됨
+Recording stopped	기록 중지됨
+Upload started	업로드 시작됨
+Asked: start…	요청함: 시작…
+Asked: stop…	요청함: 중지…
+Asked: upload…	요청함: 업로드…
+Could not open the Dawarich app: %1$s	Dawarich 앱을 열 수 없습니다: %1$s
+The Dawarich app refused the command: %1$s	Dawarich 앱이 명령을 거부했습니다: %1$s
+Could not reach the Dawarich app. Is it installed?	Dawarich 앱에 연결할 수 없습니다. 설치되어 있나요?
+The Dawarich app has no location permission: open it and allow location all the time.	Dawarich 앱에 위치 권한이 없습니다: 앱을 열고 위치를 항상 허용하세요.
+Android did not let the Dawarich app start recording in the background: open it once.	Android가 Dawarich 앱의 백그라운드 기록 시작을 막았습니다: 앱을 한 번 여세요.
+Automation is off in the Dawarich app: turn it on in its Settings > Android automation.	Dawarich 앱에서 자동화가 꺼져 있습니다: Settings > Android automation에서 켜세요.
+The Dawarich app did not say why it refused.	Dawarich 앱이 거부한 이유를 알려 주지 않았습니다.
+The Dawarich app answered with error %1$s.	Dawarich 앱이 오류 %1$s(으)로 응답했습니다.
+Records your rides to your own Dawarich server	주행을 내 Dawarich 서버에 기록합니다
+Server settings	서버 설정
+Address, API key, connection test	주소, API 키, 연결 테스트
+Status	상태
+What is waiting, what was sent, permissions	대기 중인 항목, 보낸 항목, 권한
+Send to Dawarich	Dawarich로 보내기
+Sends this ride's track to your Dawarich server	이 주행의 트랙을 내 Dawarich 서버로 보냅니다
+Open this from a recorded ride.	기록된 주행에서 여세요.
+Ride	주행
+Distance	거리
+ALREADY SENT	이미 보냄
+Sent on	보낸 날짜
+Points	포인트
+To	대상
+This ride is already on your server. Send it again only if you deleted it there: points the server already has are ignored.	이 주행은 이미 서버에 있습니다. 서버에서 삭제한 경우에만 다시 보내세요: 서버에 이미 있는 포인트는 무시됩니다.
+It went to a different server than the one set now. Send it again to put it on this one too.	지금 설정된 서버와 다른 서버로 보냈습니다. 이 서버에도 넣으려면 다시 보내세요.
+ALREADY ON YOUR SERVER	이미 서버에 있음
+Points in this ride's time	이 주행 시간대의 포인트
+Your server already has points from this ride, sent earlier or by live tracking. Send it again only to fill gaps: points the server already has are ignored.	서버에 이 주행의 포인트가 이미 있습니다. 이전에 보냈거나 실시간 추적으로 보낸 것입니다. 빈 구간을 채울 때만 다시 보내세요: 서버에 이미 있는 포인트는 무시됩니다.
+Fills any gap live tracking left. Points the server already has are ignored, so sending a ride twice is harmless.	실시간 추적이 남긴 빈 구간을 채웁니다. 서버에 이미 있는 포인트는 무시되므로 주행을 두 번 보내도 문제없습니다.
+Server	서버
+Checking whether it has this ride…	이 주행이 있는지 확인하는 중…
+Set the server address and API key on the Dawarich page first.	먼저 Dawarich 페이지에서 서버 주소와 API 키를 설정하세요.
+Send this ride again?	이 주행을 다시 보낼까요?
+Sending…	보내는 중…
+Send	보내기
+Yes, send it again	예, 다시 보내기
+Send again…	다시 보내기…
+Reading the ride…	주행을 읽는 중…
+This ride no longer exists.	이 주행은 더 이상 없습니다.
+Sent %1$s of %2$s	%2$s개 중 %1$s개 보냄
+Failed: %1$s	실패: %1$s
+Recording	기록 중
+Not recording	기록 안 함
+With the Dawarich app · %1$s	Dawarich 앱 사용 · %1$s
+Nothing sent yet	아직 보낸 것 없음
+With MOTO-HUB · %1$s points sent	MOTO-HUB 사용 · 포인트 %1$s개 보냄
+Set your server first: Server settings, below	먼저 서버를 설정하세요: 아래의 서버 설정
+With MOTO-HUB	MOTO-HUB 사용
+Stop recording	기록 중지
+Start recording	기록 시작
+WHO RECORDS	기록 주체
+Follows the GPS itself and sends it to your server	GPS를 직접 따라가며 서버로 보냅니다
+The Dawarich app	Dawarich 앱
+MOTO-HUB starts and stops the Dawarich app	MOTO-HUB가 Dawarich 앱을 시작하고 중지합니다
+Install the Dawarich app to choose it	선택하려면 Dawarich 앱을 설치하세요
+Allow MOTO-HUB in the Dawarich app	Dawarich 앱에서 MOTO-HUB 허용
+Once: turn on Android automation there	한 번만: 그 앱에서 Android 자동화를 켜세요
+AUTOMATIC	자동
+Start with the ride: on	주행과 함께 시작: 켜짐
+Start with the ride: off	주행과 함께 시작: 꺼짐
+Records whenever MOTO-HUB is connected to the motorcycle	MOTO-HUB가 오토바이에 연결될 때마다 기록합니다
+MORE	더 보기
+Your own Dawarich server. MOTO-HUB sends rides here, and its own recording when it records.	내 Dawarich 서버입니다. MOTO-HUB는 여기에 주행을 보내고, 직접 기록할 때는 그 기록도 보냅니다.
+Address (https://…)	주소 (https://…)
+API key	API 키
+Test connection	연결 테스트
+Asks the server whether it accepts this key	서버가 이 키를 받아들이는지 묻습니다
+Testing…	테스트 중…
+Connection	연결
+WHEN MOTO-HUB RECORDS	MOTO-HUB가 기록할 때
+Send each point at once: on	각 포인트를 즉시 보내기: 켜짐
+Send each point at once: off	각 포인트를 즉시 보내기: 꺼짐
+Each point goes out the moment it arrives	각 포인트가 들어오는 즉시 나갑니다
+Points go out together every 20 seconds	포인트가 20초마다 한꺼번에 나갑니다
+Dawarich app	Dawarich 앱
+Following the GPS	GPS 추적
+yes	예
+no	아니요
+Location permission	위치 권한
+granted	허용됨
+missing: grant it to MOTO-HUB in Android settings	없음: Android 설정에서 MOTO-HUB에 허용하세요
+Waiting to send	전송 대기
+Sent	보냄
+Last upload	마지막 업로드
+shown	표시됨
+hidden	숨김
+Hide the key	키 숨기기
+Show the key	키 표시
+The key has characters a key cannot have.	키에 사용할 수 없는 문자가 들어 있습니다.
+Enter the address and the API key first.	먼저 주소와 API 키를 입력하세요.
+The server address must start with https://	서버 주소는 https://로 시작해야 합니다
+Connected: the server accepts this key.	연결됨: 서버가 이 키를 받아들입니다.
+The server refused the API key (%1$s).	서버가 API 키를 거부했습니다 (%1$s).
+The server answers 404: check the address, or this version cannot check the key.	서버가 404로 응답합니다: 주소를 확인하세요. 또는 이 버전은 키를 확인할 수 없습니다.
+The server answered %1$s.	서버가 %1$s(으)로 응답했습니다.
+Cannot reach the server: %1$s	서버에 연결할 수 없습니다: %1$s
+Stopped after %1$s of %2$s points: %3$s	포인트 %2$s개 중 %1$s개 후 중지됨: %3$s
+Sent %1$s points; the server refused %2$s.	포인트 %1$s개 보냄; 서버가 %2$s개를 거부했습니다.
+Sent %1$s points.	포인트 %1$s개 보냄.
+Sent at %1$s	%1$s에 보냄
+Server refused the API key (%1$s)	서버가 API 키를 거부함 (%1$s)
+Server rejected a batch (%1$s), dropped it	서버가 묶음 하나를 거부함 (%1$s), 버림
+Server answered %1$s, will retry	서버가 %1$s(으)로 응답함, 다시 시도 예정
+No connection, will retry	연결 없음, 다시 시도 예정

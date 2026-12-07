@@ -23,6 +23,7 @@ import android.os.Handler
 import android.os.Looper
 import android.os.PowerManager
 import com.chaquo.python.PyObject
+import io.motohub.paddock.ui.tr
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import java.nio.ByteBuffer
@@ -100,15 +101,15 @@ internal class VoiceCall(
         when (call?.stage) {
             CallStage.RINGING_IN -> {
                 ring()
-                notifyCall(call, "${call.name} is calling", ringing = true)
+                notifyCall(call, tr("%1\$s is calling", call.name), ringing = true)
             }
             CallStage.CALLING, CallStage.RINGING_OUT -> {
                 if (call.stage == CallStage.RINGING_OUT) ringback()
-                notifyCall(call, "Calling ${call.name}…", ringing = false)
+                notifyCall(call, tr("Calling %1\$s…", call.name), ringing = false)
             }
             CallStage.CONNECTED -> {
                 startAudio()
-                notifyCall(call, "In a call with ${call.name}", ringing = false)
+                notifyCall(call, tr("In a call with %1\$s", call.name), ringing = false)
             }
             null -> {
                 stopAudio()
@@ -212,8 +213,8 @@ internal class VoiceCall(
         runCatching {
             if (!channelMade) {
                 nm.createNotificationChannel(
-                    NotificationChannel(CHANNEL, "Paddock calls", NotificationManager.IMPORTANCE_HIGH)
-                        .apply { description = "Calls from riders in your Paddock rooms"; setSound(null, null) }
+                    NotificationChannel(CHANNEL, tr("Paddock calls"), NotificationManager.IMPORTANCE_HIGH)
+                        .apply { description = tr("Calls from riders in your Paddock rooms"); setSound(null, null) }
                 )
                 channelMade = true
             }
@@ -244,11 +245,11 @@ internal class VoiceCall(
                 .apply { open?.let { setContentIntent(it) } }
             if (ringing) {
                 // Answering needs the microphone: without the permission, open the app instead.
-                if (micAllowed()) b.addAction(action("Answer", ACTION_ANSWER, 11))
-                b.addAction(action("Decline", ACTION_DECLINE, 12))
+                if (micAllowed()) b.addAction(action(tr("Answer"), ACTION_ANSWER, 11))
+                b.addAction(action(tr("Decline"), ACTION_DECLINE, 12))
                 page(2, true)?.let { b.setFullScreenIntent(it, true) }
             } else {
-                b.addAction(action("Hang up", ACTION_HANG_UP, 13))
+                b.addAction(action(tr("Hang up"), ACTION_HANG_UP, 13))
             }
             nm.notify(NOTIFICATION_ID, b.build())
         }

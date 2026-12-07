@@ -1,0 +1,128 @@
+# WT9011 IMU, nl-NL: English<TAB>translation, one per line
+Lean, g-forces and heading from a WitMotion WT9011DCL over Bluetooth LE.	Hellingshoek, g-krachten en koers van een WitMotion WT9011DCL via Bluetooth LE.
+Lean %1$s° right · %2$s g	Hellingshoek %1$s° rechts · %2$s g
+Lean %1$s° left · %2$s g	Hellingshoek %1$s° links · %2$s g
+Lean %1$s°	Hellingshoek %1$s°
+Reconnecting to the sensor…	Opnieuw verbinden met de sensor…
+Looking for a WT sensor…	Zoeken naar een WT-sensor…
+Mount changed to %1$s, on edge.	Montage gewijzigd: %1$s, op de zijkant.
+Mount changed to %1$s, label up.	Montage gewijzigd: %1$s, label boven.
+The old zero was cleared.	Het oude nulpunt is gewist.
+Switching the sensor to the vertical installation direction…	De sensor wordt omgezet naar de verticale installatierichting…
+The installation direction is written on the next connection.	De installatierichting wordt bij de volgende verbinding geschreven.
+Tap ZERO with the bike upright once it streams again.	Tik op NUL met de motor rechtop zodra er weer data binnenkomt.
+Ride	Rit
+Heading	Koers
+Forward	Lengte
+Lateral	Zijwaarts
+Vertical	Verticaal
+Link	Verbinding
+Status	Status
+Sensor	Sensor
+Frames	Frames
+%1$s per second	%1$s per seconde
+Last frame	Laatste frame
+Frames received	Ontvangen frames
+Reconnect	Opnieuw verbinden
+Connect	Verbinden
+Drop the link and look for the sensor again.	Verbreek de verbinding en zoek de sensor opnieuw.
+Look for a WT sensor and subscribe.	Zoek een WT-sensor en abonneer je op de data.
+Reconnecting…	Opnieuw verbinden…
+Disconnect	Verbinding verbreken
+Stop the link; nothing reconnects until Connect.	Stopt de verbinding; niets maakt opnieuw verbinding tot Verbinden.
+Disconnected.	Verbinding verbroken.
+Forget this sensor	Deze sensor vergeten
+Only %1$s is used. Tap to forget it, then tap Connect for the new sensor.	Alleen %1$s wordt gebruikt. Tik om hem te vergeten en tik daarna op Verbinden voor de nieuwe sensor.
+Zero and set-up	Nulpunt en instelling
+Clear zero	Nulpunt wissen
+Throw the captured attitude away.	Gooi de vastgelegde stand weg.
+Send set-up	Instelling versturen
+Rewrite rate, bandwidth, 9-axis and installation direction.	Schrijft frequentie, bandbreedte, 9-assig en installatierichting opnieuw.
+Write the set-up block now instead of waiting for the next connection.	Schrijf het instellingsblok nu in plaats van te wachten op de volgende verbinding.
+Power and health	Voeding en conditie
+Battery	Batterij
+Battery raw	Batterij ruw
+Temperature	Temperatuur
+Auto-connect	Automatisch verbinden
+on	aan
+off	uit
+Recent	Recent
+Nothing yet.	Nog niets.
+CONNECT	VERBINDEN
+ZERO	NUL
+No sensor	Geen sensor
+Not zeroed — tap ZERO with the bike upright.	Geen nulpunt — tik op NUL met de motor rechtop.
+Zeroed at lean %1$s°, pitch %2$s°.	Op nul gezet bij hellingshoek %1$s°, stampen %2$s°.
+MAX L	MAX L
+PITCH	STAMPEN
+MAX R	MAX R
+R	R
+L	L
+ACCEL	ACCEL.
+BRAKE	REMMEN
+RESET PEAKS	PIEKEN RESETTEN
+MOUNTING	MONTAGE
+Flat · label up	Plat · label boven
+On edge · label face (+Y up, USB down)	Op de zijkant · labelkant (+Y boven, USB onder)
+Advanced	Geavanceerd
+%1$s° magnetic	%1$s° magnetisch
+%1$s ms ago	%1$s ms geleden
+%1$s s ago	%1$s s geleden
+Front	Voor
+Right	Rechts
+Back	Achter
+Left	Links
+%1$s · on edge	%1$s · op de zijkant
+%1$s · Label up	%1$s · Label boven
+%1$s · Label down	%1$s · Label onder
+Idle	Inactief
+Turn the sensor on, then tap Connect.	Zet de sensor aan en tik daarna op Verbinden.
+Disconnected. Tap Connect to use the sensor.	Verbinding verbroken. Tik op Verbinden om de sensor te gebruiken.
+Sensor forgotten. Turn the new one on, then tap Connect.	Sensor vergeten. Zet de nieuwe aan en tik daarna op Verbinden.
+Sensor forgotten and zero cleared. Turn the new sensor on, then tap Connect.	Sensor vergeten en nulpunt gewist. Zet de nieuwe sensor aan en tik daarna op Verbinden.
+Disconnected	Verbinding verbroken
+No link - connect the sensor first.	Geen verbinding - verbind eerst de sensor.
+No sample yet - is the sensor streaming?	Nog geen meting - verstuurt de sensor data?
+No fresh sample - wait for the sensor to stream before zeroing.	Geen recente meting - wacht tot de sensor data verstuurt voordat je op nul zet.
+That sample cannot be a zero - try again when the bike is still.	Die meting kan geen nulpunt zijn - probeer opnieuw als de motor stilstaat.
+Zero cleared - readings are the sensor's own again.	Nulpunt gewist - de waarden zijn weer die van de sensor zelf.
+Peaks reset.	Pieken gereset.
+Connect first - configuration needs a live link.	Eerst verbinden - de instelling heeft een actieve verbinding nodig.
+Set-up sent. The sensor stops streaming for about a second.	Instelling verstuurd. De sensor stopt ongeveer een seconde met versturen.
+This phone reports no Bluetooth adapter.	Deze telefoon meldt geen Bluetooth-adapter.
+Bluetooth permission is not granted to MOTO-HUB.	MOTO-HUB heeft geen Bluetooth-toestemming.
+Bluetooth is off.	Bluetooth staat uit.
+This phone has no BLE scanner.	Deze telefoon heeft geen BLE-scanner.
+Bluetooth permission was refused.	Bluetooth-toestemming is geweigerd.
+Searching for the sensor (attempt %1$s of %2$s)…	Zoeken naar de sensor (poging %1$s van %2$s)…
+Searching for a WT sensor (attempt %1$s of %2$s)…	Zoeken naar een WT-sensor (poging %1$s van %2$s)…
+Searching for the sensor…	Zoeken naar de sensor…
+No WT sensor answered.	Geen enkele WT-sensor antwoordde.
+Sensor not in range. Looking again every %1$s s.	Sensor buiten bereik. Elke %1$s s opnieuw zoeken.
+No WT sensor found. Turn it on, then tap Connect.	Geen WT-sensor gevonden. Zet hem aan en tik daarna op Verbinden.
+the sensor	de sensor
+Scan failed (code %1$s).	Zoeken mislukt (code %1$s).
+Connecting to %1$s…	Verbinden met %1$s…
+Connecting to the sensor…	Verbinden met de sensor…
+Could not open the Bluetooth link.	Kan de Bluetooth-verbinding niet openen.
+Connecting timed out.	Verbinden duurde te lang.
+Discovering services…	Services zoeken…
+Service discovery would not start.	Het zoeken naar services startte niet.
+Service discovery failed (status %1$s).	Zoeken naar services mislukt (status %1$s).
+That device has no WT sensor service - it is not the IMU.	Dat apparaat heeft geen WT-sensorservice - het is niet de IMU.
+The WT service is missing its data or command characteristic.	De WT-service mist zijn data- of commandokenmerk.
+The data characteristic has no notification descriptor.	Het datakenmerk heeft geen meldingsdescriptor.
+Could not subscribe to the data characteristic.	Kan niet abonneren op het datakenmerk.
+Subscribing…	Abonneren…
+The sensor refused the notification subscription (%1$s).	De sensor weigerde het abonnement op meldingen (%1$s).
+Listening	Luistert
+Link lost (status %1$s).	Verbinding verloren (status %1$s).
+Could not connect.	Kan geen verbinding maken.
+No data for %1$s s.	Al %1$s s geen data.
+Hold the bike still: gravity reads %1$s g, expected 1.00 g	Houd de motor stil: zwaartekracht meet %1$s g, verwacht 1.00 g
+Sensor is not upright: vertical axis reads %1$s g (bench test T1)	De sensor staat niet rechtop: de verticale as meet %1$s g (banktest T1)
+battery %1$s%%	batterij %1$s%%
+Connected	Verbonden
+Waiting for data	Wachten op data
+Not connected	Niet verbonden
+Last sensor: %1$s	Laatste sensor: %1$s

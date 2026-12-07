@@ -1,0 +1,110 @@
+# Dawarich module, tr: English<TAB>translation, one per line
+Recording started	Kayıt başladı
+Recording stopped	Kayıt durdu
+Upload started	Yükleme başladı
+Asked: start…	İstendi: başlat…
+Asked: stop…	İstendi: durdur…
+Asked: upload…	İstendi: yükle…
+Could not open the Dawarich app: %1$s	Dawarich uygulaması açılamadı: %1$s
+The Dawarich app refused the command: %1$s	Dawarich uygulaması komutu reddetti: %1$s
+Could not reach the Dawarich app. Is it installed?	Dawarich uygulamasına ulaşılamadı. Yüklü mü?
+The Dawarich app has no location permission: open it and allow location all the time.	Dawarich uygulamasının konum izni yok: uygulamayı açın ve konuma her zaman izin verin.
+Android did not let the Dawarich app start recording in the background: open it once.	Android, Dawarich uygulamasının arka planda kayda başlamasına izin vermedi: uygulamayı bir kez açın.
+Automation is off in the Dawarich app: turn it on in its Settings > Android automation.	Dawarich uygulamasında otomasyon kapalı: Settings > Android automation bölümünden açın.
+The Dawarich app did not say why it refused.	Dawarich uygulaması neden reddettiğini söylemedi.
+The Dawarich app answered with error %1$s.	Dawarich uygulaması %1$s hatasıyla yanıt verdi.
+Records your rides to your own Dawarich server	Sürüşlerinizi kendi Dawarich sunucunuza kaydeder
+Server settings	Sunucu ayarları
+Address, API key, connection test	Adres, API anahtarı, bağlantı testi
+Status	Durum
+What is waiting, what was sent, permissions	Bekleyenler, gönderilenler, izinler
+Send to Dawarich	Dawarich'e gönder
+Sends this ride's track to your Dawarich server	Bu sürüşün izini Dawarich sunucunuza gönderir
+Open this from a recorded ride.	Bunu kayıtlı bir sürüşten açın.
+Ride	Sürüş
+Distance	Mesafe
+ALREADY SENT	ZATEN GÖNDERİLDİ
+Sent on	Gönderilme tarihi
+Points	Noktalar
+To	Hedef
+This ride is already on your server. Send it again only if you deleted it there: points the server already has are ignored.	Bu sürüş zaten sunucunuzda. Yalnızca orada sildiyseniz yeniden gönderin: sunucuda zaten olan noktalar yok sayılır.
+It went to a different server than the one set now. Send it again to put it on this one too.	Şu an ayarlı olandan farklı bir sunucuya gitti. Bu sunucuya da koymak için yeniden gönderin.
+ALREADY ON YOUR SERVER	ZATEN SUNUCUNUZDA
+Points in this ride's time	Bu sürüşün zaman aralığındaki noktalar
+Your server already has points from this ride, sent earlier or by live tracking. Send it again only to fill gaps: points the server already has are ignored.	Sunucunuzda bu sürüşten daha önce veya canlı takiple gönderilmiş noktalar zaten var. Yalnızca boşlukları doldurmak için yeniden gönderin: sunucuda zaten olan noktalar yok sayılır.
+Fills any gap live tracking left. Points the server already has are ignored, so sending a ride twice is harmless.	Canlı takibin bıraktığı boşlukları doldurur. Sunucuda zaten olan noktalar yok sayılır, bu yüzden bir sürüşü iki kez göndermek zararsızdır.
+Server	Sunucu
+Checking whether it has this ride…	Bu sürüşün sunucuda olup olmadığı kontrol ediliyor…
+Set the server address and API key on the Dawarich page first.	Önce Dawarich sayfasında sunucu adresini ve API anahtarını ayarlayın.
+Send this ride again?	Bu sürüş yeniden gönderilsin mi?
+Sending…	Gönderiliyor…
+Send	Gönder
+Yes, send it again	Evet, yeniden gönder
+Send again…	Yeniden gönder…
+Reading the ride…	Sürüş okunuyor…
+This ride no longer exists.	Bu sürüş artık yok.
+Sent %1$s of %2$s	%2$s içinden %1$s gönderildi
+Failed: %1$s	Başarısız: %1$s
+Recording	Kaydediliyor
+Not recording	Kayıt yok
+With the Dawarich app · %1$s	Dawarich uygulamasıyla · %1$s
+Nothing sent yet	Henüz bir şey gönderilmedi
+With MOTO-HUB · %1$s points sent	MOTO-HUB ile · %1$s nokta gönderildi
+Set your server first: Server settings, below	Önce sunucunuzu ayarlayın: aşağıda Sunucu ayarları
+With MOTO-HUB	MOTO-HUB ile
+Stop recording	Kaydı durdur
+Start recording	Kaydı başlat
+WHO RECORDS	KİM KAYDEDER
+Follows the GPS itself and sends it to your server	GPS'i kendisi izler ve sunucunuza gönderir
+The Dawarich app	Dawarich uygulaması
+MOTO-HUB starts and stops the Dawarich app	MOTO-HUB, Dawarich uygulamasını başlatır ve durdurur
+Install the Dawarich app to choose it	Seçmek için Dawarich uygulamasını yükleyin
+Allow MOTO-HUB in the Dawarich app	Dawarich uygulamasında MOTO-HUB'a izin verin
+Once: turn on Android automation there	Bir kez: orada Android otomasyonunu açın
+AUTOMATIC	OTOMATİK
+Start with the ride: on	Sürüşle başlat: açık
+Start with the ride: off	Sürüşle başlat: kapalı
+Records whenever MOTO-HUB is connected to the motorcycle	MOTO-HUB motosiklete her bağlandığında kaydeder
+MORE	DAHA FAZLA
+Your own Dawarich server. MOTO-HUB sends rides here, and its own recording when it records.	Kendi Dawarich sunucunuz. MOTO-HUB sürüşleri buraya gönderir, kayıt yaptığında kendi kaydını da.
+Address (https://…)	Adres (https://…)
+API key	API anahtarı
+Test connection	Bağlantıyı test et
+Asks the server whether it accepts this key	Sunucuya bu anahtarı kabul edip etmediğini sorar
+Testing…	Test ediliyor…
+Connection	Bağlantı
+WHEN MOTO-HUB RECORDS	MOTO-HUB KAYDEDERKEN
+Send each point at once: on	Her noktayı hemen gönder: açık
+Send each point at once: off	Her noktayı hemen gönder: kapalı
+Each point goes out the moment it arrives	Her nokta gelir gelmez gönderilir
+Points go out together every 20 seconds	Noktalar her 20 saniyede bir birlikte gönderilir
+Dawarich app	Dawarich uygulaması
+Following the GPS	GPS izleniyor
+yes	evet
+no	hayır
+Location permission	Konum izni
+granted	verildi
+missing: grant it to MOTO-HUB in Android settings	eksik: Android ayarlarından MOTO-HUB'a verin
+Waiting to send	Gönderilmeyi bekleyen
+Sent	Gönderilen
+Last upload	Son yükleme
+shown	gösteriliyor
+hidden	gizli
+Hide the key	Anahtarı gizle
+Show the key	Anahtarı göster
+The key has characters a key cannot have.	Anahtarda bir anahtarın içeremeyeceği karakterler var.
+Enter the address and the API key first.	Önce adresi ve API anahtarını girin.
+The server address must start with https://	Sunucu adresi https:// ile başlamalıdır
+Connected: the server accepts this key.	Bağlandı: sunucu bu anahtarı kabul ediyor.
+The server refused the API key (%1$s).	Sunucu API anahtarını reddetti (%1$s).
+The server answers 404: check the address, or this version cannot check the key.	Sunucu 404 yanıtı veriyor: adresi kontrol edin ya da bu sürüm anahtarı doğrulayamıyor.
+The server answered %1$s.	Sunucu %1$s yanıtı verdi.
+Cannot reach the server: %1$s	Sunucuya ulaşılamıyor: %1$s
+Stopped after %1$s of %2$s points: %3$s	%2$s noktanın %1$s tanesinden sonra durdu: %3$s
+Sent %1$s points; the server refused %2$s.	%1$s nokta gönderildi; sunucu %2$s tanesini reddetti.
+Sent %1$s points.	%1$s nokta gönderildi.
+Sent at %1$s	Gönderildi: %1$s
+Server refused the API key (%1$s)	Sunucu API anahtarını reddetti (%1$s)
+Server rejected a batch (%1$s), dropped it	Sunucu bir paketi reddetti (%1$s), paket atıldı
+Server answered %1$s, will retry	Sunucu %1$s yanıtı verdi, yeniden denenecek
+No connection, will retry	Bağlantı yok, yeniden denenecek

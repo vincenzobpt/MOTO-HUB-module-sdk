@@ -202,10 +202,10 @@ fun PaddockApp(
                                 if (p == null) {
                                     // A key is not a profile: the name, colour and bike come next.
                                     stack = listOf(Screen.EditProfile(true))
-                                    showToast(ToastMessage("Rider ID restored. Now choose how riders see you.", PI.CHECK, P.ok))
+                                    showToast(ToastMessage(tr("Rider ID restored. Now choose how riders see you."), PI.CHECK, P.ok))
                                 } else {
                                     stack = emptyList()
-                                    showToast(ToastMessage("Rider ID restored.", PI.CHECK, P.ok))
+                                    showToast(ToastMessage(tr("Rider ID restored."), PI.CHECK, P.ok))
                                 }
                             },
                             onBack = back
@@ -277,11 +277,11 @@ private fun FullScreenAsk(controller: PaddockController, eligible: Boolean, slot
         slot = slot,
         icon = PI.CALL,
         danger = false,
-        title = "Let calls ring like a phone call",
-        body = "When a rider of your rooms calls you, Paddock rings your phone and shows the call on the whole " +
+        title = tr("Let calls ring like a phone call"),
+        body = tr("When a rider of your rooms calls you, Paddock rings your phone and shows the call on the whole " +
             "screen, also when it is locked or in your pocket. Android blocks that for MOTO-HUB now, so a call " +
-            "would only be a small notification you may not see.\n\nTap Allow, then turn on full-screen notifications for MOTO-HUB.",
-        confirm = "Allow",
+            "would only be a small notification you may not see.\n\nTap Allow, then turn on full-screen notifications for MOTO-HUB."),
+        confirm = tr("Allow"),
         onDismiss = { dismissed = true },
         onConfirm = {
             dismissed = true

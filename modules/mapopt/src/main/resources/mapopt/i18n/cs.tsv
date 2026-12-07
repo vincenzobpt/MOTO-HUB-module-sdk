@@ -1,0 +1,28 @@
+# MapOpt, cs-CZ: English<TAB>translation, one per line
+With your own Mapbox token the 3D POV - in the ride replay and on the Ride Dashboard - is drawn by Mapbox with its Standard map: terrain, trees, landmarks and light. Without one, or switched off, it keeps the app's own map.	S vlastním tokenem Mapbox kreslí 3D POV - v přehrávání jízdy i na Ride Dashboard - Mapbox se svou mapou Standard: terén, stromy, památky a světlo. Bez tokenu, nebo když je vypnutý, zůstává mapa aplikace.
+Mapbox in the 3D POV: ON	Mapbox v 3D POV: ZAP
+Mapbox in the 3D POV: OFF	Mapbox v 3D POV: VYP
+Token	Token
+Style	Styl
+This month	Tento měsíc
+Remove the token	Odebrat token
+The 3D POV goes back to the app's own map	3D POV se vrátí k mapě aplikace
+Opens with the next 3D POV. Map data © Mapbox © OpenStreetMap.	Platí od příštího otevření 3D POV. Mapová data © Mapbox © OpenStreetMap.
+Your Mapbox token	Váš token Mapbox
+Public token (pk.…)	Veřejný token (pk.…)
+Checking…	Kontrola…
+Check and save	Zkontrolovat a uložit
+Get a token	Získat token
+Free at mapbox.com: Account, Tokens, the default public token	Zdarma na mapbox.com: Account, Tokens, výchozí veřejný token
+Not made by or affiliated with Mapbox. Your token, your Mapbox account and its terms.	Nevytvořeno společností Mapbox ani s ní nespojeno. Váš token, váš účet Mapbox a jeho podmínky.
+Every 3D POV opened with Mapbox is one map load. Counted on this phone; your Mapbox account page has the exact numbers.	Každé 3D POV otevřené s Mapbox je jedno načtení mapy. Počítá se na tomto telefonu; přesná čísla najdete na stránce svého účtu Mapbox.
+Your Mapbox token for the 3D POV	Váš token Mapbox pro 3D POV
+Mapbox does not know this token.	Mapbox tento token nezná.
+Mapbox refused this token. If it has URL restrictions, remove them: an app has no URL.	Mapbox tento token odmítl. Pokud má omezení URL, odstraňte je: aplikace nemá URL.
+Mapbox answered %1$s. Try again in a moment.	Mapbox odpověděl %1$s. Zkuste to za chvíli znovu.
+Mapbox could not be reached. Are you online?	Mapbox není dostupný. Jste online?
+Paste your Mapbox token first.	Nejprve vložte svůj token Mapbox.
+That is a secret token. Use a public one: it starts with pk.	To je tajný token. Použijte veřejný: začíná na pk.
+A Mapbox public token starts with pk.	Veřejný token Mapbox začíná na pk.
+The token has characters a token cannot have.	Token obsahuje znaky, které token mít nemůže.
+3D POV map loads	Načtení mapy 3D POV

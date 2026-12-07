@@ -40,7 +40,7 @@ private class MapOptModule(private val host: MotoHubModuleHost) : MotoHubModule 
             ModuleFeature(
                 id = "mapopt-home",
                 title = "MapOpt",
-                description = "Your Mapbox token for the 3D POV",
+                description = tr("Your Mapbox token for the 3D POV"),
                 placement = ModuleFeaturePlacement.MODULES,
                 screen = { onBack -> HomePage(host, account, onBack) }
             )

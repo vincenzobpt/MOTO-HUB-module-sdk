@@ -1,0 +1,28 @@
+# MapOpt, ru-RU: English<TAB>translation, one per line
+With your own Mapbox token the 3D POV - in the ride replay and on the Ride Dashboard - is drawn by Mapbox with its Standard map: terrain, trees, landmarks and light. Without one, or switched off, it keeps the app's own map.	С вашим собственным токеном Mapbox 3D POV - в повторе поездки и на Ride Dashboard - рисует Mapbox своей картой Standard: рельеф, деревья, достопримечательности и освещение. Без токена или если он выключен, остаётся карта приложения.
+Mapbox in the 3D POV: ON	Mapbox в 3D POV: ВКЛ
+Mapbox in the 3D POV: OFF	Mapbox в 3D POV: ВЫКЛ
+Token	Токен
+Style	Стиль
+This month	Этот месяц
+Remove the token	Удалить токен
+The 3D POV goes back to the app's own map	3D POV возвращается к карте приложения
+Opens with the next 3D POV. Map data © Mapbox © OpenStreetMap.	Действует со следующего открытия 3D POV. Данные карты © Mapbox © OpenStreetMap.
+Your Mapbox token	Ваш токен Mapbox
+Public token (pk.…)	Публичный токен (pk.…)
+Checking…	Проверка…
+Check and save	Проверить и сохранить
+Get a token	Получить токен
+Free at mapbox.com: Account, Tokens, the default public token	Бесплатно на mapbox.com: Account, Tokens, публичный токен по умолчанию
+Not made by or affiliated with Mapbox. Your token, your Mapbox account and its terms.	Не создано Mapbox и не связано с Mapbox. Ваш токен, ваш аккаунт Mapbox и его условия.
+Every 3D POV opened with Mapbox is one map load. Counted on this phone; your Mapbox account page has the exact numbers.	Каждое открытие 3D POV с Mapbox — одна загрузка карты. Подсчёт на этом телефоне; точные цифры — на странице вашего аккаунта Mapbox.
+Your Mapbox token for the 3D POV	Ваш токен Mapbox для 3D POV
+Mapbox does not know this token.	Mapbox не знает этот токен.
+Mapbox refused this token. If it has URL restrictions, remove them: an app has no URL.	Mapbox отклонил этот токен. Если у него есть ограничения по URL, снимите их: у приложения нет URL.
+Mapbox answered %1$s. Try again in a moment.	Mapbox ответил %1$s. Повторите попытку чуть позже.
+Mapbox could not be reached. Are you online?	Не удалось связаться с Mapbox. Вы в сети?
+Paste your Mapbox token first.	Сначала вставьте токен Mapbox.
+That is a secret token. Use a public one: it starts with pk.	Это секретный токен. Используйте публичный: он начинается с pk.
+A Mapbox public token starts with pk.	Публичный токен Mapbox начинается с pk.
+The token has characters a token cannot have.	В токене есть символы, которых в токене быть не может.
+3D POV map loads	Загрузки карты 3D POV

@@ -64,7 +64,7 @@ internal fun IncidentPage(host: MotoHubModuleHost, incident: Incident?, onBack: 
             }
             Spacer(Modifier.height(10.dp))
             if (incident == null) {
-                Txt("This incident is no longer on the map.", 17.sp, Ink.Muted, FontWeight.Medium, Modifier.padding(4.dp), 3)
+                Txt(tr("This incident is no longer on the map."), 17.sp, Ink.Muted, FontWeight.Medium, Modifier.padding(4.dp), 3)
             } else {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Txt(IncidentLook.symbol(incident.category), 44.sp, Ink.Text, FontWeight.Normal, Modifier, 1)
@@ -80,15 +80,15 @@ internal fun IncidentPage(host: MotoHubModuleHost, incident: Incident?, onBack: 
                 }
                 Spacer(Modifier.height(18.dp))
                 LinesCard {
-                    InfoLine("Delay", incident.delaySeconds?.let { Words.delay(it) })
-                    InfoLine("Length", incident.lengthMeters?.let { Words.length(it) })
-                    InfoLine("Since", Words.moment(incident.start))
-                    InfoLine("Until", Words.moment(incident.end))
-                    InfoLine("Magnitude", IncidentLook.magnitudeWords(incident.magnitude))
+                    InfoLine(tr("Delay"), incident.delaySeconds?.let { Words.delay(it) })
+                    InfoLine(tr("Length"), incident.lengthMeters?.let { Words.length(it) })
+                    InfoLine(tr("Since"), Words.moment(incident.start))
+                    InfoLine(tr("Until"), Words.moment(incident.end))
+                    InfoLine(tr("Magnitude"), IncidentLook.magnitudeWords(incident.magnitude))
                 }
             }
             Spacer(Modifier.height(24.dp))
-            Txt("Traffic data © TomTom", 12.sp, Ink.Faint, FontWeight.Normal, Modifier.padding(horizontal = 4.dp), 1)
+            Txt(tr("Traffic data © TomTom"), 12.sp, Ink.Faint, FontWeight.Normal, Modifier.padding(horizontal = 4.dp), 1)
             Spacer(Modifier.height(28.dp))
         }
     }

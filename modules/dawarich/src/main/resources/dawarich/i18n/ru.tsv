@@ -1,0 +1,110 @@
+# Dawarich module, ru: English<TAB>translation, one per line
+Recording started	Запись начата
+Recording stopped	Запись остановлена
+Upload started	Выгрузка начата
+Asked: start…	Запрошено: старт…
+Asked: stop…	Запрошено: стоп…
+Asked: upload…	Запрошено: выгрузка…
+Could not open the Dawarich app: %1$s	Не удалось открыть приложение Dawarich: %1$s
+The Dawarich app refused the command: %1$s	Приложение Dawarich отклонило команду: %1$s
+Could not reach the Dawarich app. Is it installed?	Не удалось связаться с приложением Dawarich. Оно установлено?
+The Dawarich app has no location permission: open it and allow location all the time.	У приложения Dawarich нет доступа к геолокации: откройте его и разрешите геолокацию всегда.
+Android did not let the Dawarich app start recording in the background: open it once.	Android не дал приложению Dawarich начать запись в фоне: откройте его один раз.
+Automation is off in the Dawarich app: turn it on in its Settings > Android automation.	Автоматизация в приложении Dawarich выключена: включите её в Settings > Android automation.
+The Dawarich app did not say why it refused.	Приложение Dawarich не сообщило, почему отказало.
+The Dawarich app answered with error %1$s.	Приложение Dawarich ответило ошибкой %1$s.
+Records your rides to your own Dawarich server	Записывает ваши поездки на ваш собственный сервер Dawarich
+Server settings	Настройки сервера
+Address, API key, connection test	Адрес, ключ API, проверка соединения
+Status	Состояние
+What is waiting, what was sent, permissions	Что ждёт, что отправлено, разрешения
+Send to Dawarich	Отправить в Dawarich
+Sends this ride's track to your Dawarich server	Отправляет трек этой поездки на ваш сервер Dawarich
+Open this from a recorded ride.	Откройте это из записанной поездки.
+Ride	Поездка
+Distance	Расстояние
+ALREADY SENT	УЖЕ ОТПРАВЛЕНО
+Sent on	Отправлено
+Points	Точки
+To	Куда
+This ride is already on your server. Send it again only if you deleted it there: points the server already has are ignored.	Эта поездка уже на вашем сервере. Отправляйте её снова, только если удалили её там: точки, которые на сервере уже есть, игнорируются.
+It went to a different server than the one set now. Send it again to put it on this one too.	Она ушла на другой сервер, не тот, что задан сейчас. Отправьте её снова, чтобы она была и на этом.
+ALREADY ON YOUR SERVER	УЖЕ НА ВАШЕМ СЕРВЕРЕ
+Points in this ride's time	Точки за время этой поездки
+Your server already has points from this ride, sent earlier or by live tracking. Send it again only to fill gaps: points the server already has are ignored.	На вашем сервере уже есть точки этой поездки, отправленные раньше или живым отслеживанием. Отправляйте её снова, только чтобы заполнить пропуски: точки, которые на сервере уже есть, игнорируются.
+Fills any gap live tracking left. Points the server already has are ignored, so sending a ride twice is harmless.	Заполняет пропуски, оставленные живым отслеживанием. Точки, которые на сервере уже есть, игнорируются, поэтому отправить поездку дважды не страшно.
+Server	Сервер
+Checking whether it has this ride…	Проверка, есть ли на нём эта поездка…
+Set the server address and API key on the Dawarich page first.	Сначала укажите адрес сервера и ключ API на странице Dawarich.
+Send this ride again?	Отправить эту поездку снова?
+Sending…	Отправка…
+Send	Отправить
+Yes, send it again	Да, отправить снова
+Send again…	Отправить снова…
+Reading the ride…	Чтение поездки…
+This ride no longer exists.	Этой поездки больше нет.
+Sent %1$s of %2$s	Отправлено %1$s из %2$s
+Failed: %1$s	Ошибка: %1$s
+Recording	Идёт запись
+Not recording	Запись не идёт
+With the Dawarich app · %1$s	Через приложение Dawarich · %1$s
+Nothing sent yet	Пока ничего не отправлено
+With MOTO-HUB · %1$s points sent	Через MOTO-HUB · отправлено точек: %1$s
+Set your server first: Server settings, below	Сначала настройте сервер: Настройки сервера, ниже
+With MOTO-HUB	Через MOTO-HUB
+Stop recording	Остановить запись
+Start recording	Начать запись
+WHO RECORDS	КТО ЗАПИСЫВАЕТ
+Follows the GPS itself and sends it to your server	Сам следит за GPS и отправляет данные на ваш сервер
+The Dawarich app	Приложение Dawarich
+MOTO-HUB starts and stops the Dawarich app	MOTO-HUB запускает и останавливает приложение Dawarich
+Install the Dawarich app to choose it	Установите приложение Dawarich, чтобы выбрать его
+Allow MOTO-HUB in the Dawarich app	Разрешить MOTO-HUB в приложении Dawarich
+Once: turn on Android automation there	Один раз: включите там автоматизацию Android
+AUTOMATIC	АВТОМАТИЧЕСКИ
+Start with the ride: on	Начинать с поездкой: вкл.
+Start with the ride: off	Начинать с поездкой: выкл.
+Records whenever MOTO-HUB is connected to the motorcycle	Записывает всякий раз, когда MOTO-HUB подключён к мотоциклу
+MORE	ЕЩЁ
+Your own Dawarich server. MOTO-HUB sends rides here, and its own recording when it records.	Ваш собственный сервер Dawarich. MOTO-HUB отправляет сюда поездки, а также свою запись, когда записывает.
+Address (https://…)	Адрес (https://…)
+API key	Ключ API
+Test connection	Проверить соединение
+Asks the server whether it accepts this key	Спрашивает сервер, принимает ли он этот ключ
+Testing…	Проверка…
+Connection	Соединение
+WHEN MOTO-HUB RECORDS	КОГДА ЗАПИСЫВАЕТ MOTO-HUB
+Send each point at once: on	Отправлять каждую точку сразу: вкл.
+Send each point at once: off	Отправлять каждую точку сразу: выкл.
+Each point goes out the moment it arrives	Каждая точка уходит, как только поступает
+Points go out together every 20 seconds	Точки уходят вместе каждые 20 секунд
+Dawarich app	Приложение Dawarich
+Following the GPS	Отслеживание GPS
+yes	да
+no	нет
+Location permission	Доступ к геолокации
+granted	предоставлен
+missing: grant it to MOTO-HUB in Android settings	нет: предоставьте его MOTO-HUB в настройках Android
+Waiting to send	Ждут отправки
+Sent	Отправлено
+Last upload	Последняя выгрузка
+shown	показан
+hidden	скрыт
+Hide the key	Скрыть ключ
+Show the key	Показать ключ
+The key has characters a key cannot have.	Ключ содержит символы, которых в ключе быть не может.
+Enter the address and the API key first.	Сначала введите адрес и ключ API.
+The server address must start with https://	Адрес сервера должен начинаться с https://
+Connected: the server accepts this key.	Подключено: сервер принимает этот ключ.
+The server refused the API key (%1$s).	Сервер отклонил ключ API (%1$s).
+The server answers 404: check the address, or this version cannot check the key.	Сервер отвечает 404: проверьте адрес, или эта версия не может проверить ключ.
+The server answered %1$s.	Сервер ответил %1$s.
+Cannot reach the server: %1$s	Не удаётся связаться с сервером: %1$s
+Stopped after %1$s of %2$s points: %3$s	Остановлено (отправлено точек: %1$s из %2$s): %3$s
+Sent %1$s points; the server refused %2$s.	Отправлено точек: %1$s; сервер отклонил: %2$s.
+Sent %1$s points.	Отправлено точек: %1$s.
+Sent at %1$s	Отправлено в %1$s
+Server refused the API key (%1$s)	Сервер отклонил ключ API (%1$s)
+Server rejected a batch (%1$s), dropped it	Сервер отклонил пакет (%1$s), пакет отброшен
+Server answered %1$s, will retry	Сервер ответил %1$s, будет повтор
+No connection, will retry	Нет соединения, будет повтор

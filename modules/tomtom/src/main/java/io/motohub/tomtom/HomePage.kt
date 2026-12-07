@@ -67,7 +67,7 @@ private const val KEYS_URL = "https://my.tomtom.com/keys"
 @Composable
 @ComposableTarget(ModuleUi.UI_APPLIER)
 internal fun HomePage(host: MotoHubModuleHost, service: TomTomService, onBack: () -> Unit) {
-    // The key being typed and the terms being ticked are only a draft until "Check my key" passes.
+    // The key being typed and the terms being ticked are only a draft until tr("Check my key") passes.
     var setUp by remember { mutableStateOf(service.ready) }
     var key by remember { mutableStateOf(service.apiKey) }
     var terms by remember { mutableStateOf(service.termsAccepted) }
@@ -108,17 +108,17 @@ internal fun HomePage(host: MotoHubModuleHost, service: TomTomService, onBack: (
                 GlassKey("‹", false, onBack)
                 Spacer(Modifier.width(6.dp))
                 Txt("TomTom", 26.sp, Ink.Text, FontWeight.Bold, Modifier.weight(1f), 1)
-                if (setUp) Chip("LIVE", Ink.Good, Ink.PanelHigh) else Chip("SET UP", Ink.Gold, Ink.PanelHigh)
+                if (setUp) Chip(tr("LIVE"), Ink.Good, Ink.PanelHigh) else Chip(tr("SET UP"), Ink.Gold, Ink.PanelHigh)
             }
             Spacer(Modifier.height(14.dp))
             Hero()
 
             if (!setUp) {
-                Eyebrow("Three steps", Modifier)
+                Eyebrow(tr("Three steps"), Modifier)
                 Steps(host, key, terms, checking, { key = it }, { terms = it }) { check(key, terms) }
-                rows?.let { Eyebrow("Result", Modifier); CheckRows(host, it) }
+                rows?.let { Eyebrow(tr("Result"), Modifier); CheckRows(host, it) }
             } else {
-                Eyebrow("On your NAV", Modifier)
+                Eyebrow(tr("On your NAV"), Modifier)
                 Column(Modifier.fillMaxWidth().card()) {
                     Feature.entries.forEachIndexed { i, f ->
                         if (i > 0) Box(Modifier.fillMaxWidth().padding(horizontal = 18.dp).height(1.dp).background(Ink.Line))
@@ -126,15 +126,15 @@ internal fun HomePage(host: MotoHubModuleHost, service: TomTomService, onBack: (
                     }
                 }
 
-                Eyebrow("This month", Modifier)
+                Eyebrow(tr("This month"), Modifier)
                 UsageCard(service.usage)
 
-                Eyebrow("Your key", Modifier)
+                Eyebrow(tr("Your key"), Modifier)
                 Column(Modifier.fillMaxWidth().card().padding(18.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
                     Num(service.maskedKey, 22.sp, Ink.Text, FontWeight.Bold, Modifier)
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                        SideButton(if (checking) "Checking…" else "Check again", !checking, Modifier.weight(1f)) { check(service.apiKey, service.termsAccepted) }
-                        SideButton("Remove", !checking, Modifier.weight(1f)) {
+                        SideButton(if (checking) tr("Checking…") else tr("Check again"), !checking, Modifier.weight(1f)) { check(service.apiKey, service.termsAccepted) }
+                        SideButton(tr("Remove"), !checking, Modifier.weight(1f)) {
                             service.forgetKey()
                             key = ""
                             setUp = false
@@ -146,12 +146,12 @@ internal fun HomePage(host: MotoHubModuleHost, service: TomTomService, onBack: (
                 }
             }
 
-            Eyebrow("Credits", Modifier)
+            Eyebrow(tr("Credits"), Modifier)
             Credits(host, service, setUp)
 
             Spacer(Modifier.height(24.dp))
             Txt(
-                "Not made by or affiliated with TomTom. Map and traffic data © TomTom.",
+                tr("Not made by or affiliated with TomTom. Map and traffic data © TomTom."),
                 12.sp, Ink.Faint, FontWeight.Normal, Modifier.padding(horizontal = 4.dp), 3
             )
             Spacer(Modifier.height(28.dp))
@@ -208,7 +208,7 @@ private fun Hero() {
             drawCircle(Color.White, r * 0.4f, head)
         }
         Txt(
-            "Traffic, places and search from TomTom on your phone. Never on the bike's screen.",
+            tr("Traffic, places and search from TomTom on your phone. Never on the bike's screen."),
             15.sp, Ink.Muted, FontWeight.Normal, Modifier.padding(start = 18.dp, end = 18.dp, top = 14.dp), 4
         )
     }
@@ -227,13 +227,13 @@ private fun Steps(
     onCheck: () -> Unit
 ) {
     Column(Modifier.fillMaxWidth().card().padding(18.dp), verticalArrangement = Arrangement.spacedBy(22.dp)) {
-        Step(1, "Get a free key", "A TomTom developer account gives you a key with a free allowance every month.") {
-            SideButton("Open TomTom for developers", true, Modifier.fillMaxWidth()) { openLink(host, DEVELOPERS_URL) }
+        Step(1, tr("Get a free key"), tr("A TomTom developer account gives you a key with a free allowance every month.")) {
+            SideButton(tr("Open TomTom for developers"), true, Modifier.fillMaxWidth()) { openLink(host, DEVELOPERS_URL) }
         }
-        Step(2, "Paste it here", "The key stays on this phone, sealed, and goes only to TomTom.") {
+        Step(2, tr("Paste it here"), tr("The key stays on this phone, sealed, and goes only to TomTom.")) {
             KeyField(key, onKey) { pasted(host)?.let(onKey) }
         }
-        Step(3, "Accept TomTom's terms", "TomTom's data may be shown on the phone only, never in a vehicle.") {
+        Step(3, tr("Accept TomTom's terms"), tr("TomTom's data may be shown on the phone only, never in a vehicle.")) {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Row(
                     Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Ink.PanelHigh)
@@ -242,16 +242,16 @@ private fun Steps(
                 ) {
                     Tick(terms)
                     Spacer(Modifier.width(12.dp))
-                    Txt("I accept TomTom's end-user terms", 15.sp, Ink.Text, FontWeight.Medium, Modifier.weight(1f), 2)
+                    Txt(tr("I accept TomTom's end-user terms"), 15.sp, Ink.Text, FontWeight.Medium, Modifier.weight(1f), 2)
                 }
                 Txt(
-                    "Read the terms",
+                    tr("Read the terms"),
                     14.sp, Ink.Accent, FontWeight.Bold,
                     Modifier.clickable { openLink(host, TERMS_URL) }.padding(horizontal = 4.dp, vertical = 4.dp), 1
                 )
             }
         }
-        MainButton(if (checking) "Checking…" else "Check my key", key.isNotBlank() && terms && !checking, Modifier.fillMaxWidth(), onCheck)
+        MainButton(if (checking) tr("Checking…") else tr("Check my key"), key.isNotBlank() && terms && !checking, Modifier.fillMaxWidth(), onCheck)
     }
 }
 
@@ -294,7 +294,7 @@ private fun KeyField(value: String, onChange: (String) -> Unit, onPaste: () -> U
         verticalAlignment = Alignment.CenterVertically
     ) {
         Box(Modifier.weight(1f).padding(vertical = 15.dp)) {
-            if (value.isEmpty()) Txt("Your TomTom key", 16.sp, Ink.Faint, FontWeight.Normal, Modifier, 1)
+            if (value.isEmpty()) Txt(tr("Your TomTom key"), 16.sp, Ink.Faint, FontWeight.Normal, Modifier, 1)
             BasicTextField(
                 value = value,
                 onValueChange = { onChange(it.filter { c -> !c.isWhitespace() }) },
@@ -306,10 +306,10 @@ private fun KeyField(value: String, onChange: (String) -> Unit, onPaste: () -> U
             )
         }
         Box(Modifier.clickable(onClick = onPaste).padding(horizontal = 12.dp, vertical = 15.dp)) {
-            Txt("Paste", 14.sp, Ink.Accent, FontWeight.Bold, Modifier, 1)
+            Txt(tr("Paste"), 14.sp, Ink.Accent, FontWeight.Bold, Modifier, 1)
         }
         Box(Modifier.clickable { shown = !shown }.padding(end = 16.dp, top = 15.dp, bottom = 15.dp)) {
-            Txt(if (shown) "Hide" else "Show", 14.sp, Ink.Muted, FontWeight.Bold, Modifier, 1)
+            Txt(if (shown) tr("Hide") else tr("Show"), 14.sp, Ink.Muted, FontWeight.Bold, Modifier, 1)
         }
     }
 }
@@ -318,11 +318,11 @@ private fun KeyField(value: String, onChange: (String) -> Unit, onPaste: () -> U
 @ComposableTarget(ModuleUi.UI_APPLIER)
 private fun FeatureRow(feature: Feature, on: Boolean, onChange: (Boolean) -> Unit) {
     val (title, where) = when (feature) {
-        Feature.TRAFFIC -> "Traffic on the map" to "Layers ▸ Traffic"
-        Feature.PLACES -> "Places" to "Layers ▸ Place icons: TomTom"
-        Feature.SEARCH -> "Search" to "In the NAV search box"
-        Feature.DRIVE -> "Drive times to fuel" to "Route preview ▸ Supplies"
-        Feature.ROAD -> "Road info" to "The Road info key on the NAV map"
+        Feature.TRAFFIC -> tr("Traffic on the map") to tr("Layers ▸ Traffic")
+        Feature.PLACES -> tr("Places") to tr("Layers ▸ Place icons: TomTom")
+        Feature.SEARCH -> tr("Search") to tr("In the NAV search box")
+        Feature.DRIVE -> tr("Drive times to fuel") to tr("Route preview ▸ Supplies")
+        Feature.ROAD -> tr("Road info") to tr("The Road info key on the NAV map")
     }
     Row(Modifier.fillMaxWidth().padding(horizontal = 18.dp, vertical = 14.dp), verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
@@ -341,7 +341,7 @@ private fun UsageCard(usage: Usage) {
     val format = NumberFormat.getIntegerInstance()
     val used = Api.entries.filter { usage.used(it) > 0 }
     Column(Modifier.fillMaxWidth().card().padding(18.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
-        if (used.isEmpty()) Txt("Nothing used yet this month.", 14.sp, Ink.Muted, FontWeight.Normal, Modifier, 2)
+        if (used.isEmpty()) Txt(tr("Nothing used yet this month."), 14.sp, Ink.Muted, FontWeight.Normal, Modifier, 2)
         used.forEach { api ->
             val count = usage.used(api)
             val share = (count.toFloat() / api.allowance).coerceIn(0f, 1f)
@@ -362,7 +362,7 @@ private fun UsageCard(usage: Usage) {
             }
         }
         Txt(
-            "Counted on this phone; TomTom's dashboard has the exact numbers. Map tiles are counted by TomTom only.",
+            tr("Counted on this phone; TomTom's dashboard has the exact numbers. Map tiles are counted by TomTom only."),
             12.sp, Ink.Faint, FontWeight.Normal, Modifier, 4
         )
     }
@@ -384,7 +384,7 @@ private fun CheckRows(host: MotoHubModuleHost, rows: List<CheckRow>, bare: Boole
                 Txt(if (r.problem == null) "✓" else "✕", 18.sp, if (r.problem == null) Ink.Good else Ink.Bad, FontWeight.Bold, Modifier.width(26.dp), 1)
                 Column(Modifier.weight(1f)) {
                     Txt(r.name, 15.sp, Ink.Text, FontWeight.SemiBold, Modifier, 1)
-                    Txt(r.problem ?: "Works", 13.sp, if (r.problem == null) Ink.Good else Ink.Bad, FontWeight.Medium, Modifier.padding(top = 2.dp), 4)
+                    Txt(r.problem ?: tr("Works"), 13.sp, if (r.problem == null) Ink.Good else Ink.Bad, FontWeight.Medium, Modifier.padding(top = 2.dp), 4)
                 }
             }
         }
@@ -392,7 +392,7 @@ private fun CheckRows(host: MotoHubModuleHost, rows: List<CheckRow>, bare: Boole
         // Refused for everything: the key itself is wrong, not one product.
         if (missing.isNotEmpty() && rows.all { it.missing != null }) {
             Txt(
-                "TomTom refused this key for everything. Check it was copied whole, and that it is still active in your TomTom account.",
+                tr("TomTom refused this key for everything. Check it was copied whole, and that it is still active in your TomTom account."),
                 14.sp, Ink.Gold, FontWeight.Medium, Modifier.padding(top = 4.dp), 4
             )
         } else if (missing.isNotEmpty()) {
@@ -409,17 +409,17 @@ private fun MissingProducts(host: MotoHubModuleHost, missing: List<String>) {
         Modifier.fillMaxWidth().padding(top = 4.dp).card(Ink.PanelHigh, 16.dp).padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp)
     ) {
-        Txt("Switch on for your key", 15.sp, Ink.Text, FontWeight.Bold, Modifier, 1)
+        Txt(tr("Switch on for your key"), 15.sp, Ink.Text, FontWeight.Bold, Modifier, 1)
         Txt(missing.joinToString("  ·  "), 16.sp, Ink.Gold, FontWeight.Bold, Modifier, 3)
         listOf(
-            "Open your keys on TomTom.",
-            "Tap “…” next to this key and edit it.",
-            "Tick the products above (or All) and save.",
-            "Come back and tap Check again."
+            tr("Open your keys on TomTom."),
+            tr("Tap “…” next to this key and edit it."),
+            tr("Tick the products above (or All) and save."),
+            tr("Come back and tap Check again.")
         ).forEachIndexed { i, step ->
             Txt("${i + 1}. $step", 14.sp, Ink.Muted, FontWeight.Normal, Modifier, 2)
         }
-        SideButton("Open my TomTom keys", true, Modifier.fillMaxWidth()) { openLink(host, KEYS_URL) }
+        SideButton(tr("Open my TomTom keys"), true, Modifier.fillMaxWidth()) { openLink(host, KEYS_URL) }
     }
 }
 
@@ -444,19 +444,19 @@ private fun Credits(host: MotoHubModuleHost, service: TomTomService, setUp: Bool
         if (setUp) notice = withContext(Dispatchers.IO) { service.copyrights() }
     }
     Column(Modifier.fillMaxWidth().card().padding(18.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        Txt("Map, traffic and place data", 15.sp, Ink.Text, FontWeight.Bold, Modifier, 1)
+        Txt(tr("Map, traffic and place data"), 15.sp, Ink.Text, FontWeight.Bold, Modifier, 1)
         Txt(
-            notice ?: "© TomTom. The full notice appears here once your key is set up.",
+            notice ?: tr("© TomTom. The full notice appears here once your key is set up."),
             13.sp, Ink.Muted, FontWeight.Normal, Modifier, 12
         )
         Box(Modifier.fillMaxWidth().height(1.dp).background(Ink.Line))
-        Txt("This module", 15.sp, Ink.Text, FontWeight.Bold, Modifier, 1)
+        Txt(tr("This module"), 15.sp, Ink.Text, FontWeight.Bold, Modifier, 1)
         Txt(
-            "Free software under the GNU Affero General Public License v3. Its source is public.",
+            tr("Free software under the GNU Affero General Public License v3. Its source is public."),
             13.sp, Ink.Muted, FontWeight.Normal, Modifier, 3
         )
         Txt(
-            "View the source",
+            tr("View the source"),
             14.sp, Ink.Accent, FontWeight.Bold,
             Modifier.clickable { openLink(host, SOURCE_URL) }.padding(vertical = 4.dp), 1
         )

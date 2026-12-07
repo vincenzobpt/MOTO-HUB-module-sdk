@@ -1,0 +1,28 @@
+# MapOpt, it-IT: English<TAB>translation, one per line
+With your own Mapbox token the 3D POV - in the ride replay and on the Ride Dashboard - is drawn by Mapbox with its Standard map: terrain, trees, landmarks and light. Without one, or switched off, it keeps the app's own map.	Con un tuo token Mapbox la 3D POV - nel replay del giro e sulla Ride Dashboard - è disegnata da Mapbox con la sua mappa Standard: rilievi, alberi, edifici notevoli e luce. Senza token, o se è spento, resta la mappa dell'app.
+Mapbox in the 3D POV: ON	Mapbox nella 3D POV: ON
+Mapbox in the 3D POV: OFF	Mapbox nella 3D POV: OFF
+Token	Token
+Style	Stile
+This month	Questo mese
+Remove the token	Rimuovi il token
+The 3D POV goes back to the app's own map	La 3D POV torna alla mappa dell'app
+Opens with the next 3D POV. Map data © Mapbox © OpenStreetMap.	Vale dalla prossima apertura della 3D POV. Dati mappa © Mapbox © OpenStreetMap.
+Your Mapbox token	Il tuo token Mapbox
+Public token (pk.…)	Token pubblico (pk.…)
+Checking…	Verifica…
+Check and save	Verifica e salva
+Get a token	Ottieni un token
+Free at mapbox.com: Account, Tokens, the default public token	Gratis su mapbox.com: Account, Tokens, il token pubblico predefinito
+Not made by or affiliated with Mapbox. Your token, your Mapbox account and its terms.	Non realizzato da Mapbox né affiliato a Mapbox. Il token e l'account Mapbox sono tuoi, con i suoi termini.
+Every 3D POV opened with Mapbox is one map load. Counted on this phone; your Mapbox account page has the exact numbers.	Ogni 3D POV aperta con Mapbox è un caricamento mappa. Conteggio fatto su questo telefono; i numeri esatti sono nella pagina del tuo account Mapbox.
+Your Mapbox token for the 3D POV	Il tuo token Mapbox per la 3D POV
+Mapbox does not know this token.	Mapbox non riconosce questo token.
+Mapbox refused this token. If it has URL restrictions, remove them: an app has no URL.	Mapbox ha rifiutato questo token. Se ha restrizioni sugli URL, toglile: un'app non ha un URL.
+Mapbox answered %1$s. Try again in a moment.	Mapbox ha risposto %1$s. Riprova tra poco.
+Mapbox could not be reached. Are you online?	Impossibile raggiungere Mapbox. Sei online?
+Paste your Mapbox token first.	Prima incolla il tuo token Mapbox.
+That is a secret token. Use a public one: it starts with pk.	Questo è un token segreto. Usane uno pubblico: inizia con pk.
+A Mapbox public token starts with pk.	Un token pubblico Mapbox inizia con pk.
+The token has characters a token cannot have.	Il token contiene caratteri che un token non può avere.
+3D POV map loads	Caricamenti mappa 3D POV

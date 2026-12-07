@@ -74,7 +74,7 @@ internal fun RoomScreen(
     val sendQuick: (QuickKind) -> Unit = { kind ->
         controller.sendQuick(room.id, kind)
         quickOpen = false
-        onToast(ToastMessage("${kind.label} sent to ${room.name}", quickIcon(kind), quickTint(kind)))
+        onToast(ToastMessage(tr("%1\$s sent to %2\$s", tr(kind.label), room.name), quickIcon(kind), quickTint(kind)))
     }
     var asking by remember { mutableStateOf(false) }
     var switching by remember { mutableStateOf(false) }
@@ -102,7 +102,7 @@ internal fun RoomScreen(
             room.name, onBack,
             trailing = {
                 if (room.iAmLeader && room.phase == RoomPhase.ACTIVE) {
-                    RoundIconButton(PI.PEN, "Rename room", { draft = room.name; renaming = true })
+                    RoundIconButton(PI.PEN, tr("Rename room"), { draft = room.name; renaming = true })
                 }
             }
         ) {
@@ -121,17 +121,17 @@ internal fun RoomScreen(
             )
         }
 
-        Sheet(renaming, slot, "Rename room", { renaming = false }) {
-            Field("Room name", draft, { draft = it }, "Sunday group", 40)
-            Txt("Every rider in the room sees the new name.", Ty.SMALL, P.dim, Modifier.padding(start = 4.dp, top = 6.dp))
+        Sheet(renaming, slot, tr("Rename room"), { renaming = false }) {
+            Field(tr("Room name"), draft, { draft = it }, tr("Sunday group"), 40)
+            Txt(tr("Every rider in the room sees the new name."), Ty.SMALL, P.dim, Modifier.padding(start = 4.dp, top = 6.dp))
             Spacer(Modifier.height(18.dp))
-            PrimaryButton("Save name", PI.CHECK, draft.isNotBlank() && draft.trim() != room.name) {
+            PrimaryButton(tr("Save name"), PI.CHECK, draft.isNotBlank() && draft.trim() != room.name) {
                 controller.renameRoom(room.id, draft.trim())
                 renaming = false
             }
         }
         QuickSheet(quickOpen, slot, room.name, sendQuick) { quickOpen = false }
-        Sheet(pqInfo, slot, "Post-quantum room", { pqInfo = false }) {
+        Sheet(pqInfo, slot, tr("Post-quantum room"), { pqInfo = false }) {
             PqMark(72.dp)
             Spacer(Modifier.height(14.dp))
             Txt(PQ_EXPLAINED, Ty.BODY, P.text2)
@@ -139,10 +139,10 @@ internal fun RoomScreen(
         val target = removing
         ConfirmSheet(
             target != null, slot, PI.USERS, danger = true,
-            title = "Remove ${target?.name ?: "rider"} from ${room.name}?",
-            body = "The room disappears from their phone, and they stop getting its messages and positions. " +
-                "They can come back only with the room's code or link.",
-            confirm = "Remove",
+            title = tr("Remove %1\$s from %2\$s?", target?.name ?: tr("rider"), room.name),
+            body = tr("The room disappears from their phone, and they stop getting its messages and positions. " +
+                "They can come back only with the room's code or link."),
+            confirm = tr("Remove"),
             onDismiss = { removing = null },
             onConfirm = {
                 if (target != null) controller.removeMember(room.id, target.hash)
@@ -151,26 +151,26 @@ internal fun RoomScreen(
         )
         if (ridingWith != null) ConfirmSheet(
             switching, slot, PI.BIKE, danger = false,
-            title = "Ride with ${room.name} instead?",
-            body = "You are riding with ${ridingWith.name}. Starting this ride stops sharing your position with " +
-                "${ridingWith.name}: from now on it goes only to ${room.name}.",
-            confirm = "Start ride",
+            title = tr("Ride with %1\$s instead?", room.name),
+            body = tr("You are riding with %1\$s. Starting this ride stops sharing your position with " +
+                "%2\$s: from now on it goes only to %3\$s.", ridingWith.name, ridingWith.name, room.name),
+            confirm = tr("Start ride"),
             onDismiss = { switching = false },
             onConfirm = { switching = false; start() }
         )
         if (room.iAmLeader) ConfirmSheet(
             asking, slot, PI.TRASH, danger = true,
-            title = "Delete ${room.name} for everyone?",
-            body = "The room disappears from every rider's phone, and its code stops working. This cannot be undone.",
-            confirm = "Delete room",
+            title = tr("Delete %1\$s for everyone?", room.name),
+            body = tr("The room disappears from every rider's phone, and its code stops working. This cannot be undone."),
+            confirm = tr("Delete room"),
             onDismiss = { asking = false },
             onConfirm = { asking = false; leaving = true; controller.leaveRoom(room.id) }
         ) else ConfirmSheet(
             asking, slot, PI.USERS, danger = false,
-            title = "Leave ${room.name}?",
-            body = "The room disappears from this phone and you stop receiving its riders' positions. To come back " +
-                "you need its code or link again, and the leader's phone must be online to let you in.",
-            confirm = "Leave room",
+            title = tr("Leave %1\$s?", room.name),
+            body = tr("The room disappears from this phone and you stop receiving its riders' positions. To come back " +
+                "you need its code or link again, and the leader's phone must be online to let you in."),
+            confirm = tr("Leave room"),
             onDismiss = { asking = false },
             onConfirm = { asking = false; leaving = true; controller.leaveRoom(room.id) }
         )
@@ -188,17 +188,17 @@ private fun Joining(room: Room, onCancel: () -> Unit) {
             }
         }
         Spacer(Modifier.height(12.dp))
-        Txt("Asking to join", Ty.LABEL, P.accent)
+        Txt(tr("Asking to join"), Ty.LABEL, P.accent)
         Spacer(Modifier.height(8.dp))
-        Txt("Asking the leader of ${room.name} to let you in…", Ty.TITLE, P.text, align = TextAlign.Center)
+        Txt(tr("Asking the leader of %1\$s to let you in…", room.name), Ty.TITLE, P.text, align = TextAlign.Center)
         Spacer(Modifier.height(10.dp))
         Txt(
-            "If the leader's MOTO-HUB is in the background, Paddock rings their phone. You can leave this screen or " +
-                "close MOTO-HUB: a notification tells you when you are in.",
+            tr("If the leader's MOTO-HUB is in the background, Paddock rings their phone. You can leave this screen or " +
+                "close MOTO-HUB: a notification tells you when you are in."),
             Ty.BODY, P.dim, align = TextAlign.Center
         )
         Spacer(Modifier.height(S.section))
-        SecondaryButton("Cancel", PI.CLOSE, onClick = onCancel)
+        SecondaryButton(tr("Cancel"), PI.CLOSE, onClick = onCancel)
     }
 }
 
@@ -240,11 +240,11 @@ private fun ActiveRoom(
     val codeFirst by remember { mutableStateOf(room.iAmLeader && others == 0) }
 
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        if (room.iAmLeader) Pill("You lead this room", P.accent, P.accentSoft) { PIcon(PI.CROWN, P.accent, 16.dp) }
-        else Pill(if (leaderName.isEmpty()) "Member" else "Led by $leaderName", P.text2, P.surfaceHi) {
+        if (room.iAmLeader) Pill(tr("You lead this room"), P.accent, P.accentSoft) { PIcon(PI.CROWN, P.accent, 16.dp) }
+        else Pill(if (leaderName.isEmpty()) tr("Member") else tr("Led by %1\$s", leaderName), P.text2, P.surfaceHi) {
             PIcon(PI.CROWN, P.text2, 16.dp)
         }
-        Txt(if (room.members.size == 1) "1 rider" else "${room.members.size} riders", Ty.SMALL, P.dim, maxLines = 1)
+        Txt(if (room.members.size == 1) tr("1 rider") else tr("%1\$s riders", room.members.size), Ty.SMALL, P.dim, maxLines = 1)
     }
     if (room.pq) {
         Spacer(Modifier.height(10.dp))
@@ -258,8 +258,8 @@ private fun ActiveRoom(
     }
 
     when {
-        pendingRide == true -> WaitingRow("Starting the ride…", "Paddock starts sending your position to this room.")
-        pendingRide == false -> WaitingRow("Stopping the ride…", "Your position stops going to this room.")
+        pendingRide == true -> WaitingRow(tr("Starting the ride…"), tr("Paddock starts sending your position to this room."))
+        pendingRide == false -> WaitingRow(tr("Stopping the ride…"), tr("Your position stops going to this room."))
         room.riding -> {
             Row(
                 Modifier.fillMaxWidth().clip(RoundedCornerShape(S.cardRadius)).background(P.okSoft).padding(18.dp),
@@ -268,21 +268,21 @@ private fun ActiveRoom(
             ) {
                 LiveDot(P.ok, 22.dp)
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                    Txt("Riding with this room", Ty.HEADING, P.ok)
-                    Txt("Your position is shared every 10 s, also when this page is closed.", Ty.SMALL, P.text2)
+                    Txt(tr("Riding with this room"), Ty.HEADING, P.ok)
+                    Txt(tr("Your position is shared every 10 s, also when this page is closed."), Ty.SMALL, P.text2)
                 }
             }
             BackgroundLocationNotice()
             Spacer(Modifier.height(12.dp))
-            SecondaryButton("Stop ride", PI.CLOSE, onClick = onStop)
+            SecondaryButton(tr("Stop ride"), PI.CLOSE, onClick = onStop)
         }
-        else -> PrimaryButton("Start ride with this room", PI.BIKE, true, onClick = onStart)
+        else -> PrimaryButton(tr("Start ride with this room"), PI.BIKE, true, onClick = onStart)
     }
     Row(Modifier.fillMaxWidth().padding(top = 12.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
         PIcon(PI.LOCK, P.ok, 20.dp)
         Txt(
-            "Your position goes only to this room, end-to-end encrypted, and only while you ride with it. Other " +
-                "rooms get nothing, and Paddock does not use the GPS when you are not riding.",
+            tr("Your position goes only to this room, end-to-end encrypted, and only while you ride with it. Other " +
+                "rooms get nothing, and Paddock does not use the GPS when you are not riding."),
             Ty.SMALL, P.text2, Modifier.weight(1f)
         )
     }
@@ -291,9 +291,9 @@ private fun ActiveRoom(
     chat()
     Spacer(Modifier.height(10.dp))
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        QuickShortcut(quickIcon(QuickKind.STOP), quickTint(QuickKind.STOP), QuickKind.STOP.label, Modifier.weight(1f)) { onQuick(QuickKind.STOP) }
-        QuickShortcut(quickIcon(QuickKind.FUEL), quickTint(QuickKind.FUEL), QuickKind.FUEL.label, Modifier.weight(1f)) { onQuick(QuickKind.FUEL) }
-        QuickShortcut(PI.DOTS, P.text2, "More", Modifier.weight(1f), onMore)
+        QuickShortcut(quickIcon(QuickKind.STOP), quickTint(QuickKind.STOP), tr(QuickKind.STOP.label), Modifier.weight(1f)) { onQuick(QuickKind.STOP) }
+        QuickShortcut(quickIcon(QuickKind.FUEL), quickTint(QuickKind.FUEL), tr(QuickKind.FUEL.label), Modifier.weight(1f)) { onQuick(QuickKind.FUEL) }
+        QuickShortcut(PI.DOTS, P.text2, tr("More"), Modifier.weight(1f), onMore)
     }
     Spacer(Modifier.height(S.section))
 
@@ -302,16 +302,16 @@ private fun ActiveRoom(
     if (!codeFirst) {
         Card {
             NavRow(
-                PI.QR, "Invite riders",
-                if (room.iAmLeader) "Show the room's QR code or share its link"
-                else "Share the room's code. The leader's phone must be online to let them in.",
+                PI.QR, tr("Invite riders"),
+                if (room.iAmLeader) tr("Show the room's QR code or share its link")
+                else tr("Share the room's code. The leader's phone must be online to let them in."),
                 onInvite
             )
         }
         Spacer(Modifier.height(S.section))
     }
 
-    SectionLabel("Riders")
+    SectionLabel(tr("Riders"))
     Column {
         for (i in 0 until ordered.size) {
             if (i > 0) Hairline(start = 72.dp)
@@ -322,20 +322,20 @@ private fun ActiveRoom(
             )
         }
     }
-    if (others == 0 && !room.iAmLeader) Txt("The others appear here as they join.", Ty.SMALL, P.dim)
+    if (others == 0 && !room.iAmLeader) Txt(tr("The others appear here as they join."), Ty.SMALL, P.dim)
     Spacer(Modifier.height(16.dp))
-    SecondaryButton("Show riders on the map", PI.MAP, enabled = located > 0) { controller.showOnMap(room.id, null) }
+    SecondaryButton(tr("Show riders on the map"), PI.MAP, enabled = located > 0) { controller.showOnMap(room.id, null) }
     if (located == 0) Txt(
-        "Riders appear on the NAV map, in the Paddock riders layer, when they ride with this room.",
+        tr("Riders appear on the NAV map, in the Paddock riders layer, when they ride with this room."),
         Ty.SMALL, P.dim, Modifier.fillMaxWidth().padding(top = 8.dp), align = TextAlign.Center
     )
 
     Spacer(Modifier.height(36.dp))
     when {
-        leaving && room.iAmLeader -> WaitingRow("Deleting the room…", "Telling every rider that the room is deleted.")
-        leaving -> WaitingRow("Leaving the room…", "Telling the leader that you are leaving.")
-        room.iAmLeader -> DangerButton("Delete room for everyone", PI.TRASH, filled = false, onClick = onLeave)
-        else -> SecondaryButton("Leave room", PI.CLOSE, onClick = onLeave)
+        leaving && room.iAmLeader -> WaitingRow(tr("Deleting the room…"), tr("Telling every rider that the room is deleted."))
+        leaving -> WaitingRow(tr("Leaving the room…"), tr("Telling the leader that you are leaving."))
+        room.iAmLeader -> DangerButton(tr("Delete room for everyone"), PI.TRASH, filled = false, onClick = onLeave)
+        else -> SecondaryButton(tr("Leave room"), PI.CLOSE, onClick = onLeave)
     }
 }
 
@@ -358,15 +358,15 @@ private fun MemberRow(m: Member, now: Long, iRide: Boolean, onRemove: (() -> Uni
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Txt(m.name, Ty.BODY_STRONG, P.text, Modifier.weight(1f, fill = false), maxLines = 1)
-                if (m.isMe) Tag("You", P.text2, P.surfaceHi)
-                if (m.isLeader) Tag("Leader", P.accent, P.accentSoft)
+                if (m.isMe) Tag(tr("You"), P.text2, P.surfaceHi)
+                if (m.isLeader) Tag(tr("Leader"), P.accent, P.accentSoft)
             }
             if (m.bike.isNotEmpty()) Txt(m.bike, Ty.SMALL, P.dim, maxLines = 1)
         }
         FreshnessLabel(m, now, iRide)
-        if (onCall != null) RoundIconButton(PI.CALL, "Call ${m.name}", onCall, tint = P.ok, bg = P.ok.copy(alpha = 0.14f), outlined = false)
+        if (onCall != null) RoundIconButton(PI.CALL, tr("Call %1\$s", m.name), onCall, tint = P.ok, bg = P.ok.copy(alpha = 0.14f), outlined = false)
         // Leader only: the way to remove this rider, behind its own 48 dp button and a confirmation.
-        if (onRemove != null) RoundIconButton(PI.MORE_VERT, "Remove ${m.name} from the room", onRemove, tint = P.dim, bg = Color.Transparent, outlined = false)
+        if (onRemove != null) RoundIconButton(PI.MORE_VERT, tr("Remove %1\$s from the room", m.name), onRemove, tint = P.dim, bg = Color.Transparent, outlined = false)
     }
 }
 
@@ -377,16 +377,16 @@ private fun FreshnessLabel(m: Member, now: Long, iRide: Boolean) {
         val fix = m.fixAt
         when {
             // My own row says whether this phone sends to this room, not a position received.
-            m.isMe && iRide -> Txt("Sharing", Ty.SMALL_STRONG, P.ok, maxLines = 1)
-            m.isMe -> Txt("Not riding", Ty.SMALL, P.dim, maxLines = 1)
+            m.isMe && iRide -> Txt(tr("Sharing"), Ty.SMALL_STRONG, P.ok, maxLines = 1)
+            m.isMe -> Txt(tr("Not riding"), Ty.SMALL, P.dim, maxLines = 1)
             m.freshness(now) == Freshness.FRESH -> Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 LiveDot(P.ok, 14.dp)
-                Txt("Live", Ty.SMALL_STRONG, P.ok)
+                Txt(tr("Live"), Ty.SMALL_STRONG, P.ok)
             }
-            !isOnline(m, now) -> Txt("Offline · gets messages later", Ty.SMALL, P.dim, align = TextAlign.End, maxLines = 2)
-            fix == null -> Txt("Online", Ty.SMALL, P.text2, maxLines = 1)
+            !isOnline(m, now) -> Txt(tr("Offline · gets messages later"), Ty.SMALL, P.dim, align = TextAlign.End, maxLines = 2)
+            fix == null -> Txt(tr("Online"), Ty.SMALL, P.text2, maxLines = 1)
             else -> {
-                Txt("Last seen", Ty.SMALL, P.dim, maxLines = 1)
+                Txt(tr("Last seen"), Ty.SMALL, P.dim, maxLines = 1)
                 Txt(ago(now - fix), Ty.SMALL_STRONG, P.text2, maxLines = 1)
             }
         }
@@ -396,9 +396,9 @@ private fun FreshnessLabel(m: Member, now: Long, iRide: Boolean) {
 private fun ago(seconds: Long): String {
     val minutes = if (seconds < 60) 1 else seconds / 60
     return when {
-        minutes < 60 -> "$minutes min ago"
-        minutes < 48 * 60 -> "${minutes / 60} h ago"
-        else -> "${minutes / (24 * 60)} days ago"
+        minutes < 60 -> tr("%1\$s min ago", minutes)
+        minutes < 48 * 60 -> tr("%1\$s h ago", minutes / 60)
+        else -> tr("%1\$s days ago", minutes / (24 * 60))
     }
 }
 
@@ -417,28 +417,28 @@ internal fun RoomCode(controller: PaddockController, room: Room) {
         }
         Spacer(Modifier.height(18.dp))
         Txt(
-            if (room.iAmLeader) "Show this to your riders. Anyone with this code can join."
-            else "Show this to a rider you want in the room. Anyone with this code can ask to join.",
+            if (room.iAmLeader) tr("Show this to your riders. Anyone with this code can join.")
+            else tr("Show this to a rider you want in the room. Anyone with this code can ask to join."),
             Ty.BODY_STRONG, P.text, align = TextAlign.Center
         )
         Spacer(Modifier.height(6.dp))
         Txt(
-            if (room.iAmLeader) "Your phone lets them in, so it must be online when they scan."
-            else "The leader lets them in, so the leader's phone must be online when they scan.",
+            if (room.iAmLeader) tr("Your phone lets them in, so it must be online when they scan.")
+            else tr("The leader lets them in, so the leader's phone must be online when they scan."),
             Ty.SMALL, P.dim, align = TextAlign.Center
         )
         if (room.pq) {
             Spacer(Modifier.height(10.dp))
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 PqMark(20.dp)
-                Txt("The code carries the room key: keep it among your riders.", Ty.SMALL, P.okText, maxLines = 2)
+                Txt(tr("The code carries the room key: keep it among your riders."), Ty.SMALL, P.okText, maxLines = 2)
             }
         }
         Spacer(Modifier.height(16.dp))
-        SecondaryButton("Share link", PI.SHARE) { controller.shareRoomLink(context, room.id) }
+        SecondaryButton(tr("Share link"), PI.SHARE) { controller.shareRoomLink(context, room.id) }
         Spacer(Modifier.height(8.dp))
         Txt(
-            "For a rider who is not with you: send the link in a private message.",
+            tr("For a rider who is not with you: send the link in a private message."),
             Ty.SMALL, P.dim, align = TextAlign.Center
         )
     }
@@ -448,7 +448,7 @@ internal fun RoomCode(controller: PaddockController, room: Room) {
 @Composable
 @ComposableTarget(ModuleUi.UI_APPLIER)
 internal fun InviteScreen(controller: PaddockController, room: Room, onBack: () -> Unit) {
-    Page("Invite riders", onBack) {
+    Page(tr("Invite riders"), onBack) {
         Spacer(Modifier.height(8.dp))
         RoomCode(controller, room)
     }
@@ -471,21 +471,21 @@ private fun ChatCard(room: Room, myHash: String, onClick: () -> Unit) {
             Box(Modifier.size(40.dp).clip(RoundedCornerShape(13.dp)).background(P.accentSoft), contentAlignment = Alignment.Center) {
                 PIcon(PI.CHAT, P.accentText, 22.dp)
             }
-            Txt("Chat", Ty.HEADING, P.text, Modifier.weight(1f))
-            if (room.unread > 0) UnreadBadge("${room.unread} new")
+            Txt(tr("Chat"), Ty.HEADING, P.text, Modifier.weight(1f))
+            if (room.unread > 0) UnreadBadge(tr("%1\$s new", room.unread))
             PIcon(PI.CHEVRON, P.dim, 18.dp)
         }
         Column(Modifier.padding(start = 50.dp)) {
             if (last == null) {
-                Txt("No messages yet. Say hello, or send a quick message while you ride.", Ty.SMALL, P.dim)
+                Txt(tr("No messages yet. Say hello, or send a quick message while you ride."), Ty.SMALL, P.dim)
             } else {
                 var color = P.text2
                 for (m in room.members) if (m.hash == last.fromHash) color = riderColor(m.color)
                 val mine = last.fromHash == myHash
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Txt(if (mine) "You" else last.name, Ty.SMALL_STRONG, if (mine) P.accent else color, maxLines = 1)
+                    Txt(if (mine) tr("You") else last.name, Ty.SMALL_STRONG, if (mine) P.accent else color, maxLines = 1)
                     Txt(
-                        last.text, if (room.unread > 0) Ty.SMALL_STRONG else Ty.SMALL, if (room.unread > 0) P.text else P.text2,
+                        if (last.quick) tr(last.text) else last.text, if (room.unread > 0) Ty.SMALL_STRONG else Ty.SMALL, if (room.unread > 0) P.text else P.text2,
                         Modifier.weight(1f), maxLines = 2
                     )
                 }
@@ -528,13 +528,13 @@ private fun BackgroundLocationNotice() {
         Modifier.fillMaxWidth().clip(RoundedCornerShape(S.cardRadius)).background(P.warnSoft).padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp)
     ) {
-        Txt("Your position stops when the phone is locked", Ty.HEADING, P.warn)
+        Txt(tr("Your position stops when the phone is locked"), Ty.HEADING, P.warn)
         Txt(
-            "Android gives MOTO-HUB your location only while the app is open. Allow location \"All the time\" so the " +
-                "room keeps seeing you with the phone in your pocket.",
+            tr("Android gives MOTO-HUB your location only while the app is open. Allow location \"All the time\" so the " +
+                "room keeps seeing you with the phone in your pocket."),
             Ty.SMALL, P.text2
         )
-        SecondaryButton("Allow all the time", PI.LOCK) {
+        SecondaryButton(tr("Allow all the time"), PI.LOCK) {
             context.findActivity()?.requestPermissions(arrayOf(Manifest.permission.ACCESS_BACKGROUND_LOCATION), 4713)
         }
     }

@@ -1,0 +1,28 @@
+# MapOpt, nl-NL: English<TAB>translation, one per line
+With your own Mapbox token the 3D POV - in the ride replay and on the Ride Dashboard - is drawn by Mapbox with its Standard map: terrain, trees, landmarks and light. Without one, or switched off, it keeps the app's own map.	Met je eigen Mapbox-token wordt de 3D POV - in de herhaling van de rit en op het Ride Dashboard - door Mapbox getekend met zijn Standard-kaart: terrein, bomen, bezienswaardigheden en licht. Zonder token, of uitgeschakeld, blijft de kaart van de app.
+Mapbox in the 3D POV: ON	Mapbox in de 3D POV: AAN
+Mapbox in the 3D POV: OFF	Mapbox in de 3D POV: UIT
+Token	Token
+Style	Stijl
+This month	Deze maand
+Remove the token	Token verwijderen
+The 3D POV goes back to the app's own map	De 3D POV gaat terug naar de kaart van de app
+Opens with the next 3D POV. Map data © Mapbox © OpenStreetMap.	Geldt vanaf de volgende keer dat de 3D POV opent. Kaartgegevens © Mapbox © OpenStreetMap.
+Your Mapbox token	Je Mapbox-token
+Public token (pk.…)	Openbaar token (pk.…)
+Checking…	Controleren…
+Check and save	Controleren en opslaan
+Get a token	Token aanvragen
+Free at mapbox.com: Account, Tokens, the default public token	Gratis op mapbox.com: Account, Tokens, het standaard openbare token
+Not made by or affiliated with Mapbox. Your token, your Mapbox account and its terms.	Niet gemaakt door of verbonden aan Mapbox. Jouw token, jouw Mapbox-account en de voorwaarden daarvan.
+Every 3D POV opened with Mapbox is one map load. Counted on this phone; your Mapbox account page has the exact numbers.	Elke 3D POV die met Mapbox opent, is één kaartlading. Geteld op deze telefoon; de pagina van je Mapbox-account heeft de exacte aantallen.
+Your Mapbox token for the 3D POV	Je Mapbox-token voor de 3D POV
+Mapbox does not know this token.	Mapbox kent dit token niet.
+Mapbox refused this token. If it has URL restrictions, remove them: an app has no URL.	Mapbox heeft dit token geweigerd. Als het URL-beperkingen heeft, verwijder die: een app heeft geen URL.
+Mapbox answered %1$s. Try again in a moment.	Mapbox antwoordde %1$s. Probeer het zo opnieuw.
+Mapbox could not be reached. Are you online?	Mapbox is niet bereikbaar. Ben je online?
+Paste your Mapbox token first.	Plak eerst je Mapbox-token.
+That is a secret token. Use a public one: it starts with pk.	Dat is een geheim token. Gebruik een openbaar token: dat begint met pk.
+A Mapbox public token starts with pk.	Een openbaar Mapbox-token begint met pk.
+The token has characters a token cannot have.	Het token bevat tekens die een token niet kan hebben.
+3D POV map loads	Kaartladingen 3D POV

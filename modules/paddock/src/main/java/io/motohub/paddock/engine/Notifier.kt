@@ -9,6 +9,7 @@ import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
 import android.content.Context
+import io.motohub.paddock.ui.tr
 
 /**
  * A system notification for what happens in a room while the rider is elsewhere: someone came
@@ -30,15 +31,15 @@ internal class Notifier(private val context: Context) {
         runCatching {
             if (!created) {
                 manager.createNotificationChannel(
-                    NotificationChannel(CHANNEL, "Paddock rooms", NotificationManager.IMPORTANCE_DEFAULT)
-                        .apply { description = "Riders joining your Paddock rooms" }
+                    NotificationChannel(CHANNEL, tr("Paddock rooms"), NotificationManager.IMPORTANCE_DEFAULT)
+                        .apply { description = tr("Riders joining your Paddock rooms") }
                 )
                 created = true
             }
             if (loud && !messagesCreated) {
                 manager.createNotificationChannel(
-                    NotificationChannel(CHANNEL_MESSAGES, "Paddock messages", NotificationManager.IMPORTANCE_HIGH)
-                        .apply { description = "Chat messages in your Paddock rooms" }
+                    NotificationChannel(CHANNEL_MESSAGES, tr("Paddock messages"), NotificationManager.IMPORTANCE_HIGH)
+                        .apply { description = tr("Chat messages in your Paddock rooms") }
                 )
                 messagesCreated = true
             }
@@ -74,8 +75,8 @@ internal class Notifier(private val context: Context) {
         runCatching {
             if (!messagesCreated) {
                 manager.createNotificationChannel(
-                    NotificationChannel(CHANNEL_MESSAGES, "Paddock messages", NotificationManager.IMPORTANCE_HIGH)
-                        .apply { description = "Chat messages in your Paddock rooms" }
+                    NotificationChannel(CHANNEL_MESSAGES, tr("Paddock messages"), NotificationManager.IMPORTANCE_HIGH)
+                        .apply { description = tr("Chat messages in your Paddock rooms") }
                 )
                 messagesCreated = true
             }
@@ -96,7 +97,7 @@ internal class Notifier(private val context: Context) {
                 .setCategory(Notification.CATEGORY_MESSAGE)
                 .setAutoCancel(true)
                 .apply {
-                    if (unread > 1) setSubText("$unread unread")
+                    if (unread > 1) setSubText(tr("%1\$s unread", unread))
                     if (urgent) setCategory(Notification.CATEGORY_ALARM)
                     open?.let { setContentIntent(it) }
                 }
@@ -116,7 +117,7 @@ internal class Notifier(private val context: Context) {
      */
     fun postWakeMessage(roomId: String, roomName: String, name: String): Boolean {
         if (manager == null) return false
-        postMessages(roomId, roomName, "$name sent you a message. Open it to read it.", 0, urgent = false)
+        postMessages(roomId, roomName, tr("%1\$s sent you a message. Open it to read it.", name), 0, urgent = false)
         return true
     }
 
@@ -135,8 +136,8 @@ internal class Notifier(private val context: Context) {
             // Its own channel, with the phone's ringtone: woken by a push, Paddock cannot play a ringtone
             // itself (VoiceCall's channel is silent because VoiceCall rings on its own).
             manager.createNotificationChannel(
-                NotificationChannel(RING_CHANNEL, "Paddock incoming calls", NotificationManager.IMPORTANCE_HIGH).apply {
-                    description = "Rings when a rider of your Paddock rooms calls while MOTO-HUB is in the background"
+                NotificationChannel(RING_CHANNEL, tr("Paddock incoming calls"), NotificationManager.IMPORTANCE_HIGH).apply {
+                    description = tr("Rings when a rider of your Paddock rooms calls while MOTO-HUB is in the background")
                     setSound(
                         android.media.RingtoneManager.getDefaultUri(android.media.RingtoneManager.TYPE_RINGTONE),
                         android.media.AudioAttributes.Builder()
@@ -160,8 +161,8 @@ internal class Notifier(private val context: Context) {
             }
             val n = Notification.Builder(context, RING_CHANNEL)
                 .setSmallIcon(icon)
-                .setContentTitle("$name is calling")
-                .setContentText("Paddock · $roomName. Open to answer.")
+                .setContentTitle(tr("%1\$s is calling", name))
+                .setContentText(tr("Paddock · %1\$s. Open to answer.", roomName))
                 .setCategory(Notification.CATEGORY_CALL)
                 .setAutoCancel(true)
                 .setTimeoutAfter(WAKE_CALL_MILLIS)
@@ -187,13 +188,13 @@ internal class Notifier(private val context: Context) {
      */
     fun postIgnored(
         roomName: String,
-        text: String = "Someone who is not in this room tried to ring you. Paddock ignored it."
+        text: String = tr("Someone who is not in this room tried to ring you. Paddock ignored it.")
     ): Boolean {
         val manager = manager ?: return false
         return runCatching {
             manager.createNotificationChannel(
-                NotificationChannel(QUIET_CHANNEL, "Paddock ignored rings", NotificationManager.IMPORTANCE_MIN)
-                    .apply { description = "Rings from riders who are no longer in your rooms" }
+                NotificationChannel(QUIET_CHANNEL, tr("Paddock ignored rings"), NotificationManager.IMPORTANCE_MIN)
+                    .apply { description = tr("Rings from riders who are no longer in your rooms") }
             )
             val icon = context.resources.getIdentifier("ic_notification", "drawable", context.packageName)
                 .takeIf { it != 0 } ?: android.R.drawable.stat_notify_chat

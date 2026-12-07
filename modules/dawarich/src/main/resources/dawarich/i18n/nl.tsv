@@ -1,0 +1,110 @@
+# Dawarich module, nl: English<TAB>translation, one per line
+Recording started	Opname gestart
+Recording stopped	Opname gestopt
+Upload started	Upload gestart
+Asked: start…	Gevraagd: starten…
+Asked: stop…	Gevraagd: stoppen…
+Asked: upload…	Gevraagd: uploaden…
+Could not open the Dawarich app: %1$s	Kan de Dawarich-app niet openen: %1$s
+The Dawarich app refused the command: %1$s	De Dawarich-app weigerde de opdracht: %1$s
+Could not reach the Dawarich app. Is it installed?	Kan de Dawarich-app niet bereiken. Is hij geïnstalleerd?
+The Dawarich app has no location permission: open it and allow location all the time.	De Dawarich-app heeft geen locatietoestemming: open hem en sta locatie altijd toe.
+Android did not let the Dawarich app start recording in the background: open it once.	Android liet de Dawarich-app niet op de achtergrond opnemen: open hem één keer.
+Automation is off in the Dawarich app: turn it on in its Settings > Android automation.	Automatisering staat uit in de Dawarich-app: zet hem aan bij Settings > Android automation.
+The Dawarich app did not say why it refused.	De Dawarich-app zei niet waarom hij weigerde.
+The Dawarich app answered with error %1$s.	De Dawarich-app antwoordde met fout %1$s.
+Records your rides to your own Dawarich server	Neemt je ritten op naar je eigen Dawarich-server
+Server settings	Serverinstellingen
+Address, API key, connection test	Adres, API-sleutel, verbindingstest
+Status	Status
+What is waiting, what was sent, permissions	Wat wacht, wat is verzonden, toestemmingen
+Send to Dawarich	Naar Dawarich sturen
+Sends this ride's track to your Dawarich server	Stuurt de track van deze rit naar je Dawarich-server
+Open this from a recorded ride.	Open dit vanuit een opgenomen rit.
+Ride	Rit
+Distance	Afstand
+ALREADY SENT	AL VERZONDEN
+Sent on	Verzonden op
+Points	Punten
+To	Naar
+This ride is already on your server. Send it again only if you deleted it there: points the server already has are ignored.	Deze rit staat al op je server. Stuur hem alleen opnieuw als je hem daar hebt verwijderd: punten die de server al heeft, worden genegeerd.
+It went to a different server than the one set now. Send it again to put it on this one too.	Hij ging naar een andere server dan de huidige. Stuur hem opnieuw om hem ook op deze te zetten.
+ALREADY ON YOUR SERVER	AL OP JE SERVER
+Points in this ride's time	Punten in de tijd van deze rit
+Your server already has points from this ride, sent earlier or by live tracking. Send it again only to fill gaps: points the server already has are ignored.	Je server heeft al punten van deze rit, eerder verzonden of via live tracking. Stuur hem alleen opnieuw om gaten te vullen: punten die de server al heeft, worden genegeerd.
+Fills any gap live tracking left. Points the server already has are ignored, so sending a ride twice is harmless.	Vult gaten die live tracking heeft gelaten. Punten die de server al heeft, worden genegeerd, dus een rit twee keer sturen kan geen kwaad.
+Server	Server
+Checking whether it has this ride…	Controleren of hij deze rit heeft…
+Set the server address and API key on the Dawarich page first.	Stel eerst het serveradres en de API-sleutel in op de Dawarich-pagina.
+Send this ride again?	Deze rit opnieuw sturen?
+Sending…	Verzenden…
+Send	Versturen
+Yes, send it again	Ja, opnieuw sturen
+Send again…	Opnieuw sturen…
+Reading the ride…	Rit lezen…
+This ride no longer exists.	Deze rit bestaat niet meer.
+Sent %1$s of %2$s	%1$s van %2$s verzonden
+Failed: %1$s	Mislukt: %1$s
+Recording	Neemt op
+Not recording	Neemt niet op
+With the Dawarich app · %1$s	Met de Dawarich-app · %1$s
+Nothing sent yet	Nog niets verzonden
+With MOTO-HUB · %1$s points sent	Met MOTO-HUB · %1$s punten verzonden
+Set your server first: Server settings, below	Stel eerst je server in: Serverinstellingen, hieronder
+With MOTO-HUB	Met MOTO-HUB
+Stop recording	Opname stoppen
+Start recording	Opname starten
+WHO RECORDS	WIE NEEMT OP
+Follows the GPS itself and sends it to your server	Volgt zelf de gps en stuurt die naar je server
+The Dawarich app	De Dawarich-app
+MOTO-HUB starts and stops the Dawarich app	MOTO-HUB start en stopt de Dawarich-app
+Install the Dawarich app to choose it	Installeer de Dawarich-app om hem te kiezen
+Allow MOTO-HUB in the Dawarich app	MOTO-HUB toestaan in de Dawarich-app
+Once: turn on Android automation there	Eén keer: zet daar Android-automatisering aan
+AUTOMATIC	AUTOMATISCH
+Start with the ride: on	Starten met de rit: aan
+Start with the ride: off	Starten met de rit: uit
+Records whenever MOTO-HUB is connected to the motorcycle	Neemt op zodra MOTO-HUB met de motor verbonden is
+MORE	MEER
+Your own Dawarich server. MOTO-HUB sends rides here, and its own recording when it records.	Je eigen Dawarich-server. MOTO-HUB stuurt ritten hierheen, en zijn eigen opname als hij opneemt.
+Address (https://…)	Adres (https://…)
+API key	API-sleutel
+Test connection	Verbinding testen
+Asks the server whether it accepts this key	Vraagt de server of hij deze sleutel accepteert
+Testing…	Testen…
+Connection	Verbinding
+WHEN MOTO-HUB RECORDS	ALS MOTO-HUB OPNEEMT
+Send each point at once: on	Elk punt meteen sturen: aan
+Send each point at once: off	Elk punt meteen sturen: uit
+Each point goes out the moment it arrives	Elk punt gaat weg zodra het binnenkomt
+Points go out together every 20 seconds	Punten gaan elke 20 seconden samen weg
+Dawarich app	Dawarich-app
+Following the GPS	Volgt de gps
+yes	ja
+no	nee
+Location permission	Locatietoestemming
+granted	verleend
+missing: grant it to MOTO-HUB in Android settings	ontbreekt: geef MOTO-HUB toestemming in de Android-instellingen
+Waiting to send	Wacht op verzenden
+Sent	Verzonden
+Last upload	Laatste upload
+shown	zichtbaar
+hidden	verborgen
+Hide the key	Sleutel verbergen
+Show the key	Sleutel tonen
+The key has characters a key cannot have.	De sleutel bevat tekens die een sleutel niet kan hebben.
+Enter the address and the API key first.	Vul eerst het adres en de API-sleutel in.
+The server address must start with https://	Het serveradres moet beginnen met https://
+Connected: the server accepts this key.	Verbonden: de server accepteert deze sleutel.
+The server refused the API key (%1$s).	De server weigerde de API-sleutel (%1$s).
+The server answers 404: check the address, or this version cannot check the key.	De server antwoordt 404: controleer het adres, of deze versie kan de sleutel niet controleren.
+The server answered %1$s.	De server antwoordde %1$s.
+Cannot reach the server: %1$s	Kan de server niet bereiken: %1$s
+Stopped after %1$s of %2$s points: %3$s	Gestopt na %1$s van %2$s punten: %3$s
+Sent %1$s points; the server refused %2$s.	%1$s punten verzonden; de server weigerde er %2$s.
+Sent %1$s points.	%1$s punten verzonden.
+Sent at %1$s	Verzonden om %1$s
+Server refused the API key (%1$s)	Server weigerde de API-sleutel (%1$s)
+Server rejected a batch (%1$s), dropped it	Server wees een batch af (%1$s), weggegooid
+Server answered %1$s, will retry	Server antwoordde %1$s, probeert later opnieuw
+No connection, will retry	Geen verbinding, probeert later opnieuw

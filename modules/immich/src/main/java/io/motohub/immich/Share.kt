@@ -42,10 +42,10 @@ internal fun sharePhoto(host: MotoHubModuleHost, server: ImmichServer, id: Strin
                 return open(host, send)
             }
         } else if (link == null) {
-            return "Immich did not send the photo."
+            return tr("Immich did not send the photo.")
         }
     }
-    link ?: return "Check the address in the module's settings."
+    link ?: return tr("Check the address in the module's settings.")
     return open(host, Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, link))
 }
 
@@ -65,7 +65,7 @@ private fun open(host: MotoHubModuleHost, send: Intent): String? = try {
     host.context.startActivity(Intent.createChooser(send, null).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
     null
 } catch (e: Exception) {
-    "This phone has nothing to share with."
+    tr("This phone has nothing to share with.")
 }
 
 /** The file extension and type of an image from its first bytes: Immich sends JPEG or WebP, an original may be anything. */

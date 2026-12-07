@@ -1,0 +1,113 @@
+# TomTom, zh-CN: English<TAB>translation, one per line
+Check my key	检查我的密钥
+LIVE	已启用
+SET UP	待设置
+Three steps	三个步骤
+Result	结果
+On your NAV	在你的 NAV 中
+This month	本月
+Your key	你的密钥
+Checking…	正在检查…
+Check again	再次检查
+Remove	移除
+Credits	致谢
+Not made by or affiliated with TomTom. Map and traffic data © TomTom.	并非由 TomTom 制作，也与 TomTom 无关联。地图和路况数据 © TomTom。
+Traffic, places and search from TomTom on your phone. Never on the bike's screen.	在手机上使用 TomTom 的路况、地点和搜索。绝不显示在摩托车屏幕上。
+Get a free key	获取免费密钥
+A TomTom developer account gives you a key with a free allowance every month.	TomTom 开发者账户会给你一个每月含免费额度的密钥。
+Open TomTom for developers	打开 TomTom 开发者网站
+Paste it here	粘贴到这里
+The key stays on this phone, sealed, and goes only to TomTom.	密钥加密保存在这部手机上，只发送给 TomTom。
+Accept TomTom's terms	接受 TomTom 的条款
+TomTom's data may be shown on the phone only, never in a vehicle.	TomTom 的数据只能在手机上显示，绝不能在车辆中显示。
+I accept TomTom's end-user terms	我接受 TomTom 的最终用户条款
+Read the terms	阅读条款
+Your TomTom key	你的 TomTom 密钥
+Paste	粘贴
+Hide	隐藏
+Show	显示
+Traffic on the map	地图上的路况
+Layers ▸ Traffic	地图图层 ▸ 路况
+Places	地点
+Layers ▸ Place icons: TomTom	地图图层 ▸ 地点图标：TomTom
+Search	搜索
+In the NAV search box	在 NAV 搜索框中
+Drive times to fuel	到加油站的行驶时间
+Route preview ▸ Supplies	路线预览 ▸ 补给
+Road info	道路信息
+The Road info key on the NAV map	NAV 地图上的道路信息按钮
+Nothing used yet this month.	本月尚未使用。
+Counted on this phone; TomTom's dashboard has the exact numbers. Map tiles are counted by TomTom only.	在这部手机上计数；准确数字以 TomTom 控制台为准。地图图块只由 TomTom 计数。
+Works	正常
+TomTom refused this key for everything. Check it was copied whole, and that it is still active in your TomTom account.	TomTom 拒绝了这个密钥的所有功能。请检查它是否完整复制，以及在你的 TomTom 账户中是否仍然有效。
+Switch on for your key	为你的密钥开启
+Open your keys on TomTom.	在 TomTom 上打开你的密钥。
+Tap “…” next to this key and edit it.	点按此密钥旁的“…”并编辑。
+Tick the products above (or All) and save.	勾选上面的产品（或 All）并保存。
+Come back and tap Check again.	回到这里并点按“再次检查”。
+Open my TomTom keys	打开我的 TomTom 密钥
+Map, traffic and place data	地图、路况和地点数据
+© TomTom. The full notice appears here once your key is set up.	© TomTom。设置好密钥后，完整声明会显示在这里。
+This module	此模块
+Free software under the GNU Affero General Public License v3. Its source is public.	基于 GNU Affero General Public License v3 的自由软件。源代码公开。
+View the source	查看源代码
+This incident is no longer on the map.	此事件已不在地图上。
+Delay	延误
+Length	长度
+Since	开始
+Until	结束
+Magnitude	严重程度
+Traffic data © TomTom	路况数据 © TomTom
+Traffic	路况
+Accident	事故
+Fog	雾
+Dangerous conditions	危险路况
+Rain	降雨
+Ice	结冰
+Traffic jam	拥堵
+Lane closed	车道封闭
+Road closed	道路封闭
+Road works	道路施工
+Wind	大风
+Flooding	积水
+Broken-down vehicle	故障车辆
+Traffic incident	交通事件
+Minor	轻微
+Moderate	中等
+Major	严重
+Closure	封路
+Place data © TomTom	地点数据 © TomTom
+Results from TomTom	结果来自 TomTom
+Drive times by TomTom	行驶时间由 TomTom 提供
+Road info is switched off	道路信息已关闭
+Set up TomTom first	请先设置 TomTom
+Open TomTom	打开 TomTom
+This month's road info is used up — back on the 1st.	本月的道路信息额度已用完，下月 1 日恢复。
+Open the NAV map to look at a road.	打开 NAV 地图来查看道路。
+Zoom in and put the ring on a road.	放大地图，把圆环放在道路上。
+Looking up the road…	正在查找道路…
+TomTom did not answer	TomTom 没有回应
+No road under the ring	圆环下没有道路
+Move the map: the ring at its centre is the point looked at.	移动地图：中心的圆环就是查看的位置。
+No posted limit known here.	此处没有已知的标示限速。
+Posted limit %1$s km/h	标示限速 %1$s km/h
+At the centre of the map · Road data © TomTom	地图中心 · 道路数据 © TomTom
+Traffic, places, search and road info from your own TomTom key	使用你自己的 TomTom 密钥获取路况、地点、搜索和道路信息
+The road under you and its speed limit	你所在的道路及其限速
+An incident from TomTom	来自 TomTom 的交通事件
+This month's free allowance is used up.	本月免费额度已用完。
+Not allowed for this key: “%1$s” is not ticked on it.	此密钥不允许：未勾选“%1$s”。
+Drive times	行驶时间
+TomTom is not set up.	TomTom 尚未设置。
+The key has characters a key cannot have.	密钥包含不可能出现在密钥中的字符。
+TomTom did not answer in time.	TomTom 未及时回应。
+TomTom is not reachable.	无法连接 TomTom。
+TomTom sent something this module cannot read.	TomTom 发送了此模块无法读取的内容。
+TomTom refused the key. Is this API switched on for it in your TomTom dashboard?	TomTom 拒绝了密钥。是否已在你的 TomTom 控制台中为它开启此 API？
+TomTom says: too many requests. Wait a moment.	TomTom 提示：请求过多。请稍候。
+TomTom answered %1$s.	TomTom 返回了 %1$s。
+Suggestions	建议
+Place search	地点搜索
+Place details	地点详情
+Reverse lookup	反向查询
+Traffic incidents	交通事件

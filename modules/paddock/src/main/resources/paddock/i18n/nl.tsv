@@ -1,0 +1,518 @@
+# Paddock, nl-NL: English<TAB>translation, one per line
+Ride together, privately	Samen rijden, privé
+Paddock room	Paddock-kamer
+A room in Paddock	Een kamer in Paddock
+Paddock chat	Paddock-chat
+A room's chat in Paddock	De chat van een kamer in Paddock
+Paddock call	Paddock-gesprek
+A call in a Paddock room	Een gesprek in een Paddock-kamer
+Open Paddock	Paddock openen
+Your room, its QR code and the riders	Je kamer, de QR-code en de rijders
+Calling…	Bellen…
+Ringing…	Gaat over…
+Connected	Verbonden
+%1$s muted their microphone	%1$s heeft de microfoon gedempt
+On your headset	Op je headset
+Decline	Weigeren
+Answer	Opnemen
+Unmute	Microfoon aan
+Mute	Dempen
+Speaker on	Luidspreker aan
+Speaker	Luidspreker
+Hang up	Ophangen
+Cancel	Annuleren
+Riding with this room · end-to-end encrypted	Onderweg met deze kamer · end-to-end versleuteld
+End-to-end encrypted	End-to-end versleuteld
+Fetching the new message…	Nieuw bericht ophalen…
+From %1$s's phone	Van de telefoon van %1$s
+Not here yet: %1$s's phone is offline. The message arrives when their Paddock connects again, or from the mailbox if they left it there.	Nog niet hier: de telefoon van %1$s is offline. Het bericht komt aan zodra hun Paddock weer verbinding maakt, of uit de brievenbus als het daar is achtergelaten.
+%1$s sent to %2$s	%1$s verstuurd naar %2$s
+Back	Terug
+1 rider	1 rijder
+%1$s riders	%1$s rijders
+%1$s · %2$s online	%1$s · %2$s online
+No messages yet	Nog geen berichten
+Messages go only to the riders of %1$s, end-to-end encrypted. A rider who is offline gets them when their phone is back.	Berichten gaan alleen naar de rijders van %1$s, end-to-end versleuteld. Een rijder die offline is, krijgt ze zodra de telefoon terug is.
+Loading earlier messages…	Eerdere berichten laden…
+%1$s · replaced by a newer route	%1$s · vervangen door een nieuwere route
+%1$s from you	%1$s van je af
+My spot	Mijn plek
+Show on map	Op kaart tonen
+You · quick message	Jij · snelbericht
+quick message	snelbericht
+No rider can receive it yet	Nog geen rijder kan het ontvangen
+No other rider in the room yet	Nog geen andere rijder in de kamer
+Delivered	Bezorgd
+Delivered to everyone	Bij iedereen bezorgd
+Sending…	Versturen…
+Delivered to %1$s of %2$s	Bezorgd bij %1$s van %2$s
+Offline, sent when they are back	Offline, verstuurd zodra ze terug zijn
+Sending	Wordt verstuurd
+Not delivered, left the room	Niet bezorgd, heeft de kamer verlaten
+Quick messages	Snelberichten
+Message %1$s	Bericht aan %1$s
+Send	Versturen
+Close	Sluiten
+Create a room	Kamer maken
+Creating the room…	Kamer maken…
+Your phone is creating the room and its QR code.	Je telefoon maakt de kamer en de QR-code.
+Create room	Kamer maken
+Name the group	Geef de groep een naam
+A room is a group you ride with again and again. Every rider in it sees its name.	Een kamer is een groep waarmee je steeds weer rijdt. Elke rijder erin ziet de naam van de kamer.
+Room name	Naam van de kamer
+Sunday group	Zondaggroep
+Protection	Beveiliging
+Post-quantum security activated	Post-quantumbeveiliging ingeschakeld
+Classic room	Klassieke kamer
+Every rider needs Paddock 0.5.26 or newer	Elke rijder heeft Paddock 0.5.26 of nieuwer nodig
+Also older Paddocks can join, without the post-quantum seal	Ook oudere Paddocks kunnen deelnemen, zonder de post-quantumverzegeling
+Turn it off only if a rider of the group cannot update Paddock.	Zet dit alleen uit als een rijder van de groep Paddock niet kan bijwerken.
+What happens next	Wat er nu gebeurt
+Your phone makes the room and its QR code.	Je telefoon maakt de kamer en de QR-code.
+Your riders scan it with Paddock, and your phone lets them in. It must be online when they scan.	Je rijders scannen hem met Paddock, en je telefoon laat ze binnen. Hij moet online zijn als ze scannen.
+The room stays on every rider's phone. When you ride together, tap Start ride: positions go to this room until you stop.	De kamer blijft op de telefoon van elke rijder. Als jullie samen rijden, tik je op Rit starten: posities gaan naar deze kamer tot je stopt.
+%1$s group	%1$s-groep
+The room was closed by %1$s.	De kamer is gesloten door %1$s.
+%1$s left the room.	%1$s heeft de kamer verlaten.
+You were removed from %1$s.	Je bent verwijderd uit %1$s.
+%1$s joined the room.	%1$s is de kamer binnengekomen.
+You joined %1$s.	Je bent lid geworden van %1$s.
+The room is now called %1$s.	De kamer heet nu %1$s.
+%1$s was removed from the room.	%1$s is uit de kamer verwijderd.
+%1$s answered.	%1$s heeft opgenomen.
+%1$s is calling.	%1$s belt.
+%1$s cannot be reached: MOTO-HUB may be closed on their phone.	%1$s is niet bereikbaar: MOTO-HUB is misschien gesloten op hun telefoon.
+%1$s cannot be reached.	%1$s is niet bereikbaar.
+%1$s did not answer the network.	%1$s heeft het netwerk niet geantwoord.
+No answer from %1$s.	Geen antwoord van %1$s.
+Missed call from %1$s.	Gemiste oproep van %1$s.
+%1$s declined the call.	%1$s heeft de oproep geweigerd.
+%1$s is in another call.	%1$s is in een ander gesprek.
+%1$s hung up.	%1$s heeft opgehangen.
+Paddock is connected to 1 relay. A room needs at least %1$s, so your riders can always reach you: it is connecting to more. Try again in a few seconds.	Paddock is verbonden met 1 relay. Een kamer heeft er minstens %1$s nodig, zodat je rijders je altijd kunnen bereiken: er wordt met meer verbonden. Probeer het over een paar seconden opnieuw.
+Paddock is connected to %1$s relays. A room needs at least %2$s, so your riders can always reach you: it is connecting to more. Try again in a few seconds.	Paddock is verbonden met %1$s relays. Een kamer heeft er minstens %2$s nodig, zodat je rijders je altijd kunnen bereiken: er wordt met meer verbonden. Probeer het over een paar seconden opnieuw.
+Route: %1$s	Route: %1$s
+Automatic: %1$s	Automatisch: %1$s
+Paddock could not start: %1$s	Paddock kon niet starten: %1$s
+Settings	Instellingen
+Reaching the relays…	Relays bereiken…
+No relay answers yet. Paddock keeps trying others: see Settings ▸ Relays. If it lasts, check that the phone is online.	Nog geen relay antwoordt. Paddock blijft andere proberen: zie Instellingen ▸ Relays. Duurt het lang, controleer dan of de telefoon online is.
+A group you lead. Your riders join by scanning its code.	Een groep die jij leidt. Je rijders doen mee door de code te scannen.
+Scan a QR code	QR-code scannen
+Point the camera at the room's code on another rider's phone.	Richt de camera op de code van de kamer op de telefoon van een andere rijder.
+Paste a link	Link plakken
+Use a room link a rider sent you in a message.	Gebruik een kamerlink die een rijder je in een bericht stuurde.
+Paddock could not start.	Paddock kon niet starten.
+Privacy & how it works	Privacy & hoe het werkt
+What is shared, with whom, and what the relay sees	Wat er gedeeld wordt, met wie, en wat de relay ziet
+Riding with %1$s	Onderweg met %1$s
+1 new message	1 nieuw bericht
+%1$s new messages	%1$s nieuwe berichten
+Your position goes to this room every 10 s. Tap to open it.	Je positie gaat elke 10 s naar deze kamer. Tik om hem te openen.
+You	Jij
+Your rooms	Je kamers
+No rooms yet	Nog geen kamers
+A room is a group you ride with again and again: your Sunday group, track days, a trip to the mountains. Create one and invite your riders, or join one with its QR code. Rooms keep their chat and stay on this phone until you leave them.	Een kamer is een groep waarmee je steeds weer rijdt: je zondaggroep, circuitdagen, een trip naar de bergen. Maak er een en nodig je rijders uit, of word lid van een met de QR-code. Kamers houden hun chat en blijven op deze telefoon tot je ze verlaat.
+Rooms you lead	Kamers die je leidt
+Rooms you joined	Kamers waar je lid van bent
+Messages sent while you were away wait, encrypted, in a public mailbox. They arrive when you open Paddock.	Berichten die verstuurd zijn terwijl je weg was, wachten versleuteld in een openbare brievenbus. Ze komen aan wanneer je Paddock opent.
+Riding	Onderweg
+Joining…	Deelnemen…
+No bike added	Geen motor toegevoegd
+Private · end-to-end encrypted	Privé · end-to-end versleuteld
+Disconnect	Verbinding verbreken
+You are disconnected	Je bent niet verbonden
+Paddock does not connect, not even when MOTO-HUB starts, until you tap Connect. Your rooms are kept.	Paddock maakt geen verbinding, zelfs niet als MOTO-HUB start, tot je op Verbinden tikt. Je kamers blijven bewaard.
+Connect	Verbinden
+Disconnected	Niet verbonden
+Relay online · %1$s	Relay online · %1$s
+Relay offline	Relay offline
+Relay offline · %1$s	Relay offline · %1$s
+Not started	Niet gestart
+Starting…	Starten…
+Getting Paddock ready	Paddock klaarmaken
+Paddock starts its own encrypted connection on this phone. The first start takes a little longer.	Paddock start een eigen versleutelde verbinding op deze telefoon. De eerste start duurt iets langer.
+Getting ready	Klaarmaken
+Restart MOTO-HUB to continue	Herstart MOTO-HUB om door te gaan
+Paddock could not start	Paddock kon niet starten
+Restart MOTO-HUB	MOTO-HUB herstarten
+Try again	Opnieuw proberen
+Back up my rider ID	Back-up van mijn rijder-ID
+This text is your rider ID	Deze tekst is je rijder-ID
+Move it, or get it back	Verhuizen of terughalen
+With it you can use your rider ID on a new phone, or get it back after a reset.	Hiermee kun je je rijder-ID op een nieuwe telefoon gebruiken, of hem na een reset terughalen.
+Keep it like a password	Bewaar hem als een wachtwoord
+Anyone who has this text can act as you in Paddock. Keep it in a password manager, and never post it.	Wie deze tekst heeft, kan zich in Paddock als jou voordoen. Bewaar hem in een wachtwoordmanager en plaats hem nooit online.
+Already in MOTO-HUB's backup	Al in de back-up van MOTO-HUB
+MOTO-HUB's own backup file (.mhb) contains your rider ID too.	Het eigen back-upbestand van MOTO-HUB (.mhb) bevat ook je rijder-ID.
+Show my rider ID	Mijn rijder-ID tonen
+There is no rider ID on this phone yet. Paddock makes it the first time it starts.	Er is nog geen rijder-ID op deze telefoon. Paddock maakt hem bij de eerste start.
+Your rider ID	Je rijder-ID
+The spaces are only there to make it easier to read: Paddock ignores them when you restore.	De spaties zijn er alleen om het lezen makkelijker te maken: Paddock negeert ze bij het herstellen.
+Copy	Kopiëren
+Copied. Paste it somewhere safe, then clear your clipboard.	Gekopieerd. Plak hem op een veilige plek en wis daarna je klembord.
+Share	Delen
+Restore a rider ID	Rijder-ID herstellen
+Restore	Herstellen
+Bring back a saved rider ID	Een bewaarde rijder-ID terughalen
+Paste the text you saved with Back up my rider ID. Paddock reads it on this phone and sends it nowhere.	Plak de tekst die je bewaarde met Back-up van mijn rijder-ID. Paddock leest hem op deze telefoon en stuurt hem nergens heen.
+This replaces the rider ID on this phone, and removes from it the rooms of the old ID. The rooms themselves stay as they are for their other riders.	Dit vervangt de rijder-ID op deze telefoon en verwijdert daarvan de kamers van de oude ID. De kamers zelf blijven zoals ze zijn voor hun andere rijders.
+Rider ID	Rijder-ID
+Paste the rider ID text	Plak de tekst van de rijder-ID
+Paste	Plakken
+Then close MOTO-HUB completely and open it again: Paddock starts with the restored rider ID.	Sluit MOTO-HUB daarna helemaal af en open het opnieuw: Paddock start met de herstelde rijder-ID.
+Next, you choose the name, colour and bike that riders see: they are not part of the rider ID.	Daarna kies je de naam, kleur en motor die rijders zien: die horen niet bij de rijder-ID.
+Replace your rider ID?	Je rijder-ID vervangen?
+The rider ID on this phone is replaced by the one you pasted. Without a backup, the current one cannot be brought back, and you leave your rooms.	De rijder-ID op deze telefoon wordt vervangen door de geplakte. Zonder back-up kan de huidige niet worden teruggehaald, en verlaat je je kamers.
+Replace	Vervangen
+My Paddock rider ID	Mijn Paddock rijder-ID
+Save your rider ID	Bewaar je rijder-ID
+Your phone	Je telefoon
+holds your keys	bewaart je sleutels
+Public relay	Openbare relay
+passes it on, cannot read it	geeft het door, kan het niet lezen
+A rider's phone	De telefoon van een rijder
+holds their keys	bewaart hun sleutels
+That's not a Paddock room code. Ask for the code on the room's Invite riders screen in Paddock.	Dat is geen Paddock-kamercode. Vraag om de code op het scherm Rijders uitnodigen van de kamer in Paddock.
+Paste a room link	Kamerlink plakken
+Room link read. Joining…	Kamerlink gelezen. Deelnemen…
+Paddock is contacting the room's leader.	Paddock neemt contact op met de leider van de kamer.
+Join a room	Deelnemen aan een kamer
+Room code read. Joining…	Kamercode gelezen. Deelnemen…
+This phone has no camera Paddock can use. Paste the room link instead.	Deze telefoon heeft geen camera die Paddock kan gebruiken. Plak in plaats daarvan de kamerlink.
+The camera could not start. Another app may be using it.	De camera kon niet starten. Misschien gebruikt een andere app hem.
+Try the camera again	Camera opnieuw proberen
+Starting the camera…	Camera starten…
+Point the camera at the room's QR code.	Richt de camera op de QR-code van de kamer.
+Paste a link instead	Liever een link plakken
+Ask a rider of the room to open Invite riders, tap Share link and send it to you. Copy the whole message and paste it here.	Vraag een rijder van de kamer om Rijders uitnodigen te openen, op Link delen te tikken en hem naar je te sturen. Kopieer het hele bericht en plak het hier.
+Room link	Kamerlink
+Join	Deelnemen
+Allow the camera	Camera toestaan
+Paddock uses the camera only to read the room's QR code. The picture is read on this phone, and it is never recorded or sent.	Paddock gebruikt de camera alleen om de QR-code van de kamer te lezen. Het beeld wordt op deze telefoon gelezen en nooit opgenomen of verstuurd.
+Allow camera	Camera toestaan
+Open app settings	App-instellingen openen
+If Android does not ask, open the app settings, tap Permissions, then Camera, and choose Allow only while using the app.	Als Android het niet vraagt, open dan de app-instellingen, tik op Rechten, dan op Camera, en kies Toestaan tijdens gebruik van de app.
+Rider ID restored. Now choose how riders see you.	Rijder-ID hersteld. Kies nu hoe rijders je zien.
+Rider ID restored.	Rijder-ID hersteld.
+Let calls ring like a phone call	Gesprekken laten overgaan als een telefoongesprek
+When a rider of your rooms calls you, Paddock rings your phone and shows the call on the whole screen, also when it is locked or in your pocket. Android blocks that for MOTO-HUB now, so a call would only be a small notification you may not see.\n\nTap Allow, then turn on full-screen notifications for MOTO-HUB.	Als een rijder uit je kamers je belt, laat Paddock je telefoon overgaan en toont het gesprek op het hele scherm, ook als de telefoon vergrendeld is of in je zak zit. Android blokkeert dat nu voor MOTO-HUB, dus een gesprek zou alleen een kleine melding zijn die je misschien niet ziet.\n\nTik op Toestaan en zet dan meldingen op volledig scherm aan voor MOTO-HUB.
+Allow	Toestaan
+What post-quantum means	Wat post-quantum betekent
+Messages, quick messages and positions in this room are sealed with the room's own key before Reticulum encrypts them again. The key travels only in the room's code and link, never through Reticulum: even a future quantum computer that breaks today's encryption finds a sealed message.\n\nSo the code is the room's password: show it and send the link only to your riders. Calls are not covered, and who talks to whom stays visible to the relays as before.	Berichten, snelberichten en posities in deze kamer worden verzegeld met de eigen sleutel van de kamer voordat Reticulum ze nogmaals versleutelt. De sleutel reist alleen mee in de code en de link van de kamer, nooit via Reticulum: zelfs een toekomstige quantumcomputer die de versleuteling van vandaag kraakt, vindt een verzegeld bericht.\n\nDe code is dus het wachtwoord van de kamer: laat hem zien en stuur de link alleen naar je rijders. Gesprekken vallen hier niet onder, en wie met wie praat, blijft net als voorheen zichtbaar voor de relays.
+Your rides stay between your riders	Je ritten blijven onder je rijders
+Paddock has no account. The riders' phones send each other end-to-end encrypted messages through a public Reticulum relay. MOTO-HUB's only part is a doorbell for riders whose app is in the background.	Paddock heeft geen account. De telefoons van de rijders sturen elkaar end-to-end versleutelde berichten via een openbare Reticulum-relay. MOTO-HUB is alleen een deurbel voor rijders bij wie de app op de achtergrond staat.
+What is shared, and with whom	Wat er gedeeld wordt, en met wie
+Your name, colour and bike go only to the riders of your rooms, and a chat message only to the riders of its room. Your position goes only to the one room you ride with, every 10 seconds, and only from Start ride to Stop ride. Other rooms get nothing.	Je naam, kleur en motor gaan alleen naar de rijders van je kamers, en een chatbericht alleen naar de rijders van de eigen kamer. Je positie gaat alleen naar de ene kamer waarmee je rijdt, elke 10 seconden, en alleen van Rit starten tot Rit stoppen. Andere kamers krijgen niets.
+What is kept, and where	Wat er bewaard wordt, en waar
+On this phone: your rider ID, your profile, the relay you chose, and your rooms with their riders. A MOTO-HUB backup file (.mhb) you make includes your rider ID and your rooms' keys too: keep it like a password. When you leave a room or its leader deletes it, Paddock deletes it with its riders' names, bikes and positions; Reticulum's routing cache keeps only their Paddock addresses (random codes, no names) until you forget your rider ID.	Op deze telefoon: je rijder-ID, je profiel, de gekozen relay en je kamers met hun rijders. Een MOTO-HUB-back-upbestand (.mhb) dat je maakt, bevat ook je rijder-ID en de sleutels van je kamers: bewaar het als een wachtwoord. Als je een kamer verlaat of de leider hem verwijdert, verwijdert Paddock hem met de namen, motoren en posities van de rijders; de routeringscache van Reticulum houdt alleen hun Paddock-adressen (willekeurige codes, geen namen) tot je je rijder-ID vergeet.
+The doorbell	De deurbel
+When a rider cannot be reached because MOTO-HUB is in the background on their phone, MOTO-HUB's push service asks Google to ring it: "a message", "a call" or "a rider asking to join", with a random room code. No names, no text, no positions, and it keeps nothing. Your phone's push code goes only to the riders of your rooms and, if you lead a room, into its QR code and link.	Als een rijder niet bereikbaar is omdat MOTO-HUB op de achtergrond staat op hun telefoon, vraagt de pushdienst van MOTO-HUB aan Google om die te laten overgaan: "een bericht", "een gesprek" of "een rijder die wil deelnemen", met een willekeurige kamercode. Geen namen, geen tekst, geen posities, en hij bewaart niets. De pushcode van je telefoon gaat alleen naar de rijders van je kamers en, als je een kamer leidt, in de QR-code en link daarvan.
+What the relay sees	Wat de relay ziet
+The relay forwards encrypted messages that it cannot read: it never sees names, bikes or positions. Like any internet service, it does see your phone's IP address and that some traffic is flowing.	De relay stuurt versleutelde berichten door die hij niet kan lezen: hij ziet nooit namen, motoren of posities. Zoals elke internetdienst ziet hij wel het IP-adres van je telefoon en dat er verkeer is.
+Messages for riders who are offline	Berichten voor rijders die offline zijn
+A chat message a rider could not receive straight away waits on a public propagation node, encrypted so that only that rider can read it. The node sees who it is for, its size and when it arrived, not the text. A route the leader shares from the NAV travels the same way.	Een chatbericht dat een rijder niet meteen kon ontvangen, wacht op een openbare propagatienode, zo versleuteld dat alleen die rijder het kan lezen. De node ziet voor wie het is, hoe groot het is en wanneer het aankwam, niet de tekst. Een route die de leider vanuit NAV deelt, reist op dezelfde manier.
+Who can join	Wie kan deelnemen
+Anyone who has a room's QR code or link can ask to join it, so show it only to the people you ride with. The leader's phone lets them in. The leader can delete the room at any time, and then the code stops working.	Iedereen met de QR-code of link van een kamer kan vragen om deel te nemen, dus laat hem alleen zien aan de mensen met wie je rijdt. De telefoon van de leider laat ze binnen. De leider kan de kamer op elk moment verwijderen, en dan werkt de code niet meer.
+A pair of keys made on this phone. The public key goes to your rooms, so riders know a message really comes from you. Paddock never sends the secret key anywhere: it leaves this phone only if you back it up yourself, in Settings, where Forget my rider ID also deletes it.	Een sleutelpaar dat op deze telefoon is gemaakt. De openbare sleutel gaat naar je kamers, zodat rijders weten dat een bericht echt van jou komt. Paddock stuurt de geheime sleutel nooit ergens heen: hij verlaat deze telefoon alleen als je er zelf een back-up van maakt, in Instellingen, waar Mijn rijder-ID vergeten hem ook verwijdert.
+The cryptography	De cryptografie
+Keys are agreed with X25519, messages are encrypted with AES-256 and signed with Ed25519: the cryptography of Reticulum and LXMF.\n\nIn a post-quantum room (the default) every message, quick message and position is first sealed with the room's own key (AES-256 with HMAC-SHA256). That key is made on the leader's phone and travels only in the room's code and link, never through Reticulum, so a future quantum computer that breaks X25519 still finds a sealed message. Calls are not sealed this way.	Sleutels worden afgesproken met X25519, berichten worden versleuteld met AES-256 en ondertekend met Ed25519: de cryptografie van Reticulum en LXMF.\n\nIn een post-quantumkamer (de standaard) wordt elk bericht, snelbericht en elke positie eerst verzegeld met de eigen sleutel van de kamer (AES-256 met HMAC-SHA256). Die sleutel wordt op de telefoon van de leider gemaakt en reist alleen mee in de code en de link van de kamer, nooit via Reticulum, zodat een toekomstige quantumcomputer die X25519 kraakt toch een verzegeld bericht vindt. Gesprekken worden niet zo verzegeld.
+Built on open source	Gebouwd op open source
+Paddock builds on Reticulum and LXMF by Mark Qvist, and on Columba by torlando-tech. Thank you. Paddock itself is free software under the Mozilla Public License 2.0.	Paddock bouwt voort op Reticulum en LXMF van Mark Qvist, en op Columba van torlando-tech. Dank je wel. Paddock zelf is vrije software onder de Mozilla Public License 2.0.
+Edit profile	Profiel bewerken
+Save and continue	Opslaan en doorgaan
+Save changes	Wijzigingen opslaan
+Your name	Je naam
+Your bike	Je motor
+Name	Naam
+Your first name or nickname	Je voornaam of bijnaam
+Shown to the riders of your rooms.	Zichtbaar voor de rijders van je kamers.
+Your colour on the map	Je kleur op de kaart
+Bike (optional)	Motor (optioneel)
+Your rider ID is a pair of keys made on this phone.	Je rijder-ID is een sleutelpaar dat op deze telefoon is gemaakt.
+Paddock never sends the secret key anywhere; only you can back it up. There is no account: your name, colour and bike are sent only to the riders of your rooms, encrypted.	Paddock stuurt de geheime sleutel nooit ergens heen; alleen jij kunt er een back-up van maken. Er is geen account: je naam, kleur en motor worden alleen versleuteld naar de rijders van je kamers gestuurd.
+Colour	Kleur
+%1$s, chosen	%1$s, gekozen
+One tap, sent to everyone in %1$s	Eén tik, naar iedereen in %1$s
+Emergency. Hold for 2 seconds to send it with your position.	Noodgeval. Houd 2 seconden vast om het met je positie te versturen.
+Emergency	Noodgeval
+Hold to send	Vasthouden om te sturen
+Keep holding…	Blijf vasthouden…
+Hold 2 seconds · adds your position when the GPS has one	Houd 2 seconden vast · voegt je positie toe als de GPS er een heeft
+Relays	Relays
+Paddock reaches the other riders through public relays: computers on the internet that pass on messages they cannot read.	Paddock bereikt de andere rijders via openbare relays: computers op internet die berichten doorgeven die ze niet kunnen lezen.
+It picks the fastest ones by itself.	Het kiest zelf de snelste.
+You chose one relay below.	Je hebt hieronder een relay gekozen.
+Riders of a room also connect to the relays its leader shares in the room's code.	Rijders van een kamer verbinden ook met de relays die de leider deelt in de code van de kamer.
+Other relays	Andere relays
+Connected · %1$s	Verbonden · %1$s
+Connecting…	Verbinden…
+Not connected to any relay yet.	Nog met geen enkele relay verbonden.
+Connected · shared by your room's leader	Verbonden · gedeeld door de leider van je kamer
+Connected · found on the network	Verbonden · gevonden op het netwerk
+Connected · one of the fastest from here	Verbonden · een van de snelste vanaf hier
+%1$s does not answer now. Paddock keeps trying.	%1$s antwoordt nu niet. Paddock blijft het proberen.
+%1$s do not answer now. Paddock keeps trying.	%1$s antwoorden nu niet. Paddock blijft het proberen.
+Other relays · %1$s	Andere relays · %1$s
+Relays tell the network about themselves now and then. They appear here, and on the map, as Paddock hears of them.	Relays melden zich af en toe bij het netwerk. Ze verschijnen hier, en op de kaart, zodra Paddock van ze hoort.
+Paddock can switch to these by itself if the connected ones stop answering.	Paddock kan hier vanzelf naar overschakelen als de verbonden relays niet meer antwoorden.
+Heard of recently	Onlangs gehoord
+Not heard of for a day or more	Een dag of langer niet gehoord
+Use one relay of your own	Een eigen relay gebruiken
+Relay (host:port)	Relay (host:port)
+Use only this relay	Alleen deze relay gebruiken
+Back to automatic	Terug naar automatisch
+%1$s from the next start of MOTO-HUB.	%1$s vanaf de volgende start van MOTO-HUB.
+Automatic	Automatisch
+near you	dichtbij
+Rename room	Kamer hernoemen
+Every rider in the room sees the new name.	Elke rijder in de kamer ziet de nieuwe naam.
+Save name	Naam opslaan
+Post-quantum room	Post-quantumkamer
+Remove %1$s from %2$s?	%1$s uit %2$s verwijderen?
+rider	rijder
+The room disappears from their phone, and they stop getting its messages and positions. They can come back only with the room's code or link.	De kamer verdwijnt van hun telefoon, en ze krijgen de berichten en posities ervan niet meer. Ze kunnen alleen terugkomen met de code of link van de kamer.
+Remove	Verwijderen
+Ride with %1$s instead?	In plaats daarvan met %1$s rijden?
+You are riding with %1$s. Starting this ride stops sharing your position with %2$s: from now on it goes only to %3$s.	Je rijdt met %1$s. Als je deze rit start, stopt het delen van je positie met %2$s: vanaf nu gaat hij alleen naar %3$s.
+Start ride	Rit starten
+Delete %1$s for everyone?	%1$s voor iedereen verwijderen?
+The room disappears from every rider's phone, and its code stops working. This cannot be undone.	De kamer verdwijnt van de telefoon van elke rijder, en de code werkt niet meer. Dit kan niet ongedaan worden gemaakt.
+Delete room	Kamer verwijderen
+Leave %1$s?	%1$s verlaten?
+The room disappears from this phone and you stop receiving its riders' positions. To come back you need its code or link again, and the leader's phone must be online to let you in.	De kamer verdwijnt van deze telefoon en je ontvangt de posities van de rijders niet meer. Om terug te komen heb je de code of link opnieuw nodig, en de telefoon van de leider moet online zijn om je binnen te laten.
+Leave room	Kamer verlaten
+Asking to join	Vragen om deel te nemen
+Asking the leader of %1$s to let you in…	De leider van %1$s vragen je binnen te laten…
+If the leader's MOTO-HUB is in the background, Paddock rings their phone. You can leave this screen or close MOTO-HUB: a notification tells you when you are in.	Als MOTO-HUB van de leider op de achtergrond staat, laat Paddock hun telefoon overgaan. Je kunt dit scherm verlaten of MOTO-HUB sluiten: een melding laat je weten wanneer je binnen bent.
+You lead this room	Jij leidt deze kamer
+Member	Lid
+Led by %1$s	Geleid door %1$s
+Starting the ride…	Rit starten…
+Paddock starts sending your position to this room.	Paddock begint je positie naar deze kamer te sturen.
+Stopping the ride…	Rit stoppen…
+Your position stops going to this room.	Je positie gaat niet meer naar deze kamer.
+Riding with this room	Onderweg met deze kamer
+Your position is shared every 10 s, also when this page is closed.	Je positie wordt elke 10 s gedeeld, ook als deze pagina gesloten is.
+Stop ride	Rit stoppen
+Start ride with this room	Rit starten met deze kamer
+Your position goes only to this room, end-to-end encrypted, and only while you ride with it. Other rooms get nothing, and Paddock does not use the GPS when you are not riding.	Je positie gaat alleen naar deze kamer, end-to-end versleuteld, en alleen zolang je ermee rijdt. Andere kamers krijgen niets, en Paddock gebruikt de GPS niet als je niet rijdt.
+More	Meer
+Invite riders	Rijders uitnodigen
+Show the room's QR code or share its link	De QR-code van de kamer tonen of de link delen
+Share the room's code. The leader's phone must be online to let them in.	Deel de code van de kamer. De telefoon van de leider moet online zijn om ze binnen te laten.
+Riders	Rijders
+The others appear here as they join.	De anderen verschijnen hier zodra ze deelnemen.
+Show riders on the map	Rijders op de kaart tonen
+Riders appear on the NAV map, in the Paddock riders layer, when they ride with this room.	Rijders verschijnen op de NAV-kaart, in de laag Paddock-rijders, als ze met deze kamer rijden.
+Deleting the room…	Kamer verwijderen…
+Telling every rider that the room is deleted.	Elke rijder hoort dat de kamer is verwijderd.
+Leaving the room…	Kamer verlaten…
+Telling the leader that you are leaving.	De leider hoort dat je vertrekt.
+Delete room for everyone	Kamer voor iedereen verwijderen
+Leader	Leider
+Call %1$s	%1$s bellen
+Remove %1$s from the room	%1$s uit de kamer verwijderen
+Sharing	Wordt gedeeld
+Not riding	Rijdt niet
+Live	Live
+Offline · gets messages later	Offline · krijgt berichten later
+Online	Online
+Last seen	Laatst gezien
+%1$s min ago	%1$s min geleden
+%1$s h ago	%1$s uur geleden
+%1$s days ago	%1$s d geleden
+Show this to your riders. Anyone with this code can join.	Laat dit aan je rijders zien. Iedereen met deze code kan deelnemen.
+Show this to a rider you want in the room. Anyone with this code can ask to join.	Laat dit zien aan een rijder die je in de kamer wilt. Iedereen met deze code kan vragen om deel te nemen.
+Your phone lets them in, so it must be online when they scan.	Je telefoon laat ze binnen, dus hij moet online zijn als ze scannen.
+The leader lets them in, so the leader's phone must be online when they scan.	De leider laat ze binnen, dus de telefoon van de leider moet online zijn als ze scannen.
+The code carries the room key: keep it among your riders.	De code bevat de sleutel van de kamer: houd hem onder je rijders.
+Share link	Link delen
+For a rider who is not with you: send the link in a private message.	Voor een rijder die niet bij je is: stuur de link in een privébericht.
+Chat	Chat
+%1$s new	%1$s nieuw
+No messages yet. Say hello, or send a quick message while you ride.	Nog geen berichten. Zeg hallo, of stuur onderweg een snelbericht.
+Your position stops when the phone is locked	Je positie stopt als de telefoon vergrendeld is
+Android gives MOTO-HUB your location only while the app is open. Allow location "All the time" so the room keeps seeing you with the phone in your pocket.	Android geeft MOTO-HUB je locatie alleen zolang de app open is. Zet locatie op "Altijd toestaan" zodat de kamer je blijft zien met de telefoon in je zak.
+Allow all the time	Altijd toestaan
+Route	Route
+Sending the route…	Route versturen…
+Reading it from the NAV and sending it to the room.	Hij wordt uit NAV gelezen en naar de kamer gestuurd.
+shared with the room	gedeeld met de kamer
+from the leader	van de leider
+Share a route	Een route delen
+Send one of your NAV routes to every rider	Stuur een van je NAV-routes naar elke rijder
+Share another route	Een andere route delen
+It replaces this one on every rider's phone	Hij vervangt deze op de telefoon van elke rijder
+Needs a newer Paddock to receive routes: %1$s	Nieuwere Paddock nodig om routes te ontvangen: %1$s
+Update MOTO-HUB SOLO to open this route in the NAV.	Werk MOTO-HUB SOLO bij om deze route in NAV te openen.
+Open in NAV	Openen in NAV
+Saved in your NAV routes in place of this room's earlier one. Start it from the NAV.	Opgeslagen in je NAV-routes in plaats van de vorige route van deze kamer. Start hem vanuit NAV.
+Reading your NAV routes…	Je NAV-routes lezen…
+No routes in the NAV yet. Plan one or import a GPX file in the NAV, then come back.	Nog geen routes in NAV. Plan er een of importeer een GPX-bestand in NAV, en kom dan terug.
+Share with %1$s?	Delen met %1$s?
+Every rider in the room gets "%1$s".	Elke rijder in de kamer krijgt "%1$s".
+It replaces "%1$s".	Hij vervangt "%1$s".
+Share route	Route delen
+The route on the NAV now	De huidige route in NAV
+saved %1$s	opgeslagen op %1$s
+Edit name, colour and bike	Naam, kleur en motor bewerken
+Keep it to move to a new phone, or to get it back after a reset	Bewaar hem om naar een nieuwe telefoon te verhuizen, of om hem na een reset terug te halen
+Replace this phone's rider ID with one you saved	De rijder-ID van deze telefoon vervangen door een bewaarde
+Your Paddock address: %1$s	Je Paddock-adres: %1$s
+Connection	Verbinding
+Always on	Altijd aan
+On: always reachable, uses more battery	Aan: altijd bereikbaar, gebruikt meer batterij
+Off: connected only when needed	Uit: alleen verbonden als het nodig is
+Paddock stays connected to the relays all the time, also with the screen off and MOTO-HUB closed. Messages, room invites and calls reach you at once.\n\nPaddock is a decentralised network with no central server: to stay reachable your phone keeps its connections to the relays open, and the relays keep sending it news from the whole network. This uses battery every hour, also when you are not riding. Turn it off if your battery drops too fast.	Paddock blijft altijd verbonden met de relays, ook met het scherm uit en MOTO-HUB gesloten. Berichten, kameruitnodigingen en gesprekken bereiken je meteen.\n\nPaddock is een gedecentraliseerd netwerk zonder centrale server: om bereikbaar te blijven houdt je telefoon zijn verbindingen met de relays open, en de relays blijven hem nieuws van het hele netwerk sturen. Dat kost elk uur batterij, ook als je niet rijdt. Zet het uit als je batterij te snel leegloopt.
+Paddock connects to the relays only when it is needed: while you ride with a room, during a Paddock call, and while MOTO-HUB is on screen (and for one minute after you leave it). The rest of the time it uses almost no battery.\n\nMeanwhile a rider who writes, calls or asks to join your room rings your phone: tap the notification and the message, the call or the rider comes in.	Paddock verbindt alleen met de relays als het nodig is: terwijl je met een kamer rijdt, tijdens een Paddock-gesprek en zolang MOTO-HUB op het scherm staat (en nog een minuut nadat je het verlaat). De rest van de tijd gebruikt het bijna geen batterij.\n\nIntussen laat een rijder die schrijft, belt of wil deelnemen aan je kamer je telefoon overgaan: tik op de melding en het bericht, het gesprek of de rijder komt binnen.
+Calls	Gesprekken
+Let calls light up the screen	Gesprekken het scherm laten aanzetten
+Android blocks it now. Tap, then allow full-screen notifications for MOTO-HUB	Android blokkeert dat nu. Tik en sta dan meldingen op volledig scherm toe voor MOTO-HUB
+on a map, and every relay heard of	op een kaart, en elke gehoorde relay
+Start over	Opnieuw beginnen
+Forget my rider ID	Mijn rijder-ID vergeten
+Deletes your keys, your profile and any room from this phone.	Verwijdert je sleutels, je profiel en alle kamers van deze telefoon.
+Available once Paddock has started.	Beschikbaar zodra Paddock is gestart.
+Paddock · free software under the Mozilla Public License 2.0	Paddock · vrije software onder de Mozilla Public License 2.0
+Forget your rider ID?	Je rijder-ID vergeten?
+Paddock deletes your keys, your profile and your rooms from this phone. It tells the riders: rooms you lead close for them, and you leave the others. Riders it cannot reach before you close MOTO-HUB keep the room. This cannot be undone. Then close MOTO-HUB completely and open it again to make a new rider ID.	Paddock verwijdert je sleutels, je profiel en je kamers van deze telefoon. Het laat het de rijders weten: kamers die je leidt, worden voor hen gesloten, en de andere verlaat je. Rijders die het niet bereikt voordat je MOTO-HUB sluit, houden de kamer. Dit kan niet ongedaan worden gemaakt. Sluit MOTO-HUB daarna helemaal af en open het opnieuw om een nieuwe rijder-ID te maken.
+Forget rider ID	Rijder-ID vergeten
+active just now	zojuist actief
+active %1$s min ago	%1$s min geleden actief
+active %1$s h ago	%1$s uur geleden actief
+active yesterday	gisteren actief
+active %1$s days ago	%1$s d geleden actief
+You asked everyone to stop	Je hebt iedereen gevraagd te stoppen
+%1$s asks everyone to stop	%1$s vraagt iedereen te stoppen
+You need fuel	Je hebt brandstof nodig
+%1$s needs fuel	%1$s heeft brandstof nodig
+You asked to slow down	Je hebt gevraagd langzamer te rijden
+%1$s asks to slow down	%1$s vraagt langzamer te rijden
+You asked the others to wait	Je hebt de anderen gevraagd te wachten
+%1$s asks you to wait	%1$s vraagt je te wachten
+You asked for a photo stop	Je hebt om een fotostop gevraagd
+%1$s wants a photo stop	%1$s wil een fotostop
+You shared your spot	Je hebt je plek gedeeld
+%1$s shared their spot	%1$s heeft hun plek gedeeld
+You sent an emergency	Je hebt een noodgeval verstuurd
+%1$s needs help	%1$s heeft hulp nodig
+Yesterday	Gisteren
+Today	Vandaag
+Ride together, privately.	Samen rijden, privé.
+Keep a room for each group you ride with, and see each other on the NAV map while you ride.	Houd een kamer voor elke groep waarmee je rijdt, en zie elkaar onderweg op de NAV-kaart.
+No account	Geen account
+No email, no phone number, no password. Your rider ID is made on this phone.	Geen e-mail, geen telefoonnummer, geen wachtwoord. Je rijder-ID wordt op deze telefoon gemaakt.
+Phones talk to each other	Telefoons praten met elkaar
+Messages go from phone to phone, encrypted. MOTO-HUB only rings a rider's phone when their app is asleep, and never sees names, messages or positions.	Berichten gaan versleuteld van telefoon naar telefoon. MOTO-HUB laat alleen de telefoon van een rijder overgaan als de app slaapt, en ziet nooit namen, berichten of posities.
+Only the riders of your rooms can read your name and bike, and only the room you ride with sees where you are.	Alleen de rijders van je kamers kunnen je naam en motor lezen, en alleen de kamer waarmee je rijdt, ziet waar je bent.
+A public community network	Een openbaar communitynetwerk
+Messages travel over Reticulum, an open network. Its relays pass on encrypted data they cannot read.	Berichten reizen via Reticulum, een open netwerk. De relays daarvan geven versleutelde gegevens door die ze niet kunnen lezen.
+Make my rider ID	Mijn rijder-ID maken
+I already have a rider ID	Ik heb al een rijder-ID
+How it works	Hoe het werkt
+Go to your Paddock	Naar je Paddock
+Disconnected · open to connect	Niet verbonden · open om te verbinden
+Create or join a room	Kamer maken of deelnemen
+1 room	1 kamer
+%1$s rooms	%1$s kamers
+Standby	Stand-by
+Connecting	Verbinding maken
+Offline	Offline
+Paddock riders	Paddock-rijders
+Paddock rooms	Paddock-kamers
+Riders joining your Paddock rooms	Rijders die deelnemen aan je Paddock-kamers
+Paddock messages	Paddock-berichten
+Chat messages in your Paddock rooms	Chatberichten in je Paddock-kamers
+%1$s unread	%1$s ongelezen
+%1$s sent you a message. Open it to read it.	%1$s heeft je een bericht gestuurd. Open het om het te lezen.
+Paddock incoming calls	Inkomende Paddock-gesprekken
+Rings when a rider of your Paddock rooms calls while MOTO-HUB is in the background	Gaat over als een rijder uit je Paddock-kamers belt terwijl MOTO-HUB op de achtergrond staat
+%1$s is calling	%1$s belt
+Paddock · %1$s. Open to answer.	Paddock · %1$s. Open om op te nemen.
+Someone who is not in this room tried to ring you. Paddock ignored it.	Iemand die niet in deze kamer zit, probeerde je te laten overgaan. Paddock heeft het genegeerd.
+Paddock ignored rings	Door Paddock genegeerde oproepsignalen
+Rings from riders who are no longer in your rooms	Oproepsignalen van rijders die niet meer in je kamers zitten
+The call could not be answered.	Het gesprek kon niet worden opgenomen.
+Unknown message.	Onbekend bericht.
+Paddock is not running.	Paddock draait niet.
+Start a ride with a room in Paddock first.	Start eerst in Paddock een rit met een kamer.
+The room could not be created.	De kamer kon niet worden gemaakt.
+That room code is not valid.	Die kamercode is niet geldig.
+The room could not be renamed.	De kamer kon niet worden hernoemd.
+The rider could not be removed.	De rijder kon niet worden verwijderd.
+The message could not be sent.	Het bericht kon niet worden verstuurd.
+MOTO-HUB may not use the microphone. Allow it to call.	MOTO-HUB mag de microfoon niet gebruiken. Sta het toe om te bellen.
+The call could not start.	Het gesprek kon niet starten.
+This route is no longer in the NAV.	Deze route staat niet meer in NAV.
+The route could not be shared.	De route kon niet worden gedeeld.
+The route could not be opened.	De route kon niet worden geopend.
+MOTO-HUB could not open this route.	MOTO-HUB kon deze route niet openen.
+The ride could not start.	De rit kon niet starten.
+Paddock: riding with your room	Paddock: onderweg met je kamer
+Paddock: delivering your message	Paddock: je bericht bezorgen
+Paddock: call in progress	Paddock: gesprek bezig
+MOTO-HUB may not use your location, so your position cannot be shared. Allow precise location for MOTO-HUB in Android settings.	MOTO-HUB mag je locatie niet gebruiken, dus je positie kan niet worden gedeeld. Sta precieze locatie toe voor MOTO-HUB in de Android-instellingen.
+Paddock room: %1$s	Paddock-kamer: %1$s
+Join my Paddock room "%1$s" in MOTO-HUB. Open Paddock, tap Join and paste this link:\n%2$s	Kom in mijn Paddock-kamer "%1$s" in MOTO-HUB. Open Paddock, tik op Deelnemen en plak deze link:\n%2$s
+Share the room link	Kamerlink delen
+No rider has shared a position yet. They appear on the NAV map as soon as they do.	Nog geen rijder heeft een positie gedeeld. Ze verschijnen op de NAV-kaart zodra ze dat doen.
+That relay address is not valid.	Dat relay-adres is niet geldig.
+That is not a rider ID. Paste the whole text you saved, nothing more.	Dat is geen rijder-ID. Plak de hele bewaarde tekst, niets meer.
+Paddock is still starting. Try again in a moment.	Paddock start nog. Probeer het zo opnieuw.
+Something went wrong: %1$s	Er ging iets mis: %1$s
+A ring for a room that is not on this phone. Paddock ignored it.	Een oproepsignaal voor een kamer die niet op deze telefoon staat. Paddock heeft het genegeerd.
+A rider is asking to join %1$s. Open Paddock to let them in.	Een rijder vraagt om deel te nemen aan %1$s. Open Paddock om hem binnen te laten.
+Open Paddock and tap Connect	Open Paddock en tik op Verbinden
+Connects when you open Paddock	Verbindt als je Paddock opent
+Connects when you go to your Paddock	Verbindt als je naar je Paddock gaat
+Not working	Werkt niet
+Connects again when you open MOTO-HUB	Verbindt opnieuw als je MOTO-HUB opent
+Reaching the relay	Relay bereiken
+No room yet	Nog geen kamer
+Calling %1$s…	%1$s bellen…
+In a call with %1$s	In gesprek met %1$s
+Paddock calls	Paddock-gesprekken
+Calls from riders in your Paddock rooms	Gesprekken van rijders in je Paddock-kamers
+Stop	Stop
+Fuel	Tanken
+Slow down	Rustiger
+Wait for me	Wacht op mij
+Photo stop	Fotostop
+Share my spot	Mijn plek delen
+Orange	Oranje
+Yellow	Geel
+Green	Groen
+Sky blue	Hemelsblauw
+Blue	Blauw
+Purple	Paars
+Pink	Roze
+White	Wit
+Unpacking Paddock (first time only)	Paddock uitpakken (alleen de eerste keer)
+Starting the secure engine	Beveiligde engine starten
+Connecting to the relay	Verbinden met de relay
+Paddock was updated or restarted while MOTO-HUB was running. Close MOTO-HUB completely and open it again.	Paddock is bijgewerkt of herstart terwijl MOTO-HUB draaide. Sluit MOTO-HUB helemaal af en open het opnieuw.
+Your rider ID is deleted. Close MOTO-HUB completely and open it again to make a new one.	Je rijder-ID is verwijderd. Sluit MOTO-HUB helemaal af en open het opnieuw om een nieuwe te maken.
+Rider ID restored. Close MOTO-HUB completely and open it again to use it.	Rijder-ID hersteld. Sluit MOTO-HUB helemaal af en open het opnieuw om hem te gebruiken.
+Not started.	Niet gestart.
+This room needs a newer Paddock: update it in Modules.	Deze kamer heeft een nieuwere Paddock nodig: werk hem bij in Modules.
+This is not a Paddock room link.	Dit is geen Paddock-kamerlink.
+This is your own room.	Dit is je eigen kamer.
+You are already in this room.	Je zit al in deze kamer.
+You are already in this room. Paddock now also uses its leader's relays.	Je zit al in deze kamer. Paddock gebruikt nu ook de relays van de leider.
+Only the leader can rename a room.	Alleen de leider kan een kamer hernoemen.
+This room is not ready yet.	Deze kamer is nog niet klaar.
+This rider is not in the room.	Deze rijder zit niet in de kamer.
+This rider is not in the room any more.	Deze rijder zit niet meer in de kamer.
+Write something first.	Schrijf eerst iets.
+Unknown quick message.	Onbekend snelbericht.
+Only the leader can remove a rider.	Alleen de leider kan een rijder verwijderen.
+This route cannot be shared: it is empty, damaged or too long.	Deze route kan niet worden gedeeld: hij is leeg, beschadigd of te lang.
+Only the leader can share a route.	Alleen de leider kan een route delen.
+This room has no route.	Deze kamer heeft geen route.
+You are already in a call.	Je zit al in een gesprek.
+This rider's key is not valid.	De sleutel van deze rijder is niet geldig.
+There is no call to answer.	Er is geen gesprek om op te nemen.
+The call was lost.	Het gesprek is verbroken.
+Call declined.	Gesprek geweigerd.
+Call ended.	Gesprek beëindigd.

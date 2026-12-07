@@ -75,10 +75,10 @@ internal fun CallScreen(controller: PaddockController, call: Call) {
         while (true) { now = System.currentTimeMillis(); delay(500) }
     }
     val status = when (call.stage) {
-        CallStage.CALLING -> "Calling…"
-        CallStage.RINGING_OUT -> "Ringing…"
-        CallStage.RINGING_IN -> "Paddock call"
-        CallStage.CONNECTED -> call.connectedAt?.let { clock((now - it) / 1000) } ?: "Connected"
+        CallStage.CALLING -> tr("Calling…")
+        CallStage.RINGING_OUT -> tr("Ringing…")
+        CallStage.RINGING_IN -> tr("Paddock call")
+        CallStage.CONNECTED -> call.connectedAt?.let { clock((now - it) / 1000) } ?: tr("Connected")
     }
     val landscape = LocalConfiguration.current.orientation == Configuration.ORIENTATION_LANDSCAPE
     val who: @Composable () -> Unit = {
@@ -91,30 +91,30 @@ internal fun CallScreen(controller: PaddockController, call: Call) {
         Txt(status, Ty.BODY, if (call.stage == CallStage.CONNECTED) P.ok else P.text2, align = TextAlign.Center)
         if (call.remoteMuted) {
             Spacer(Modifier.height(6.dp))
-            Txt("${call.name} muted their microphone", Ty.SMALL, P.warn, align = TextAlign.Center)
+            Txt(tr("%1\$s muted their microphone", call.name), Ty.SMALL, P.warn, align = TextAlign.Center)
         }
         if (call.stage == CallStage.CONNECTED && audio.headset && !audio.speaker) {
             Spacer(Modifier.height(6.dp))
-            Txt("On your headset", Ty.SMALL, P.dim, align = TextAlign.Center)
+            Txt(tr("On your headset"), Ty.SMALL, P.dim, align = TextAlign.Center)
         }
     }
     val buttons: @Composable () -> Unit = {
         when (call.stage) {
             CallStage.RINGING_IN -> Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
-                BigButton(PI.HANG_UP, "Decline", P.danger) { controller.declineCall() }
-                BigButton(PI.CALL, "Answer", P.ok) { if (micReady(context)) controller.answerCall() }
+                BigButton(PI.HANG_UP, tr("Decline"), P.danger) { controller.declineCall() }
+                BigButton(PI.CALL, tr("Answer"), P.ok) { if (micReady(context)) controller.answerCall() }
             }
             CallStage.CONNECTED -> Column(horizontalAlignment = Alignment.CenterHorizontally) {
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
-                    BigButton(if (audio.muted) PI.MIC_OFF else PI.MIC, if (audio.muted) "Unmute" else "Mute",
+                    BigButton(if (audio.muted) PI.MIC_OFF else PI.MIC, if (audio.muted) tr("Unmute") else tr("Mute"),
                         if (audio.muted) P.warn else P.surfaceHi) { controller.setMuted(!audio.muted) }
-                    BigButton(PI.SPEAKER, if (audio.speaker) "Speaker on" else "Speaker",
+                    BigButton(PI.SPEAKER, if (audio.speaker) tr("Speaker on") else tr("Speaker"),
                         if (audio.speaker) P.accent else P.surfaceHi) { controller.setSpeaker(!audio.speaker) }
                 }
                 Spacer(Modifier.height(if (landscape) 20.dp else 28.dp))
-                BigButton(PI.HANG_UP, "Hang up", P.danger) { controller.hangUp() }
+                BigButton(PI.HANG_UP, tr("Hang up"), P.danger) { controller.hangUp() }
             }
-            else -> BigButton(PI.HANG_UP, "Cancel", P.danger) { controller.hangUp() }
+            else -> BigButton(PI.HANG_UP, tr("Cancel"), P.danger) { controller.hangUp() }
         }
     }
     // Taps stop here: the room under the call must not react to them.

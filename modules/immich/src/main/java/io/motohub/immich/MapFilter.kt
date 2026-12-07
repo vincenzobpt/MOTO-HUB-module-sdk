@@ -77,7 +77,7 @@ data class MapFilter(
             val array = JSONArray(json)
             return (0 until array.length()).mapNotNull { i ->
                 val a = array.optJSONObject(i) ?: return@mapNotNull null
-                Album(a.text("id") ?: return@mapNotNull null, a.text("albumName") ?: "Untitled", a.number("assetCount")?.toInt())
+                Album(a.text("id") ?: return@mapNotNull null, a.text("albumName") ?: tr("Untitled"), a.number("assetCount")?.toInt())
             }.sortedBy { it.name.lowercase() }
         }
 

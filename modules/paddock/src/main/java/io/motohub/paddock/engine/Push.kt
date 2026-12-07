@@ -6,6 +6,7 @@ package io.motohub.paddock.engine
 
 import io.motohub.android.module.ModulePushReceiver
 import io.motohub.android.module.MotoHubModuleHost
+import io.motohub.paddock.ui.tr
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File
@@ -191,7 +192,7 @@ internal class PushReceiver(private val storage: File, private val notifier: Not
         val kind = data["k"] ?: return false
         // Not a room on this phone (left, or made up): false here would make the app ring its own notification.
         val room = runCatching { JSONObject(File(storage, "rooms/$roomId.json").readText()) }.getOrNull()
-            ?: return notifier.postIgnored("Paddock", "A ring for a room that is not on this phone. Paddock ignored it.")
+            ?: return notifier.postIgnored("Paddock", tr("A ring for a room that is not on this phone. Paddock ignored it."))
         val roomName = room.optString("name").ifBlank { "Paddock" }
         // My own id is in the members too, and no rider's push comes from me. A file written before "me"
         // was kept names me only where I lead.
@@ -223,7 +224,7 @@ internal class PushReceiver(private val storage: File, private val notifier: Not
             // Not a member yet, so no name: opening the room reconnects Paddock and lets them in.
             "join" -> {
                 if (joinAlreadyRung) return true
-                notifier.post(roomName, "A rider is asking to join $roomName. Open Paddock to let them in.", roomId, loud = true)
+                notifier.post(roomName, tr("A rider is asking to join %1\$s. Open Paddock to let them in.", roomName), roomId, loud = true)
                 true
             }
             else -> false
