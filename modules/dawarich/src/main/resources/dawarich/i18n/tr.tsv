@@ -108,3 +108,4 @@ Server refused the API key (%1$s)	Sunucu API anahtarını reddetti (%1$s)
 Server rejected a batch (%1$s), dropped it	Sunucu bir paketi reddetti (%1$s), paket atıldı
 Server answered %1$s, will retry	Sunucu %1$s yanıtı verdi, yeniden denenecek
 No connection, will retry	Bağlantı yok, yeniden denenecek
+Sends your position to your own Dawarich server while you ride.	Sürüş sırasında konumunuzu kendi Dawarich sunucunuza gönderir.

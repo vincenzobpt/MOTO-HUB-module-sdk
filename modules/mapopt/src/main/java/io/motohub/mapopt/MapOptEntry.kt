@@ -26,7 +26,7 @@ private class MapOptModule(private val host: MotoHubModuleHost) : MotoHubModule 
     // Must agree with motohubModule { } in build.gradle.kts.
     override val manifest = ModuleManifest(
         id = "mapopt",
-        version = "0.2.0",
+        version = "0.2.2",
         contractVersion = 37,
         entryClass = "io.motohub.mapopt.MapOptEntry",
         displayName = "MapOpt",

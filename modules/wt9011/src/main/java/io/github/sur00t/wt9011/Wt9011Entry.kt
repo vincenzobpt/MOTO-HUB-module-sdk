@@ -113,7 +113,7 @@ private class Wt9011Module(private val host: MotoHubModuleHost) :
     // Must agree with motohubModule { } in build.gradle.kts.
     override val manifest = ModuleManifest(
         id = "wt9011",
-        version = "0.3.1",
+        version = "0.3.3",
         contractVersion = 43,
         entryClass = "io.github.sur00t.wt9011.Wt9011Entry",
         displayName = "WT9011 IMU",

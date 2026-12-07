@@ -10,7 +10,7 @@ plugins {
 
 motohubModule {
     id = "mapopt"
-    version = "0.2.0"
+    version = "0.2.2"
     entryClass = "io.motohub.mapopt.MapOptEntry"
     // ModuleMapboxAccount (36).
     contractVersion = 37

@@ -108,3 +108,4 @@ Server refused the API key (%1$s)	Сервер отклонил ключ API (%1
 Server rejected a batch (%1$s), dropped it	Сервер отклонил пакет (%1$s), пакет отброшен
 Server answered %1$s, will retry	Сервер ответил %1$s, будет повтор
 No connection, will retry	Нет соединения, будет повтор
+Sends your position to your own Dawarich server while you ride.	Отправляет ваше местоположение на ваш собственный сервер Dawarich во время поездки.

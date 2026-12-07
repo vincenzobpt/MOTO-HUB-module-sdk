@@ -108,3 +108,4 @@ Server refused the API key (%1$s)	服务器拒绝了 API 密钥 (%1$s)
 Server rejected a batch (%1$s), dropped it	服务器拒绝了一批数据 (%1$s)，已丢弃
 Server answered %1$s, will retry	服务器返回 %1$s，将重试
 No connection, will retry	无连接，将重试
+Sends your position to your own Dawarich server while you ride.	骑行时将你的位置发送到你自己的 Dawarich 服务器。

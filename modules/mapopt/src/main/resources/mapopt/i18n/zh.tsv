@@ -26,3 +26,4 @@ That is a secret token. Use a public one: it starts with pk.	这是秘密令牌�
 A Mapbox public token starts with pk.	Mapbox 公共令牌以 pk. 开头。
 The token has characters a token cannot have.	令牌中有令牌不能包含的字符。
 3D POV map loads	3D POV 地图加载次数
+Your own Mapbox token for the 3D POV: Mapbox Standard with terrain, trees, landmarks and light.	用于 3D POV 的你自己的 Mapbox 令牌：带地形、树木、地标和光照的 Mapbox Standard。

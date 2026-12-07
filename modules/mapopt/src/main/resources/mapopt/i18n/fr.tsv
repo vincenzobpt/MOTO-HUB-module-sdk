@@ -26,3 +26,4 @@ That is a secret token. Use a public one: it starts with pk.	C'est un token secr
 A Mapbox public token starts with pk.	Un token public Mapbox commence par pk.
 The token has characters a token cannot have.	Le token contient des caractères qu'un token ne peut pas avoir.
 3D POV map loads	Chargements de carte POV 3D
+Your own Mapbox token for the 3D POV: Mapbox Standard with terrain, trees, landmarks and light.	Votre propre token Mapbox pour la 3D POV : Mapbox Standard avec relief, arbres, monuments et lumière.

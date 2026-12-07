@@ -26,3 +26,4 @@ That is a secret token. Use a public one: it starts with pk.	비밀 토큰입니
 A Mapbox public token starts with pk.	Mapbox 공개 토큰은 pk.로 시작합니다.
 The token has characters a token cannot have.	토큰에 들어갈 수 없는 문자가 있습니다.
 3D POV map loads	3D 시점 지도 로드
+Your own Mapbox token for the 3D POV: Mapbox Standard with terrain, trees, landmarks and light.	3D POV를 위한 내 Mapbox 토큰: 지형, 나무, 랜드마크, 조명이 있는 Mapbox Standard.

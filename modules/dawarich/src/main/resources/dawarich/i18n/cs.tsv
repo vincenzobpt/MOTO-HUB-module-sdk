@@ -108,3 +108,4 @@ Server refused the API key (%1$s)	Server odmítl klíč API (%1$s)
 Server rejected a batch (%1$s), dropped it	Server odmítl dávku (%1$s), zahozena
 Server answered %1$s, will retry	Server odpověděl %1$s, zkusí se znovu
 No connection, will retry	Bez připojení, zkusí se znovu
+Sends your position to your own Dawarich server while you ride.	Během jízdy posílá vaši polohu na váš vlastní server Dawarich.

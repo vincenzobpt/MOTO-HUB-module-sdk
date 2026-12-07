@@ -108,3 +108,4 @@ Server refused the API key (%1$s)	Server weigerde de API-sleutel (%1$s)
 Server rejected a batch (%1$s), dropped it	Server wees een batch af (%1$s), weggegooid
 Server answered %1$s, will retry	Server antwoordde %1$s, probeert later opnieuw
 No connection, will retry	Geen verbinding, probeert later opnieuw
+Sends your position to your own Dawarich server while you ride.	Stuurt je positie naar je eigen Dawarich-server terwijl je rijdt.

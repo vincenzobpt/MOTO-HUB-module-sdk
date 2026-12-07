@@ -108,3 +108,4 @@ Server refused the API key (%1$s)	서버가 API 키를 거부함 (%1$s)
 Server rejected a batch (%1$s), dropped it	서버가 묶음 하나를 거부함 (%1$s), 버림
 Server answered %1$s, will retry	서버가 %1$s(으)로 응답함, 다시 시도 예정
 No connection, will retry	연결 없음, 다시 시도 예정
+Sends your position to your own Dawarich server while you ride.	주행하는 동안 내 위치를 내 Dawarich 서버로 보냅니다.

@@ -34,7 +34,7 @@ private class TomTomModule(private val host: MotoHubModuleHost) : MotoHubModule 
     // Must agree with motohubModule { } in build.gradle.kts.
     override val manifest = ModuleManifest(
         id = "tomtom",
-        version = "0.1.4",
+        version = "0.1.6",
         contractVersion = 37,
         entryClass = "io.motohub.tomtom.TomTomEntry",
         displayName = "TomTom",

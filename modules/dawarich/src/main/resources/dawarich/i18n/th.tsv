@@ -108,3 +108,4 @@ Server refused the API key (%1$s)	เซิร์ฟเวอร์ปฏิเ�
 Server rejected a batch (%1$s), dropped it	เซิร์ฟเวอร์ปฏิเสธชุดข้อมูล (%1$s) จึงทิ้งไป
 Server answered %1$s, will retry	เซิร์ฟเวอร์ตอบกลับ %1$s จะลองใหม่
 No connection, will retry	ไม่มีการเชื่อมต่อ จะลองใหม่
+Sends your position to your own Dawarich server while you ride.	ส่งตำแหน่งของคุณไปยังเซิร์ฟเวอร์ Dawarich ของคุณเองระหว่างขี่

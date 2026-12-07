@@ -108,3 +108,4 @@ Server refused the API key (%1$s)	Serwer odrzucił klucz API (%1$s)
 Server rejected a batch (%1$s), dropped it	Serwer odrzucił paczkę (%1$s), pominięto ją
 Server answered %1$s, will retry	Serwer odpowiedział %1$s, ponowna próba później
 No connection, will retry	Brak połączenia, ponowna próba później
+Sends your position to your own Dawarich server while you ride.	Wysyła twoją pozycję na twój własny serwer Dawarich podczas jazdy.

@@ -26,3 +26,4 @@ That is a secret token. Use a public one: it starts with pk.	Bu gizli bir token.
 A Mapbox public token starts with pk.	Mapbox genel token'ı pk. ile başlar.
 The token has characters a token cannot have.	Token'da bir token'ın içeremeyeceği karakterler var.
 3D POV map loads	3D POV harita yüklemeleri
+Your own Mapbox token for the 3D POV: Mapbox Standard with terrain, trees, landmarks and light.	3D POV için kendi Mapbox token'ınız: arazi, ağaçlar, simge yapılar ve ışıkla Mapbox Standard.

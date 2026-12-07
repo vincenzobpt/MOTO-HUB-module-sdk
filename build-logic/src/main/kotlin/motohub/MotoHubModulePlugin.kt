@@ -70,6 +70,9 @@ class MotoHubModulePlugin : Plugin<Project> {
             inputs.property("contractVersion", module.contractVersion)
             inputs.property("displayName", module.displayName)
             inputs.property("description", module.description)
+            // The description in every language the module's own catalogue gives it (see ModuleDescriptions.kt).
+            val moduleResources = layout.projectDirectory.dir("src/main/resources").asFile
+            inputs.files(fileTree(moduleResources) { include("*/i18n/*.tsv") })
             outputs.file(output)
             doLast {
                 val id = module.id.get()
@@ -95,7 +98,8 @@ class MotoHubModulePlugin : Plugin<Project> {
                       "contractVersion": ${module.contractVersion.get()},
                       "entryClass": ${json(module.entryClass.get())},
                       "displayName": ${json(module.displayName.get())},
-                      "description": ${json(module.description.get())}
+                      "description": ${json(module.description.get())},
+                      "descriptions": ${localizedDescriptionsJson(moduleResources, module.description.get())}
                     }
                     """.trimIndent() + "\n"
                 )
