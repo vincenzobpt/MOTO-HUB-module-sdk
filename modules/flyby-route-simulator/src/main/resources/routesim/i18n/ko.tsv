@@ -1,0 +1,198 @@
+# Route Simulator, ko-KR: English<TAB>translation, one per line
+Route Simulator	Route Simulator
+Plan a route and ride it virtually, to make a flyby of it	경로를 계획하고 가상으로 달려 플라이바이를 만드세요
+Simulate a ride	주행 시뮬레이션
+Plan a route and generate a ride to make a flyby of	경로를 계획하고 플라이바이용 주행을 생성하세요
+Plan a route on the map, choose when and how it is ridden, and the module rides it virtually: speeds that follow the real limits and the bends, lean, engine speed, stops in traffic. The result is saved in TRIPS, marked as simulated, ready for a flyby.	지도에서 경로를 계획하고 언제, 어떻게 달릴지 고르면 모듈이 가상으로 달립니다. 실제 제한속도와 커브를 따르는 속도, 기울기, 엔진 회전수, 교통 정체로 인한 정차까지 반영합니다. 결과는 주행 기록에 시뮬레이션으로 표시되어 저장되며, 바로 플라이바이로 만들 수 있습니다.
+Right now	지금
+Plan a ride	라이딩 계획
+Choose a ready-made ride, or pick the places yourself	준비된 라이딩을 고르거나 장소를 직접 선택하세요
+Flyby	Flyby
+Saved plans	저장된 계획
+Needs	필요 사항
+Tuned to your rides	내 라이딩에 맞춤
+Learn from my rides	내 라이딩에서 학습
+Make the riding styles follow the way you ride	라이딩 스타일을 내 주행 방식에 맞추세요
+Yes	예
+No	아니요
+An internet connection, to plan the route	경로 계획을 위한 인터넷 연결
+Installed	설치됨
+Not installed	설치되지 않음
+Checking…	확인 중…
+Back	뒤로
+Cancel	취소
+Close	닫기
+Plans	계획
+Bigger map	지도 크게
+Smaller map	지도 작게
+Long-press the map to drop a pin: the first is the start, the last the destination, the ones between are places to pass through.	지도를 길게 눌러 핀을 놓으세요. 첫 번째는 출발지, 마지막은 목적지, 그 사이는 경유지입니다.
+Route	경로
+No places yet. Long-press the map or search below.	아직 장소가 없습니다. 지도를 길게 누르거나 아래에서 검색하세요.
+Start	출발
+Finish	도착
+Clear all	모두 지우기
+Add a place	장소 추가
+Search a place, or paste lat, lon	장소 검색 또는 위도, 경도 붙여넣기
+Searching…	검색 중…
+Nothing found. Try another spelling.	찾을 수 없습니다. 다른 철자로 시도해 보세요.
+Type at least 3 letters.	3글자 이상 입력하세요.
+When	언제
+Date	날짜
+Start time	출발 시간
+yyyy-mm-dd	yyyy-mm-dd
+hh:mm	hh:mm
+Any day is fine, in the past too. Flyby places the sun from it.	어느 날이든 괜찮습니다. 과거 날짜도 됩니다. Flyby가 이 날짜로 태양의 위치를 정합니다.
+Riding style	라이딩 스타일
+Traffic	교통량
+Advanced	고급
+Starts from the style above, with your learned numbers if there are any. Choosing another style puts these back.	위에서 고른 스타일을 기준으로 하며, 학습한 수치가 있으면 그 값을 씁니다. 다른 스타일을 고르면 이 값들이 되돌아갑니다.
+Back to the style's values	스타일 기본값으로 되돌리기
+Generate	생성
+Preview	미리보기
+Generate and open in Flyby	생성하고 Flyby에서 열기
+Flyby is not installed, so the ride cannot be opened there.	Flyby가 설치되지 않아 이 라이딩을 열 수 없습니다.
+Save this plan	이 계획 저장
+Add at least a start and a destination.	출발지와 목적지를 최소 하나씩 추가하세요.
+Planning the route…	경로 계획 중…
+Riding it virtually…	가상으로 달리는 중…
+Saving to TRIPS…	주행 기록에 저장 중…
+Opening Flyby…	Flyby 여는 중…
+No internet connection. The route is planned online, so connect and try again.	인터넷 연결이 없습니다. 경로는 온라인으로 계획되므로 연결한 뒤 다시 시도하세요.
+The routing service is busy. Wait a minute and try again.	경로 서비스가 바쁩니다. 잠시 기다렸다가 다시 시도하세요.
+The routing service needs a key. Set one in the NAV settings.	경로 서비스에 키가 필요합니다. 내비 설정에서 키를 입력하세요.
+The route could not be planned.	경로를 계획할 수 없습니다.
+Open in Flyby	Flyby에서 열기
+Flyby could not be opened. Find the ride in TRIPS.	Flyby를 열 수 없습니다. 주행 기록에서 라이딩을 찾으세요.
+The ride could not be saved.	라이딩을 저장할 수 없습니다.
+Regenerate	다시 생성
+Save to TRIPS	주행 기록에 저장
+Saving…	저장 중…
+Saved to TRIPS	주행 기록에 저장됨
+Drag across a chart to move along the ride.	차트를 가로로 드래그하면 라이딩을 따라 이동합니다.
+Distance	거리
+Duration	소요 시간
+Average	평균
+Top speed	최고 속도
+No data	데이터 없음
+Speed	속도
+Altitude	고도
+Lean	기울기
+Engine	엔진
+Tune the simulated riding styles to the way you ride	시뮬레이션 라이딩 스타일을 내 주행 방식에 맞추세요
+Calibrate	보정
+Style: tuned to your rides	스타일: 내 라이딩에 맞춤
+Generic style	일반 스타일
+Your riding style	내 라이딩 스타일
+Generic style. Nothing has been learned yet.	일반 스타일. 아직 학습한 내용이 없습니다.
+The speed limits of your latest rides are looked up online. Without a connection that part stays generic.	최근 라이딩의 제한속도를 온라인에서 조회합니다. 연결이 없으면 그 부분은 일반 값으로 남습니다.
+Back to generic style	일반 스타일로 되돌리기
+Starting…	시작 중…
+What was learned	학습한 내용
+What is in use	사용 중인 값
+Calm, Normal and Sporty now start from your numbers, each keeping its own character.	여유, 보통, 스포티가 이제 내 수치에서 출발하며, 각자 고유한 성격은 유지합니다.
+Nothing was changed: the riding styles stay as they were.	변경된 것이 없습니다. 라이딩 스타일은 그대로입니다.
+What was learned could not be stored, so the styles stay as they were.	학습한 내용을 저장할 수 없어 스타일은 그대로입니다.
+Back to the generic style.	일반 스타일로 되돌렸습니다.
+The learned style could not be removed.	학습한 스타일을 삭제할 수 없습니다.
+No saved plans yet. Plan a ride and choose Save this plan.	아직 저장된 계획이 없습니다. 라이딩을 계획하고 이 계획 저장을 누르세요.
+Open	열기
+Delete	삭제
+Tap again to delete	한 번 더 누르면 삭제
+Save as route in NAV	내비에 경로로 저장
+Saved among your routes in NAV	내비의 경로에 저장됨
+The route could not be saved in NAV.	내비에 경로를 저장할 수 없습니다.
+Experiences	체험 코스
+Plan by hand	직접 계획
+Loading rides…	라이딩 불러오는 중…
+The ride catalogue is not available right now. You can still plan a ride by hand.	지금은 라이딩 카탈로그를 사용할 수 없습니다. 직접 라이딩을 계획할 수는 있습니다.
+Offline: detours and ride generation are not available.	오프라인: 우회 경로와 라이딩 생성을 사용할 수 없습니다.
+Some detours could not be found. Try again.	일부 우회 경로를 찾지 못했습니다. 다시 시도하세요.
+Try again	다시 시도
+Other ideas	다른 아이디어
+Finding detours…	우회 경로 찾는 중…
+Detours unavailable	우회 경로 사용 불가
+Detours were not added: the map service is slow. You can plan them by hand.	지도 서비스가 느려 우회 경로를 추가하지 않았습니다. 직접 계획할 수 있습니다.
+Filters	필터
+Reset filters	필터 초기화
+Time	시간
+Region	지역
+Detours	우회 경로
+Any	전체
+Doesn't matter	상관없음
+All	전체
+City	도시
+Nature	자연
+Fast roads	빠른 도로
+Bends	커브
+Tarmac	포장도로
+Gravel	비포장도로
+Scenery	경치
+Culture	문화
+Any distance	모든 거리
+Any time	모든 시간
+None	없음
+Not much nature	자연이 적음
+Not much city	도시가 적음
+Not many bends	커브가 적음
+Too many bends	커브가 너무 많음
+Not much gravel	비포장도로가 적음
+Too much gravel	비포장도로가 너무 많음
+Calm	여유
+Normal	보통
+Sporty	스포티
+Below the limits, gentle on the throttle and the brakes	제한속도보다 느리게, 스로틀과 브레이크를 부드럽게
+About the limits, as most riders go	제한속도 정도로, 대부분의 라이더처럼
+Above the limits, harder on the bends	제한속도보다 빠르게, 커브에서 더 과감하게
+Light	적음
+Heavy	많음
+An empty road	텅 빈 도로
+A few slowdowns and stops	약간의 감속과 정차
+Queues, lights, overtakes	정체, 신호등, 추월
+Acceleration	가속
+Braking	제동
+Cornering force	코너링 힘
+Speed against the limit	제한속도 대비 속도
+Maximum lean	최대 기울기
+Maximum engine speed	최대 엔진 회전수
+Shift up at	시프트 업 회전수
+Via %1$s	%1$s 경유
+Pin at %1$s, %2$s	%1$s, %2$s의 핀
+Use %1$s, %2$s	%1$s, %2$s 사용
+The search did not work. Check the connection.	검색이 작동하지 않았습니다. 연결을 확인하세요.
+That route is longer than %1$s km. Shorten it, or split it in two rides.	이 경로는 %1$s km보다 깁니다. 줄이거나 두 번의 라이딩으로 나누세요.
+Something went wrong.	문제가 발생했습니다.
+Something went wrong: %1$s	문제가 발생했습니다: %1$s
+Saved to TRIPS: %1$s	주행 기록에 저장됨: %1$s
+Plan saved: %1$s	계획 저장됨: %1$s
+1 place	장소 1곳
+%1$s places	장소 %1$s곳
+None yet	아직 없음
+1 plan	계획 1개
+%1$s plans	계획 %1$s개
+Tuned to your rides, learned on %1$s	내 라이딩에 맞춤, %1$s에 학습
+Reads your recorded rides, not simulated ones, and works out how you accelerate, brake, corner and lean. It needs at least %1$s rides of %2$s km or more. Nothing is learned unless you ask.	시뮬레이션이 아닌 실제로 기록한 라이딩을 읽고, 가속, 제동, 코너링, 기울기 방식을 분석합니다. %2$s km 이상의 라이딩이 최소 %1$s회 필요합니다. 요청하지 않으면 아무것도 학습하지 않습니다.
+max %1$s m	최고 %1$s m
+%1$s km longer than your maximum	최대치보다 %1$s km 김
+%1$s km shorter than your minimum	최소치보다 %1$s km 짧음
+%1$s longer than your maximum	최대치보다 %1$s 김
+%1$s shorter than your minimum	최소치보다 %1$s 짧음
+Another region	다른 지역
+Not in %1$s	%1$s 제외
++%1$s more	+%1$s개 더
+Up to %1$s	최대 %1$s
+%1$s or more	%1$s 이상
+Idea %1$s	아이디어 %1$s
+Filters · %1$s set	필터 · %1$s개 설정됨
+Planning %1$s…	%1$s 계획 중…
+Ride name: %1$s	라이딩 이름: %1$s
+New plan	새 계획
+No internet connection. Detours and routes need one.	인터넷 연결이 없습니다. 우회 경로와 경로 계획에는 연결이 필요합니다.
+The routing server is busy. Wait a minute and try again.	경로 서버가 바쁩니다. 잠시 기다렸다가 다시 시도하세요.
+This route could not be planned right now.	지금은 이 경로를 계획할 수 없습니다.
+Places worth a detour could not be looked up, so this is the plain route.	들를 만한 장소를 조회할 수 없어 기본 경로로 표시합니다.
+Only part of the road was searched for detours.	도로의 일부 구간에서만 우회 경로를 검색했습니다.
+Nothing worth a detour was found near this road within your limits.	이 도로 근처에서 내 조건에 맞는 들를 만한 곳을 찾지 못했습니다.
+This route is already longer than your limits, so no detours were added.	이 경로는 이미 내 조건보다 길어서 우회 경로를 추가하지 않았습니다.
+The detours would not fit your distance and time limits, so this is the plain route.	우회 경로가 거리와 시간 조건에 맞지 않아 기본 경로로 표시합니다.
+The route with detours could not be planned, so this is the plain route.	우회 경로가 포함된 경로를 계획할 수 없어 기본 경로로 표시합니다.
+Plans a route and rides it virtually, producing a trip the app can play back.	경로를 계획하고 가상으로 달려, 앱에서 재생할 수 있는 주행 기록을 만듭니다.

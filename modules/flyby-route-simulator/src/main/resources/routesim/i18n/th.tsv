@@ -1,0 +1,198 @@
+# Route Simulator, th-TH: English<TAB>translation, one per line
+Route Simulator	Route Simulator
+Plan a route and ride it virtually, to make a flyby of it	วางแผนเส้นทางแล้วขี่แบบจำลอง เพื่อทำ flyby
+Simulate a ride	จำลองการขี่
+Plan a route and generate a ride to make a flyby of	วางแผนเส้นทางและสร้างการขี่เพื่อทำ flyby
+Plan a route on the map, choose when and how it is ridden, and the module rides it virtually: speeds that follow the real limits and the bends, lean, engine speed, stops in traffic. The result is saved in TRIPS, marked as simulated, ready for a flyby.	วางแผนเส้นทางบนแผนที่ เลือกว่าจะขี่เมื่อไรและอย่างไร แล้วโมดูลจะขี่เส้นทางนั้นแบบจำลอง: ความเร็วตามขีดจำกัดจริงและทางโค้ง มุมเอียง รอบเครื่อง และการหยุดเพราะการจราจร ผลลัพธ์จะบันทึกไว้ในทริป โดยทำเครื่องหมายว่าจำลอง พร้อมสำหรับทำ flyby
+Right now	ตอนนี้
+Plan a ride	วางแผนการขี่
+Choose a ready-made ride, or pick the places yourself	เลือกการขี่ที่เตรียมไว้แล้ว หรือเลือกสถานที่เอง
+Flyby	Flyby
+Saved plans	แผนการที่บันทึกไว้
+Needs	สิ่งที่ต้องมี
+Tuned to your rides	ปรับตามการขี่ของคุณแล้ว
+Learn from my rides	เรียนรู้จากการขี่ของฉัน
+Make the riding styles follow the way you ride	ให้สไตล์การขี่เป็นไปตามวิธีขี่ของคุณ
+Yes	ใช่
+No	ไม่
+An internet connection, to plan the route	การเชื่อมต่ออินเทอร์เน็ต สำหรับวางแผนเส้นทาง
+Installed	ติดตั้งแล้ว
+Not installed	ไม่ได้ติดตั้ง
+Checking…	กำลังตรวจสอบ…
+Back	ย้อนกลับ
+Cancel	ยกเลิก
+Close	ปิด
+Plans	แผน
+Bigger map	ขยายแผนที่
+Smaller map	ย่อแผนที่
+Long-press the map to drop a pin: the first is the start, the last the destination, the ones between are places to pass through.	กดแผนที่ค้างไว้เพื่อปักหมุด: หมุดแรกคือจุดเริ่มต้น หมุดสุดท้ายคือจุดหมาย หมุดระหว่างนั้นคือจุดที่จะผ่าน
+Route	เส้นทาง
+No places yet. Long-press the map or search below.	ยังไม่มีสถานที่ กดแผนที่ค้างไว้หรือค้นหาด้านล่าง
+Start	จุดเริ่มต้น
+Finish	จุดหมาย
+Clear all	ล้างทั้งหมด
+Add a place	เพิ่มสถานที่
+Search a place, or paste lat, lon	ค้นหาสถานที่ หรือวาง ละติจูด, ลองจิจูด
+Searching…	กำลังค้นหา…
+Nothing found. Try another spelling.	ไม่พบผลลัพธ์ ลองสะกดแบบอื่น
+Type at least 3 letters.	พิมพ์อย่างน้อย 3 ตัวอักษร
+When	เมื่อไร
+Date	วันที่
+Start time	เวลาออกเดินทาง
+yyyy-mm-dd	yyyy-mm-dd
+hh:mm	hh:mm
+Any day is fine, in the past too. Flyby places the sun from it.	วันไหนก็ได้ รวมถึงวันในอดีต Flyby ใช้วันที่นี้กำหนดตำแหน่งดวงอาทิตย์
+Riding style	สไตล์การขี่
+Traffic	การจราจร
+Advanced	ขั้นสูง
+Starts from the style above, with your learned numbers if there are any. Choosing another style puts these back.	เริ่มจากสไตล์ด้านบน พร้อมค่าที่เรียนรู้มาถ้ามี การเลือกสไตล์อื่นจะคืนค่าเหล่านี้
+Back to the style's values	กลับไปใช้ค่าของสไตล์
+Generate	สร้าง
+Preview	ดูตัวอย่าง
+Generate and open in Flyby	สร้างและเปิดใน Flyby
+Flyby is not installed, so the ride cannot be opened there.	ไม่ได้ติดตั้ง Flyby จึงเปิดการขี่นี้ในนั้นไม่ได้
+Save this plan	บันทึกแผนนี้
+Add at least a start and a destination.	เพิ่มอย่างน้อยจุดเริ่มต้นและจุดหมาย
+Planning the route…	กำลังวางแผนเส้นทาง…
+Riding it virtually…	กำลังขี่แบบจำลอง…
+Saving to TRIPS…	กำลังบันทึกไปที่ทริป…
+Opening Flyby…	กำลังเปิด Flyby…
+No internet connection. The route is planned online, so connect and try again.	ไม่มีการเชื่อมต่ออินเทอร์เน็ต เส้นทางวางแผนแบบออนไลน์ จึงต้องเชื่อมต่อแล้วลองอีกครั้ง
+The routing service is busy. Wait a minute and try again.	บริการวางเส้นทางไม่ว่าง รอสักครู่แล้วลองอีกครั้ง
+The routing service needs a key. Set one in the NAV settings.	บริการวางเส้นทางต้องใช้คีย์ ตั้งค่าได้ในการตั้งค่านำทาง
+The route could not be planned.	วางแผนเส้นทางไม่ได้
+Open in Flyby	เปิดใน Flyby
+Flyby could not be opened. Find the ride in TRIPS.	เปิด Flyby ไม่ได้ ค้นหาการขี่ได้ในทริป
+The ride could not be saved.	บันทึกการขี่ไม่ได้
+Regenerate	สร้างใหม่
+Save to TRIPS	บันทึกไปที่ทริป
+Saving…	กำลังบันทึก…
+Saved to TRIPS	บันทึกไปที่ทริปแล้ว
+Drag across a chart to move along the ride.	ลากไปตามกราฟเพื่อเลื่อนไปตามการขี่
+Distance	ระยะทาง
+Duration	ระยะเวลา
+Average	เฉลี่ย
+Top speed	ความเร็วสูงสุด
+No data	ไม่มีข้อมูล
+Speed	ความเร็ว
+Altitude	ระดับความสูง
+Lean	มุมเอียง
+Engine	รอบเครื่อง
+Tune the simulated riding styles to the way you ride	ปรับสไตล์การขี่จำลองให้ตรงกับวิธีขี่ของคุณ
+Calibrate	ปรับเทียบ
+Style: tuned to your rides	สไตล์: ปรับตามการขี่ของคุณแล้ว
+Generic style	สไตล์ทั่วไป
+Your riding style	สไตล์การขี่ของคุณ
+Generic style. Nothing has been learned yet.	สไตล์ทั่วไป ยังไม่ได้เรียนรู้อะไร
+The speed limits of your latest rides are looked up online. Without a connection that part stays generic.	ขีดจำกัดความเร็วของการขี่ล่าสุดจะค้นหาทางออนไลน์ หากไม่มีการเชื่อมต่อ ส่วนนั้นจะใช้ค่าทั่วไป
+Back to generic style	กลับไปใช้สไตล์ทั่วไป
+Starting…	กำลังเริ่ม…
+What was learned	สิ่งที่เรียนรู้
+What is in use	ค่าที่ใช้อยู่
+Calm, Normal and Sporty now start from your numbers, each keeping its own character.	สบาย ๆ ปกติ และสปอร์ต ตอนนี้เริ่มจากค่าของคุณ โดยแต่ละแบบยังคงลักษณะของตัวเอง
+Nothing was changed: the riding styles stay as they were.	ไม่มีการเปลี่ยนแปลง: สไตล์การขี่ยังคงเหมือนเดิม
+What was learned could not be stored, so the styles stay as they were.	บันทึกสิ่งที่เรียนรู้ไม่ได้ สไตล์จึงยังคงเหมือนเดิม
+Back to the generic style.	กลับไปใช้สไตล์ทั่วไปแล้ว
+The learned style could not be removed.	ลบสไตล์ที่เรียนรู้ไม่ได้
+No saved plans yet. Plan a ride and choose Save this plan.	ยังไม่มีแผนการที่บันทึกไว้ วางแผนการขี่แล้วเลือกบันทึกแผนนี้
+Open	เปิด
+Delete	ลบ
+Tap again to delete	แตะอีกครั้งเพื่อลบ
+Save as route in NAV	บันทึกเป็นเส้นทางในนำทาง
+Saved among your routes in NAV	บันทึกไว้ในเส้นทางของคุณในนำทางแล้ว
+The route could not be saved in NAV.	บันทึกเส้นทางในนำทางไม่ได้
+Experiences	ประสบการณ์
+Plan by hand	วางแผนเอง
+Loading rides…	กำลังโหลดการขี่…
+The ride catalogue is not available right now. You can still plan a ride by hand.	แคตตาล็อกการขี่ยังใช้ไม่ได้ในตอนนี้ คุณยังวางแผนการขี่เองได้
+Offline: detours and ride generation are not available.	ออฟไลน์: ใช้ทางแวะและการสร้างการขี่ไม่ได้
+Some detours could not be found. Try again.	หาทางแวะบางจุดไม่พบ ลองอีกครั้ง
+Try again	ลองอีกครั้ง
+Other ideas	ไอเดียอื่น
+Finding detours…	กำลังหาทางแวะ…
+Detours unavailable	ทางแวะใช้ไม่ได้
+Detours were not added: the map service is slow. You can plan them by hand.	ไม่ได้เพิ่มทางแวะ เพราะบริการแผนที่ช้า คุณวางแผนเองได้
+Filters	ตัวกรอง
+Reset filters	รีเซ็ตตัวกรอง
+Time	เวลา
+Region	ภูมิภาค
+Detours	ทางแวะ
+Any	ทั้งหมด
+Doesn't matter	ไม่สำคัญ
+All	ทั้งหมด
+City	เมือง
+Nature	ธรรมชาติ
+Fast roads	ถนนความเร็วสูง
+Bends	ทางโค้ง
+Tarmac	ถนนลาดยาง
+Gravel	ทางลูกรัง
+Scenery	ทิวทัศน์
+Culture	วัฒนธรรม
+Any distance	ทุกระยะทาง
+Any time	ทุกระยะเวลา
+None	ไม่มี
+Not much nature	ธรรมชาติไม่มาก
+Not much city	เมืองไม่มาก
+Not many bends	ทางโค้งไม่มาก
+Too many bends	ทางโค้งมากเกินไป
+Not much gravel	ทางลูกรังไม่มาก
+Too much gravel	ทางลูกรังมากเกินไป
+Calm	สบาย ๆ
+Normal	ปกติ
+Sporty	สปอร์ต
+Below the limits, gentle on the throttle and the brakes	ต่ำกว่าขีดจำกัด เร่งและเบรกอย่างนุ่มนวล
+About the limits, as most riders go	ราว ๆ ขีดจำกัด แบบที่ไรเดอร์ส่วนใหญ่ขี่
+Above the limits, harder on the bends	สูงกว่าขีดจำกัด เข้าโค้งดุดันกว่า
+Light	น้อย
+Heavy	หนาแน่น
+An empty road	ถนนโล่ง
+A few slowdowns and stops	ชะลอและหยุดบ้างเล็กน้อย
+Queues, lights, overtakes	รถติด ไฟแดง แซง
+Acceleration	การเร่ง
+Braking	การเบรก
+Cornering force	แรงเข้าโค้ง
+Speed against the limit	ความเร็วเทียบกับขีดจำกัด
+Maximum lean	มุมเอียงสูงสุด
+Maximum engine speed	รอบเครื่องสูงสุด
+Shift up at	เปลี่ยนเกียร์ขึ้นที่
+Via %1$s	ผ่าน %1$s
+Pin at %1$s, %2$s	หมุดที่ %1$s, %2$s
+Use %1$s, %2$s	ใช้ %1$s, %2$s
+The search did not work. Check the connection.	การค้นหาไม่สำเร็จ ตรวจสอบการเชื่อมต่อ
+That route is longer than %1$s km. Shorten it, or split it in two rides.	เส้นทางนี้ยาวกว่า %1$s km ให้ย่อลง หรือแบ่งเป็นสองการขี่
+Something went wrong.	เกิดข้อผิดพลาด
+Something went wrong: %1$s	เกิดข้อผิดพลาด: %1$s
+Saved to TRIPS: %1$s	บันทึกไปที่ทริปแล้ว: %1$s
+Plan saved: %1$s	บันทึกแผนแล้ว: %1$s
+1 place	1 สถานที่
+%1$s places	%1$s สถานที่
+None yet	ยังไม่มี
+1 plan	1 แผน
+%1$s plans	%1$s แผน
+Tuned to your rides, learned on %1$s	ปรับตามการขี่ของคุณแล้ว เรียนรู้เมื่อ %1$s
+Reads your recorded rides, not simulated ones, and works out how you accelerate, brake, corner and lean. It needs at least %1$s rides of %2$s km or more. Nothing is learned unless you ask.	อ่านการขี่ที่คุณบันทึกไว้จริง ไม่ใช่การขี่จำลอง แล้ววิเคราะห์ว่าคุณเร่ง เบรก เข้าโค้ง และเอียงรถอย่างไร ต้องมีการขี่อย่างน้อย %1$s ครั้ง ครั้งละ %2$s km ขึ้นไป จะไม่เรียนรู้อะไรเลยจนกว่าคุณจะสั่ง
+max %1$s m	สูงสุด %1$s m
+%1$s km longer than your maximum	ยาวกว่าค่าสูงสุดของคุณ %1$s km
+%1$s km shorter than your minimum	สั้นกว่าค่าต่ำสุดของคุณ %1$s km
+%1$s longer than your maximum	ยาวกว่าค่าสูงสุดของคุณ %1$s
+%1$s shorter than your minimum	สั้นกว่าค่าต่ำสุดของคุณ %1$s
+Another region	ภูมิภาคอื่น
+Not in %1$s	ไม่อยู่ใน %1$s
++%1$s more	+%1$s รายการ
+Up to %1$s	ไม่เกิน %1$s
+%1$s or more	%1$s ขึ้นไป
+Idea %1$s	ไอเดีย %1$s
+Filters · %1$s set	ตัวกรอง · ตั้งไว้ %1$s รายการ
+Planning %1$s…	กำลังวางแผน %1$s…
+Ride name: %1$s	ชื่อการขี่: %1$s
+New plan	แผนใหม่
+No internet connection. Detours and routes need one.	ไม่มีการเชื่อมต่ออินเทอร์เน็ต ทางแวะและเส้นทางต้องใช้การเชื่อมต่อ
+The routing server is busy. Wait a minute and try again.	เซิร์ฟเวอร์วางเส้นทางไม่ว่าง รอสักครู่แล้วลองอีกครั้ง
+This route could not be planned right now.	วางแผนเส้นทางนี้ไม่ได้ในตอนนี้
+Places worth a detour could not be looked up, so this is the plain route.	ค้นหาสถานที่ที่น่าแวะไม่ได้ จึงแสดงเส้นทางปกติ
+Only part of the road was searched for detours.	ค้นหาทางแวะได้เพียงบางส่วนของถนน
+Nothing worth a detour was found near this road within your limits.	ไม่พบสถานที่น่าแวะใกล้ถนนนี้ภายในขีดจำกัดของคุณ
+This route is already longer than your limits, so no detours were added.	เส้นทางนี้ยาวเกินขีดจำกัดของคุณอยู่แล้ว จึงไม่ได้เพิ่มทางแวะ
+The detours would not fit your distance and time limits, so this is the plain route.	ทางแวะไม่พอดีกับขีดจำกัดระยะทางและเวลาของคุณ จึงแสดงเส้นทางปกติ
+The route with detours could not be planned, so this is the plain route.	วางแผนเส้นทางพร้อมทางแวะไม่ได้ จึงแสดงเส้นทางปกติ
+Plans a route and rides it virtually, producing a trip the app can play back.	วางแผนเส้นทางแล้วขี่แบบจำลอง ได้ทริปที่แอปเล่นย้อนดูได้

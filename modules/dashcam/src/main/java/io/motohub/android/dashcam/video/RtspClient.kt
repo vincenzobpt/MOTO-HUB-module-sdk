@@ -8,6 +8,7 @@ import io.motohub.android.dashcam.net.Authenticator
 import io.motohub.android.dashcam.net.CameraHttp
 import io.motohub.android.dashcam.net.Credentials
 import io.motohub.android.dashcam.net.LoginRequired
+import io.motohub.android.dashcam.ui.tr
 import java.io.BufferedInputStream
 import java.io.Closeable
 import java.io.EOFException
@@ -136,11 +137,11 @@ class RtspClient(
 
     /** Connects, describes, sets up the video track and starts it playing. */
     fun start(): VideoTrack {
-        val track = describe() ?: throw IOException("The camera's stream has no H.264 or H.265 video.")
+        val track = describe() ?: throw IOException(tr("The camera's stream has no H.264 or H.265 video."))
         videoPayloadType = track.payloadType
         var setup = request("SETUP", track.control, "Transport: RTP/AVP/TCP;unicast;interleaved=0-1\r\n")
         if (setup.code != 200) {
-            setup = setupUdp(track.control, setup.code) ?: throw IOException("The camera refused SETUP (${setup.code}).")
+            setup = setupUdp(track.control, setup.code) ?: throw IOException(tr("The camera refused %1\$s (%2\$s).", "SETUP", setup.code))
         }
         transport = setup.headers["transport"].orEmpty()
         if (rtpSocket == null) Regex("interleaved=(\\d+)").find(transport)?.groupValues?.get(1)?.toIntOrNull()?.let { videoChannel = it }
@@ -150,7 +151,7 @@ class RtspClient(
                 ?.substringAfter('=')?.toLongOrNull()?.let { keepAliveMs = (it * 1000 / 2).coerceAtLeast(10_000) }
         }
         val play = request("PLAY", baseUrl, "Session: $session\r\nRange: npt=0.000-\r\n")
-        if (play.code != 200) throw IOException("The camera refused PLAY (${play.code}).")
+        if (play.code != 200) throw IOException(tr("The camera refused %1\$s (%2\$s).", "PLAY", play.code))
         return track
     }
 
@@ -171,7 +172,7 @@ class RtspClient(
         request("OPTIONS", url, "")
         val describe = request("DESCRIBE", url, "Accept: application/sdp\r\n")
         if (describe.code == 401) throw LoginRequired(rejected = credentials != null)
-        if (describe.code != 200) throw IOException("The camera refused DESCRIBE (${describe.code}).")
+        if (describe.code != 200) throw IOException(tr("The camera refused %1\$s (%2\$s).", "DESCRIBE", describe.code))
         baseUrl = describe.headers["content-base"] ?: url
         val track = parseSdpVideo(describe.body, baseUrl) { Base64.decode(it, Base64.DEFAULT) }
         if (track == null) {
@@ -209,12 +210,12 @@ class RtspClient(
             } catch (_: IOException) {
                 rtp.close()
                 rtcp.close()
-                throw IOException("The camera refused SETUP over TCP ($tcpCode), then closed the connection asking for UDP.")
+                throw IOException(tr("The camera refused SETUP over TCP (%1\$s), then closed the connection asking for UDP.", tcpCode))
             }
             if (answer.code != 200) {
                 rtp.close()
                 rtcp.close()
-                throw IOException("The camera refused SETUP over TCP ($tcpCode) and over UDP (${answer.code}).")
+                throw IOException(tr("The camera refused SETUP over TCP (%1\$s) and over UDP (%2\$s).", tcpCode, answer.code))
             }
             rtpSocket = rtp
             rtcpSocket = rtcp
@@ -240,12 +241,12 @@ class RtspClient(
                 lastKeepAlive = now
             }
             val first = input.read()
-            if (first < 0) throw EOFException("The camera closed the video connection.")
+            if (first < 0) throw EOFException(tr("The camera closed the video connection."))
             when (first) {
                 '$'.code -> {
                     val channel = input.read()
                     val length = (input.read() shl 8) or input.read()
-                    if (length < 0) throw EOFException("The camera closed the video connection.")
+                    if (length < 0) throw EOFException(tr("The camera closed the video connection."))
                     readFully(buffer, length)
                     onPacket(channel, length)
                     if (channel == videoChannel) {
@@ -287,7 +288,7 @@ class RtspClient(
                 packet.setLength(buffer.size)
                 socket.receive(packet)
             } catch (_: SocketTimeoutException) {
-                if (System.currentTimeMillis() - lastData > UDP_SILENCE_MS) throw EOFException("The camera stopped sending video over UDP.")
+                if (System.currentTimeMillis() - lastData > UDP_SILENCE_MS) throw EOFException(tr("The camera stopped sending video over UDP."))
                 continue
             }
             // Only the camera's own datagrams: anything else on the port is not this stream.
@@ -325,7 +326,7 @@ class RtspClient(
         send(method, target, extra)
         while (true) {
             val first = input.read()
-            if (first < 0) throw EOFException("The camera closed the connection during $method.")
+            if (first < 0) throw EOFException(tr("The camera closed the connection during %1\$s.", method))
             if (first == '$'.code) {
                 input.read()
                 val length = (input.read() shl 8) or input.read()
@@ -359,7 +360,7 @@ class RtspClient(
         var off = 0
         while (off < length) {
             val r = input.read(buffer, off, length - off)
-            if (r < 0) throw EOFException("The camera closed the video connection.")
+            if (r < 0) throw EOFException(tr("The camera closed the video connection."))
             off += r
         }
     }

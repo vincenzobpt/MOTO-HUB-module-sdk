@@ -99,7 +99,7 @@ internal fun LivePage(controller: DashcamController, open: (Page) -> Unit, back:
             Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 DcIcon(Ico.CAMERA, Dc.faint, 40.dp)
                 Text(
-                    if (!state.connected) state.message.ifEmpty { "Connecting to the camera…" } else live.status.ifEmpty { "Opening the video…" },
+                    if (!state.connected) state.message.ifEmpty { tr("Connecting to the camera…") } else live.status.ifEmpty { tr("Opening the video…") },
                     color = Dc.dim, fontSize = 16.sp
                 )
                 ReportCard(controller, ReportOrigin.LIVE, Modifier.widthIn(max = 440.dp).padding(top = 8.dp))
@@ -117,17 +117,17 @@ internal fun LivePage(controller: DashcamController, open: (Page) -> Unit, back:
                     GlassIconButton(Ico.BACK, Dc.text, Dc.glass, back)
                     Column(Modifier.weight(1f)) {
                         val name = state.identity?.let { listOf(it.maker, it.model).filter(String::isNotBlank).joinToString(" ") }.orEmpty()
-                        Text(name.ifEmpty { "Dashcam" }, color = Dc.text, fontSize = 21.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                        Text(if (live.fps > 0) "Live · ${live.fps} fps" else "Live", color = Color(0xFFB8C3CE), fontSize = 13.sp)
+                        Text(name.ifEmpty { tr("Dashcam") }, color = Dc.text, fontSize = 21.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        Text(if (live.fps > 0) tr("Live · %1\$s fps", live.fps) else tr("Live"), color = Color(0xFFB8C3CE), fontSize = 13.sp)
                     }
                     val s = state.status
                     // A stream-only camera says nothing about recording, battery or card.
                     if (controller.controllable) {
-                        if (s?.recording == true) Pill("Recording", Dc.rec, Color(0x33FF5252), Dc.rec)
-                        else Pill("Recording paused while you watch", Dc.warn, Dc.warnSoft, null)
+                        if (s?.recording == true) Pill(tr("Recording"), Dc.rec, Color(0x33FF5252), Dc.rec)
+                        else Pill(tr("Recording paused while you watch"), Dc.warn, Dc.warnSoft, null)
                     }
                     s?.batteryPercent?.let { Pill("$it%", Dc.text, Color(0x1AFFFFFF), if (it < 20) Dc.rec else Dc.ok) }
-                    if (s?.cardReady == false) Pill("No SD card", Dc.dangerText, Color(0x33E5484D), null)
+                    if (s?.cardReady == false) Pill(tr("No SD card"), Dc.dangerText, Color(0x33E5484D), null)
                     else s?.cardFreeMb?.let { Pill(formatMb(it), Dc.text, Color(0x1AFFFFFF), Dc.accent) }
                 }
                 Spacer(Modifier.weight(1f))
@@ -137,18 +137,18 @@ internal fun LivePage(controller: DashcamController, open: (Page) -> Unit, back:
                     verticalAlignment = Alignment.Bottom,
                     horizontalArrangement = Arrangement.spacedBy(36.dp, Alignment.CenterHorizontally)
                 ) {
-                    RoundButton("Files", { touch(); open(Page.Files(local = false)) }) { DcIcon(Ico.VIDEO, Dc.text, 26.dp) }
+                    RoundButton(tr("Files"), { touch(); open(Page.Files(local = false)) }) { DcIcon(Ico.VIDEO, Dc.text, 26.dp) }
                     val recording = state.status?.recording == true
-                    RoundButton(if (recording) "Stop rec" else "Record", {
+                    RoundButton(if (recording) tr("Stop rec") else tr("Record"), {
                         touch()
-                        controller.run(if (recording) "Recording stopped" else "Recording started", { p, h -> p.setRecording(h, !recording) }) { controller.refreshStatus() }
+                        controller.run(if (recording) tr("Recording stopped") else tr("Recording started"), { p, h -> p.setRecording(h, !recording) }) { controller.refreshStatus() }
                     }) {
                         if (recording) Box(Modifier.size(20.dp).clip(RoundedCornerShape(4.dp)).background(Dc.rec))
                         else Box(Modifier.size(22.dp).clip(CircleShape).border(3.dp, Dc.rec, CircleShape))
                     }
-                    Shutter { touch(); controller.run("Photo taken", { p, h -> p.snapshot(h) }) }
-                    RoundButton("Settings", { touch(); open(Page.Settings) }) { DcIcon(Ico.SLIDERS, Dc.text, 26.dp) }
-                    RoundButton("Lock clip", { touch(); controller.run("Clip locked", { p, h -> p.lockClip(h) }) }) { DcIcon(Ico.LOCK, Dc.text, 26.dp) }
+                    Shutter { touch(); controller.run(tr("Photo taken"), { p, h -> p.snapshot(h) }) }
+                    RoundButton(tr("Settings"), { touch(); open(Page.Settings) }) { DcIcon(Ico.SLIDERS, Dc.text, 26.dp) }
+                    RoundButton(tr("Lock clip"), { touch(); controller.run(tr("Clip locked"), { p, h -> p.lockClip(h) }) }) { DcIcon(Ico.LOCK, Dc.text, 26.dp) }
                 }
             }
         } else {
@@ -158,7 +158,7 @@ internal fun LivePage(controller: DashcamController, open: (Page) -> Unit, back:
                     verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     Box(Modifier.size(8.dp).clip(CircleShape).background(if (live.playing) Dc.accent else Dc.faint))
-                    Text("LIVE", color = Dc.text, fontSize = 15.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.sp)
+                    Text(tr("LIVE"), color = Dc.text, fontSize = 15.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.sp)
                 }
                 Box(
                     Modifier.align(Alignment.BottomEnd).height(30.dp).clip(RoundedCornerShape(15.dp)).background(Color(0x8C060A0E)).padding(horizontal = 12.dp),
@@ -181,7 +181,7 @@ private fun Shutter(onClick: () -> Unit) {
                 .pointerInput(Unit) { detectTapGestures { onClick() } },
             contentAlignment = Alignment.Center
         ) { Box(Modifier.size(60.dp).clip(CircleShape).background(Dc.text)) }
-        Text("Photo", color = Dc.text, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+        Text(tr("Photo"), color = Dc.text, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
     }
 }
 

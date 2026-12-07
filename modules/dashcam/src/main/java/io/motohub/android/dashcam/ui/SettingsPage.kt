@@ -64,7 +64,7 @@ internal fun SettingsPage(controller: DashcamController, back: () -> Unit) {
         }
     }
     val change: (CameraSetting, Int) -> Unit = { setting, option ->
-        controller.run("${setting.label}: ${setting.options[option]}", { p, h -> p.changeSetting(h, setting, option) }) { reload++ }
+        controller.run("${tr(setting.label)}: ${tr(setting.options[option])}", { p, h -> p.changeSetting(h, setting, option) }) { reload++ }
     }
 
     Box(Modifier.fillMaxSize()) {
@@ -72,16 +72,16 @@ internal fun SettingsPage(controller: DashcamController, back: () -> Unit) {
             Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
             verticalArrangement = Arrangement.spacedBy(18.dp)
         ) {
-            PageHeader("Camera settings", back) {}
+            PageHeader(tr("Camera settings"), back) {}
             val list = settings
             when {
-                list == null -> Text("Asking the camera…", color = Dc.dim, fontSize = 15.sp, modifier = Modifier.padding(4.dp))
-                list.isEmpty() -> Text("The camera did not list any settings.", color = Dc.dim, fontSize = 15.sp, modifier = Modifier.padding(4.dp))
+                list == null -> Text(tr("Asking the camera…"), color = Dc.dim, fontSize = 15.sp, modifier = Modifier.padding(4.dp))
+                list.isEmpty() -> Text(tr("The camera did not list any settings."), color = Dc.dim, fontSize = 15.sp, modifier = Modifier.padding(4.dp))
                 else -> for (group in listOf("Recording", "Picture and sound", "Camera")) {
                     val inGroup = list.filter { groupOf(it.key) == group }
                     if (inGroup.isEmpty()) continue
                     Column {
-                        SectionTitle(group)
+                        SectionTitle(tr(group))
                         Card {
                             inGroup.forEachIndexed { index, setting ->
                                 if (index > 0) Hairline()
@@ -91,24 +91,24 @@ internal fun SettingsPage(controller: DashcamController, back: () -> Unit) {
                                         val on = setting.current == onIndex
                                         Row(Modifier.fillMaxWidth().heightIn(min = 60.dp).padding(horizontal = 16.dp),
                                             verticalAlignment = Alignment.CenterVertically) {
-                                            Text(setting.label, color = Dc.text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
+                                            Text(tr(setting.label), color = Dc.text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
                                             DcSwitch(on) { change(setting, if (on) 1 - onIndex else onIndex) }
                                         }
                                     }
                                     setting.options.size <= 4 -> Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                                        Text(setting.label, color = Dc.text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
+                                        Text(tr(setting.label), color = Dc.text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
                                         if (setting.key == "encodec") {
-                                            Text("H.265 writes about half as much to the card. The picture comes back a few seconds after a change.",
+                                            Text(tr("H.265 writes about half as much to the card. The picture comes back a few seconds after a change."),
                                                 color = Dc.dim, fontSize = 13.sp, lineHeight = 18.sp)
                                         }
-                                        Segmented(setting.options, setting.current) { change(setting, it) }
+                                        Segmented(setting.options.map { tr(it) }, setting.current) { change(setting, it) }
                                     }
                                     else -> Column {
                                         val open = expanded == setting.key
                                         Row(Modifier.fillMaxWidth().height(60.dp).clickable { expanded = if (open) null else setting.key }.padding(horizontal = 16.dp),
                                             verticalAlignment = Alignment.CenterVertically) {
-                                            Text(setting.label, color = Dc.text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
-                                            Text(setting.options.getOrNull(setting.current) ?: "", color = Dc.dim, fontSize = 15.sp, modifier = Modifier.padding(end = 8.dp))
+                                            Text(tr(setting.label), color = Dc.text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
+                                            Text(setting.options.getOrNull(setting.current)?.let { tr(it) } ?: "", color = Dc.dim, fontSize = 15.sp, modifier = Modifier.padding(end = 8.dp))
                                             DcIcon(Ico.CHEVRON, Dc.faint, 18.dp)
                                         }
                                         if (open) {
@@ -116,7 +116,7 @@ internal fun SettingsPage(controller: DashcamController, back: () -> Unit) {
                                                 Row(Modifier.fillMaxWidth().height(52.dp).clickable { expanded = null; if (i != setting.current) change(setting, i) }
                                                     .background(if (i == setting.current) Dc.accentSoft else Dc.surface).padding(horizontal = 28.dp),
                                                     verticalAlignment = Alignment.CenterVertically) {
-                                                    Text(option, color = if (i == setting.current) Dc.accent else Dc.text2, fontSize = 15.sp,
+                                                    Text(tr(option), color = if (i == setting.current) Dc.accent else Dc.text2, fontSize = 15.sp,
                                                         fontWeight = if (i == setting.current) FontWeight.Bold else FontWeight.Normal, modifier = Modifier.weight(1f))
                                                     if (i == setting.current) DcIcon(Ico.CHECK, Dc.accent, 18.dp)
                                                 }
@@ -130,25 +130,25 @@ internal fun SettingsPage(controller: DashcamController, back: () -> Unit) {
                 }
             }
             Column {
-                SectionTitle("The card")
+                SectionTitle(tr("The card"))
                 Card {
                     Row(Modifier.fillMaxWidth().height(60.dp).clickable { confirmFormat = true }.padding(horizontal = 16.dp),
                         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                         DcIcon(Ico.CARD, Dc.dangerText, 20.dp)
-                        Text("Format the SD card", color = Dc.dangerText, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
+                        Text(tr("Format the SD card"), color = Dc.dangerText, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
                     }
                 }
             }
         }
         if (confirmFormat) {
             ConfirmDialog(
-                "Format the SD card?",
-                "Every video and photo on the camera is erased. Files saved on this phone are kept.",
-                "Erase everything",
+                tr("Format the SD card?"),
+                tr("Every video and photo on the camera is erased. Files saved on this phone are kept."),
+                tr("Erase everything"),
                 onCancel = { confirmFormat = false }
             ) {
                 confirmFormat = false
-                controller.run("Card formatted", { p, h -> p.formatCard(h) }) { controller.refreshStatus() }
+                controller.run(tr("Card formatted"), { p, h -> p.formatCard(h) }) { controller.refreshStatus() }
             }
         }
     }

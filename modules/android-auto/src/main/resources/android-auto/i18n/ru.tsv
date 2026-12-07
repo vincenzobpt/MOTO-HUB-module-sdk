@@ -1,0 +1,62 @@
+# Android Auto module, ru-RU: English<TAB>translation, one per line
+What this module does, and whether it can run right now	Что делает этот модуль и может ли он работать прямо сейчас
+Technical details	Технические подробности
+For diagnosing a session that will not start	Для диагностики сессии, которая не запускается
+External head unit	Внешнее головное устройство
+Project MOTO-HUB onto a Carpuride-style display over wireless Android Auto	Проецировать MOTO-HUB на дисплей вроде Carpuride через беспроводной Android Auto
+Connects MOTO-HUB to an external head unit (Carpuride, Chigee or similar) over wireless Android Auto: it pairs over Bluetooth, takes the head unit's Wi-Fi credentials, joins that network and runs the Android Auto handshake. Pair the head unit in Android's Bluetooth settings first, then pick it below.	Подключает MOTO-HUB к внешнему головному устройству (Carpuride, Chigee или аналогичному) через беспроводной Android Auto: сопрягается по Bluetooth, получает данные Wi-Fi головного устройства, подключается к этой сети и выполняет рукопожатие Android Auto. Сначала выполните сопряжение головного устройства в настройках Bluetooth Android, затем выберите его ниже.
+Accept the Wi-Fi prompt when it appears. If you use an always-on VPN, turn it off first — it blocks the connection to the head unit's network.	Примите запрос Wi-Fi, когда он появится. Если вы используете постоянный VPN, сначала отключите его: он блокирует подключение к сети головного устройства.
+PAIRED DEVICES	СОПРЯЖЁННЫЕ УСТРОЙСТВА
+No paired devices — pair the head unit in Android settings first	Нет сопряжённых устройств — сначала выполните сопряжение головного устройства в настройках Android
+A run is still in progress. Stop it first, then try again.	Подключение ещё выполняется. Сначала остановите его, затем повторите попытку.
+RESULT	РЕЗУЛЬТАТ
+Note	Примечание
+Status	Состояние
+Running… it reconnects by itself if the link drops	Выполняется… при обрыве связи подключится заново само
+Stop	Стоп
+End the run and stop reconnecting	Завершить подключение и больше не переподключаться
+Result	Результат
+Log	Журнал
+The full log is also saved to diagnostics — send a report from Settings after a run.	Полный журнал также сохраняется в диагностике — после подключения отправьте отчёт из Настроек.
+IDENTITY	ИДЕНТИФИКАЦИЯ
+Certificate	Сертификат
+bundled	включён
+This module runs Google's Android Auto on the motorcycle's screen: its maps, its music, its messages, drawn by Android Auto itself and sent to the dashboard. Start it from RIDE once the motorcycle is connected.	Этот модуль запускает Android Auto от Google на экране мотоцикла: его карты, музыку, сообщения, нарисованные самим Android Auto и отправленные на приборную панель. Запустите его на вкладке ПОЕЗДКА, когда мотоцикл подключён.
+It is not part of MOTO-HUB. It was downloaded, checked against the signing key, and loaded - and removing it takes Android Auto out of the app entirely.	Он не входит в состав MOTO-HUB. Он был скачан, проверен ключом подписи и загружен — если удалить его, Android Auto полностью исчезнет из приложения.
+RIGHT NOW	СЕЙЧАС
+Google's Android Auto app	Приложение Android Auto от Google
+installed, version %1$s	установлено, версия %1$s
+not seen yet	пока не обнаружено
+Has connected since MOTO-HUB started	Подключался с момента запуска MOTO-HUB
+yes	да
+not yet	пока нет
+Ports, identity, and where this module keeps its files	Порты, идентификация и где этот модуль хранит свои файлы
+Show MOTO-HUB on a Carpuride, Chigee or similar display	Показывать MOTO-HUB на дисплее Carpuride, Chigee или аналогичном
+Nothing here can be changed, and nothing here needs to be. It is what to quote in a support report when a session will not start.	Здесь ничего нельзя изменить, и это не нужно. Это то, что нужно указать в отчёте для поддержки, когда сессия не запускается.
+LOCAL SOCKETS	ЛОКАЛЬНЫЕ СОКЕТЫ
+Both are fixed and local to this phone. Only one session can hold them, which is why starting a second one stops the first instead of failing to bind.	Оба фиксированы и локальны для этого телефона. Занимать их может только одна сессия, поэтому запуск второй останавливает первую, а не завершается ошибкой привязки.
+Receiver	Приёмник
+Head unit server	Сервер головного устройства
+THIS MODULE	ЭТОТ МОДУЛЬ
+Head unit identity	Идентификация головного устройства
+carried by this module	содержится в этом модуле
+missing	отсутствует
+Files	Файлы
+Ride Dashboard on the head unit	Ride Dashboard на головном устройстве
+Android Auto %1$s may not support wireless projection…	Android Auto %1$s может не поддерживать беспроводную проекцию…
+Asking Android Auto to project…	Запрашиваем проекцию у Android Auto…
+Android Auto is starting up…	Android Auto запускается…
+Asking Android Auto to start (%1$s/%2$s)…	Просим Android Auto запуститься (%1$s/%2$s)…
+Waiting for Android Auto to answer (%1$s/%2$s)…	Ждём ответа Android Auto (%1$s/%2$s)…
+Confirm the bike in Android Auto…	Подтвердите мотоцикл в Android Auto…
+Start "head unit server"	Запустить «head unit server»
+Enable "Add new cars to Android Auto"	Включить «Add new cars to Android Auto»
+the three-dot menu at the top right of Android Auto's own settings	меню из трёх точек в правом верхнем углу настроек самого Android Auto
+Android Auto, then Developer settings	Android Auto, затем «Developer settings»
+Unlock Android Auto's developer options first: open its settings, scroll to the bottom and tap "Version" ten times.	Сначала разблокируйте параметры разработчика Android Auto: откройте его настройки, прокрутите вниз и нажмите «Версия» десять раз.
+Runs Android Auto on the motorcycle's screen.	Запускает Android Auto на экране мотоцикла.
+Google Android Auto never connected to MOTO-HUB. Newer Android Auto releases removed the way apps ask it to project, so start it from Android Auto itself. Open the Android Auto app's settings, scroll to the bottom and tap "Version" ten times to unlock its developer options. Then, on that same settings screen, open the three-dot menu at the top right and choose "Start head unit server" - the menu is on Android Auto's normal settings screen, not inside Developer settings. Leave MOTO-HUB running: it connects on its own within a couple of seconds, and you can leave the server running for next time.	Google Android Auto так и не подключился к MOTO-HUB. В новых версиях Android Auto убран способ, которым приложения просят его начать проекцию, поэтому запускайте её из самого Android Auto. Откройте настройки приложения Android Auto, прокрутите вниз и нажмите «Версия» десять раз, чтобы разблокировать параметры разработчика. Затем на том же экране настроек откройте меню из трёх точек в правом верхнем углу и выберите «Start head unit server». Это меню находится на обычном экране настроек Android Auto, а не в «Developer settings». Не закрывайте MOTO-HUB: он подключится сам в течение пары секунд, а сервер можно оставить запущенным на следующий раз.
+Google Android Auto took MOTO-HUB's request and then ignored it. That is what it does with a head unit it has not been told to trust. Open the Android Auto app's settings, scroll to the bottom and tap "Version" ten times to unlock its developer options, open Developer settings and turn on "Add new cars to Android Auto" (older builds call it "Unknown sources"), then start Android Auto from MOTO-HUB again. If it still does nothing, go back to the Android Auto settings screen and use the three-dot menu at the top right: "Start head unit server".	Google Android Auto принял запрос MOTO-HUB, а затем проигнорировал его. Так он поступает с головным устройством, которому ему не разрешили доверять. Откройте настройки приложения Android Auto, прокрутите вниз и нажмите «Версия» десять раз, чтобы разблокировать параметры разработчика, откройте «Developer settings» и включите «Add new cars to Android Auto» (в старых версиях это называется «Unknown sources»), затем снова запустите Android Auto из MOTO-HUB. Если по-прежнему ничего не происходит, вернитесь на экран настроек Android Auto и откройте меню из трёх точек в правом верхнем углу: «Start head unit server».
+Google Android Auto took MOTO-HUB's request and then ignored it, which is all this release does with it: Android Auto 17.3 and newer removed the way an app can ask it to project. Start it from Android Auto instead. Open the Android Auto app's settings, scroll to the bottom and tap "Version" ten times to unlock its developer options, then open the three-dot menu at the top right of that same settings screen and choose "Start head unit server". Leave MOTO-HUB running: it connects on its own within a couple of seconds. While you are in there, "Add new cars to Android Auto" in Developer settings should be on too.	Google Android Auto принял запрос MOTO-HUB, а затем проигнорировал его, и больше эта версия с ним ничего не делает: в Android Auto 17.3 и новее убран способ, которым приложение может попросить его начать проекцию. Поэтому запустите её из Android Auto. Откройте настройки приложения Android Auto, прокрутите вниз и нажмите «Версия» десять раз, чтобы разблокировать параметры разработчика, затем откройте меню из трёх точек в правом верхнем углу того же экрана настроек и выберите «Start head unit server». Не закрывайте MOTO-HUB: он подключится сам в течение пары секунд. Заодно проверьте, что «Add new cars to Android Auto» в «Developer settings» тоже включено.
+Android Auto connected but never sent the picture: its head unit server is stuck. Open the Android Auto app's settings, open the three-dot menu at the top right and choose "Stop head unit server", then "Start head unit server" again. If it still shows nothing, force-stop Android Auto (phone Settings, Apps, Android Auto, Force stop) and start the head unit server once more. Keep the phone unlocked and accept anything Android Auto asks on the phone. Leave MOTO-HUB running: it reconnects on its own.	Android Auto подключился, но так и не передал изображение: его head unit server завис. Откройте настройки приложения Android Auto, откройте меню из трёх точек в правом верхнем углу и выберите «Stop head unit server», затем снова «Start head unit server». Если изображения всё равно нет, принудительно остановите Android Auto (на телефоне: Настройки, Приложения, Android Auto, Остановить) и ещё раз запустите head unit server. Держите телефон разблокированным и принимайте всё, что Android Auto запрашивает на телефоне. Не закрывайте MOTO-HUB: он переподключится сам.
+Android Auto connected without delivering video. The session was closed; start Android Auto again.	Android Auto подключился, но не передал видео. Сеанс закрыт; запустите Android Auto снова.

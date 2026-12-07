@@ -1,0 +1,264 @@
+# Dashcam, ru-RU: English<TAB>translation, one per line
+The phone is connected to the motorcycle. Disconnect from it first: the phone has one Wi-Fi connection, and joining the camera would take it from the bike.	Телефон подключён к мотоциклу. Сначала отключите его: у телефона только одно подключение Wi-Fi, и подключение к камере отняло бы его у мотоцикла.
+Enter the camera's Wi-Fi name first.	Сначала введите имя Wi-Fi камеры.
+Joining "%1$s"…	Подключение к «%1$s»…
+The phone could not join "%1$s".	Телефону не удалось подключиться к «%1$s».
+Looking for the camera…	Поиск камеры…
+Studying the camera…	Изучение камеры…
+The phone joined "%1$s" but did not recognise the camera on it. It may run a firmware this module does not speak yet.	Телефон подключился к «%1$s», но не распознал там камеру. Возможно, у неё прошивка, которую этот модуль пока не понимает.
+Find the camera on the network first.	Сначала найдите камеру в сети.
+Looking for the camera at %1$s…	Поиск камеры по адресу %1$s…
+The camera did not answer at %1$s.	Камера не ответила по адресу %1$s.
+The camera is not answering.	Камера не отвечает.
+The camera's Wi-Fi went away. Is the camera still on?	Wi-Fi камеры пропал. Камера всё ещё включена?
+Not connected to the camera.	Нет подключения к камере.
+Checking %1$s…	Проверка %1$s…
+%1$s is this phone's own address. The camera has another one on the same network: on a camera's own Wi-Fi it is usually %2$s.	%1$s — это собственный адрес этого телефона. У камеры другой адрес в той же сети: в собственной Wi-Fi камеры это обычно %2$s.
+Nothing at %1$s shows a picture.	По адресу %1$s ничего не показывает изображение.
+The camera did not do it.	Камера этого не сделала.
+The camera gave this file a name that cannot be saved.	Камера дала этому файлу имя, под которым его нельзя сохранить.
+The camera would not send %1$s (HTTP %2$s).	Камера не отправила %1$s (HTTP %2$s).
+The camera stopped sending %1$s at %2$s of %3$s bytes.	Камера перестала отправлять %1$s на %2$s из %3$s байт.
+%1$s could not be saved on the phone.	Не удалось сохранить %1$s на телефоне.
+Saved %1$s	Сохранено: %1$s
+The download of %1$s failed.	Не удалось скачать %1$s.
+The phone is connected to the motorcycle, and Android sends the app's connections there: a camera on the phone's network cannot be reached. Disconnect from the motorcycle first.	Телефон подключён к мотоциклу, и Android направляет туда подключения приложения: камера в сети телефона недоступна. Сначала отключитесь от мотоцикла.
+"%1$s" is not an address. Type it like %2$s, or %3$s.	«%1$s» — не адрес. Введите его как %2$s или %3$s.
+There is no MJPEG video at %1$s.	По адресу %1$s нет видео MJPEG.
+There is no H.264 or H.265 video at %1$s.	По адресу %1$s нет видео H.264 или H.265.
+Nothing at %1$s shows a picture this module can play. If the camera's manual gives a stream address (rtsp://… or http://…), type that instead.	По адресу %1$s ничего не показывает изображение, которое может воспроизвести этот модуль. Если в инструкции камеры указан адрес потока (rtsp://… или http://…), введите его.
+This module no longer speaks to %1$s cameras.	Этот модуль больше не работает с камерами %1$s.
+The camera did not answer at %1$s. If it has a new address, find it again under Change.	Камера не ответила по адресу %1$s. Если у неё новый адрес, найдите её снова через «Изменить».
+The camera did not answer at %1$s. Is it on? If it has a new address, find it again under Change.	Камера не ответила по адресу %1$s. Она включена? Если у неё новый адрес, найдите её снова через «Изменить».
+This is a HidviCam (Hopeway) camera. Its video address is made by the HidviCam app from keys of its own, so no other app can open it: this module cannot show it.	Это камера HidviCam (Hopeway). Её видеоадрес создаёт приложение HidviCam из собственных ключей, поэтому никакое другое приложение не может его открыть: этот модуль не может её показать.
+The camera did not accept the user name and password.	Камера не приняла имя пользователя и пароль.
+The camera asks for a user name and password.	Камера запрашивает имя пользователя и пароль.
+MOTO-HUB is not allowed to join Wi-Fi networks. Allow "Nearby devices" for MOTO-HUB in Android's settings, then try again.	MOTO-HUB не разрешено подключаться к сетям Wi-Fi. Разрешите MOTO-HUB «Устройства поблизости» в настройках Android и повторите попытку.
+Android gave up after %1$s s - the connection was declined when Android asked, or the phone does not see the camera.	Android сдался через %1$s с: подключение было отклонено, когда Android спросил, или телефон не видит камеру.
+Android found no way onto it in %1$s s - the password may be wrong.	Android не смог подключиться за %1$s с: возможно, неверный пароль.
+"%1$s" is in range.	«%1$s» в зоне досягаемости.
+The phone's last Wi-Fi scan does not list "%1$s".	Последнее сканирование Wi-Fi телефона не находит «%1$s».
+The phone could not join "%1$s": %2$s	Телефону не удалось подключиться к «%1$s»: %2$s
+Check that the camera is on and the name and password are right - or join "%1$s" in Android's Wi-Fi settings and try again.	Убедитесь, что камера включена, а имя и пароль верны, — или подключитесь к «%1$s» в настройках Wi-Fi Android и повторите попытку.
+The camera's Wi-Fi is not connected.	Wi-Fi камеры не подключён.
+The camera lists no ONVIF profile.	Камера не сообщает ни одного профиля ONVIF.
+The camera gave no stream address.	Камера не дала адрес потока.
+Not an ONVIF answer (HTTP %1$s).	Это не ответ ONVIF (HTTP %1$s).
+The camera turned down an ONVIF request (HTTP %1$s).	Камера отклонила запрос ONVIF (HTTP %1$s).
+Dashcam	Dashcam
+Connect to a Wi-Fi dashcam or an IP camera and watch it full-screen.	Подключитесь к Wi-Fi видеорегистратору или IP-камере и смотрите её на весь экран.
+Dashcam live	Dashcam в реальном времени
+The camera's picture, full-screen.	Изображение камеры на весь экран.
+The phone is connected to the motorcycle, and Android sends the app's connections there: the camera on the phone's network cannot be reached. Use it with the dashboard on the phone, without the motorcycle.	Телефон подключён к мотоциклу, и Android направляет туда подключения приложения: камера в сети телефона недоступна. Используйте её с приборной панелью на телефоне, без мотоцикла.
+The phone is on the motorcycle's Wi-Fi, and it has only one: the camera needs it. Use the camera with the dashboard on the phone, without the motorcycle.	Телефон подключён к Wi-Fi мотоцикла, а оно у него одно: камере оно нужно. Используйте камеру с приборной панелью на телефоне, без мотоцикла.
+The camera stopped answering. Is it still on, and close to the phone?	Камера перестала отвечать. Она ещё включена и рядом с телефоном?
+The camera did not answer. Check that it is on and on the same network as the phone (Modules > Dashcam).	Камера не ответила. Убедитесь, что она включена и в той же сети, что и телефон (Модули > Dashcam).
+The camera did not answer. Check that it is on, and its Wi-Fi name and password in Modules > Dashcam.	Камера не ответила. Убедитесь, что она включена, и проверьте её имя Wi-Fi и пароль в Модули > Dashcam.
+The dashcam's live picture; tap the panel for the camera's full view	Живое изображение видеорегистратора; нажмите на панель, чтобы открыть полный вид камеры
+This camera cannot lock a clip.	Эта камера не умеет блокировать клип.
+The camera answered "%1$s" with something unreadable.	Камера ответила на «%1$s» чем-то нечитаемым.
+This camera does not know "%1$s".	Эта камера не знает «%1$s».
+The camera refused "%1$s": %2$s	Камера отклонила «%1$s»: %2$s
+The camera refused "%1$s".	Камера отклонила «%1$s».
+The camera will not start recording, and it only sends its picture while it records. Check that its SD card is in and formatted.	Камера не начинает запись, а изображение отправляет только во время записи. Проверьте, что SD-карта вставлена и отформатирована.
+The camera is recording but did not open its video stream. Switch it off and on, then try again.	Камера записывает, но не открыла видеопоток. Выключите и включите её, затем повторите попытку.
+The camera refused %1$s (HTTP %2$s).	Камера отклонила %1$s (HTTP %2$s).
+The camera answered command %1$s with something unreadable.	Камера ответила на команду %1$s чем-то нечитаемым.
+The camera refused command %1$s (status %2$s).	Камера отклонила команду %1$s (статус %2$s).
+The camera's video port does not answer.	Видеопорт камеры не отвечает.
+This camera shows its picture only: it has no buttons the phone can press.	Эта камера только показывает изображение: у неё нет кнопок, которые телефон мог бы нажать.
+Cameras	Камеры
+Add a camera	Добавить камеру
+Its own Wi-Fi, or on the phone's network	Своя Wi-Fi или сеть телефона
+One camera at a time: picking another one leaves the one in use.	Одна камера за раз: при выборе другой текущая отключается.
+Forget %1$s?	Забыть %1$s?
+Its Wi-Fi or address, and its login, are forgotten. Files already saved on the phone stay.	Её Wi-Fi или адрес и логин будут забыты. Файлы, уже сохранённые на телефоне, останутся.
+Forget	Забыть
+Phone's network · %1$s	Сеть телефона · %1$s
+Own Wi-Fi · %1$s	Своя Wi-Fi · %1$s
+In use	Используется
+Cancel	Отмена
+Back	Назад
+On this phone	На этом телефоне
+Asking the camera…	Опрос камеры…
+Nothing saved yet. Open a recording and choose Save to phone.	Пока ничего не сохранено. Откройте запись и выберите «Сохранить на телефон».
+No files here.	Здесь нет файлов.
+RECORDING	ЗАПИСЬ
+SAVING	СОХРАНЕНИЕ
+SAVING %1$s%%	СОХРАНЕНИЕ %1$s%%
+Being written	Записывается
+No camera yet	Камеры пока нет
+%1$s firmware · %2$s	%1$s прошивка · %2$s
+experimental	экспериментально
+Not connected	Не подключено
+Set up a Wi-Fi dashcam or an IP camera to see it here	Настройте Wi-Fi видеорегистратор или IP-камеру, чтобы видеть её здесь
+BATTERY	БАТАРЕЯ
+SD CARD	SD-КАРТА
+None	Нет
+OK	OK
+Recording stopped	Запись остановлена
+Recording started	Запись начата
+The phone is connected to the motorcycle, and Android sends the app's connections there. Disconnect from it in the Ride tab to reach a camera on the phone's network.	Телефон подключён к мотоциклу, и Android направляет туда подключения приложения. Отключите его во вкладке «Поездка», чтобы связаться с камерой в сети телефона.
+The phone is connected to the motorcycle. Disconnect from it in the Ride tab first: the phone has one Wi-Fi connection, and the camera needs it.	Телефон подключён к мотоциклу. Сначала отключите его во вкладке «Поездка»: у телефона только одно подключение Wi-Fi, и оно нужно камере.
+Set up the camera	Настроить камеру
+Open the live view	Открыть просмотр
+Connecting…	Подключение…
+Connect to the camera	Подключиться к камере
+The camera	Камера
+Camera settings	Настройки камеры
+Microphone, codec, length of each file	Микрофон, кодек, длина каждого файла
+Files on the card	Файлы на карте
+Videos and photos on the camera	Видео и фото на камере
+Saved on this phone	Сохранено на этом телефоне
+Nothing saved yet	Пока ничего не сохранено
+1 file · %1$s	1 файл · %1$s
+%1$s files · %2$s	Файлов: %1$s · %2$s
+Connection	Подключение
+On the phone's network · login %1$s	В сети телефона · логин %1$s
+On the phone's network	В сети телефона
+%1$s · Wi-Fi held awake	%1$s · Wi-Fi не засыпает
+The camera's own Wi-Fi	Собственная Wi-Fi камеры
+Change	Изменить
+Disconnect	Отключить
+%1$s set up · switch, add or forget	Настроено: %1$s · переключить, добавить или забыть
+Add another camera	Добавить ещё камеру
+The camera stays on its network and the phone keeps its own Wi-Fi and internet. Works when the phone is not connected to the motorcycle.	Камера остаётся в своей сети, а телефон сохраняет свой Wi-Fi и интернет. Работает, когда телефон не подключён к мотоциклу.
+Works when the phone is not connected to the motorcycle - with the dashboard on the phone, for example. While you watch, the camera stops recording so the picture stays smooth; it records again when you close the live view.	Работает, когда телефон не подключён к мотоциклу — например, с приборной панелью на телефоне. Пока вы смотрите, камера прекращает запись, чтобы изображение было плавным; запись возобновляется, когда вы закрываете просмотр.
+Connected	Подключено
+Connecting	Подключение
+Offline	Офлайн
+ON	ВКЛ
+OFF	ВЫКЛ
+Tap to stop	Нажмите, чтобы остановить
+Tap to start	Нажмите, чтобы начать
+Camera connection	Подключение камеры
+How does the camera connect?	Как подключается камера?
+Its own Wi-Fi	Своя Wi-Fi
+The camera makes a Wi-Fi network and the phone joins it. Most battery dashcams work this way.	Камера создаёт сеть Wi-Fi, и телефон к ней подключается. Так работает большинство видеорегистраторов на батарее.
+The phone's network	Сеть телефона
+The camera joins the same Wi-Fi as the phone, or the phone's hotspot, and has an address there. IP cameras and some dashcams.	Камера подключается к той же Wi-Fi, что и телефон, или к точке доступа телефона, и имеет там адрес. IP-камеры и некоторые видеорегистраторы.
+Not sure? The camera's app or manual says whether it makes a Wi-Fi of its own or joins one.	Не уверены? В приложении или инструкции камеры сказано, создаёт ли она свою Wi-Fi или подключается к существующей.
+Find the camera	Найти камеру
+Search again	Искать снова
+The camera must be on the same Wi-Fi as the phone, or connected to the phone's hotspot.	Камера должна быть в той же Wi-Fi, что и телефон, или подключена к точке доступа телефона.
+Searching…	Поиск…
+No camera found	Камера не найдена
+1 camera found	Найдена 1 камера
+%1$s cameras found	Найдено камер: %1$s
+The phone is on no Wi-Fi and its hotspot is off	Телефон не подключён ни к одной Wi-Fi, и его точка доступа выключена
+On the phone's %1$s	На телефоне: %1$s
+Enter the address yourself	Ввести адрес вручную
+An IP address, or the stream address from the manual	IP-адрес или адрес потока из инструкции
+Not in the list? The router's or the hotspot's list of connected devices shows the camera's address.	Нет в списке? Адрес камеры виден в списке подключённых устройств роутера или точки доступа.
+Camera	Камера
+Checking…	Проверка…
+Camera address	Адрес камеры
+Type the camera's IP address - the router's or the hotspot's list of connected devices shows it - or the stream address from its manual. The module finds out the rest.	Введите IP-адрес камеры (он виден в списке подключённых устройств роутера или точки доступа) или адрес потока из её инструкции. Остальное модуль выяснит сам.
+Address	Адрес
+Like %1$s, %2$s or %3$s	Например, %1$s, %2$s или %3$s
+Check and connect	Проверить и подключить
+Camera login	Вход в камеру
+The camera asks for a user name and password. They are the camera's own - on its sticker, in its manual or set in its app - not the Wi-Fi password.	Камера запрашивает имя пользователя и пароль. Это данные самой камеры (на её наклейке, в инструкции или заданные в её приложении), а не пароль Wi-Fi.
+User name	Имя пользователя
+Password	Пароль
+Sign in	Войти
+Asking %1$s what it offers…	Узнаём у %1$s, что он предлагает…
+Found it. Connecting…	Найдено. Подключение…
+Connecting to the camera…	Подключение к камере…
+Opening the video…	Открытие видео…
+Live · %1$s fps	В эфире · %1$s fps
+Live	В эфире
+Recording	Запись
+Recording paused while you watch	Запись приостановлена, пока вы смотрите
+No SD card	Нет SD-карты
+Files	Файлы
+Stop rec	Стоп
+Record	Запись
+Photo taken	Снимок сделан
+Settings	Настройки
+Lock clip	Блок. клип
+Clip locked	Клип заблокирован
+LIVE	LIVE
+Photo	Фото
+This file could not be played.	Не удалось воспроизвести этот файл.
+Reading the file from the camera…	Чтение файла с камеры…
+Loading…	Загрузка…
+Save to the phone instead	Лучше сохранить на телефон
+Save to phone	Сохранить на телефон
+Saving…	Сохранение…
+Saving %1$s%%	Сохранение %1$s%%
+Delete this file from the camera?	Удалить этот файл с камеры?
+Delete this copy from the phone?	Удалить эту копию с телефона?
+It is erased from the camera's card. A copy saved on this phone is kept.	Файл будет стёрт с карты камеры. Копия, сохранённая на этом телефоне, останется.
+The copy on this phone is removed. The camera's card is not touched.	Копия на этом телефоне будет удалена. Карта камеры не затрагивается.
+Delete	Удалить
+Deleted from the camera	Удалено с камеры
+Deleted from the phone	Удалено с телефона
+Studying the camera… this takes up to half a minute.	Изучение камеры… это займёт до полуминуты.
+Help us add this camera	Помогите нам добавить эту камеру
+What the camera answers has been written down, with passwords and serial numbers left out. Send it, and support for it can be added.	Ответы камеры записаны, без паролей и серийных номеров. Отправьте их, и поддержку можно будет добавить.
+Make and model (optional)	Марка и модель (необязательно)
+Send report	Отправить отчёт
+Open Settings ▸ 8 Diagnostics ▸ 8.4 Send diagnostics now, and write the camera's make and model in the note.	Откройте Настройки ▸ 8 Диагностика ▸ 8.4 Отправить диагностику сейчас и укажите в заметке марку и модель камеры.
+Sending the report…	Отправка отчёта…
+Report sent. Your Support ID is %1$s: write it on Discord with the camera's make and model.	Отчёт отправлен. Ваш ID поддержки — %1$s: напишите его в Discord вместе с маркой и моделью камеры.
+The report could not leave the phone now; the app keeps trying for half an hour. Your Support ID is %1$s.	Отчёт сейчас не удалось отправить с телефона; приложение будет пытаться ещё полчаса. Ваш ID поддержки — %1$s.
+Try again	Повторить
+The camera did not list any settings.	Камера не сообщила никаких настроек.
+H.265 writes about half as much to the card. The picture comes back a few seconds after a change.	H.265 записывает на карту примерно вдвое меньше. Изображение возвращается через несколько секунд после изменения.
+The card	Карта
+Format the SD card	Отформатировать SD-карту
+Format the SD card?	Отформатировать SD-карту?
+Every video and photo on the camera is erased. Files saved on this phone are kept.	Все видео и фото на камере будут стёрты. Файлы, сохранённые на этом телефоне, останутся.
+Erase everything	Стереть всё
+Card formatted	Карта отформатирована
+Connect the camera	Подключить камеру
+The camera makes its own Wi-Fi. Its name and password are on a sticker on the camera or in its manual.	Камера создаёт свою Wi-Fi. Её имя и пароль указаны на наклейке на камере или в инструкции.
+Wi-Fi name	Имя Wi-Fi
+Password (empty for an open network)	Пароль (пусто для открытой сети)
+Join the camera	Подключиться к камере
+Join %1$s	Подключиться к %1$s
+Ready	Готово
+The first time, Android asks whether MOTO-HUB may join this network: allow it. Not while the phone is connected to the motorcycle.	В первый раз Android спросит, можно ли MOTO-HUB подключиться к этой сети: разрешите. Не пока телефон подключён к мотоциклу.
+Connect	Подключить
+Hide	Скрыть
+Show	Показать
+Asking the camera for its picture…	Запрос изображения у камеры…
+Reconnecting…	Переподключение…
+Stopped	Остановлено
+Waiting for the first picture…	Ожидание первого кадра…
+The camera refused its video (HTTP %1$s).	Камера отказалась отдавать видео (HTTP %1$s).
+This phone cannot decode the camera's %1$s video.	Этот телефон не может декодировать видео %1$s с камеры.
+The camera closed the video connection.	Камера закрыла видеосоединение.
+The camera's stream has no H.264 or H.265 video.	В потоке камеры нет видео H.264 или H.265.
+The camera refused %1$s (%2$s).	Камера отклонила %1$s (%2$s).
+The camera refused SETUP over TCP (%1$s), then closed the connection asking for UDP.	Камера отклонила SETUP по TCP (%1$s), а затем закрыла соединение, запросив UDP.
+The camera refused SETUP over TCP (%1$s) and over UDP (%2$s).	Камера отклонила SETUP по TCP (%1$s) и по UDP (%2$s).
+The camera stopped sending video over UDP.	Камера перестала отправлять видео по UDP.
+The camera closed the connection during %1$s.	Камера закрыла соединение во время %1$s.
+Picture and sound	Изображение и звук
+Videos	Видео
+Locked	Заблокированные
+Photos	Фото
+Events	События
+Parking	Парковка
+Microphone	Микрофон
+Date and time on the video	Дата и время на видео
+Logo on the video	Логотип на видео
+Flip the picture	Перевернуть изображение
+Length of each file	Длина каждого файла
+Video codec	Видеокодек
+Camera language	Язык камеры
+Resolution	Разрешение
+Wide dynamic range	Широкий динамический диапазон (WDR)
+Exposure	Экспозиция
+Start-up sound	Звук при запуске
+Screen off after	Выключать экран через
+Parking monitor	Парковочный режим
+Impact sensitivity	Чувствительность к ударам
+Off	Выкл
+On	Вкл
+Wi-Fi	Wi-Fi
+Ethernet	Ethernet
+Hotspot	Точка доступа
+Shows a Wi-Fi dashcam or an IP camera full-screen on the phone, with its buttons, settings and files.	Показывает Wi-Fi видеорегистратор или IP-камеру на весь экран телефона, с её кнопками, настройками и файлами.

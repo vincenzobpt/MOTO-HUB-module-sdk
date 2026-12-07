@@ -11,6 +11,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import io.motohub.android.aa.AapPhoneHandshake
+import io.motohub.android.aa.tr
 import io.motohub.android.aa.phone.WirelessHeadUnitTransport
 import io.motohub.android.module.MotoHubModuleHost
 import kotlinx.coroutines.CoroutineScope
@@ -74,7 +75,7 @@ internal object ExtendRun {
         runCatching { file.writeText(device.address) }
         // Taken here, on the tap: Android only lets a foreground app start the foreground
         // service, and the rider leaves the app seconds later.
-        val keepAlive = host.keepAlive("Ride Dashboard on the head unit")
+        val keepAlive = host.keepAlive(tr("Ride Dashboard on the head unit"))
         var lastTouch = 0L
         val sink: (String) -> Unit = { line ->
             host.log.log("[Extend] $line")

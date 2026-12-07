@@ -1,0 +1,198 @@
+# Route Simulator, nl-NL: English<TAB>translation, one per line
+Route Simulator	Route Simulator
+Plan a route and ride it virtually, to make a flyby of it	Plan een route en rijd hem virtueel, om er een flyby van te maken
+Simulate a ride	Rit simuleren
+Plan a route and generate a ride to make a flyby of	Plan een route en maak er een rit van voor een flyby
+Plan a route on the map, choose when and how it is ridden, and the module rides it virtually: speeds that follow the real limits and the bends, lean, engine speed, stops in traffic. The result is saved in TRIPS, marked as simulated, ready for a flyby.	Plan een route op de kaart, kies wanneer en hoe hij gereden wordt, en de module rijdt hem virtueel: snelheden die de echte limieten en de bochten volgen, hellingshoek, toerental, stops in het verkeer. Het resultaat wordt opgeslagen in TOCHTEN, gemarkeerd als gesimuleerd, klaar voor een flyby.
+Right now	Nu
+Plan a ride	Een rit plannen
+Choose a ready-made ride, or pick the places yourself	Kies een kant-en-klare rit, of kies zelf de plekken
+Flyby	Flyby
+Saved plans	Opgeslagen plannen
+Needs	Vereist
+Tuned to your rides	Afgestemd op je ritten
+Learn from my rides	Leer van mijn ritten
+Make the riding styles follow the way you ride	Laat de rijstijlen volgen hoe jij rijdt
+Yes	Ja
+No	Nee
+An internet connection, to plan the route	Een internetverbinding, om de route te plannen
+Installed	Geïnstalleerd
+Not installed	Niet geïnstalleerd
+Checking…	Controleren…
+Back	Terug
+Cancel	Annuleren
+Close	Sluiten
+Plans	Plannen
+Bigger map	Grotere kaart
+Smaller map	Kleinere kaart
+Long-press the map to drop a pin: the first is the start, the last the destination, the ones between are places to pass through.	Houd de kaart ingedrukt om een pin te plaatsen: de eerste is de start, de laatste de bestemming, die ertussen zijn plekken waar je langs rijdt.
+Route	Route
+No places yet. Long-press the map or search below.	Nog geen plekken. Houd de kaart ingedrukt of zoek hieronder.
+Start	Start
+Finish	Finish
+Clear all	Alles wissen
+Add a place	Plek toevoegen
+Search a place, or paste lat, lon	Zoek een plek, of plak lat, lon
+Searching…	Zoeken…
+Nothing found. Try another spelling.	Niets gevonden. Probeer een andere spelling.
+Type at least 3 letters.	Typ minstens 3 letters.
+When	Wanneer
+Date	Datum
+Start time	Starttijd
+yyyy-mm-dd	jjjj-mm-dd
+hh:mm	uu:mm
+Any day is fine, in the past too. Flyby places the sun from it.	Elke dag kan, ook in het verleden. Flyby bepaalt er de stand van de zon mee.
+Riding style	Rijstijl
+Traffic	Verkeer
+Advanced	Geavanceerd
+Starts from the style above, with your learned numbers if there are any. Choosing another style puts these back.	Gaat uit van de stijl hierboven, met je geleerde waarden als die er zijn. Kies je een andere stijl, dan worden deze teruggezet.
+Back to the style's values	Terug naar de waarden van de stijl
+Generate	Genereren
+Preview	Voorbeeld
+Generate and open in Flyby	Genereren en openen in Flyby
+Flyby is not installed, so the ride cannot be opened there.	Flyby is niet geïnstalleerd, dus de rit kan daar niet worden geopend.
+Save this plan	Dit plan opslaan
+Add at least a start and a destination.	Voeg minstens een start en een bestemming toe.
+Planning the route…	Route plannen…
+Riding it virtually…	Virtueel rijden…
+Saving to TRIPS…	Opslaan in TOCHTEN…
+Opening Flyby…	Flyby openen…
+No internet connection. The route is planned online, so connect and try again.	Geen internetverbinding. De route wordt online gepland, dus maak verbinding en probeer het opnieuw.
+The routing service is busy. Wait a minute and try again.	De routeringsdienst is druk. Wacht een minuut en probeer het opnieuw.
+The routing service needs a key. Set one in the NAV settings.	De routeringsdienst heeft een sleutel nodig. Stel er een in bij de NAV-instellingen.
+The route could not be planned.	De route kon niet worden gepland.
+Open in Flyby	Openen in Flyby
+Flyby could not be opened. Find the ride in TRIPS.	Flyby kon niet worden geopend. Je vindt de rit in TOCHTEN.
+The ride could not be saved.	De rit kon niet worden opgeslagen.
+Regenerate	Opnieuw genereren
+Save to TRIPS	Opslaan in TOCHTEN
+Saving…	Opslaan…
+Saved to TRIPS	Opgeslagen in TOCHTEN
+Drag across a chart to move along the ride.	Sleep over een grafiek om langs de rit te bewegen.
+Distance	Afstand
+Duration	Duur
+Average	Gemiddeld
+Top speed	Topsnelheid
+No data	Geen gegevens
+Speed	Snelheid
+Altitude	Hoogte
+Lean	Hellingshoek
+Engine	Toerental
+Tune the simulated riding styles to the way you ride	Stem de gesimuleerde rijstijlen af op hoe jij rijdt
+Calibrate	Kalibreren
+Style: tuned to your rides	Stijl: afgestemd op je ritten
+Generic style	Algemene stijl
+Your riding style	Jouw rijstijl
+Generic style. Nothing has been learned yet.	Algemene stijl. Er is nog niets geleerd.
+The speed limits of your latest rides are looked up online. Without a connection that part stays generic.	De snelheidslimieten van je laatste ritten worden online opgezocht. Zonder verbinding blijft dat deel algemeen.
+Back to generic style	Terug naar algemene stijl
+Starting…	Starten…
+What was learned	Wat er geleerd is
+What is in use	Wat er gebruikt wordt
+Calm, Normal and Sporty now start from your numbers, each keeping its own character.	Rustig, Normaal en Sportief gaan nu uit van jouw waarden, elk met zijn eigen karakter.
+Nothing was changed: the riding styles stay as they were.	Er is niets veranderd: de rijstijlen blijven zoals ze waren.
+What was learned could not be stored, so the styles stay as they were.	Wat er geleerd is kon niet worden bewaard, dus de stijlen blijven zoals ze waren.
+Back to the generic style.	Terug naar de algemene stijl.
+The learned style could not be removed.	De geleerde stijl kon niet worden verwijderd.
+No saved plans yet. Plan a ride and choose Save this plan.	Nog geen opgeslagen plannen. Plan een rit en kies Dit plan opslaan.
+Open	Openen
+Delete	Verwijderen
+Tap again to delete	Tik nogmaals om te verwijderen
+Save as route in NAV	Opslaan als route in NAV
+Saved among your routes in NAV	Opgeslagen bij je routes in NAV
+The route could not be saved in NAV.	De route kon niet worden opgeslagen in NAV.
+Experiences	Belevenissen
+Plan by hand	Zelf plannen
+Loading rides…	Ritten laden…
+The ride catalogue is not available right now. You can still plan a ride by hand.	De rittencatalogus is nu niet beschikbaar. Je kunt nog steeds zelf een rit plannen.
+Offline: detours and ride generation are not available.	Offline: omwegen en het genereren van ritten zijn niet beschikbaar.
+Some detours could not be found. Try again.	Sommige omwegen zijn niet gevonden. Probeer het opnieuw.
+Try again	Opnieuw proberen
+Other ideas	Andere ideeën
+Finding detours…	Omwegen zoeken…
+Detours unavailable	Omwegen niet beschikbaar
+Detours were not added: the map service is slow. You can plan them by hand.	Er zijn geen omwegen toegevoegd: de kaartdienst is traag. Je kunt ze zelf plannen.
+Filters	Filters
+Reset filters	Filters herstellen
+Time	Tijd
+Region	Regio
+Detours	Omwegen
+Any	Elke
+Doesn't matter	Maakt niet uit
+All	Alle
+City	Stad
+Nature	Natuur
+Fast roads	Snelle wegen
+Bends	Bochten
+Tarmac	Asfalt
+Gravel	Grind
+Scenery	Landschap
+Culture	Cultuur
+Any distance	Elke afstand
+Any time	Elke tijd
+None	Geen
+Not much nature	Weinig natuur
+Not much city	Weinig stad
+Not many bends	Weinig bochten
+Too many bends	Te veel bochten
+Not much gravel	Weinig grind
+Too much gravel	Te veel grind
+Calm	Rustig
+Normal	Normaal
+Sporty	Sportief
+Below the limits, gentle on the throttle and the brakes	Onder de limieten, zacht met gas en remmen
+About the limits, as most riders go	Rond de limieten, zoals de meeste rijders
+Above the limits, harder on the bends	Boven de limieten, harder in de bochten
+Light	Licht
+Heavy	Druk
+An empty road	Een lege weg
+A few slowdowns and stops	Een paar vertragingen en stops
+Queues, lights, overtakes	Files, verkeerslichten, inhaalacties
+Acceleration	Acceleratie
+Braking	Remmen
+Cornering force	Bochtkracht
+Speed against the limit	Snelheid t.o.v. de limiet
+Maximum lean	Maximale hellingshoek
+Maximum engine speed	Maximaal toerental
+Shift up at	Opschakelen bij
+Via %1$s	Via %1$s
+Pin at %1$s, %2$s	Pin op %1$s, %2$s
+Use %1$s, %2$s	%1$s, %2$s gebruiken
+The search did not work. Check the connection.	Het zoeken is niet gelukt. Controleer de verbinding.
+That route is longer than %1$s km. Shorten it, or split it in two rides.	Die route is langer dan %1$s km. Maak hem korter, of splits hem in twee ritten.
+Something went wrong.	Er ging iets mis.
+Something went wrong: %1$s	Er ging iets mis: %1$s
+Saved to TRIPS: %1$s	Opgeslagen in TOCHTEN: %1$s
+Plan saved: %1$s	Plan opgeslagen: %1$s
+1 place	1 plek
+%1$s places	%1$s plekken
+None yet	Nog geen
+1 plan	1 plan
+%1$s plans	%1$s plannen
+Tuned to your rides, learned on %1$s	Afgestemd op je ritten, geleerd op %1$s
+Reads your recorded rides, not simulated ones, and works out how you accelerate, brake, corner and lean. It needs at least %1$s rides of %2$s km or more. Nothing is learned unless you ask.	Leest je opgenomen ritten, geen gesimuleerde, en berekent hoe je accelereert, remt, bochten neemt en helt. Er zijn minstens %1$s ritten van %2$s km of meer nodig. Er wordt niets geleerd tenzij je erom vraagt.
+max %1$s m	max. %1$s m
+%1$s km longer than your maximum	%1$s km langer dan je maximum
+%1$s km shorter than your minimum	%1$s km korter dan je minimum
+%1$s longer than your maximum	%1$s langer dan je maximum
+%1$s shorter than your minimum	%1$s korter dan je minimum
+Another region	Andere regio
+Not in %1$s	Niet in %1$s
++%1$s more	+%1$s meer
+Up to %1$s	Tot %1$s
+%1$s or more	%1$s of meer
+Idea %1$s	Idee %1$s
+Filters · %1$s set	Filters · %1$s ingesteld
+Planning %1$s…	%1$s plannen…
+Ride name: %1$s	Naam van de rit: %1$s
+New plan	Nieuw plan
+No internet connection. Detours and routes need one.	Geen internetverbinding. Omwegen en routes hebben die nodig.
+The routing server is busy. Wait a minute and try again.	De routeringsserver is druk. Wacht een minuut en probeer het opnieuw.
+This route could not be planned right now.	Deze route kan nu niet worden gepland.
+Places worth a detour could not be looked up, so this is the plain route.	Plekken die een omweg waard zijn konden niet worden opgezocht, dus dit is de gewone route.
+Only part of the road was searched for detours.	Slechts een deel van de weg is doorzocht op omwegen.
+Nothing worth a detour was found near this road within your limits.	Langs deze weg is binnen je grenzen niets gevonden dat een omweg waard is.
+This route is already longer than your limits, so no detours were added.	Deze route is al langer dan je grenzen, dus er zijn geen omwegen toegevoegd.
+The detours would not fit your distance and time limits, so this is the plain route.	De omwegen passen niet binnen je afstands- en tijdsgrenzen, dus dit is de gewone route.
+The route with detours could not be planned, so this is the plain route.	De route met omwegen kon niet worden gepland, dus dit is de gewone route.
+Plans a route and rides it virtually, producing a trip the app can play back.	Plant een route en rijdt die virtueel, met als resultaat een tocht die de app kan afspelen.

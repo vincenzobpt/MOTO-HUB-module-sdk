@@ -1,0 +1,198 @@
+# Route Simulator, ru-RU: English<TAB>translation, one per line
+Route Simulator	Route Simulator
+Plan a route and ride it virtually, to make a flyby of it	Спланируйте маршрут и проедьте его виртуально, чтобы сделать из него flyby
+Simulate a ride	Симуляция поездки
+Plan a route and generate a ride to make a flyby of	Спланируйте маршрут и сгенерируйте поездку для flyby
+Plan a route on the map, choose when and how it is ridden, and the module rides it virtually: speeds that follow the real limits and the bends, lean, engine speed, stops in traffic. The result is saved in TRIPS, marked as simulated, ready for a flyby.	Спланируйте маршрут на карте, выберите, когда и как по нему ехать, и модуль проедет его виртуально: скорость по реальным ограничениям и поворотам, наклон, обороты двигателя, остановки в трафике. Результат сохраняется в разделе ПУТЕШЕСТВИЯ с пометкой «симуляция» и готов для flyby.
+Right now	Прямо сейчас
+Plan a ride	Спланировать поездку
+Choose a ready-made ride, or pick the places yourself	Выберите готовую поездку или укажите места сами
+Flyby	Flyby
+Saved plans	Сохранённые планы
+Needs	Требуется
+Tuned to your rides	Настроено по вашим поездкам
+Learn from my rides	Учиться на моих поездках
+Make the riding styles follow the way you ride	Подстроить стили езды под вашу манеру езды
+Yes	Да
+No	Нет
+An internet connection, to plan the route	Подключение к интернету для построения маршрута
+Installed	Установлен
+Not installed	Не установлен
+Checking…	Проверка…
+Back	Назад
+Cancel	Отмена
+Close	Закрыть
+Plans	Планы
+Bigger map	Увеличить карту
+Smaller map	Уменьшить карту
+Long-press the map to drop a pin: the first is the start, the last the destination, the ones between are places to pass through.	Долгое нажатие на карту ставит метку: первая — старт, последняя — пункт назначения, промежуточные — места, через которые проходит маршрут.
+Route	Маршрут
+No places yet. Long-press the map or search below.	Мест пока нет. Нажмите и удерживайте карту или воспользуйтесь поиском ниже.
+Start	Старт
+Finish	Финиш
+Clear all	Очистить всё
+Add a place	Добавить место
+Search a place, or paste lat, lon	Найдите место или вставьте широту, долготу
+Searching…	Поиск…
+Nothing found. Try another spelling.	Ничего не найдено. Попробуйте другое написание.
+Type at least 3 letters.	Введите не менее 3 букв.
+When	Когда
+Date	Дата
+Start time	Время старта
+yyyy-mm-dd	yyyy-mm-dd
+hh:mm	hh:mm
+Any day is fine, in the past too. Flyby places the sun from it.	Подойдёт любой день, даже в прошлом. По нему Flyby определяет положение солнца.
+Riding style	Стиль езды
+Traffic	Трафик
+Advanced	Дополнительно
+Starts from the style above, with your learned numbers if there are any. Choosing another style puts these back.	Исходит из стиля выше и ваших изученных значений, если они есть. Выбор другого стиля возвращает эти значения.
+Back to the style's values	Вернуть значения стиля
+Generate	Сгенерировать
+Preview	Предпросмотр
+Generate and open in Flyby	Сгенерировать и открыть во Flyby
+Flyby is not installed, so the ride cannot be opened there.	Flyby не установлен, поэтому открыть в нём поездку нельзя.
+Save this plan	Сохранить план
+Add at least a start and a destination.	Добавьте хотя бы старт и пункт назначения.
+Planning the route…	Построение маршрута…
+Riding it virtually…	Виртуальная поездка…
+Saving to TRIPS…	Сохранение в ПУТЕШЕСТВИЯ…
+Opening Flyby…	Открытие Flyby…
+No internet connection. The route is planned online, so connect and try again.	Нет интернета. Маршрут строится онлайн: подключитесь и повторите попытку.
+The routing service is busy. Wait a minute and try again.	Сервис маршрутов перегружен. Подождите минуту и повторите попытку.
+The routing service needs a key. Set one in the NAV settings.	Сервису маршрутов нужен ключ. Укажите его в настройках НАВИГАЦИИ.
+The route could not be planned.	Не удалось построить маршрут.
+Open in Flyby	Открыть во Flyby
+Flyby could not be opened. Find the ride in TRIPS.	Не удалось открыть Flyby. Поездка находится в разделе ПУТЕШЕСТВИЯ.
+The ride could not be saved.	Не удалось сохранить поездку.
+Regenerate	Сгенерировать заново
+Save to TRIPS	Сохранить в ПУТЕШЕСТВИЯ
+Saving…	Сохранение…
+Saved to TRIPS	Сохранено в ПУТЕШЕСТВИЯ
+Drag across a chart to move along the ride.	Проведите по графику, чтобы перемещаться по поездке.
+Distance	Расстояние
+Duration	Длительность
+Average	Средняя
+Top speed	Макс. скорость
+No data	Нет данных
+Speed	Скорость
+Altitude	Высота
+Lean	Наклон
+Engine	Двигатель
+Tune the simulated riding styles to the way you ride	Подстройте симулированные стили езды под свою манеру езды
+Calibrate	Калибровать
+Style: tuned to your rides	Стиль: настроен по вашим поездкам
+Generic style	Общий стиль
+Your riding style	Ваш стиль езды
+Generic style. Nothing has been learned yet.	Общий стиль. Пока ничего не изучено.
+The speed limits of your latest rides are looked up online. Without a connection that part stays generic.	Ограничения скорости на ваших последних поездках запрашиваются онлайн. Без подключения эта часть остаётся общей.
+Back to generic style	Вернуть общий стиль
+Starting…	Запуск…
+What was learned	Что изучено
+What is in use	Что используется
+Calm, Normal and Sporty now start from your numbers, each keeping its own character.	Спокойный, Обычный и Спортивный теперь исходят из ваших значений, и каждый сохраняет свой характер.
+Nothing was changed: the riding styles stay as they were.	Ничего не изменилось: стили езды остались прежними.
+What was learned could not be stored, so the styles stay as they were.	Изученное не удалось сохранить, поэтому стили остались прежними.
+Back to the generic style.	Возвращён общий стиль.
+The learned style could not be removed.	Не удалось удалить изученный стиль.
+No saved plans yet. Plan a ride and choose Save this plan.	Сохранённых планов пока нет. Спланируйте поездку и выберите «Сохранить план».
+Open	Открыть
+Delete	Удалить
+Tap again to delete	Нажмите ещё раз, чтобы удалить
+Save as route in NAV	Сохранить как маршрут в НАВИГАЦИИ
+Saved among your routes in NAV	Сохранено в ваших маршрутах в НАВИГАЦИИ
+The route could not be saved in NAV.	Не удалось сохранить маршрут в НАВИГАЦИИ.
+Experiences	Готовые поездки
+Plan by hand	Спланировать вручную
+Loading rides…	Загрузка поездок…
+The ride catalogue is not available right now. You can still plan a ride by hand.	Каталог поездок сейчас недоступен. Поездку можно спланировать вручную.
+Offline: detours and ride generation are not available.	Офлайн: заезды и генерация поездки недоступны.
+Some detours could not be found. Try again.	Некоторые заезды не удалось найти. Повторите попытку.
+Try again	Повторить
+Other ideas	Другие идеи
+Finding detours…	Поиск заездов…
+Detours unavailable	Заезды недоступны
+Detours were not added: the map service is slow. You can plan them by hand.	Заезды не добавлены: картографический сервис отвечает медленно. Их можно спланировать вручную.
+Filters	Фильтры
+Reset filters	Сбросить фильтры
+Time	Время
+Region	Регион
+Detours	Заезды
+Any	Любой
+Doesn't matter	Неважно
+All	Все
+City	Город
+Nature	Природа
+Fast roads	Скоростные дороги
+Bends	Повороты
+Tarmac	Асфальт
+Gravel	Гравий
+Scenery	Виды
+Culture	Культура
+Any distance	Любое расстояние
+Any time	Любое время
+None	Нет
+Not much nature	Мало природы
+Not much city	Мало города
+Not many bends	Мало поворотов
+Too many bends	Слишком много поворотов
+Not much gravel	Мало гравия
+Too much gravel	Слишком много гравия
+Calm	Спокойный
+Normal	Обычный
+Sporty	Спортивный
+Below the limits, gentle on the throttle and the brakes	Ниже ограничений, мягко с газом и тормозами
+About the limits, as most riders go	Около ограничений, как ездит большинство
+Above the limits, harder on the bends	Выше ограничений, активнее в поворотах
+Light	Слабый
+Heavy	Плотный
+An empty road	Пустая дорога
+A few slowdowns and stops	Немного замедлений и остановок
+Queues, lights, overtakes	Пробки, светофоры, обгоны
+Acceleration	Ускорение
+Braking	Торможение
+Cornering force	Сила в поворотах
+Speed against the limit	Скорость относительно ограничения
+Maximum lean	Максимальный наклон
+Maximum engine speed	Максимальные обороты
+Shift up at	Переключать вверх на
+Via %1$s	Через %1$s
+Pin at %1$s, %2$s	Метка: %1$s, %2$s
+Use %1$s, %2$s	Использовать %1$s, %2$s
+The search did not work. Check the connection.	Поиск не сработал. Проверьте подключение.
+That route is longer than %1$s km. Shorten it, or split it in two rides.	Маршрут длиннее %1$s км. Сократите его или разделите на две поездки.
+Something went wrong.	Что-то пошло не так.
+Something went wrong: %1$s	Что-то пошло не так: %1$s
+Saved to TRIPS: %1$s	Сохранено в ПУТЕШЕСТВИЯ: %1$s
+Plan saved: %1$s	План сохранён: %1$s
+1 place	1 место
+%1$s places	Мест: %1$s
+None yet	Пока нет
+1 plan	1 план
+%1$s plans	Планов: %1$s
+Tuned to your rides, learned on %1$s	Настроено по вашим поездкам, изучено %1$s
+Reads your recorded rides, not simulated ones, and works out how you accelerate, brake, corner and lean. It needs at least %1$s rides of %2$s km or more. Nothing is learned unless you ask.	Читает ваши записанные поездки, а не симулированные, и вычисляет, как вы разгоняетесь, тормозите, проходите повороты и наклоняетесь. Нужно минимум столько поездок длиной от %2$s км: %1$s. Ничего не изучается, пока вы не попросите.
+max %1$s m	макс. %1$s м
+%1$s km longer than your maximum	на %1$s км длиннее вашего максимума
+%1$s km shorter than your minimum	на %1$s км короче вашего минимума
+%1$s longer than your maximum	на %1$s длиннее вашего максимума
+%1$s shorter than your minimum	на %1$s короче вашего минимума
+Another region	Другой регион
+Not in %1$s	Вне региона %1$s
++%1$s more	+%1$s ещё
+Up to %1$s	До %1$s
+%1$s or more	%1$s и более
+Idea %1$s	Идея %1$s
+Filters · %1$s set	Фильтры · задано: %1$s
+Planning %1$s…	Построение: %1$s…
+Ride name: %1$s	Название поездки: %1$s
+New plan	Новый план
+No internet connection. Detours and routes need one.	Нет интернета. Он нужен для заездов и маршрутов.
+The routing server is busy. Wait a minute and try again.	Сервер маршрутов перегружен. Подождите минуту и повторите попытку.
+This route could not be planned right now.	Сейчас не удалось построить этот маршрут.
+Places worth a detour could not be looked up, so this is the plain route.	Не удалось найти места, ради которых стоит свернуть, поэтому это простой маршрут.
+Only part of the road was searched for detours.	Заезды искали только на части дороги.
+Nothing worth a detour was found near this road within your limits.	Рядом с этой дорогой в пределах ваших ограничений не нашлось ничего, ради чего стоит свернуть.
+This route is already longer than your limits, so no detours were added.	Этот маршрут уже длиннее ваших ограничений, поэтому заезды не добавлены.
+The detours would not fit your distance and time limits, so this is the plain route.	Заезды не уложились бы в ваши ограничения по расстоянию и времени, поэтому это простой маршрут.
+The route with detours could not be planned, so this is the plain route.	Не удалось построить маршрут с заездами, поэтому это простой маршрут.
+Plans a route and rides it virtually, producing a trip the app can play back.	Прокладывает маршрут и проезжает его виртуально, создавая поездку, которую приложение может воспроизвести.

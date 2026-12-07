@@ -1,0 +1,264 @@
+# Dashcam, nl-NL: English<TAB>translation, one per line
+The phone is connected to the motorcycle. Disconnect from it first: the phone has one Wi-Fi connection, and joining the camera would take it from the bike.	De telefoon is verbonden met de motor. Verbreek die verbinding eerst: de telefoon heeft maar één wifiverbinding, en verbinden met de camera zou die van de motor afnemen.
+Enter the camera's Wi-Fi name first.	Vul eerst de wifinaam van de camera in.
+Joining "%1$s"…	Verbinden met "%1$s"…
+The phone could not join "%1$s".	De telefoon kon geen verbinding maken met "%1$s".
+Looking for the camera…	Camera zoeken…
+Studying the camera…	Camera onderzoeken…
+The phone joined "%1$s" but did not recognise the camera on it. It may run a firmware this module does not speak yet.	De telefoon is verbonden met "%1$s", maar herkende de camera daar niet. Misschien draait er firmware op die deze module nog niet spreekt.
+Find the camera on the network first.	Zoek eerst de camera op het netwerk.
+Looking for the camera at %1$s…	Camera zoeken op %1$s…
+The camera did not answer at %1$s.	De camera antwoordde niet op %1$s.
+The camera is not answering.	De camera antwoordt niet.
+The camera's Wi-Fi went away. Is the camera still on?	De wifi van de camera is verdwenen. Staat de camera nog aan?
+Not connected to the camera.	Niet verbonden met de camera.
+Checking %1$s…	%1$s controleren…
+%1$s is this phone's own address. The camera has another one on the same network: on a camera's own Wi-Fi it is usually %2$s.	%1$s is het eigen adres van deze telefoon. De camera heeft een ander adres op hetzelfde netwerk: op de eigen wifi van een camera is dat meestal %2$s.
+Nothing at %1$s shows a picture.	Niets op %1$s toont een beeld.
+The camera did not do it.	De camera heeft het niet gedaan.
+The camera gave this file a name that cannot be saved.	De camera gaf dit bestand een naam die niet kan worden opgeslagen.
+The camera would not send %1$s (HTTP %2$s).	De camera wilde %1$s niet sturen (HTTP %2$s).
+The camera stopped sending %1$s at %2$s of %3$s bytes.	De camera stopte met het sturen van %1$s bij %2$s van %3$s bytes.
+%1$s could not be saved on the phone.	%1$s kon niet op de telefoon worden opgeslagen.
+Saved %1$s	%1$s opgeslagen
+The download of %1$s failed.	Het downloaden van %1$s is mislukt.
+The phone is connected to the motorcycle, and Android sends the app's connections there: a camera on the phone's network cannot be reached. Disconnect from the motorcycle first.	De telefoon is verbonden met de motor, en Android stuurt de verbindingen van de app daarheen: een camera op het netwerk van de telefoon is niet bereikbaar. Verbreek eerst de verbinding met de motor.
+"%1$s" is not an address. Type it like %2$s, or %3$s.	"%1$s" is geen adres. Typ het zoals %2$s, of %3$s.
+There is no MJPEG video at %1$s.	Er is geen MJPEG-video op %1$s.
+There is no H.264 or H.265 video at %1$s.	Er is geen H.264- of H.265-video op %1$s.
+Nothing at %1$s shows a picture this module can play. If the camera's manual gives a stream address (rtsp://… or http://…), type that instead.	Niets op %1$s toont een beeld dat deze module kan afspelen. Als de handleiding van de camera een streamadres geeft (rtsp://… of http://…), typ dat dan.
+This module no longer speaks to %1$s cameras.	Deze module praat niet meer met %1$s-camera's.
+The camera did not answer at %1$s. If it has a new address, find it again under Change.	De camera antwoordde niet op %1$s. Heeft hij een nieuw adres, zoek hem dan opnieuw via Wijzigen.
+The camera did not answer at %1$s. Is it on? If it has a new address, find it again under Change.	De camera antwoordde niet op %1$s. Staat hij aan? Heeft hij een nieuw adres, zoek hem dan opnieuw via Wijzigen.
+This is a HidviCam (Hopeway) camera. Its video address is made by the HidviCam app from keys of its own, so no other app can open it: this module cannot show it.	Dit is een HidviCam-camera (Hopeway). Het videoadres wordt door de HidviCam-app gemaakt met eigen sleutels, dus geen andere app kan het openen: deze module kan hem niet tonen.
+The camera did not accept the user name and password.	De camera accepteerde de gebruikersnaam en het wachtwoord niet.
+The camera asks for a user name and password.	De camera vraagt om een gebruikersnaam en wachtwoord.
+MOTO-HUB is not allowed to join Wi-Fi networks. Allow "Nearby devices" for MOTO-HUB in Android's settings, then try again.	MOTO-HUB mag geen verbinding maken met wifinetwerken. Sta "Apparaten in de buurt" toe voor MOTO-HUB in de instellingen van Android en probeer het opnieuw.
+Android gave up after %1$s s - the connection was declined when Android asked, or the phone does not see the camera.	Android gaf het na %1$s s op: de verbinding werd geweigerd toen Android erom vroeg, of de telefoon ziet de camera niet.
+Android found no way onto it in %1$s s - the password may be wrong.	Android vond in %1$s s geen manier om verbinding te maken: het wachtwoord is misschien onjuist.
+"%1$s" is in range.	"%1$s" is binnen bereik.
+The phone's last Wi-Fi scan does not list "%1$s".	De laatste wifiscan van de telefoon toont "%1$s" niet.
+The phone could not join "%1$s": %2$s	De telefoon kon geen verbinding maken met "%1$s": %2$s
+Check that the camera is on and the name and password are right - or join "%1$s" in Android's Wi-Fi settings and try again.	Controleer of de camera aan staat en of naam en wachtwoord kloppen, of maak verbinding met "%1$s" in de wifi-instellingen van Android en probeer het opnieuw.
+The camera's Wi-Fi is not connected.	De wifi van de camera is niet verbonden.
+The camera lists no ONVIF profile.	De camera toont geen ONVIF-profiel.
+The camera gave no stream address.	De camera gaf geen streamadres.
+Not an ONVIF answer (HTTP %1$s).	Geen ONVIF-antwoord (HTTP %1$s).
+The camera turned down an ONVIF request (HTTP %1$s).	De camera weigerde een ONVIF-verzoek (HTTP %1$s).
+Dashcam	Dashcam
+Connect to a Wi-Fi dashcam or an IP camera and watch it full-screen.	Maak verbinding met een wifi-dashcam of een IP-camera en bekijk hem op volledig scherm.
+Dashcam live	Dashcam live
+The camera's picture, full-screen.	Het beeld van de camera, op volledig scherm.
+The phone is connected to the motorcycle, and Android sends the app's connections there: the camera on the phone's network cannot be reached. Use it with the dashboard on the phone, without the motorcycle.	De telefoon is verbonden met de motor, en Android stuurt de verbindingen van de app daarheen: de camera op het netwerk van de telefoon is niet bereikbaar. Gebruik hem met het dashboard op de telefoon, zonder de motor.
+The phone is on the motorcycle's Wi-Fi, and it has only one: the camera needs it. Use the camera with the dashboard on the phone, without the motorcycle.	De telefoon zit op de wifi van de motor en heeft er maar één: de camera heeft die nodig. Gebruik de camera met het dashboard op de telefoon, zonder de motor.
+The camera stopped answering. Is it still on, and close to the phone?	De camera antwoordt niet meer. Staat hij nog aan, en is hij dicht bij de telefoon?
+The camera did not answer. Check that it is on and on the same network as the phone (Modules > Dashcam).	De camera antwoordde niet. Controleer of hij aan staat en op hetzelfde netwerk zit als de telefoon (Modules > Dashcam).
+The camera did not answer. Check that it is on, and its Wi-Fi name and password in Modules > Dashcam.	De camera antwoordde niet. Controleer of hij aan staat, en zijn wifinaam en wachtwoord in Modules > Dashcam.
+The dashcam's live picture; tap the panel for the camera's full view	Het livebeeld van de dashcam; tik op het paneel voor het volledige beeld van de camera
+This camera cannot lock a clip.	Deze camera kan geen clip vergrendelen.
+The camera answered "%1$s" with something unreadable.	De camera antwoordde op "%1$s" met iets onleesbaars.
+This camera does not know "%1$s".	Deze camera kent "%1$s" niet.
+The camera refused "%1$s": %2$s	De camera weigerde "%1$s": %2$s
+The camera refused "%1$s".	De camera weigerde "%1$s".
+The camera will not start recording, and it only sends its picture while it records. Check that its SD card is in and formatted.	De camera begint niet met opnemen, en stuurt zijn beeld alleen terwijl hij opneemt. Controleer of de SD-kaart erin zit en geformatteerd is.
+The camera is recording but did not open its video stream. Switch it off and on, then try again.	De camera neemt op, maar heeft zijn videostream niet geopend. Zet hem uit en weer aan en probeer het opnieuw.
+The camera refused %1$s (HTTP %2$s).	De camera weigerde %1$s (HTTP %2$s).
+The camera answered command %1$s with something unreadable.	De camera antwoordde op opdracht %1$s met iets onleesbaars.
+The camera refused command %1$s (status %2$s).	De camera weigerde opdracht %1$s (status %2$s).
+The camera's video port does not answer.	De videopoort van de camera antwoordt niet.
+This camera shows its picture only: it has no buttons the phone can press.	Deze camera toont alleen zijn beeld: hij heeft geen knoppen die de telefoon kan indrukken.
+Cameras	Camera's
+Add a camera	Camera toevoegen
+Its own Wi-Fi, or on the phone's network	Eigen wifi, of op het netwerk van de telefoon
+One camera at a time: picking another one leaves the one in use.	Eén camera tegelijk: als je een andere kiest, wordt de huidige verlaten.
+Forget %1$s?	%1$s vergeten?
+Its Wi-Fi or address, and its login, are forgotten. Files already saved on the phone stay.	De wifi of het adres en de login worden vergeten. Bestanden die al op de telefoon staan, blijven.
+Forget	Vergeten
+Phone's network · %1$s	Netwerk van de telefoon · %1$s
+Own Wi-Fi · %1$s	Eigen wifi · %1$s
+In use	In gebruik
+Cancel	Annuleren
+Back	Terug
+On this phone	Op deze telefoon
+Asking the camera…	Camera vragen…
+Nothing saved yet. Open a recording and choose Save to phone.	Nog niets opgeslagen. Open een opname en kies Opslaan op telefoon.
+No files here.	Hier staan geen bestanden.
+RECORDING	OPNAME
+SAVING	OPSLAAN
+SAVING %1$s%%	OPSLAAN %1$s%%
+Being written	Wordt geschreven
+No camera yet	Nog geen camera
+%1$s firmware · %2$s	%1$s firmware · %2$s
+experimental	experimenteel
+Not connected	Niet verbonden
+Set up a Wi-Fi dashcam or an IP camera to see it here	Stel een wifi-dashcam of IP-camera in om hem hier te zien
+BATTERY	ACCU
+SD CARD	SD-KAART
+None	Geen
+OK	OK
+Recording stopped	Opname gestopt
+Recording started	Opname gestart
+The phone is connected to the motorcycle, and Android sends the app's connections there. Disconnect from it in the Ride tab to reach a camera on the phone's network.	De telefoon is verbonden met de motor, en Android stuurt de verbindingen van de app daarheen. Verbreek de verbinding op het tabblad Ride om een camera op het netwerk van de telefoon te bereiken.
+The phone is connected to the motorcycle. Disconnect from it in the Ride tab first: the phone has one Wi-Fi connection, and the camera needs it.	De telefoon is verbonden met de motor. Verbreek die verbinding eerst op het tabblad Ride: de telefoon heeft maar één wifiverbinding, en de camera heeft die nodig.
+Set up the camera	Camera instellen
+Open the live view	Liveweergave openen
+Connecting…	Verbinden…
+Connect to the camera	Verbinden met de camera
+The camera	De camera
+Camera settings	Camera-instellingen
+Microphone, codec, length of each file	Microfoon, codec, lengte van elk bestand
+Files on the card	Bestanden op de kaart
+Videos and photos on the camera	Video's en foto's op de camera
+Saved on this phone	Opgeslagen op deze telefoon
+Nothing saved yet	Nog niets opgeslagen
+1 file · %1$s	1 bestand · %1$s
+%1$s files · %2$s	%1$s bestanden · %2$s
+Connection	Verbinding
+On the phone's network · login %1$s	Op het netwerk van de telefoon · login %1$s
+On the phone's network	Op het netwerk van de telefoon
+%1$s · Wi-Fi held awake	%1$s · wifi wakker gehouden
+The camera's own Wi-Fi	De eigen wifi van de camera
+Change	Wijzigen
+Disconnect	Verbinding verbreken
+%1$s set up · switch, add or forget	%1$s ingesteld · wisselen, toevoegen of vergeten
+Add another camera	Nog een camera toevoegen
+The camera stays on its network and the phone keeps its own Wi-Fi and internet. Works when the phone is not connected to the motorcycle.	De camera blijft op zijn netwerk en de telefoon houdt zijn eigen wifi en internet. Werkt als de telefoon niet met de motor verbonden is.
+Works when the phone is not connected to the motorcycle - with the dashboard on the phone, for example. While you watch, the camera stops recording so the picture stays smooth; it records again when you close the live view.	Werkt als de telefoon niet met de motor verbonden is, bijvoorbeeld met het dashboard op de telefoon. Terwijl je kijkt, stopt de camera met opnemen zodat het beeld vloeiend blijft; hij neemt weer op als je de liveweergave sluit.
+Connected	Verbonden
+Connecting	Verbinden
+Offline	Offline
+ON	AAN
+OFF	UIT
+Tap to stop	Tik om te stoppen
+Tap to start	Tik om te starten
+Camera connection	Cameraverbinding
+How does the camera connect?	Hoe maakt de camera verbinding?
+Its own Wi-Fi	Eigen wifi
+The camera makes a Wi-Fi network and the phone joins it. Most battery dashcams work this way.	De camera maakt een wifinetwerk en de telefoon maakt er verbinding mee. De meeste dashcams op batterij werken zo.
+The phone's network	Het netwerk van de telefoon
+The camera joins the same Wi-Fi as the phone, or the phone's hotspot, and has an address there. IP cameras and some dashcams.	De camera zit op dezelfde wifi als de telefoon, of op de hotspot van de telefoon, en heeft daar een adres. IP-camera's en sommige dashcams.
+Not sure? The camera's app or manual says whether it makes a Wi-Fi of its own or joins one.	Niet zeker? De app of handleiding van de camera vertelt of hij een eigen wifi maakt of met een bestaande verbinding maakt.
+Find the camera	Camera zoeken
+Search again	Opnieuw zoeken
+The camera must be on the same Wi-Fi as the phone, or connected to the phone's hotspot.	De camera moet op dezelfde wifi zitten als de telefoon, of verbonden zijn met de hotspot van de telefoon.
+Searching…	Zoeken…
+No camera found	Geen camera gevonden
+1 camera found	1 camera gevonden
+%1$s cameras found	%1$s camera's gevonden
+The phone is on no Wi-Fi and its hotspot is off	De telefoon zit op geen enkele wifi en de hotspot staat uit
+On the phone's %1$s	Op de telefoon: %1$s
+Enter the address yourself	Zelf het adres invoeren
+An IP address, or the stream address from the manual	Een IP-adres, of het streamadres uit de handleiding
+Not in the list? The router's or the hotspot's list of connected devices shows the camera's address.	Niet in de lijst? De lijst met verbonden apparaten van de router of de hotspot toont het adres van de camera.
+Camera	Camera
+Checking…	Controleren…
+Camera address	Cameraadres
+Type the camera's IP address - the router's or the hotspot's list of connected devices shows it - or the stream address from its manual. The module finds out the rest.	Typ het IP-adres van de camera (de lijst met verbonden apparaten van de router of de hotspot toont het) of het streamadres uit de handleiding. De module zoekt de rest uit.
+Address	Adres
+Like %1$s, %2$s or %3$s	Zoals %1$s, %2$s of %3$s
+Check and connect	Controleren en verbinden
+Camera login	Camera-login
+The camera asks for a user name and password. They are the camera's own - on its sticker, in its manual or set in its app - not the Wi-Fi password.	De camera vraagt om een gebruikersnaam en wachtwoord. Dat zijn die van de camera zelf (op de sticker, in de handleiding of ingesteld in de app), niet het wifiwachtwoord.
+User name	Gebruikersnaam
+Password	Wachtwoord
+Sign in	Inloggen
+Asking %1$s what it offers…	%1$s vragen wat het aanbiedt…
+Found it. Connecting…	Gevonden. Verbinden…
+Connecting to the camera…	Verbinden met de camera…
+Opening the video…	Video openen…
+Live · %1$s fps	Live · %1$s fps
+Live	Live
+Recording	Opname
+Recording paused while you watch	Opname gepauzeerd terwijl je kijkt
+No SD card	Geen SD-kaart
+Files	Bestanden
+Stop rec	Stop
+Record	Opnemen
+Photo taken	Foto gemaakt
+Settings	Instellingen
+Lock clip	Vergrendel
+Clip locked	Clip vergrendeld
+LIVE	LIVE
+Photo	Foto
+This file could not be played.	Dit bestand kon niet worden afgespeeld.
+Reading the file from the camera…	Bestand van de camera lezen…
+Loading…	Laden…
+Save to the phone instead	Liever op de telefoon opslaan
+Save to phone	Opslaan op telefoon
+Saving…	Opslaan…
+Saving %1$s%%	Opslaan %1$s%%
+Delete this file from the camera?	Dit bestand van de camera verwijderen?
+Delete this copy from the phone?	Deze kopie van de telefoon verwijderen?
+It is erased from the camera's card. A copy saved on this phone is kept.	Het wordt van de kaart van de camera gewist. Een kopie op deze telefoon blijft bewaard.
+The copy on this phone is removed. The camera's card is not touched.	De kopie op deze telefoon wordt verwijderd. De kaart van de camera wordt niet aangeraakt.
+Delete	Verwijderen
+Deleted from the camera	Verwijderd van de camera
+Deleted from the phone	Verwijderd van de telefoon
+Studying the camera… this takes up to half a minute.	Camera onderzoeken… dit duurt tot een halve minuut.
+Help us add this camera	Help ons deze camera toe te voegen
+What the camera answers has been written down, with passwords and serial numbers left out. Send it, and support for it can be added.	Wat de camera antwoordt is genoteerd, zonder wachtwoorden en serienummers. Stuur het op, dan kan ondersteuning worden toegevoegd.
+Make and model (optional)	Merk en model (optioneel)
+Send report	Rapport versturen
+Open Settings ▸ 8 Diagnostics ▸ 8.4 Send diagnostics now, and write the camera's make and model in the note.	Open Instellingen ▸ 8 Diagnostiek ▸ 8.4 Diagnostiek nu versturen, en schrijf merk en model van de camera in de notitie.
+Sending the report…	Rapport versturen…
+Report sent. Your Support ID is %1$s: write it on Discord with the camera's make and model.	Rapport verstuurd. Je Support-ID is %1$s: zet het op Discord met merk en model van de camera.
+The report could not leave the phone now; the app keeps trying for half an hour. Your Support ID is %1$s.	Het rapport kon de telefoon nu niet verlaten; de app blijft het een half uur proberen. Je Support-ID is %1$s.
+Try again	Opnieuw proberen
+The camera did not list any settings.	De camera gaf geen instellingen.
+H.265 writes about half as much to the card. The picture comes back a few seconds after a change.	H.265 schrijft ongeveer half zoveel naar de kaart. Het beeld komt een paar seconden na een wijziging terug.
+The card	De kaart
+Format the SD card	SD-kaart formatteren
+Format the SD card?	SD-kaart formatteren?
+Every video and photo on the camera is erased. Files saved on this phone are kept.	Alle video's en foto's op de camera worden gewist. Bestanden op deze telefoon blijven bewaard.
+Erase everything	Alles wissen
+Card formatted	Kaart geformatteerd
+Connect the camera	Camera verbinden
+The camera makes its own Wi-Fi. Its name and password are on a sticker on the camera or in its manual.	De camera maakt zijn eigen wifi. Naam en wachtwoord staan op een sticker op de camera of in de handleiding.
+Wi-Fi name	Wifinaam
+Password (empty for an open network)	Wachtwoord (leeg voor een open netwerk)
+Join the camera	Verbinden met de camera
+Join %1$s	Verbinden met %1$s
+Ready	Klaar
+The first time, Android asks whether MOTO-HUB may join this network: allow it. Not while the phone is connected to the motorcycle.	De eerste keer vraagt Android of MOTO-HUB verbinding mag maken met dit netwerk: sta het toe. Niet terwijl de telefoon met de motor verbonden is.
+Connect	Verbinden
+Hide	Verbergen
+Show	Tonen
+Asking the camera for its picture…	Camera om beeld vragen…
+Reconnecting…	Opnieuw verbinden…
+Stopped	Gestopt
+Waiting for the first picture…	Wachten op het eerste beeld…
+The camera refused its video (HTTP %1$s).	De camera weigerde zijn video (HTTP %1$s).
+This phone cannot decode the camera's %1$s video.	Deze telefoon kan de %1$s-video van de camera niet decoderen.
+The camera closed the video connection.	De camera sloot de videoverbinding.
+The camera's stream has no H.264 or H.265 video.	De stream van de camera heeft geen H.264- of H.265-video.
+The camera refused %1$s (%2$s).	De camera weigerde %1$s (%2$s).
+The camera refused SETUP over TCP (%1$s), then closed the connection asking for UDP.	De camera weigerde SETUP via TCP (%1$s) en sloot daarna de verbinding met de vraag om UDP.
+The camera refused SETUP over TCP (%1$s) and over UDP (%2$s).	De camera weigerde SETUP via TCP (%1$s) en via UDP (%2$s).
+The camera stopped sending video over UDP.	De camera stuurt geen video meer via UDP.
+The camera closed the connection during %1$s.	De camera sloot de verbinding tijdens %1$s.
+Picture and sound	Beeld en geluid
+Videos	Video's
+Locked	Vergrendeld
+Photos	Foto's
+Events	Gebeurtenissen
+Parking	Parkeren
+Microphone	Microfoon
+Date and time on the video	Datum en tijd in de video
+Logo on the video	Logo in de video
+Flip the picture	Beeld spiegelen
+Length of each file	Lengte van elk bestand
+Video codec	Videocodec
+Camera language	Taal van de camera
+Resolution	Resolutie
+Wide dynamic range	Breed dynamisch bereik (WDR)
+Exposure	Belichting
+Start-up sound	Opstartgeluid
+Screen off after	Scherm uit na
+Parking monitor	Parkeerbewaking
+Impact sensitivity	Schokgevoeligheid
+Off	Uit
+On	Aan
+Wi-Fi	Wifi
+Ethernet	Ethernet
+Hotspot	Hotspot
+Shows a Wi-Fi dashcam or an IP camera full-screen on the phone, with its buttons, settings and files.	Toont een wifi-dashcam of een IP-camera schermvullend op de telefoon, met de knoppen, instellingen en bestanden.

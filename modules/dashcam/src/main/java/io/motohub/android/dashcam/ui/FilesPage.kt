@@ -95,19 +95,19 @@ internal fun FilesPage(controller: DashcamController, startLocal: Boolean, open:
             Row(Modifier.fillMaxWidth().height(46.dp).clip(RoundedCornerShape(12.dp)).clickable(onClick = back).padding(horizontal = 6.dp),
                 verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 DcIcon(Ico.BACK, Dc.text, 20.dp)
-                Text("Back", color = Dc.text, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
+                Text(tr("Back"), color = Dc.text, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
             }
             Spacer(Modifier.height(6.dp))
             if (state.connected) folders.forEach { f ->
-                RailItem(if (f.id == "photo" || f.label == "Photos") Ico.PHOTO else if (f.label == "Locked") Ico.LOCK else Ico.VIDEO, f.label, folder == f) { folder = f }
+                RailItem(if (f.id == "photo" || f.label == "Photos") Ico.PHOTO else if (f.label == "Locked") Ico.LOCK else Ico.VIDEO, tr(f.label), folder == f) { folder = f }
             }
             Spacer(Modifier.weight(1f))
-            RailItem(Ico.PHONE, "On this phone", folder == null) { folder = null }
+            RailItem(Ico.PHONE, tr("On this phone"), folder == null) { folder = null }
         }
 
         // The tiles.
         Column(Modifier.weight(1f).fillMaxHeight().padding(horizontal = 20.dp, vertical = 14.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            Text(folder?.label ?: "On this phone", color = Dc.text, fontSize = 22.sp, fontWeight = FontWeight.Bold)
+            Text(folder?.label?.let { tr(it) } ?: tr("On this phone"), color = Dc.text, fontSize = 22.sp, fontWeight = FontWeight.Bold)
             val tiles: List<Tile>? = if (folder == null) {
                 remember(localVersion) { controller.localFiles() }.map { Tile(null, it, false) }
             } else files?.let { list ->
@@ -117,9 +117,9 @@ internal fun FilesPage(controller: DashcamController, startLocal: Boolean, open:
                 list.map { Tile(it, null, it.path == writing) }
             }
             when {
-                tiles == null -> Text("Asking the camera…", color = Dc.dim, fontSize = 15.sp)
+                tiles == null -> Text(tr("Asking the camera…"), color = Dc.dim, fontSize = 15.sp)
                 tiles.isEmpty() -> Text(
-                    if (folder == null) "Nothing saved yet. Open a recording and choose Save to phone." else "No files here.",
+                    if (folder == null) tr("Nothing saved yet. Open a recording and choose Save to phone.") else tr("No files here."),
                     color = Dc.dim, fontSize = 15.sp
                 )
                 else -> {
@@ -180,7 +180,7 @@ private fun FileTile(tile: Tile, saving: Float?, onClick: () -> Unit) {
             if (tile.writing) {
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                     Box(Modifier.size(8.dp).clip(CircleShape).background(Dc.rec))
-                    Text("RECORDING", color = Dc.dangerText, fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                    Text(tr("RECORDING"), color = Dc.dangerText, fontSize = 13.sp, fontWeight = FontWeight.Bold)
                 }
             } else {
                 DcIcon(if (photo) Ico.PHOTO else Ico.PLAY, Color(0xFF8FA2B4), 28.dp)
@@ -192,7 +192,7 @@ private fun FileTile(tile: Tile, saving: Float?, onClick: () -> Unit) {
                 }
                 if (saving != null) {
                     Box(Modifier.align(Alignment.TopStart).padding(6.dp).clip(RoundedCornerShape(6.dp)).background(Dc.accentSoft).padding(horizontal = 6.dp, vertical = 2.dp)) {
-                        Text(if (saving < 0) "SAVING" else "SAVING ${(saving * 100).toInt()}%", color = Dc.accent, fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                        Text(if (saving < 0) tr("SAVING") else tr("SAVING %1\$s%%", (saving * 100).toInt()), color = Dc.accent, fontSize = 11.sp, fontWeight = FontWeight.Bold)
                     }
                 }
             }
@@ -201,6 +201,6 @@ private fun FileTile(tile: Tile, saving: Float?, onClick: () -> Unit) {
             if (created > 0) SimpleDateFormat("d MMM HH:mm", Locale.getDefault()).format(Date(created)) else name,
             color = Dc.text, fontSize = 15.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis
         )
-        Text(if (tile.writing) "Being written" else formatSize(size), color = Dc.dim, fontSize = 12.sp, maxLines = 1)
+        Text(if (tile.writing) tr("Being written") else formatSize(size), color = Dc.dim, fontSize = 12.sp, maxLines = 1)
     }
 }

@@ -17,6 +17,7 @@ import io.motohub.android.dashcam.protocol.CameraFile
 import io.motohub.android.dashcam.protocol.CameraIdentity
 import io.motohub.android.dashcam.protocol.CameraProtocol
 import io.motohub.android.dashcam.protocol.CameraStatus
+import io.motohub.android.dashcam.ui.tr
 import io.motohub.android.dashcam.video.LivePlayer
 import io.motohub.android.module.MotoHubModuleHost
 import java.io.File
@@ -211,8 +212,7 @@ class DashcamController(private val host: MotoHubModuleHost) {
         if (motorcycleConnected()) {
             fail(
                 if (store.lan) LAN_ON_BIKE
-                else "The phone is connected to the motorcycle. Disconnect from it first: the phone has one Wi-Fi " +
-                    "connection, and joining the camera would take it from the bike."
+                else tr("The phone is connected to the motorcycle. Disconnect from it first: the phone has one Wi-Fi connection, and joining the camera would take it from the bike.")
             )
             return
         }
@@ -226,25 +226,25 @@ class DashcamController(private val host: MotoHubModuleHost) {
         udpBinder = { d -> wifi.network?.bindSocket(d) }
         val ssid = store.ssid
         if (ssid.isBlank()) {
-            fail("Enter the camera's Wi-Fi name first.")
+            fail(tr("Enter the camera's Wi-Fi name first."))
             return
         }
-        _state.value = DashcamState(phase = Phase.JOINING, message = "Joining \"$ssid\"…")
+        _state.value = DashcamState(phase = Phase.JOINING, message = tr("Joining \"%1\$s\"…", ssid))
         try {
             wifi.join(ssid, store.password) { onWifiLost() }
         } catch (e: Exception) {
             // Disconnect pressed while joining: not a failure to show, and it must not overwrite the next state.
             if (e is kotlinx.coroutines.CancellationException) throw e
-            fail(e.message ?: "The phone could not join \"$ssid\".")
+            fail(e.message ?: tr("The phone could not join \"%1\$s\".", ssid))
             return
         }
         val joined = wifi.current
-        _state.value = _state.value.copy(phase = Phase.FINDING, message = "Looking for the camera…")
+        _state.value = _state.value.copy(phase = Phase.FINDING, message = tr("Looking for the camera…"))
         val found = findCamera()
         // Disconnected or replaced while looking: the Wi-Fi and the state belong to whoever came next.
         if (!currentCoroutineContext().isActive) return
         if (found == null) {
-            _state.value = _state.value.copy(phase = Phase.FINDING, message = "Studying the camera…")
+            _state.value = _state.value.copy(phase = Phase.FINDING, message = tr("Studying the camera…"))
             probeOnce("wifi:$ssid", ReportOrigin.CAMERA_WIFI) {
                 val gateway = wifi.gateway()
                 if (gateway == null) log("probe: the camera's Wi-Fi gives no gateway address to ask")
@@ -256,8 +256,7 @@ class DashcamController(private val host: MotoHubModuleHost) {
             if (!currentCoroutineContext().isActive) return
             val locked = wifi.gateway()?.let { g -> LanSearch.rtspServer(wifi::bind, g, 554) }?.let { LanSearch.lockedStream(it) }
             wifi.release(joined)
-            fail(locked ?: ("The phone joined \"$ssid\" but did not recognise the camera on it. It may run a firmware this " +
-                "module does not speak yet."))
+            fail(locked ?: tr("The phone joined \"%1\$s\" but did not recognise the camera on it. It may run a firmware this module does not speak yet.", ssid))
             return
         }
         val (proto, client, identity) = found
@@ -271,14 +270,14 @@ class DashcamController(private val host: MotoHubModuleHost) {
     private suspend fun doConnectLan(camera: String) {
         val address = store.lanHost
         if (address.isBlank()) {
-            fail("Find the camera on the network first.")
+            fail(tr("Find the camera on the network first."))
             return
         }
-        _state.value = DashcamState(phase = Phase.FINDING, message = "Looking for the camera at $address…")
+        _state.value = DashcamState(phase = Phase.FINDING, message = tr("Looking for the camera at %1\$s…", address))
         val found = try {
             lanSearch.reopen(address, store.lanFamily, store.lanUrl, store.lanOnvif.ifEmpty { null }, store.lanName, lanLogin())
         } catch (e: Exception) {
-            if (currentCoroutineContext().isActive) fail(e.message ?: "The camera did not answer at $address.")
+            if (currentCoroutineContext().isActive) fail(e.message ?: tr("The camera did not answer at %1\$s.", address))
             return
         }
         if (!currentCoroutineContext().isActive) return
@@ -357,7 +356,7 @@ class DashcamController(private val host: MotoHubModuleHost) {
                     // A camera busy formatting or changing codec skips a beat; three in a row is gone.
                     if (++misses >= 3) {
                         log("dashcam: heartbeat lost: ${e.message}")
-                        _state.value = _state.value.copy(message = "The camera is not answering.")
+                        _state.value = _state.value.copy(message = tr("The camera is not answering."))
                     }
                 }
             }
@@ -375,7 +374,7 @@ class DashcamController(private val host: MotoHubModuleHost) {
         heartbeatJob?.cancel()
         protocol = null
         http = null
-        fail("The camera's Wi-Fi went away. Is the camera still on?")
+        fail(tr("The camera's Wi-Fi went away. Is the camera still on?"))
     }
 
     private fun fail(message: String) {
@@ -518,8 +517,8 @@ class DashcamController(private val host: MotoHubModuleHost) {
 
     private fun newLivePlayer(): LivePlayer = LivePlayer(
         prepare = { misses ->
-            val proto = protocol ?: throw IOException("Not connected to the camera.")
-            val client = http ?: throw IOException("Not connected to the camera.")
+            val proto = protocol ?: throw IOException(tr("Not connected to the camera."))
+            val client = http ?: throw IOException(tr("Not connected to the camera."))
             proto.prepareLive(client, misses).also { if (misses > 0) log("live: no picture in $misses session(s); trying $it") }
         },
         bind = { s -> binder(s) },
@@ -576,7 +575,7 @@ class DashcamController(private val host: MotoHubModuleHost) {
     fun check(target: String, onvif: String?, login: Credentials?, name: String = "") {
         if (_check.value.running) return
         _report.value = ReportState()
-        _check.value = CheckState(running = true, target = target, message = "Checking $target…")
+        _check.value = CheckState(running = true, target = target, message = tr("Checking %1\$s…", target))
         scope.launch {
             if (motorcycleConnected()) {
                 _check.value = CheckState(target = target, message = LAN_ON_BIKE)
@@ -586,8 +585,8 @@ class DashcamController(private val host: MotoHubModuleHost) {
             val typed = Target.parse(target)?.host
             val own = typed?.let { networks.ownedBy(it) }
             if (typed != null && own != null) {
-                val message = "$typed is this phone's own address. The camera has another one on the same network: " +
-                    "on a camera's own Wi-Fi it is usually ${LocalNetworks.firstHost(own.phone, own.prefix)}."
+                val message = tr("%1\$s is this phone's own address. The camera has another one on the same network: on a camera's own Wi-Fi it is usually %2\$s.",
+                    typed, LocalNetworks.firstHost(own.phone, own.prefix))
                 log("scan: $target: $message")
                 _check.value = CheckState(target = target, message = message)
                 return@launch
@@ -619,7 +618,7 @@ class DashcamController(private val host: MotoHubModuleHost) {
                         CameraProbe(::log).run(host, networks.bindFor(host), "nothing shown on the phone's network", context = "checked as $target")
                     }
                 }
-                _check.value = CheckState(target = target, message = e.message ?: "Nothing at $target shows a picture.")
+                _check.value = CheckState(target = target, message = e.message ?: tr("Nothing at %1\$s shows a picture.", target))
             }
         }
     }
@@ -689,13 +688,13 @@ class DashcamController(private val host: MotoHubModuleHost) {
             val proto = protocol
             val client = http
             val result = if (proto == null || client == null) {
-                Result.failure(IOException("Not connected to the camera."))
+                Result.failure(IOException(tr("Not connected to the camera.")))
             } else {
                 runCatching { block(proto, client) }
             }
             result.exceptionOrNull()?.let {
                 log("dashcam: ${it.message}")
-                _notice.value = it.message ?: "The camera did not do it."
+                _notice.value = it.message ?: tr("The camera did not do it.")
             } ?: announce?.let { _notice.value = it }
             done(result)
         }
@@ -712,7 +711,7 @@ class DashcamController(private val host: MotoHubModuleHost) {
         // The camera names the file: "../" in it would write outside the downloads, over the app's own files.
         val name = Answers.fileName(file.name)
         if (name.isEmpty() || name == "." || name == "..") {
-            _notice.value = "The camera gave this file a name that cannot be saved."
+            _notice.value = tr("The camera gave this file a name that cannot be saved.")
             return
         }
         _downloads.value = HashMap(_downloads.value).apply { put(file.path, -1f) }
@@ -723,7 +722,7 @@ class DashcamController(private val host: MotoHubModuleHost) {
             val partial = File(store.downloads, "$name.part")
             try {
                 client.open(file.path, emptyMap(), 20_000).use { s ->
-                    if (s.code !in 200..299) throw IOException("The camera would not send ${file.name} (HTTP ${s.code}).")
+                    if (s.code !in 200..299) throw IOException(tr("The camera would not send %1\$s (HTTP %2\$s).", file.name, s.code))
                     val total = s.contentLength.takeIf { it > 0 } ?: file.sizeBytes
                     partial.outputStream().use { out ->
                         val buffer = ByteArray(64 * 1024)
@@ -742,16 +741,16 @@ class DashcamController(private val host: MotoHubModuleHost) {
                         // A camera that drops the connection mid-file ends the stream like a finished one;
                         // a cut MP4 has no index at its end and does not play.
                         if (s.contentLength > 0 && copied != s.contentLength) {
-                            throw IOException("The camera stopped sending ${file.name} at $copied of ${s.contentLength} bytes.")
+                            throw IOException(tr("The camera stopped sending %1\$s at %2\$s of %3\$s bytes.", file.name, copied, s.contentLength))
                         }
                     }
                 }
                 target.delete()
-                if (!partial.renameTo(target)) throw IOException("${file.name} could not be saved on the phone.")
-                _notice.value = "Saved ${file.name}"
+                if (!partial.renameTo(target)) throw IOException(tr("%1\$s could not be saved on the phone.", file.name))
+                _notice.value = tr("Saved %1\$s", file.name)
             } catch (e: Exception) {
                 partial.delete()
-                _notice.value = e.message ?: "The download of ${file.name} failed."
+                _notice.value = e.message ?: tr("The download of %1\$s failed.", file.name)
             } finally {
                 _downloads.value = HashMap(_downloads.value).apply { remove(file.path) }
                 detach()
@@ -763,8 +762,7 @@ class DashcamController(private val host: MotoHubModuleHost) {
         store.downloads.listFiles { f -> f.isFile && !f.name.endsWith(".part") }?.sortedByDescending { it.lastModified() }.orEmpty()
 
     private companion object {
-        const val LAN_ON_BIKE = "The phone is connected to the motorcycle, and Android sends the app's connections " +
-            "there: a camera on the phone's network cannot be reached. Disconnect from the motorcycle first."
+        val LAN_ON_BIKE get() = tr("The phone is connected to the motorcycle, and Android sends the app's connections there: a camera on the phone's network cannot be reached. Disconnect from the motorcycle first.")
 
         const val WIFI_RETURN_MS = 8_000
 

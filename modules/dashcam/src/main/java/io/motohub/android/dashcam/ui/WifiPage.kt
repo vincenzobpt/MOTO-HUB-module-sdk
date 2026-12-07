@@ -68,7 +68,7 @@ internal fun WifiPage(controller: DashcamController, back: () -> Unit) {
         Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
         verticalArrangement = Arrangement.spacedBy(22.dp)
     ) {
-        PageHeader("Connect the camera", back) {}
+        PageHeader(tr("Connect the camera"), back) {}
         Row(
             Modifier.fillMaxWidth().height(150.dp).clip(RoundedCornerShape(22.dp)).background(Dc.surface)
                 .border(1.dp, Dc.surfaceLine, RoundedCornerShape(22.dp)),
@@ -86,13 +86,13 @@ internal fun WifiPage(controller: DashcamController, back: () -> Unit) {
             }
         }
         Text(
-            "The camera makes its own Wi-Fi. Its name and password are on a sticker on the camera or in its manual.",
+            tr("The camera makes its own Wi-Fi. Its name and password are on a sticker on the camera or in its manual."),
             color = Dc.text2, fontSize = 15.sp, lineHeight = 22.sp
         )
 
         Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
-            Field("Wi-Fi name", ssid, false) { ssid = it }
-            Field("Password (empty for an open network)", password, true) { password = it }
+            Field(tr("Wi-Fi name"), ssid, false) { ssid = it }
+            Field(tr("Password (empty for an open network)"), password, true) { password = it }
         }
 
         if (asked || state.busy || state.phase == Phase.FAILED) {
@@ -102,9 +102,9 @@ internal fun WifiPage(controller: DashcamController, back: () -> Unit) {
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 val joined = state.phase == Phase.FINDING || state.connected
-                Step("Join ${ssid.ifBlank { "the camera" }}", done = joined, active = state.phase == Phase.JOINING)
-                Step("Find the camera", done = state.connected, active = state.phase == Phase.FINDING)
-                Step("Ready", done = state.connected, active = false)
+                Step(if (ssid.isBlank()) tr("Join the camera") else tr("Join %1\$s", ssid), done = joined, active = state.phase == Phase.JOINING)
+                Step(tr("Find the camera"), done = state.connected, active = state.phase == Phase.FINDING)
+                Step(tr("Ready"), done = state.connected, active = false)
                 if (state.phase == Phase.FAILED && state.message.isNotEmpty()) {
                     Text(state.message, color = Dc.warn, fontSize = 14.sp, lineHeight = 20.sp)
                 }
@@ -112,11 +112,10 @@ internal fun WifiPage(controller: DashcamController, back: () -> Unit) {
         }
 
         Text(
-            "The first time, Android asks whether MOTO-HUB may join this network: allow it. " +
-                "Not while the phone is connected to the motorcycle.",
+            tr("The first time, Android asks whether MOTO-HUB may join this network: allow it. Not while the phone is connected to the motorcycle."),
             color = Dc.dim, fontSize = 13.sp, lineHeight = 19.sp
         )
-        BigButton(if (state.busy) "Connecting…" else "Connect", null, !state.busy && !onBike && ssid.isNotBlank(), false) {
+        BigButton(if (state.busy) tr("Connecting…") else tr("Connect"), null, !state.busy && !onBike && ssid.isNotBlank(), false) {
             controller.store.lan = false
             controller.store.ssid = ssid
             controller.store.password = password
@@ -152,7 +151,7 @@ internal fun Field(label: String, value: String, secret: Boolean, onChange: (Str
             }
             if (secret) {
                 Box(Modifier.height(44.dp).clip(RoundedCornerShape(10.dp)).clickable { shown = !shown }.padding(horizontal = 12.dp), contentAlignment = Alignment.Center) {
-                    Text(if (shown) "Hide" else "Show", color = Dc.accent, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+                    Text(if (shown) tr("Hide") else tr("Show"), color = Dc.accent, fontSize = 14.sp, fontWeight = FontWeight.Bold)
                 }
             }
         }

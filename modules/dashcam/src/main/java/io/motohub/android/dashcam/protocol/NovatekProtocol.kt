@@ -4,6 +4,7 @@
 package io.motohub.android.dashcam.protocol
 
 import io.motohub.android.dashcam.net.CameraHttp
+import io.motohub.android.dashcam.ui.tr
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
@@ -26,8 +27,8 @@ object NovatekProtocol : CameraProtocol {
     private fun cmd(http: CameraHttp, number: Int, extra: String = ""): String {
         val xml = http.text("/?custom=1&cmd=$number$extra")
         val status = Answers.xmlValue(xml, "Status")?.toIntOrNull()
-            ?: throw CameraException("The camera answered command $number with something unreadable.")
-        if (status < 0) throw CameraException("The camera refused command $number (status $status).")
+            ?: throw CameraException(tr("The camera answered command %1\$s with something unreadable.", number))
+        if (status < 0) throw CameraException(tr("The camera refused command %1\$s (status %2\$s).", number, status))
         return xml
     }
 

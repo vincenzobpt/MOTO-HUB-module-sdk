@@ -274,7 +274,7 @@ internal fun ConfirmDialog(title: String, body: String, action: String, onCancel
                     Modifier.weight(1f).height(54.dp).clip(RoundedCornerShape(16.dp)).border(1.dp, Color(0xFF2B3644), RoundedCornerShape(16.dp))
                         .clickable(onClick = onCancel),
                     contentAlignment = Alignment.Center
-                ) { Text("Cancel", color = Dc.text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold) }
+                ) { Text(tr("Cancel"), color = Dc.text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold) }
                 Box(
                     Modifier.weight(1f).height(54.dp).clip(RoundedCornerShape(16.dp)).background(Dc.danger).clickable(onClick = onConfirm),
                     contentAlignment = Alignment.Center

@@ -4,6 +4,7 @@
 package io.motohub.android.dashcam.protocol
 
 import io.motohub.android.dashcam.net.CameraHttp
+import io.motohub.android.dashcam.ui.tr
 
 /** A failure a rider can read: what went wrong, in words, not an exception's class name. */
 class CameraException(message: String) : Exception(message)
@@ -124,7 +125,7 @@ interface CameraProtocol {
 
     /** Protects the clip being recorded from being overwritten by the loop. Not every camera can. */
     fun lockClip(http: CameraHttp) {
-        throw CameraException("This camera cannot lock a clip.")
+        throw CameraException(tr("This camera cannot lock a clip."))
     }
     fun settings(http: CameraHttp): List<CameraSetting>
     fun changeSetting(http: CameraHttp, setting: CameraSetting, option: Int)

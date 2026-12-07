@@ -7,6 +7,7 @@ import android.graphics.Canvas
 import android.graphics.Paint
 import android.graphics.Path
 import android.graphics.RectF
+import io.motohub.android.dashcam.ui.tr
 import io.motohub.android.module.ModuleProjectionTile
 
 /**
@@ -18,7 +19,7 @@ internal object DashcamTile : ModuleProjectionTile {
 
     override val accent: Int = 0xFFFF5A5F.toInt()
 
-    override val caption: String = "The dashcam's live picture; tap the panel for the camera's full view"
+    override val caption: String get() = tr("The dashcam's live picture; tap the panel for the camera's full view")
 
     private val fill = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.FILL }
     private val line = Paint(Paint.ANTI_ALIAS_FLAG).apply {

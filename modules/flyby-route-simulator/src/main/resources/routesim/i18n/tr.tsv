@@ -1,0 +1,198 @@
+# Route Simulator, tr-TR: English<TAB>translation, one per line
+Route Simulator	Route Simulator
+Plan a route and ride it virtually, to make a flyby of it	Bir rota planlayın ve flyby yapmak için sanal olarak sürün
+Simulate a ride	Sürüş simüle et
+Plan a route and generate a ride to make a flyby of	Bir rota planlayın ve flyby için bir sürüş oluşturun
+Plan a route on the map, choose when and how it is ridden, and the module rides it virtually: speeds that follow the real limits and the bends, lean, engine speed, stops in traffic. The result is saved in TRIPS, marked as simulated, ready for a flyby.	Haritada bir rota planlayın, ne zaman ve nasıl sürüleceğini seçin; modül onu sanal olarak sürer: gerçek hız sınırlarına ve virajlara uyan hızlar, yatış, motor devri, trafikte duruşlar. Sonuç simüle olarak işaretlenip YOLCULUKLAR'a kaydedilir ve flyby için hazır olur.
+Right now	Şimdi
+Plan a ride	Sürüş planla
+Choose a ready-made ride, or pick the places yourself	Hazır bir sürüş seçin ya da yerleri kendiniz belirleyin
+Flyby	Flyby
+Saved plans	Kayıtlı planlar
+Needs	Gerekenler
+Tuned to your rides	Sürüşlerinize göre ayarlandı
+Learn from my rides	Sürüşlerimden öğren
+Make the riding styles follow the way you ride	Sürüş stilleri sizin sürüş şeklinize uysun
+Yes	Evet
+No	Hayır
+An internet connection, to plan the route	Rotayı planlamak için internet bağlantısı
+Installed	Yüklü
+Not installed	Yüklü değil
+Checking…	Kontrol ediliyor…
+Back	Geri
+Cancel	İptal
+Close	Kapat
+Plans	Planlar
+Bigger map	Daha büyük harita
+Smaller map	Daha küçük harita
+Long-press the map to drop a pin: the first is the start, the last the destination, the ones between are places to pass through.	İğne bırakmak için haritaya uzun basın: ilki başlangıç, sonuncusu varış noktası, aradakiler ise geçilecek yerlerdir.
+Route	Rota
+No places yet. Long-press the map or search below.	Henüz yer yok. Haritaya uzun basın ya da aşağıda arayın.
+Start	Başlangıç
+Finish	Varış
+Clear all	Tümünü temizle
+Add a place	Yer ekle
+Search a place, or paste lat, lon	Bir yer arayın ya da enlem, boylam yapıştırın
+Searching…	Aranıyor…
+Nothing found. Try another spelling.	Hiçbir şey bulunamadı. Başka bir yazım deneyin.
+Type at least 3 letters.	En az 3 harf yazın.
+When	Ne zaman
+Date	Tarih
+Start time	Başlangıç saati
+yyyy-mm-dd	yyyy-mm-dd
+hh:mm	hh:mm
+Any day is fine, in the past too. Flyby places the sun from it.	Herhangi bir gün olur, geçmişte bile. Flyby güneşin konumunu buna göre belirler.
+Riding style	Sürüş stili
+Traffic	Trafik
+Advanced	Gelişmiş
+Starts from the style above, with your learned numbers if there are any. Choosing another style puts these back.	Yukarıdaki stilden başlar, varsa öğrenilmiş değerlerinizle. Başka bir stil seçmek bunları geri getirir.
+Back to the style's values	Stilin değerlerine dön
+Generate	Oluştur
+Preview	Önizleme
+Generate and open in Flyby	Oluştur ve Flyby'da aç
+Flyby is not installed, so the ride cannot be opened there.	Flyby yüklü değil, bu yüzden sürüş orada açılamaz.
+Save this plan	Bu planı kaydet
+Add at least a start and a destination.	En az bir başlangıç ve bir varış noktası ekleyin.
+Planning the route…	Rota planlanıyor…
+Riding it virtually…	Sanal olarak sürülüyor…
+Saving to TRIPS…	YOLCULUKLAR'a kaydediliyor…
+Opening Flyby…	Flyby açılıyor…
+No internet connection. The route is planned online, so connect and try again.	İnternet bağlantısı yok. Rota çevrimiçi planlanır; bağlanıp tekrar deneyin.
+The routing service is busy. Wait a minute and try again.	Rota hizmeti meşgul. Bir dakika bekleyip tekrar deneyin.
+The routing service needs a key. Set one in the NAV settings.	Rota hizmeti bir anahtar gerektiriyor. NAV ayarlarından bir anahtar girin.
+The route could not be planned.	Rota planlanamadı.
+Open in Flyby	Flyby'da aç
+Flyby could not be opened. Find the ride in TRIPS.	Flyby açılamadı. Sürüşü YOLCULUKLAR'da bulabilirsiniz.
+The ride could not be saved.	Sürüş kaydedilemedi.
+Regenerate	Yeniden oluştur
+Save to TRIPS	YOLCULUKLAR'a kaydet
+Saving…	Kaydediliyor…
+Saved to TRIPS	YOLCULUKLAR'a kaydedildi
+Drag across a chart to move along the ride.	Sürüş boyunca ilerlemek için grafik üzerinde sürükleyin.
+Distance	Mesafe
+Duration	Süre
+Average	Ortalama
+Top speed	Azami hız
+No data	Veri yok
+Speed	Hız
+Altitude	Yükseklik
+Lean	Yatış
+Engine	Motor
+Tune the simulated riding styles to the way you ride	Simüle sürüş stillerini sizin sürüş şeklinize göre ayarlayın
+Calibrate	Kalibre et
+Style: tuned to your rides	Stil: sürüşlerinize göre ayarlandı
+Generic style	Genel stil
+Your riding style	Sürüş stiliniz
+Generic style. Nothing has been learned yet.	Genel stil. Henüz hiçbir şey öğrenilmedi.
+The speed limits of your latest rides are looked up online. Without a connection that part stays generic.	Son sürüşlerinizin hız sınırları çevrimiçi olarak sorgulanır. Bağlantı yoksa bu kısım genel kalır.
+Back to generic style	Genel stile dön
+Starting…	Başlatılıyor…
+What was learned	Öğrenilenler
+What is in use	Kullanılanlar
+Calm, Normal and Sporty now start from your numbers, each keeping its own character.	Sakin, Normal ve Sportif artık sizin değerlerinizden başlıyor; her biri kendi karakterini koruyor.
+Nothing was changed: the riding styles stay as they were.	Hiçbir şey değişmedi: sürüş stilleri olduğu gibi kalıyor.
+What was learned could not be stored, so the styles stay as they were.	Öğrenilenler saklanamadı, bu yüzden stiller olduğu gibi kalıyor.
+Back to the generic style.	Genel stile dönüldü.
+The learned style could not be removed.	Öğrenilen stil kaldırılamadı.
+No saved plans yet. Plan a ride and choose Save this plan.	Henüz kayıtlı plan yok. Bir sürüş planlayın ve "Bu planı kaydet"i seçin.
+Open	Aç
+Delete	Sil
+Tap again to delete	Silmek için tekrar dokunun
+Save as route in NAV	NAV'da rota olarak kaydet
+Saved among your routes in NAV	NAV'daki rotalarınıza kaydedildi
+The route could not be saved in NAV.	Rota NAV'a kaydedilemedi.
+Experiences	Deneyimler
+Plan by hand	Elle planla
+Loading rides…	Sürüşler yükleniyor…
+The ride catalogue is not available right now. You can still plan a ride by hand.	Sürüş kataloğu şu anda kullanılamıyor. Yine de elle bir sürüş planlayabilirsiniz.
+Offline: detours and ride generation are not available.	Çevrimdışı: sapmalar ve sürüş oluşturma kullanılamıyor.
+Some detours could not be found. Try again.	Bazı sapmalar bulunamadı. Yeniden deneyin.
+Try again	Yeniden dene
+Other ideas	Diğer fikirler
+Finding detours…	Sapmalar aranıyor…
+Detours unavailable	Sapmalar kullanılamıyor
+Detours were not added: the map service is slow. You can plan them by hand.	Sapmalar eklenmedi: harita hizmeti yavaş. Bunları elle planlayabilirsiniz.
+Filters	Filtreler
+Reset filters	Filtreleri sıfırla
+Time	Zaman
+Region	Bölge
+Detours	Sapmalar
+Any	Herhangi
+Doesn't matter	Fark etmez
+All	Tümü
+City	Şehir
+Nature	Doğa
+Fast roads	Hızlı yollar
+Bends	Virajlar
+Tarmac	Asfalt
+Gravel	Çakıl
+Scenery	Manzara
+Culture	Kültür
+Any distance	Herhangi bir mesafe
+Any time	Herhangi bir süre
+None	Yok
+Not much nature	Az doğa
+Not much city	Az şehir
+Not many bends	Az viraj
+Too many bends	Çok fazla viraj
+Not much gravel	Az çakıl
+Too much gravel	Çok fazla çakıl
+Calm	Sakin
+Normal	Normal
+Sporty	Sportif
+Below the limits, gentle on the throttle and the brakes	Sınırların altında, gazda ve frende yumuşak
+About the limits, as most riders go	Sınırlar civarında, çoğu sürücü gibi
+Above the limits, harder on the bends	Sınırların üstünde, virajlarda daha sert
+Light	Hafif
+Heavy	Yoğun
+An empty road	Boş bir yol
+A few slowdowns and stops	Birkaç yavaşlama ve duruş
+Queues, lights, overtakes	Kuyruklar, ışıklar, sollamalar
+Acceleration	Hızlanma
+Braking	Frenleme
+Cornering force	Viraj kuvveti
+Speed against the limit	Sınıra göre hız
+Maximum lean	Azami yatış
+Maximum engine speed	Azami motor devri
+Shift up at	Vites yükseltme devri
+Via %1$s	%1$s üzerinden
+Pin at %1$s, %2$s	İğne: %1$s, %2$s
+Use %1$s, %2$s	%1$s, %2$s kullan
+The search did not work. Check the connection.	Arama çalışmadı. Bağlantıyı kontrol edin.
+That route is longer than %1$s km. Shorten it, or split it in two rides.	Bu rota %1$s km'den uzun. Kısaltın ya da iki sürüşe bölün.
+Something went wrong.	Bir şeyler ters gitti.
+Something went wrong: %1$s	Bir şeyler ters gitti: %1$s
+Saved to TRIPS: %1$s	YOLCULUKLAR'a kaydedildi: %1$s
+Plan saved: %1$s	Plan kaydedildi: %1$s
+1 place	1 yer
+%1$s places	%1$s yer
+None yet	Henüz yok
+1 plan	1 plan
+%1$s plans	%1$s plan
+Tuned to your rides, learned on %1$s	Sürüşlerinize göre ayarlandı, %1$s tarihinde öğrenildi
+Reads your recorded rides, not simulated ones, and works out how you accelerate, brake, corner and lean. It needs at least %1$s rides of %2$s km or more. Nothing is learned unless you ask.	Simüle edilenleri değil, kaydettiğiniz sürüşleri okur ve nasıl hızlandığınızı, fren yaptığınızı, viraj aldığınızı ve yattığınızı hesaplar. En az %1$s adet, %2$s km veya daha uzun sürüş gerekir. Siz istemedikçe hiçbir şey öğrenilmez.
+max %1$s m	maks. %1$s m
+%1$s km longer than your maximum	azami değerinizden %1$s km uzun
+%1$s km shorter than your minimum	asgari değerinizden %1$s km kısa
+%1$s longer than your maximum	azami değerinizden %1$s uzun
+%1$s shorter than your minimum	asgari değerinizden %1$s kısa
+Another region	Başka bir bölge
+Not in %1$s	%1$s dışında
++%1$s more	+%1$s daha
+Up to %1$s	En fazla %1$s
+%1$s or more	%1$s veya daha fazla
+Idea %1$s	Fikir %1$s
+Filters · %1$s set	Filtreler · %1$s ayarlı
+Planning %1$s…	%1$s planlanıyor…
+Ride name: %1$s	Sürüş adı: %1$s
+New plan	Yeni plan
+No internet connection. Detours and routes need one.	İnternet bağlantısı yok. Sapmalar ve rotalar için gerekli.
+The routing server is busy. Wait a minute and try again.	Rota sunucusu meşgul. Bir dakika bekleyip tekrar deneyin.
+This route could not be planned right now.	Bu rota şu anda planlanamadı.
+Places worth a detour could not be looked up, so this is the plain route.	Sapmaya değer yerler sorgulanamadı, bu yüzden bu düz rota.
+Only part of the road was searched for detours.	Sapmalar yolun yalnızca bir kısmında arandı.
+Nothing worth a detour was found near this road within your limits.	Bu yolun yakınında, sınırlarınız içinde sapmaya değer bir şey bulunamadı.
+This route is already longer than your limits, so no detours were added.	Bu rota zaten sınırlarınızdan uzun, bu yüzden sapma eklenmedi.
+The detours would not fit your distance and time limits, so this is the plain route.	Sapmalar mesafe ve süre sınırlarınıza sığmıyor, bu yüzden bu düz rota.
+The route with detours could not be planned, so this is the plain route.	Sapmalı rota planlanamadı, bu yüzden bu düz rota.
+Plans a route and rides it virtually, producing a trip the app can play back.	Bir rota planlar ve sanal olarak sürer; uygulamanın oynatabileceği bir yolculuk oluşturur.

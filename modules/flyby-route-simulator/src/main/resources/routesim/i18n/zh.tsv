@@ -1,0 +1,198 @@
+# Route Simulator, zh-CN: English<TAB>translation, one per line
+Route Simulator	Route Simulator
+Plan a route and ride it virtually, to make a flyby of it	规划一条路线并虚拟骑行，用来制作 flyby
+Simulate a ride	模拟骑行
+Plan a route and generate a ride to make a flyby of	规划一条路线，生成一次骑行来制作 flyby
+Plan a route on the map, choose when and how it is ridden, and the module rides it virtually: speeds that follow the real limits and the bends, lean, engine speed, stops in traffic. The result is saved in TRIPS, marked as simulated, ready for a flyby.	在地图上规划路线，选择骑行的时间和方式，模块就会虚拟骑完它：速度遵循真实限速和弯道，还有倾角、发动机转速以及堵车时的停车。结果保存在“行程”中，标记为模拟，可直接制作 flyby。
+Right now	现在
+Plan a ride	规划骑行
+Choose a ready-made ride, or pick the places yourself	选择现成的骑行，或自己挑选地点
+Flyby	Flyby
+Saved plans	已保存的规划
+Needs	所需条件
+Tuned to your rides	已按你的骑行调整
+Learn from my rides	从我的骑行中学习
+Make the riding styles follow the way you ride	让骑行风格贴合你的骑法
+Yes	是
+No	否
+An internet connection, to plan the route	联网，用于规划路线
+Installed	已安装
+Not installed	未安装
+Checking…	正在检查…
+Back	返回
+Cancel	取消
+Close	关闭
+Plans	规划
+Bigger map	放大地图
+Smaller map	缩小地图
+Long-press the map to drop a pin: the first is the start, the last the destination, the ones between are places to pass through.	长按地图放置图钉：第一个是起点，最后一个是终点，中间的是途经点。
+Route	路线
+No places yet. Long-press the map or search below.	还没有地点。长按地图或在下方搜索。
+Start	起点
+Finish	终点
+Clear all	全部清除
+Add a place	添加地点
+Search a place, or paste lat, lon	搜索地点，或粘贴纬度, 经度
+Searching…	正在搜索…
+Nothing found. Try another spelling.	未找到结果。换个拼写试试。
+Type at least 3 letters.	请至少输入 3 个字符。
+When	时间
+Date	日期
+Start time	出发时间
+yyyy-mm-dd	yyyy-mm-dd
+hh:mm	hh:mm
+Any day is fine, in the past too. Flyby places the sun from it.	任何一天都可以，过去的日期也行。Flyby 会据此确定太阳位置。
+Riding style	骑行风格
+Traffic	交通
+Advanced	高级
+Starts from the style above, with your learned numbers if there are any. Choosing another style puts these back.	以上方的风格为基础，如有学习到的数值则采用。选择其他风格会恢复这些数值。
+Back to the style's values	恢复该风格的数值
+Generate	生成
+Preview	预览
+Generate and open in Flyby	生成并在 Flyby 中打开
+Flyby is not installed, so the ride cannot be opened there.	未安装 Flyby，无法在其中打开这次骑行。
+Save this plan	保存此规划
+Add at least a start and a destination.	请至少添加起点和终点。
+Planning the route…	正在规划路线…
+Riding it virtually…	正在虚拟骑行…
+Saving to TRIPS…	正在保存到“行程”…
+Opening Flyby…	正在打开 Flyby…
+No internet connection. The route is planned online, so connect and try again.	没有网络连接。路线需在线规划，请联网后重试。
+The routing service is busy. Wait a minute and try again.	路线服务繁忙。请稍等一分钟后重试。
+The routing service needs a key. Set one in the NAV settings.	路线服务需要密钥。请在“导航”设置中填写。
+The route could not be planned.	无法规划路线。
+Open in Flyby	在 Flyby 中打开
+Flyby could not be opened. Find the ride in TRIPS.	无法打开 Flyby。请在“行程”中找到这次骑行。
+The ride could not be saved.	无法保存这次骑行。
+Regenerate	重新生成
+Save to TRIPS	保存到“行程”
+Saving…	正在保存…
+Saved to TRIPS	已保存到“行程”
+Drag across a chart to move along the ride.	在图表上横向拖动，可沿骑行移动。
+Distance	距离
+Duration	时长
+Average	平均
+Top speed	最高速度
+No data	无数据
+Speed	速度
+Altitude	海拔
+Lean	倾角
+Engine	转速
+Tune the simulated riding styles to the way you ride	让模拟骑行风格贴合你的骑法
+Calibrate	校准
+Style: tuned to your rides	风格：已按你的骑行调整
+Generic style	通用风格
+Your riding style	你的骑行风格
+Generic style. Nothing has been learned yet.	通用风格。尚未学习任何内容。
+The speed limits of your latest rides are looked up online. Without a connection that part stays generic.	会在线查询你最近几次骑行的限速。没有网络时，这部分保持通用。
+Back to generic style	恢复通用风格
+Starting…	正在开始…
+What was learned	学习到的内容
+What is in use	当前使用的数值
+Calm, Normal and Sporty now start from your numbers, each keeping its own character.	平稳、普通和运动现在都以你的数值为基础，并各自保留原有特点。
+Nothing was changed: the riding styles stay as they were.	未做任何更改：骑行风格保持不变。
+What was learned could not be stored, so the styles stay as they were.	无法存储学习到的内容，风格保持不变。
+Back to the generic style.	已恢复通用风格。
+The learned style could not be removed.	无法删除学习到的风格。
+No saved plans yet. Plan a ride and choose Save this plan.	还没有保存的规划。规划一次骑行，然后选择“保存此规划”。
+Open	打开
+Delete	删除
+Tap again to delete	再次点按即可删除
+Save as route in NAV	在导航中保存为路线
+Saved among your routes in NAV	已保存到导航的路线中
+The route could not be saved in NAV.	无法在导航中保存路线。
+Experiences	精选路线
+Plan by hand	手动规划
+Loading rides…	正在加载骑行…
+The ride catalogue is not available right now. You can still plan a ride by hand.	骑行目录暂时不可用。你仍可手动规划骑行。
+Offline: detours and ride generation are not available.	离线：绕行和骑行生成不可用。
+Some detours could not be found. Try again.	部分绕行未能找到。请重试。
+Try again	重试
+Other ideas	其他建议
+Finding detours…	正在寻找绕行…
+Detours unavailable	绕行不可用
+Detours were not added: the map service is slow. You can plan them by hand.	地图服务较慢，未添加绕行。你可以手动规划。
+Filters	筛选
+Reset filters	重置筛选
+Time	时长
+Region	地区
+Detours	绕行
+Any	不限
+Doesn't matter	无所谓
+All	全部
+City	城市
+Nature	自然
+Fast roads	快速路
+Bends	弯道
+Tarmac	柏油路
+Gravel	砂石路
+Scenery	风景
+Culture	人文
+Any distance	不限距离
+Any time	不限时长
+None	无
+Not much nature	自然风光不多
+Not much city	城市不多
+Not many bends	弯道不多
+Too many bends	弯道太多
+Not much gravel	砂石路不多
+Too much gravel	砂石路太多
+Calm	平稳
+Normal	普通
+Sporty	运动
+Below the limits, gentle on the throttle and the brakes	低于限速，油门和刹车都很轻柔
+About the limits, as most riders go	接近限速，大多数骑士的骑法
+Above the limits, harder on the bends	高于限速，过弯更激进
+Light	少
+Heavy	多
+An empty road	空旷的道路
+A few slowdowns and stops	少量减速和停车
+Queues, lights, overtakes	排队、红绿灯、超车
+Acceleration	加速
+Braking	制动
+Cornering force	过弯力度
+Speed against the limit	相对限速的速度
+Maximum lean	最大倾角
+Maximum engine speed	最高转速
+Shift up at	升挡转速
+Via %1$s	途经 %1$s
+Pin at %1$s, %2$s	图钉位于 %1$s, %2$s
+Use %1$s, %2$s	使用 %1$s, %2$s
+The search did not work. Check the connection.	搜索失败。请检查网络连接。
+That route is longer than %1$s km. Shorten it, or split it in two rides.	这条路线超过 %1$s km。请缩短，或拆分成两次骑行。
+Something went wrong.	出了点问题。
+Something went wrong: %1$s	出了点问题：%1$s
+Saved to TRIPS: %1$s	已保存到“行程”：%1$s
+Plan saved: %1$s	规划已保存：%1$s
+1 place	1 个地点
+%1$s places	%1$s 个地点
+None yet	暂无
+1 plan	1 个规划
+%1$s plans	%1$s 个规划
+Tuned to your rides, learned on %1$s	已按你的骑行调整，学习于 %1$s
+Reads your recorded rides, not simulated ones, and works out how you accelerate, brake, corner and lean. It needs at least %1$s rides of %2$s km or more. Nothing is learned unless you ask.	读取你实际记录的骑行（不含模拟骑行），分析你的加速、制动、过弯和压弯方式。至少需要 %1$s 次 %2$s km 以上的骑行。除非你要求，否则不会学习任何内容。
+max %1$s m	最高 %1$s m
+%1$s km longer than your maximum	比你的上限长 %1$s km
+%1$s km shorter than your minimum	比你的下限短 %1$s km
+%1$s longer than your maximum	比你的上限长 %1$s
+%1$s shorter than your minimum	比你的下限短 %1$s
+Another region	其他地区
+Not in %1$s	不在 %1$s
++%1$s more	+%1$s 个
+Up to %1$s	最多 %1$s
+%1$s or more	%1$s 及以上
+Idea %1$s	建议 %1$s
+Filters · %1$s set	筛选 · 已设 %1$s 项
+Planning %1$s…	正在规划 %1$s…
+Ride name: %1$s	骑行名称：%1$s
+New plan	新规划
+No internet connection. Detours and routes need one.	没有网络连接。绕行和路线都需要联网。
+The routing server is busy. Wait a minute and try again.	路线服务器繁忙。请稍等一分钟后重试。
+This route could not be planned right now.	暂时无法规划这条路线。
+Places worth a detour could not be looked up, so this is the plain route.	无法查询值得绕行的地点，因此显示的是普通路线。
+Only part of the road was searched for detours.	只在部分路段搜索了绕行。
+Nothing worth a detour was found near this road within your limits.	在这条路附近，没有找到符合你限制的值得绕行的地点。
+This route is already longer than your limits, so no detours were added.	这条路线已超出你的限制，因此未添加绕行。
+The detours would not fit your distance and time limits, so this is the plain route.	绕行无法满足你的距离和时间限制，因此显示的是普通路线。
+The route with detours could not be planned, so this is the plain route.	无法规划带绕行的路线，因此显示的是普通路线。
+Plans a route and rides it virtually, producing a trip the app can play back.	规划路线并虚拟骑完，生成一段应用可以回放的行程。

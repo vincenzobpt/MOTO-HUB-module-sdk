@@ -3,6 +3,7 @@
 // Part of MOTO-HUB. Free software under the GNU AGPL v3; see LICENSE.
 package io.motohub.android.dashcam.net
 
+import io.motohub.android.dashcam.ui.tr
 import java.io.IOException
 import java.security.MessageDigest
 import java.security.SecureRandom
@@ -18,8 +19,8 @@ class Credentials(val user: String, val password: String)
  * An IOException, so every caller that already copes with a camera saying no copes with this too.
  */
 class LoginRequired(val rejected: Boolean) : IOException(
-    if (rejected) "The camera did not accept the user name and password."
-    else "The camera asks for a user name and password."
+    if (rejected) tr("The camera did not accept the user name and password.")
+    else tr("The camera asks for a user name and password.")
 )
 
 /**

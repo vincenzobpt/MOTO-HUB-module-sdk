@@ -13,6 +13,7 @@ import io.motohub.android.aa.AapPhoneHandshake
 import io.motohub.android.aa.AapProxyBridge
 import io.motohub.android.aa.AndroidAutoSelfModeHelp
 import io.motohub.android.aa.UsbAoaAccessoryConnection
+import io.motohub.android.aa.tr
 import io.motohub.android.aaplugin.AaPluginContract
 import io.motohub.android.module.ModuleAccessoryBridge
 import io.motohub.android.module.ModuleAccessoryProbe
@@ -49,7 +50,7 @@ private class AndroidAutoModule(private val host: MotoHubModuleHost) : MotoHubMo
 
     override val manifest = ModuleManifest(
         id = "android-auto",
-        version = "0.2.34",
+        version = "0.2.37",
         contractVersion = 37,
         entryClass = AaPluginContract.ENTRY_CLASS,
         displayName = "Android Auto",
@@ -95,7 +96,10 @@ private class AaModule : ModuleProjection, ModuleNavigation, ModuleAccessoryProb
     override fun createSource(host: MotoHubModuleHost, spec: ModuleProjectionSpec): ModuleProjectionSource =
         ModuleReceiver(host, spec)
 
-    override fun explainNoConnection(host: MotoHubModuleHost, connectedAtLeastOnce: Boolean): String = when {
+    // Translated, but every translation quotes Android Auto's developer-menu labels in English
+    // ("Start head unit server"): Android Auto shows them untranslated, and the app (0.1.86 too)
+    // recognises this message by "head unit server" to offer the Android Auto settings button.
+    override fun explainNoConnection(host: MotoHubModuleHost, connectedAtLeastOnce: Boolean): String = tr(when {
         connectedAtLeastOnce && AaReceiver.hasConnectedViaHeadUnitServerSinceStart() ->
             AndroidAutoSelfModeHelp.HEAD_UNIT_SERVER_STUCK_MESSAGE
         connectedAtLeastOnce ->
@@ -104,7 +108,7 @@ private class AaModule : ModuleProjection, ModuleNavigation, ModuleAccessoryProb
         AaSelfMode.anyEntryPointAccepted ->
             AndroidAutoSelfModeHelp.acceptedButSilentMessage(AaSelfMode.lastGearheadVersion)
         else -> AndroidAutoSelfModeHelp.NEVER_CONNECTED_MESSAGE
-    }
+    })
 
 
     override suspend fun awaken(

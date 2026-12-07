@@ -117,7 +117,7 @@ internal fun PlayerPage(controller: DashcamController, camera: CameraFile?, loca
             }
             override fun onPlayerError(error: PlaybackException) {
                 controller.log("play: ExoPlayer failed on $name: ${error.errorCodeName} ${error.cause?.message ?: error.message}")
-                failed = "This file could not be played."
+                failed = tr("This file could not be played.")
             }
         }
         player.addListener(listener)
@@ -128,7 +128,7 @@ internal fun PlayerPage(controller: DashcamController, camera: CameraFile?, loca
                 ProgressiveMediaSource.Factory(CameraDataSource.Factory(http, controller::log))
                     .createMediaSource(MediaItem.fromUri(CameraDataSource.uriFor(camera.path)))
             )
-            else -> failed = "Not connected to the camera."
+            else -> failed = tr("Not connected to the camera.")
         }
         if (failed == null) {
             player.playWhenReady = true
@@ -172,8 +172,8 @@ internal fun PlayerPage(controller: DashcamController, camera: CameraFile?, loca
         val message = failed
         if (message != null || (player != null && (!ready || buffering))) {
             Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                Text(message ?: if (!ready) "Reading the file from the camera…" else "Loading…", color = Dc.dim, fontSize = 16.sp)
-                if (message != null && camera != null) SmallButton("Save to the phone instead") { controller.download(camera) }
+                Text(message ?: if (!ready) tr("Reading the file from the camera…") else tr("Loading…"), color = Dc.dim, fontSize = 16.sp)
+                if (message != null && camera != null) SmallButton(tr("Save to the phone instead")) { controller.download(camera) }
             }
         }
 
@@ -198,7 +198,7 @@ internal fun PlayerPage(controller: DashcamController, camera: CameraFile?, loca
                             verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)
                         ) {
                             DcIcon(Ico.DOWNLOAD, Dc.text, 20.dp)
-                            Text(when { saving == null -> "Save to phone"; saving < 0 -> "Saving…"; else -> "Saving ${(saving * 100).toInt()}%" },
+                            Text(when { saving == null -> tr("Save to phone"); saving < 0 -> tr("Saving…"); else -> tr("Saving %1\$s%%", (saving * 100).toInt()) },
                                 color = Dc.text, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
                         }
                     }
@@ -233,14 +233,14 @@ internal fun PlayerPage(controller: DashcamController, camera: CameraFile?, loca
 
         if (confirmDelete) {
             ConfirmDialog(
-                if (camera != null) "Delete this file from the camera?" else "Delete this copy from the phone?",
-                if (camera != null) "It is erased from the camera's card. A copy saved on this phone is kept." else "The copy on this phone is removed. The camera's card is not touched.",
-                "Delete",
+                if (camera != null) tr("Delete this file from the camera?") else tr("Delete this copy from the phone?"),
+                if (camera != null) tr("It is erased from the camera's card. A copy saved on this phone is kept.") else tr("The copy on this phone is removed. The camera's card is not touched."),
+                tr("Delete"),
                 onCancel = { confirmDelete = false }
             ) {
                 confirmDelete = false
-                if (camera != null) controller.run("Deleted from the camera", { p, h -> p.delete(h, camera) }) { if (it.isSuccess) back() }
-                else { local?.delete(); controller.say("Deleted from the phone"); back() }
+                if (camera != null) controller.run(tr("Deleted from the camera"), { p, h -> p.delete(h, camera) }) { if (it.isSuccess) back() }
+                else { local?.delete(); controller.say(tr("Deleted from the phone")); back() }
             }
         }
     }

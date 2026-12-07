@@ -4,6 +4,7 @@
 package io.motohub.android.dashcam.protocol
 
 import io.motohub.android.dashcam.net.CameraHttp
+import io.motohub.android.dashcam.ui.tr
 
 /**
  * MStar / SigmaStar firmware: `http://<camera>/cgi-bin/Config.cgi?action=get|set|dir|del&property=…`
@@ -29,7 +30,7 @@ object MstarProtocol : CameraProtocol {
         val response = http.get("/cgi-bin/Config.cgi?action=$query")
         val text = response.text
         if (!response.ok || text.lineSequence().firstOrNull()?.trim() != "0") {
-            throw CameraException("The camera refused \"${query.substringBefore('&')}\".")
+            throw CameraException(tr("The camera refused \"%1\$s\".", query.substringBefore('&')))
         }
         return text
     }

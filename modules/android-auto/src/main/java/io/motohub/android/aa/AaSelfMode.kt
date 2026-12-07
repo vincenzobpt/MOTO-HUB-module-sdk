@@ -94,7 +94,7 @@ object AaSelfMode {
                 "[AA] Android Auto $version is a release known to have removed wireless " +
                     "self-mode projection (17.2 works, 17.4 does not). Trying anyway."
             )
-            onProgress(ModuleSessionDetail("Android Auto $version may not support wireless projection…"))
+            onProgress(ModuleSessionDetail(tr("Android Auto %1\$s may not support wireless projection…", version)))
         }
         val extras = SelfModeExtras(context, port)
 
@@ -102,11 +102,11 @@ object AaSelfMode {
         // for a bike already paired it needs nothing from the rider at all. See AaWirelessPairing.
         val car = resolveCar(context, dashboardNetwork, port, log)
         if (car != null && AaPairingStore.isPaired(context, car.ssid)) {
-            onProgress(ModuleSessionDetail("Asking Android Auto to project…"))
+            onProgress(ModuleSessionDetail(tr("Asking Android Auto to project…")))
             if (AaWirelessPairing.requestProjection(context, car.bluetoothAddress, log = log)) {
                 if (awaitConnection(isConnected)) {
                     log("[AA] Android Auto connected after the stored-car projection request.")
-                    onProgress(ModuleSessionDetail("Android Auto is starting up…"))
+                    onProgress(ModuleSessionDetail(tr("Android Auto is starting up…")))
                     return
                 }
                 log("[AA] stored-car request produced no connection; falling back to the older entry points.")
@@ -166,7 +166,7 @@ object AaSelfMode {
             if (isConnected()) return
             // The rider sees this in the session card and the preview screen: several seconds of
             // apparent inactivity is otherwise indistinguishable from a hang.
-            if (!stepFirst) onProgress(ModuleSessionDetail("Asking Android Auto to start (${index + 1}/${attempts.size})…"))
+            if (!stepFirst) onProgress(ModuleSessionDetail(tr("Asking Android Auto to start (%1\$s/%2\$s)…", index + 1, attempts.size)))
             val dispatched = when (attempt.kind) {
                 ComponentKind.ACTIVITY -> startActivityComponent(context, attempt.className, extras, log)
                 ComponentKind.RECEIVER -> sendReceiverBroadcast(context, attempt.className, extras, log)
@@ -174,10 +174,10 @@ object AaSelfMode {
             }
             if (!dispatched) return@forEachIndexed
             accepted = true
-            if (!stepFirst) onProgress(ModuleSessionDetail("Waiting for Android Auto to answer (${index + 1}/${attempts.size})…"))
+            if (!stepFirst) onProgress(ModuleSessionDetail(tr("Waiting for Android Auto to answer (%1\$s/%2\$s)…", index + 1, attempts.size)))
             if (awaitConnection(isConnected)) {
                 log("[AA] Android Auto connected after ${attempt.describe()}.")
-                onProgress(ModuleSessionDetail("Android Auto is starting up…"))
+                onProgress(ModuleSessionDetail(tr("Android Auto is starting up…")))
                 return
             }
             log("[AA] no connection ${ATTEMPT_WAIT_MS}ms after ${attempt.describe()}; trying the next entry point.")
@@ -192,13 +192,13 @@ object AaSelfMode {
         if (car != null && !AaPairingStore.isPaired(context, car.ssid) &&
             AaPairingStore.wasPairingOffered(context, car.ssid)
         ) {
-            onProgress(ModuleSessionDetail("Asking Android Auto to project…"))
+            onProgress(ModuleSessionDetail(tr("Asking Android Auto to project…")))
             if (AaWirelessPairing.requestProjection(context, car.bluetoothAddress, log = log) &&
                 awaitConnection(isConnected)
             ) {
                 AaPairingStore.remember(context, car.ssid, car.bluetoothAddress)
                 log("[AA] a previous pairing had gone through after all; this bike is stored now.")
-                onProgress(ModuleSessionDetail("Android Auto is starting up…"))
+                onProgress(ModuleSessionDetail(tr("Android Auto is starting up…")))
                 return
             }
         }
@@ -221,7 +221,7 @@ object AaSelfMode {
             AaWirelessPairing.isPairingAvailable(context) &&
             AaPairingStore.shouldOfferPairing(context, car.ssid, version)
         ) {
-            onProgress(ModuleSessionDetail("Confirm the bike in Android Auto…"))
+            onProgress(ModuleSessionDetail(tr("Confirm the bike in Android Auto…")))
             AaPairingStore.rememberOffered(context, car.ssid, version)
             // Deliberately NOT counted as an entry point accepting the request: `accepted` decides
             // which remedy the rider is finally shown, and Google's sheet accepts the intent even
@@ -234,7 +234,7 @@ object AaSelfMode {
                 if (awaitConnection(isConnected, PAIRING_WAIT_MS, abort = { sheetClosed(context) })) {
                     AaPairingStore.remember(context, car.ssid, car.bluetoothAddress)
                     log("[AA] Android Auto connected after pairing; this bike is stored now.")
-                    onProgress(ModuleSessionDetail("Android Auto is starting up…"))
+                    onProgress(ModuleSessionDetail(tr("Android Auto is starting up…")))
                     return
                 }
                 log("[AA] pairing sheet produced no connection within ${PAIRING_WAIT_MS}ms.")
@@ -613,10 +613,13 @@ object AaSelfMode {
     }
 }
 
-/** A step the rider must carry out, in the shape the host draws instructions in. */
+/**
+ * A step the rider must carry out, in the shape the host draws instructions in. Translated here,
+ * not in [AndroidAutoSelfModeHelp.RiderStep]: its English is what [AndroidAutoSelfModeHelp.riderStepOf] matches.
+ */
 internal fun AndroidAutoSelfModeHelp.RiderStep.asDetail() = ModuleSessionDetail(
-    text = action,
+    text = tr(action),
     actionable = true,
-    where = where,
-    prerequisite = prerequisite
+    where = tr(where),
+    prerequisite = prerequisite?.let { tr(it) }
 )

@@ -52,19 +52,18 @@ internal fun SetupPage(open: (Page) -> Unit, back: () -> Unit) {
         Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
         verticalArrangement = Arrangement.spacedBy(18.dp)
     ) {
-        PageHeader("Camera connection", back) {}
-        Text("How does the camera connect?", color = Dc.text, fontSize = 20.sp, fontWeight = FontWeight.Bold)
+        PageHeader(tr("Camera connection"), back) {}
+        Text(tr("How does the camera connect?"), color = Dc.text, fontSize = 20.sp, fontWeight = FontWeight.Bold)
         Choice(
-            Ico.WIFI, "Its own Wi-Fi",
-            "The camera makes a Wi-Fi network and the phone joins it. Most battery dashcams work this way."
+            Ico.WIFI, tr("Its own Wi-Fi"),
+            tr("The camera makes a Wi-Fi network and the phone joins it. Most battery dashcams work this way.")
         ) { open(Page.Wifi) }
         Choice(
-            Ico.NETWORK, "The phone's network",
-            "The camera joins the same Wi-Fi as the phone, or the phone's hotspot, and has an address there. " +
-                "IP cameras and some dashcams."
+            Ico.NETWORK, tr("The phone's network"),
+            tr("The camera joins the same Wi-Fi as the phone, or the phone's hotspot, and has an address there. IP cameras and some dashcams.")
         ) { open(Page.Lan) }
         Text(
-            "Not sure? The camera's app or manual says whether it makes a Wi-Fi of its own or joins one.",
+            tr("Not sure? The camera's app or manual says whether it makes a Wi-Fi of its own or joins one."),
             color = Dc.dim, fontSize = 13.sp, lineHeight = 19.sp
         )
     }
@@ -112,9 +111,9 @@ internal fun LanPage(controller: DashcamController, open: (Page) -> Unit, home: 
         Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
         verticalArrangement = Arrangement.spacedBy(18.dp)
     ) {
-        PageHeader("Find the camera", back) { if (!scan.running) SmallButton("Search again") { controller.search() } }
+        PageHeader(tr("Find the camera"), back) { if (!scan.running) SmallButton(tr("Search again")) { controller.search() } }
         Text(
-            "The camera must be on the same Wi-Fi as the phone, or connected to the phone's hotspot.",
+            tr("The camera must be on the same Wi-Fi as the phone, or connected to the phone's hotspot."),
             color = Dc.text2, fontSize = 15.sp, lineHeight = 22.sp
         )
 
@@ -128,16 +127,16 @@ internal fun LanPage(controller: DashcamController, open: (Page) -> Unit, home: 
                 Column(Modifier.weight(1f)) {
                     Text(
                         when {
-                            scan.running -> "Searching…"
-                            scan.found.isEmpty() -> "No camera found"
-                            scan.found.size == 1 -> "1 camera found"
-                            else -> "${scan.found.size} cameras found"
+                            scan.running -> tr("Searching…")
+                            scan.found.isEmpty() -> tr("No camera found")
+                            scan.found.size == 1 -> tr("1 camera found")
+                            else -> tr("%1\$s cameras found", scan.found.size)
                         },
                         color = Dc.text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold
                     )
                     Text(
-                        if (scan.networks.isEmpty() && (scan.searched || scan.running)) "The phone is on no Wi-Fi and its hotspot is off"
-                        else if (scan.networks.isEmpty()) "" else "On the phone's " + scan.networks.joinToString(" and "),
+                        if (scan.networks.isEmpty() && (scan.searched || scan.running)) tr("The phone is on no Wi-Fi and its hotspot is off")
+                        else if (scan.networks.isEmpty()) "" else tr("On the phone's %1\$s", scan.networks.joinToString(", ") { tr(it) }),
                         color = Dc.dim, fontSize = 13.sp
                     )
                 }
@@ -166,12 +165,12 @@ internal fun LanPage(controller: DashcamController, open: (Page) -> Unit, home: 
         }
 
         Card {
-            NavRow(Ico.SLIDERS, "Enter the address yourself", "An IP address, or the stream address from the manual", !check.running) {
+            NavRow(Ico.SLIDERS, tr("Enter the address yourself"), tr("An IP address, or the stream address from the manual"), !check.running) {
                 open(Page.LanManual)
             }
         }
         Text(
-            "Not in the list? The router's or the hotspot's list of connected devices shows the camera's address.",
+            tr("Not in the list? The router's or the hotspot's list of connected devices shows the camera's address."),
             color = Dc.dim, fontSize = 13.sp, lineHeight = 19.sp
         )
     }
@@ -189,10 +188,10 @@ private fun CandidateRow(c: Candidate, checking: Boolean, enabled: Boolean, onCl
             DcIcon(Ico.CAMERA, Dc.accent, 24.dp)
         }
         Column(Modifier.weight(1f)) {
-            Text(c.name, color = Dc.text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            Text(if (c.name == "Camera") tr("Camera") else c.name, color = Dc.text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
             Text("${c.host} · ${c.services}", color = Dc.dim, fontSize = 13.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
         }
-        if (checking) Text("Checking…", color = Dc.accent, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+        if (checking) Text(tr("Checking…"), color = Dc.accent, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
         else DcIcon(Ico.CHEVRON, Dc.faint, 18.dp)
     }
 }
@@ -213,21 +212,20 @@ internal fun LanManualPage(controller: DashcamController, open: (Page) -> Unit, 
         Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
         verticalArrangement = Arrangement.spacedBy(18.dp)
     ) {
-        PageHeader("Camera address", back) {}
+        PageHeader(tr("Camera address"), back) {}
         Text(
-            "Type the camera's IP address - the router's or the hotspot's list of connected devices shows it - " +
-                "or the stream address from its manual. The module finds out the rest.",
+            tr("Type the camera's IP address - the router's or the hotspot's list of connected devices shows it - or the stream address from its manual. The module finds out the rest."),
             color = Dc.text2, fontSize = 15.sp, lineHeight = 22.sp
         )
         Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            Field("Address", address, false) { address = it }
-            Text("Like 192.168.1.50, rtsp://192.168.1.50/stream1 or http://192.168.1.50:81/stream", color = Dc.dim, fontSize = 13.sp)
+            Field(tr("Address"), address, false) { address = it }
+            Text(tr("Like %1\$s, %2\$s or %3\$s", "192.168.1.50", "rtsp://192.168.1.50/stream1", "http://192.168.1.50:81/stream"), color = Dc.dim, fontSize = 13.sp)
         }
         if (asked) {
             CheckStatus(check)
             ReportCard(controller, ReportOrigin.PHONE_NETWORK)
         }
-        BigButton(if (check.running) "Checking…" else "Check and connect", null, !check.running && address.isNotBlank(), false) {
+        BigButton(if (check.running) tr("Checking…") else tr("Check and connect"), null, !check.running && address.isNotBlank(), false) {
             asked = true
             controller.check(address.trim(), null, null)
         }
@@ -252,30 +250,29 @@ internal fun LanLoginPage(controller: DashcamController, target: String, onvif: 
         Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
         verticalArrangement = Arrangement.spacedBy(18.dp)
     ) {
-        PageHeader("Camera login", back) {}
+        PageHeader(tr("Camera login"), back) {}
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
             Box(Modifier.size(56.dp).clip(RoundedCornerShape(16.dp)).background(Dc.accentSoft), contentAlignment = Alignment.Center) {
                 DcIcon(Ico.LOCK, Dc.accent, 28.dp)
             }
             Column(Modifier.weight(1f)) {
-                Text(name.ifEmpty { "Camera" }, color = Dc.text, fontSize = 18.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                Text(name.ifEmpty { tr("Camera") }, color = Dc.text, fontSize = 18.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 Text(host, color = Dc.dim, fontSize = 13.sp)
             }
         }
         Text(
-            "The camera asks for a user name and password. They are the camera's own - on its sticker, in its manual " +
-                "or set in its app - not the Wi-Fi password.",
+            tr("The camera asks for a user name and password. They are the camera's own - on its sticker, in its manual or set in its app - not the Wi-Fi password."),
             color = Dc.text2, fontSize = 15.sp, lineHeight = 22.sp
         )
         Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
-            Field("User name", user, false) { user = it }
-            Field("Password", password, true) { password = it }
+            Field(tr("User name"), user, false) { user = it }
+            Field(tr("Password"), password, true) { password = it }
         }
         if (asked) {
             CheckStatus(check)
             ReportCard(controller, ReportOrigin.PHONE_NETWORK)
         }
-        BigButton(if (check.running) "Checking…" else "Sign in", Ico.LOCK, !check.running && user.isNotBlank(), false) {
+        BigButton(if (check.running) tr("Checking…") else tr("Sign in"), Ico.LOCK, !check.running && user.isNotBlank(), false) {
             asked = true
             controller.check(target, onvif, Credentials(user.trim(), password), name)
         }
@@ -311,14 +308,14 @@ private fun CheckStatus(check: CheckState) {
             verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)
         ) {
             Box(Modifier.size(8.dp).clip(CircleShape).background(Dc.accent))
-            Text("Asking ${Target.parse(check.target)?.host ?: check.target} what it offers…", color = Dc.text, fontSize = 14.sp)
+            Text(tr("Asking %1\$s what it offers…", Target.parse(check.target)?.host ?: check.target), color = Dc.text, fontSize = 14.sp)
         }
         check.done -> Row(
             Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(Dc.okSoft).padding(14.dp),
             verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)
         ) {
             DcIcon(Ico.CHECK, Dc.ok, 16.dp)
-            Text("Found it. Connecting…", color = Dc.text, fontSize = 14.sp)
+            Text(tr("Found it. Connecting…"), color = Dc.text, fontSize = 14.sp)
         }
         check.message.isNotEmpty() -> Row(
             Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(Dc.warnSoft).padding(14.dp),

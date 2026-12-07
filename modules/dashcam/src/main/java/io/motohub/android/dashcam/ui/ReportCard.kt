@@ -43,36 +43,34 @@ internal fun ReportCard(controller: DashcamController, origin: ReportOrigin, mod
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         when (report.phase) {
-            ReportPhase.PROBING -> Text("Studying the camera… this takes up to half a minute.", color = Dc.text, fontSize = 15.sp, lineHeight = 21.sp)
+            ReportPhase.PROBING -> Text(tr("Studying the camera… this takes up to half a minute."), color = Dc.text, fontSize = 15.sp, lineHeight = 21.sp)
             ReportPhase.READY -> {
-                Text("Help us add this camera", color = Dc.text, fontSize = 17.sp, fontWeight = FontWeight.Bold)
+                Text(tr("Help us add this camera"), color = Dc.text, fontSize = 17.sp, fontWeight = FontWeight.Bold)
                 Text(
-                    "What the camera answers has been written down, with passwords and serial numbers left out. " +
-                        "Send it, and support for it can be added.",
+                    tr("What the camera answers has been written down, with passwords and serial numbers left out. Send it, and support for it can be added."),
                     color = Dc.dim, fontSize = 14.sp, lineHeight = 20.sp
                 )
                 if (report.canSend) {
-                    Field("Make and model (optional)", model, false) { model = it.take(80) }
-                    BigButton("Send report", null, true, false) { controller.sendReport(model) }
+                    Field(tr("Make and model (optional)"), model, false) { model = it.take(80) }
+                    BigButton(tr("Send report"), null, true, false) { controller.sendReport(model) }
                 } else {
                     Text(
-                        "Open Settings ▸ 8 Diagnostics ▸ 8.4 Send diagnostics now, and write the camera's make and model in the note.",
+                        tr("Open Settings ▸ 8 Diagnostics ▸ 8.4 Send diagnostics now, and write the camera's make and model in the note."),
                         color = Dc.text, fontSize = 14.sp, lineHeight = 20.sp
                     )
                 }
             }
-            ReportPhase.SENDING -> Text("Sending the report…", color = Dc.text, fontSize = 15.sp)
+            ReportPhase.SENDING -> Text(tr("Sending the report…"), color = Dc.text, fontSize = 15.sp)
             ReportPhase.SENT -> Text(
-                "Report sent. Your Support ID is ${report.supportId}: write it on Discord with the camera's make and model.",
+                tr("Report sent. Your Support ID is %1\$s: write it on Discord with the camera's make and model.", report.supportId),
                 color = Dc.text, fontSize = 15.sp, lineHeight = 21.sp
             )
             ReportPhase.NOT_SENT -> {
                 Text(
-                    "The report could not leave the phone now; the app keeps trying for half an hour. " +
-                        "Your Support ID is ${report.supportId}.",
+                    tr("The report could not leave the phone now; the app keeps trying for half an hour. Your Support ID is %1\$s.", report.supportId),
                     color = Dc.text, fontSize = 15.sp, lineHeight = 21.sp
                 )
-                if (report.canSend) BigButton("Try again", null, true, false) { controller.sendReport(model) }
+                if (report.canSend) BigButton(tr("Try again"), null, true, false) { controller.sendReport(model) }
             }
             ReportPhase.NONE -> Unit
         }

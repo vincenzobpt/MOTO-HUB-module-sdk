@@ -53,7 +53,7 @@ internal fun CamerasPage(controller: DashcamController, open: (Page) -> Unit, ba
             Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
             verticalArrangement = Arrangement.spacedBy(18.dp)
         ) {
-            PageHeader("Cameras", back) {}
+            PageHeader(tr("Cameras"), back) {}
             if (cameras.isNotEmpty()) {
                 Card {
                     cameras.forEachIndexed { i, c ->
@@ -67,21 +67,21 @@ internal fun CamerasPage(controller: DashcamController, open: (Page) -> Unit, ba
                 }
             }
             Card {
-                NavRow(Ico.CAMERA, "Add a camera", "Its own Wi-Fi, or on the phone's network", true) {
+                NavRow(Ico.CAMERA, tr("Add a camera"), tr("Its own Wi-Fi, or on the phone's network"), true) {
                     store.startNew()
                     open(Page.Setup)
                 }
             }
             Text(
-                "One camera at a time: picking another one leaves the one in use.",
+                tr("One camera at a time: picking another one leaves the one in use."),
                 color = Dc.dim, fontSize = 13.sp, lineHeight = 19.sp, modifier = Modifier.padding(horizontal = 4.dp)
             )
         }
         removing?.let { c ->
             ConfirmDialog(
-                "Forget ${c.name}?",
-                "Its Wi-Fi or address, and its login, are forgotten. Files already saved on the phone stay.",
-                "Forget",
+                tr("Forget %1\$s?", c.name),
+                tr("Its Wi-Fi or address, and its login, are forgotten. Files already saved on the phone stay."),
+                tr("Forget"),
                 { removing = null }
             ) {
                 controller.removeCamera(c.id)
@@ -107,14 +107,14 @@ private fun CameraRow(c: SavedCamera, inUse: Boolean, onPick: () -> Unit, onRemo
         Column(Modifier.weight(1f)) {
             Text(c.name, color = Dc.text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
             Text(
-                (if (c.lan) "Phone's network · " else "Own Wi-Fi · ") + c.where,
+                if (c.lan) tr("Phone's network · %1\$s", c.where) else tr("Own Wi-Fi · %1\$s", c.where),
                 color = Dc.dim, fontSize = 13.sp, maxLines = 1, overflow = TextOverflow.Ellipsis
             )
         }
         if (inUse) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 Box(Modifier.size(8.dp).clip(CircleShape).background(Dc.ok))
-                Text("In use", color = Dc.ok, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                Text(tr("In use"), color = Dc.ok, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
             }
         }
         Box(Modifier.size(48.dp).clip(CircleShape).clickable(onClick = onRemove), contentAlignment = Alignment.Center) {

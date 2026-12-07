@@ -11,6 +11,7 @@ import android.net.NetworkRequest
 import android.net.wifi.WifiManager
 import android.net.wifi.WifiNetworkSpecifier
 import android.os.SystemClock
+import io.motohub.android.dashcam.ui.tr
 import java.net.Inet4Address
 import java.net.Socket
 import kotlinx.coroutines.suspendCancellableCoroutine
@@ -93,8 +94,7 @@ class CameraWifi(context: Context) {
                     callback = null
                     cont.resumeWithException(
                         IllegalStateException(
-                            "MOTO-HUB is not allowed to join Wi-Fi networks. Allow \"Nearby devices\" for MOTO-HUB " +
-                                "in Android's settings, then try again."
+                            tr("MOTO-HUB is not allowed to join Wi-Fi networks. Allow \"Nearby devices\" for MOTO-HUB in Android's settings, then try again.")
                         )
                     )
                 }
@@ -145,24 +145,24 @@ class CameraWifi(context: Context) {
      */
     private fun joinFailure(ssid: String, seconds: Long): String {
         val why = if (seconds < JOIN_TIMEOUT_MS / 1000 - 5) {
-            "Android gave up after $seconds s - the connection was declined when Android asked, or the phone does not see the camera."
+            tr("Android gave up after %1\$s s - the connection was declined when Android asked, or the phone does not see the camera.", seconds)
         } else {
-            "Android found no way onto it in ${JOIN_TIMEOUT_MS / 1000} s - the password may be wrong."
+            tr("Android found no way onto it in %1\$s s - the password may be wrong.", JOIN_TIMEOUT_MS / 1000)
         }
         @Suppress("DEPRECATION") // ScanResult.SSID: wifiSsid is API 33, the module runs on older phones too.
         val seen = runCatching { wifiManager.scanResults.any { it.SSID == ssid } }.getOrNull()
         val nearby = when (seen) {
-            true -> " \"$ssid\" is in range."
-            false -> " The phone's last Wi-Fi scan does not list \"$ssid\"."
+            true -> " " + tr("\"%1\$s\" is in range.", ssid)
+            false -> " " + tr("The phone's last Wi-Fi scan does not list \"%1\$s\".", ssid)
             null -> ""
         }
-        return "The phone could not join \"$ssid\": $why$nearby Check that the camera is on and the name and password are " +
-            "right - or join \"$ssid\" in Android's Wi-Fi settings and try again."
+        return tr("The phone could not join \"%1\$s\": %2\$s", ssid, why) + nearby + " " +
+            tr("Check that the camera is on and the name and password are right - or join \"%1\$s\" in Android's Wi-Fi settings and try again.", ssid)
     }
 
     /** Binds a socket to the camera's network, so it never leaves through mobile data. */
     fun bind(socket: Socket) {
-        val n = network ?: throw IllegalStateException("The camera's Wi-Fi is not connected.")
+        val n = network ?: throw IllegalStateException(tr("The camera's Wi-Fi is not connected."))
         n.bindSocket(socket)
     }
 

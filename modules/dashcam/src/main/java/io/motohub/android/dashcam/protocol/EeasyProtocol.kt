@@ -4,6 +4,7 @@
 package io.motohub.android.dashcam.protocol
 
 import io.motohub.android.dashcam.net.CameraHttp
+import io.motohub.android.dashcam.ui.tr
 import java.net.URI
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -62,13 +63,14 @@ object EeasyProtocol : CameraProtocol {
 
     private fun call(http: CameraHttp, command: String): JSONObject {
         val text = http.text("/app/$command")
-        val json = Answers.json(text) ?: throw CameraException("The camera answered \"$command\" with something unreadable.")
+        val json = Answers.json(text) ?: throw CameraException(tr("The camera answered \"%1\$s\" with something unreadable.", command))
         when (json.optInt("result", -1)) {
             0 -> return json
-            98 -> throw CameraException("This camera does not know \"${command.substringBefore('?')}\".")
+            98 -> throw CameraException(tr("This camera does not know \"%1\$s\".", command.substringBefore('?')))
             else -> throw CameraException(
-                "The camera refused \"${command.substringBefore('?')}\"" +
-                    (json.optString("info").takeIf { it.isNotEmpty() }?.let { ": $it" } ?: ".")
+                json.optString("info").takeIf { it.isNotEmpty() }
+                    ?.let { tr("The camera refused \"%1\$s\": %2\$s", command.substringBefore('?'), it) }
+                    ?: tr("The camera refused \"%1\$s\".", command.substringBefore('?'))
             )
         }
     }
@@ -123,8 +125,7 @@ object EeasyProtocol : CameraProtocol {
                 call(http, "setparamvalue?param=rec&value=1")
             } catch (e: CameraException) {
                 if (recording(http) != true) throw CameraException(
-                    "The camera will not start recording, and it only sends its picture while it records. " +
-                        "Check that its SD card is in and formatted."
+                    tr("The camera will not start recording, and it only sends its picture while it records. Check that its SD card is in and formatted.")
                 )
             }
         }
@@ -134,7 +135,7 @@ object EeasyProtocol : CameraProtocol {
             if (http.reachable(port)) return url
             Thread.sleep(1500)
         }
-        throw CameraException("The camera is recording but did not open its video stream. Switch it off and on, then try again.")
+        throw CameraException(tr("The camera is recording but did not open its video stream. Switch it off and on, then try again."))
     }
 
     private fun recording(http: CameraHttp): Boolean? =

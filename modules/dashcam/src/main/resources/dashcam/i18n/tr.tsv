@@ -1,0 +1,264 @@
+# Dashcam, tr-TR: English<TAB>translation, one per line
+The phone is connected to the motorcycle. Disconnect from it first: the phone has one Wi-Fi connection, and joining the camera would take it from the bike.	Telefon motosiklete bağlı. Önce bağlantıyı kesin: telefonun yalnızca bir Wi-Fi bağlantısı var ve kameraya bağlanmak bunu motosikletten alır.
+Enter the camera's Wi-Fi name first.	Önce kameranın Wi-Fi adını girin.
+Joining "%1$s"…	"%1$s" ağına bağlanılıyor…
+The phone could not join "%1$s".	Telefon "%1$s" ağına bağlanamadı.
+Looking for the camera…	Kamera aranıyor…
+Studying the camera…	Kamera inceleniyor…
+The phone joined "%1$s" but did not recognise the camera on it. It may run a firmware this module does not speak yet.	Telefon "%1$s" ağına bağlandı ama oradaki kamerayı tanımadı. Bu modülün henüz desteklemediği bir yazılım çalıştırıyor olabilir.
+Find the camera on the network first.	Önce kamerayı ağda bulun.
+Looking for the camera at %1$s…	Kamera %1$s adresinde aranıyor…
+The camera did not answer at %1$s.	Kamera %1$s adresinde yanıt vermedi.
+The camera is not answering.	Kamera yanıt vermiyor.
+The camera's Wi-Fi went away. Is the camera still on?	Kameranın Wi-Fi ağı kayboldu. Kamera hâlâ açık mı?
+Not connected to the camera.	Kameraya bağlı değil.
+Checking %1$s…	%1$s denetleniyor…
+%1$s is this phone's own address. The camera has another one on the same network: on a camera's own Wi-Fi it is usually %2$s.	%1$s bu telefonun kendi adresi. Kameranın aynı ağda başka bir adresi var: bir kameranın kendi Wi-Fi ağında bu genellikle %2$s olur.
+Nothing at %1$s shows a picture.	%1$s adresinde görüntü veren bir şey yok.
+The camera did not do it.	Kamera bunu yapmadı.
+The camera gave this file a name that cannot be saved.	Kamera bu dosyaya kaydedilemeyen bir ad verdi.
+The camera would not send %1$s (HTTP %2$s).	Kamera %1$s dosyasını göndermedi (HTTP %2$s).
+The camera stopped sending %1$s at %2$s of %3$s bytes.	Kamera %1$s dosyasını göndermeyi %3$s baytın %2$s baytında bıraktı.
+%1$s could not be saved on the phone.	%1$s telefona kaydedilemedi.
+Saved %1$s	%1$s kaydedildi
+The download of %1$s failed.	%1$s indirilemedi.
+The phone is connected to the motorcycle, and Android sends the app's connections there: a camera on the phone's network cannot be reached. Disconnect from the motorcycle first.	Telefon motosiklete bağlı ve Android uygulamanın bağlantılarını oraya yönlendiriyor: telefonun ağındaki bir kameraya ulaşılamıyor. Önce motosikletle bağlantıyı kesin.
+"%1$s" is not an address. Type it like %2$s, or %3$s.	"%1$s" bir adres değil. %2$s veya %3$s gibi yazın.
+There is no MJPEG video at %1$s.	%1$s adresinde MJPEG video yok.
+There is no H.264 or H.265 video at %1$s.	%1$s adresinde H.264 veya H.265 video yok.
+Nothing at %1$s shows a picture this module can play. If the camera's manual gives a stream address (rtsp://… or http://…), type that instead.	%1$s adresinde bu modülün oynatabileceği bir görüntü yok. Kameranın kılavuzu bir yayın adresi veriyorsa (rtsp://… veya http://…), onu yazın.
+This module no longer speaks to %1$s cameras.	Bu modül artık %1$s kameralarıyla konuşmuyor.
+The camera did not answer at %1$s. If it has a new address, find it again under Change.	Kamera %1$s adresinde yanıt vermedi. Yeni bir adresi varsa Değiştir ile yeniden bulun.
+The camera did not answer at %1$s. Is it on? If it has a new address, find it again under Change.	Kamera %1$s adresinde yanıt vermedi. Açık mı? Yeni bir adresi varsa Değiştir ile yeniden bulun.
+This is a HidviCam (Hopeway) camera. Its video address is made by the HidviCam app from keys of its own, so no other app can open it: this module cannot show it.	Bu bir HidviCam (Hopeway) kamera. Video adresini HidviCam uygulaması kendi anahtarlarıyla oluşturur, bu yüzden başka hiçbir uygulama açamaz: bu modül onu gösteremez.
+The camera did not accept the user name and password.	Kamera kullanıcı adını ve şifreyi kabul etmedi.
+The camera asks for a user name and password.	Kamera kullanıcı adı ve şifre istiyor.
+MOTO-HUB is not allowed to join Wi-Fi networks. Allow "Nearby devices" for MOTO-HUB in Android's settings, then try again.	MOTO-HUB'ın Wi-Fi ağlarına bağlanma izni yok. Android ayarlarında MOTO-HUB için "Yakındaki cihazlar" iznini verin, sonra yeniden deneyin.
+Android gave up after %1$s s - the connection was declined when Android asked, or the phone does not see the camera.	Android %1$s sn sonra vazgeçti: Android sorduğunda bağlantı reddedildi ya da telefon kamerayı görmüyor.
+Android found no way onto it in %1$s s - the password may be wrong.	Android %1$s sn içinde bağlanmanın bir yolunu bulamadı: şifre yanlış olabilir.
+"%1$s" is in range.	"%1$s" kapsama alanında.
+The phone's last Wi-Fi scan does not list "%1$s".	Telefonun son Wi-Fi taraması "%1$s" ağını listelemiyor.
+The phone could not join "%1$s": %2$s	Telefon "%1$s" ağına bağlanamadı: %2$s
+Check that the camera is on and the name and password are right - or join "%1$s" in Android's Wi-Fi settings and try again.	Kameranın açık olduğunu, adın ve şifrenin doğru olduğunu denetleyin ya da Android'in Wi-Fi ayarlarından "%1$s" ağına bağlanıp yeniden deneyin.
+The camera's Wi-Fi is not connected.	Kameranın Wi-Fi ağı bağlı değil.
+The camera lists no ONVIF profile.	Kamera hiçbir ONVIF profili listelemiyor.
+The camera gave no stream address.	Kamera bir yayın adresi vermedi.
+Not an ONVIF answer (HTTP %1$s).	ONVIF yanıtı değil (HTTP %1$s).
+The camera turned down an ONVIF request (HTTP %1$s).	Kamera bir ONVIF isteğini reddetti (HTTP %1$s).
+Dashcam	Dashcam
+Connect to a Wi-Fi dashcam or an IP camera and watch it full-screen.	Bir Wi-Fi araç kamerasına veya IP kameraya bağlanın ve tam ekran izleyin.
+Dashcam live	Dashcam canlı
+The camera's picture, full-screen.	Kameranın görüntüsü, tam ekran.
+The phone is connected to the motorcycle, and Android sends the app's connections there: the camera on the phone's network cannot be reached. Use it with the dashboard on the phone, without the motorcycle.	Telefon motosiklete bağlı ve Android uygulamanın bağlantılarını oraya yönlendiriyor: telefonun ağındaki kameraya ulaşılamıyor. Onu motosiklet olmadan, telefondaki gösterge paneliyle kullanın.
+The phone is on the motorcycle's Wi-Fi, and it has only one: the camera needs it. Use the camera with the dashboard on the phone, without the motorcycle.	Telefon motosikletin Wi-Fi ağında ve yalnızca bir tane var: kameranın buna ihtiyacı var. Kamerayı motosiklet olmadan, telefondaki gösterge paneliyle kullanın.
+The camera stopped answering. Is it still on, and close to the phone?	Kamera yanıt vermeyi bıraktı. Hâlâ açık ve telefona yakın mı?
+The camera did not answer. Check that it is on and on the same network as the phone (Modules > Dashcam).	Kamera yanıt vermedi. Açık olduğunu ve telefonla aynı ağda olduğunu denetleyin (Modüller > Dashcam).
+The camera did not answer. Check that it is on, and its Wi-Fi name and password in Modules > Dashcam.	Kamera yanıt vermedi. Açık olduğunu ve Modüller > Dashcam içindeki Wi-Fi adını ve şifresini denetleyin.
+The dashcam's live picture; tap the panel for the camera's full view	Araç kamerasının canlı görüntüsü; kameranın tam görünümü için panele dokunun
+This camera cannot lock a clip.	Bu kamera bir klibi kilitleyemez.
+The camera answered "%1$s" with something unreadable.	Kamera "%1$s" komutuna okunamayan bir yanıt verdi.
+This camera does not know "%1$s".	Bu kamera "%1$s" komutunu bilmiyor.
+The camera refused "%1$s": %2$s	Kamera "%1$s" komutunu reddetti: %2$s
+The camera refused "%1$s".	Kamera "%1$s" komutunu reddetti.
+The camera will not start recording, and it only sends its picture while it records. Check that its SD card is in and formatted.	Kamera kayda başlamıyor ve görüntüsünü yalnızca kayıt yaparken gönderiyor. SD kartın takılı ve biçimlendirilmiş olduğunu denetleyin.
+The camera is recording but did not open its video stream. Switch it off and on, then try again.	Kamera kayıt yapıyor ama video yayınını açmadı. Kapatıp açın, sonra yeniden deneyin.
+The camera refused %1$s (HTTP %2$s).	Kamera %1$s komutunu reddetti (HTTP %2$s).
+The camera answered command %1$s with something unreadable.	Kamera %1$s komutuna okunamayan bir yanıt verdi.
+The camera refused command %1$s (status %2$s).	Kamera %1$s komutunu reddetti (durum %2$s).
+The camera's video port does not answer.	Kameranın video portu yanıt vermiyor.
+This camera shows its picture only: it has no buttons the phone can press.	Bu kamera yalnızca görüntüsünü gösterir: telefonun basabileceği düğmeleri yok.
+Cameras	Kameralar
+Add a camera	Kamera ekle
+Its own Wi-Fi, or on the phone's network	Kendi Wi-Fi ağı ya da telefonun ağında
+One camera at a time: picking another one leaves the one in use.	Aynı anda tek kamera: başka birini seçmek kullanılandan ayrılır.
+Forget %1$s?	%1$s unutulsun mu?
+Its Wi-Fi or address, and its login, are forgotten. Files already saved on the phone stay.	Wi-Fi ağı ya da adresi ve oturum bilgileri unutulur. Telefona önceden kaydedilen dosyalar kalır.
+Forget	Unut
+Phone's network · %1$s	Telefonun ağı · %1$s
+Own Wi-Fi · %1$s	Kendi Wi-Fi ağı · %1$s
+In use	Kullanımda
+Cancel	İptal
+Back	Geri
+On this phone	Bu telefonda
+Asking the camera…	Kameraya soruluyor…
+Nothing saved yet. Open a recording and choose Save to phone.	Henüz kaydedilen bir şey yok. Bir kaydı açın ve Telefona kaydet'i seçin.
+No files here.	Burada dosya yok.
+RECORDING	KAYIT
+SAVING	KAYDEDİLİYOR
+SAVING %1$s%%	KAYDEDİLİYOR %%%1$s
+Being written	Yazılıyor
+No camera yet	Henüz kamera yok
+%1$s firmware · %2$s	%1$s yazılımı · %2$s
+experimental	deneysel
+Not connected	Bağlı değil
+Set up a Wi-Fi dashcam or an IP camera to see it here	Burada görmek için bir Wi-Fi araç kamerası veya IP kamera kurun
+BATTERY	PİL
+SD CARD	SD KART
+None	Yok
+OK	Tamam
+Recording stopped	Kayıt durduruldu
+Recording started	Kayıt başladı
+The phone is connected to the motorcycle, and Android sends the app's connections there. Disconnect from it in the Ride tab to reach a camera on the phone's network.	Telefon motosiklete bağlı ve Android uygulamanın bağlantılarını oraya yönlendiriyor. Telefonun ağındaki bir kameraya ulaşmak için Ride sekmesinden bağlantıyı kesin.
+The phone is connected to the motorcycle. Disconnect from it in the Ride tab first: the phone has one Wi-Fi connection, and the camera needs it.	Telefon motosiklete bağlı. Önce Ride sekmesinden bağlantıyı kesin: telefonun yalnızca bir Wi-Fi bağlantısı var ve kameranın buna ihtiyacı var.
+Set up the camera	Kamerayı kur
+Open the live view	Canlı görüntüyü aç
+Connecting…	Bağlanıyor…
+Connect to the camera	Kameraya bağlan
+The camera	Kamera
+Camera settings	Kamera ayarları
+Microphone, codec, length of each file	Mikrofon, kodek, her dosyanın uzunluğu
+Files on the card	Karttaki dosyalar
+Videos and photos on the camera	Kameradaki videolar ve fotoğraflar
+Saved on this phone	Bu telefonda kayıtlı
+Nothing saved yet	Henüz kaydedilen bir şey yok
+1 file · %1$s	1 dosya · %1$s
+%1$s files · %2$s	%1$s dosya · %2$s
+Connection	Bağlantı
+On the phone's network · login %1$s	Telefonun ağında · oturum %1$s
+On the phone's network	Telefonun ağında
+%1$s · Wi-Fi held awake	%1$s · Wi-Fi uyanık tutuluyor
+The camera's own Wi-Fi	Kameranın kendi Wi-Fi ağı
+Change	Değiştir
+Disconnect	Bağlantıyı kes
+%1$s set up · switch, add or forget	%1$s kurulu · değiştir, ekle veya unut
+Add another camera	Başka bir kamera ekle
+The camera stays on its network and the phone keeps its own Wi-Fi and internet. Works when the phone is not connected to the motorcycle.	Kamera kendi ağında kalır, telefon da kendi Wi-Fi ve internetini korur. Telefon motosiklete bağlı değilken çalışır.
+Works when the phone is not connected to the motorcycle - with the dashboard on the phone, for example. While you watch, the camera stops recording so the picture stays smooth; it records again when you close the live view.	Telefon motosiklete bağlı değilken çalışır; örneğin telefondaki gösterge paneliyle. Siz izlerken görüntü akıcı kalsın diye kamera kaydı durdurur; canlı görüntüyü kapattığınızda yeniden kayda başlar.
+Connected	Bağlı
+Connecting	Bağlanıyor
+Offline	Çevrimdışı
+ON	AÇIK
+OFF	KAPALI
+Tap to stop	Durdurmak için dokunun
+Tap to start	Başlatmak için dokunun
+Camera connection	Kamera bağlantısı
+How does the camera connect?	Kamera nasıl bağlanıyor?
+Its own Wi-Fi	Kendi Wi-Fi ağı
+The camera makes a Wi-Fi network and the phone joins it. Most battery dashcams work this way.	Kamera bir Wi-Fi ağı oluşturur ve telefon ona bağlanır. Pilli araç kameralarının çoğu böyle çalışır.
+The phone's network	Telefonun ağı
+The camera joins the same Wi-Fi as the phone, or the phone's hotspot, and has an address there. IP cameras and some dashcams.	Kamera telefonla aynı Wi-Fi ağına ya da telefonun hotspot'una bağlanır ve orada bir adresi olur. IP kameralar ve bazı araç kameraları.
+Not sure? The camera's app or manual says whether it makes a Wi-Fi of its own or joins one.	Emin değil misiniz? Kameranın uygulaması veya kılavuzu, kendi Wi-Fi ağını mı oluşturduğunu yoksa birine mi bağlandığını söyler.
+Find the camera	Kamerayı bul
+Search again	Yeniden ara
+The camera must be on the same Wi-Fi as the phone, or connected to the phone's hotspot.	Kamera telefonla aynı Wi-Fi ağında ya da telefonun hotspot'una bağlı olmalı.
+Searching…	Aranıyor…
+No camera found	Kamera bulunamadı
+1 camera found	1 kamera bulundu
+%1$s cameras found	%1$s kamera bulundu
+The phone is on no Wi-Fi and its hotspot is off	Telefon hiçbir Wi-Fi ağında değil ve hotspot'u kapalı
+On the phone's %1$s	Telefonda: %1$s
+Enter the address yourself	Adresi kendin gir
+An IP address, or the stream address from the manual	Bir IP adresi ya da kılavuzdaki yayın adresi
+Not in the list? The router's or the hotspot's list of connected devices shows the camera's address.	Listede yok mu? Yönlendiricinin veya hotspot'un bağlı cihazlar listesi kameranın adresini gösterir.
+Camera	Kamera
+Checking…	Denetleniyor…
+Camera address	Kamera adresi
+Type the camera's IP address - the router's or the hotspot's list of connected devices shows it - or the stream address from its manual. The module finds out the rest.	Kameranın IP adresini (yönlendiricinin veya hotspot'un bağlı cihazlar listesi gösterir) ya da kılavuzundaki yayın adresini yazın. Gerisini modül bulur.
+Address	Adres
+Like %1$s, %2$s or %3$s	Örneğin %1$s, %2$s veya %3$s
+Check and connect	Denetle ve bağlan
+Camera login	Kamera girişi
+The camera asks for a user name and password. They are the camera's own - on its sticker, in its manual or set in its app - not the Wi-Fi password.	Kamera kullanıcı adı ve şifre istiyor. Bunlar kameranın kendi bilgileridir (etiketinde, kılavuzunda ya da uygulamasında belirlenmiş), Wi-Fi şifresi değil.
+User name	Kullanıcı adı
+Password	Şifre
+Sign in	Giriş yap
+Asking %1$s what it offers…	%1$s cihazına ne sunduğu soruluyor…
+Found it. Connecting…	Bulundu. Bağlanıyor…
+Connecting to the camera…	Kameraya bağlanıyor…
+Opening the video…	Video açılıyor…
+Live · %1$s fps	Canlı · %1$s fps
+Live	Canlı
+Recording	Kayıt
+Recording paused while you watch	Siz izlerken kayıt duraklatıldı
+No SD card	SD kart yok
+Files	Dosyalar
+Stop rec	Durdur
+Record	Kaydet
+Photo taken	Fotoğraf çekildi
+Settings	Ayarlar
+Lock clip	Klibi kilitle
+Clip locked	Klip kilitlendi
+LIVE	CANLI
+Photo	Fotoğraf
+This file could not be played.	Bu dosya oynatılamadı.
+Reading the file from the camera…	Dosya kameradan okunuyor…
+Loading…	Yükleniyor…
+Save to the phone instead	Bunun yerine telefona kaydet
+Save to phone	Telefona kaydet
+Saving…	Kaydediliyor…
+Saving %1$s%%	Kaydediliyor %%%1$s
+Delete this file from the camera?	Bu dosya kameradan silinsin mi?
+Delete this copy from the phone?	Bu kopya telefondan silinsin mi?
+It is erased from the camera's card. A copy saved on this phone is kept.	Kameranın kartından silinir. Bu telefona kaydedilen bir kopya korunur.
+The copy on this phone is removed. The camera's card is not touched.	Bu telefondaki kopya kaldırılır. Kameranın kartına dokunulmaz.
+Delete	Sil
+Deleted from the camera	Kameradan silindi
+Deleted from the phone	Telefondan silindi
+Studying the camera… this takes up to half a minute.	Kamera inceleniyor… bu yarım dakikaya kadar sürer.
+Help us add this camera	Bu kamerayı eklememize yardım edin
+What the camera answers has been written down, with passwords and serial numbers left out. Send it, and support for it can be added.	Kameranın yanıtları, şifreler ve seri numaraları çıkarılarak not edildi. Gönderin, desteği eklenebilsin.
+Make and model (optional)	Marka ve model (isteğe bağlı)
+Send report	Raporu gönder
+Open Settings ▸ 8 Diagnostics ▸ 8.4 Send diagnostics now, and write the camera's make and model in the note.	Ayarlar ▸ 8 Tanılama ▸ 8.4 Tanılamayı şimdi gönder'i açın ve nota kameranın markasını ve modelini yazın.
+Sending the report…	Rapor gönderiliyor…
+Report sent. Your Support ID is %1$s: write it on Discord with the camera's make and model.	Rapor gönderildi. Destek kimliğiniz %1$s: bunu kameranın markası ve modeliyle birlikte Discord'a yazın.
+The report could not leave the phone now; the app keeps trying for half an hour. Your Support ID is %1$s.	Rapor şu anda telefondan çıkamadı; uygulama yarım saat boyunca denemeye devam ediyor. Destek kimliğiniz %1$s.
+Try again	Yeniden dene
+The camera did not list any settings.	Kamera hiçbir ayar listelemedi.
+H.265 writes about half as much to the card. The picture comes back a few seconds after a change.	H.265 karta yaklaşık yarısı kadar yazar. Bir değişiklikten birkaç saniye sonra görüntü geri gelir.
+The card	Kart
+Format the SD card	SD kartı biçimlendir
+Format the SD card?	SD kart biçimlendirilsin mi?
+Every video and photo on the camera is erased. Files saved on this phone are kept.	Kameradaki tüm video ve fotoğraflar silinir. Bu telefona kaydedilen dosyalar korunur.
+Erase everything	Her şeyi sil
+Card formatted	Kart biçimlendirildi
+Connect the camera	Kamerayı bağla
+The camera makes its own Wi-Fi. Its name and password are on a sticker on the camera or in its manual.	Kamera kendi Wi-Fi ağını oluşturur. Adı ve şifresi kameranın üzerindeki bir etikette veya kılavuzunda yazar.
+Wi-Fi name	Wi-Fi adı
+Password (empty for an open network)	Şifre (açık ağ için boş)
+Join the camera	Kameraya bağlan
+Join %1$s	%1$s ağına bağlan
+Ready	Hazır
+The first time, Android asks whether MOTO-HUB may join this network: allow it. Not while the phone is connected to the motorcycle.	İlk seferde Android, MOTO-HUB'ın bu ağa bağlanıp bağlanamayacağını sorar: izin verin. Telefon motosiklete bağlıyken değil.
+Connect	Bağlan
+Hide	Gizle
+Show	Göster
+Asking the camera for its picture…	Kameradan görüntüsü isteniyor…
+Reconnecting…	Yeniden bağlanıyor…
+Stopped	Durduruldu
+Waiting for the first picture…	İlk görüntü bekleniyor…
+The camera refused its video (HTTP %1$s).	Kamera videosunu vermedi (HTTP %1$s).
+This phone cannot decode the camera's %1$s video.	Bu telefon kameranın %1$s videosunu çözemiyor.
+The camera closed the video connection.	Kamera video bağlantısını kapattı.
+The camera's stream has no H.264 or H.265 video.	Kameranın yayınında H.264 veya H.265 video yok.
+The camera refused %1$s (%2$s).	Kamera %1$s komutunu reddetti (%2$s).
+The camera refused SETUP over TCP (%1$s), then closed the connection asking for UDP.	Kamera TCP üzerinden SETUP komutunu reddetti (%1$s), ardından UDP isteyerek bağlantıyı kapattı.
+The camera refused SETUP over TCP (%1$s) and over UDP (%2$s).	Kamera SETUP komutunu TCP (%1$s) ve UDP (%2$s) üzerinden reddetti.
+The camera stopped sending video over UDP.	Kamera UDP üzerinden video göndermeyi bıraktı.
+The camera closed the connection during %1$s.	Kamera %1$s sırasında bağlantıyı kapattı.
+Picture and sound	Görüntü ve ses
+Videos	Videolar
+Locked	Kilitli
+Photos	Fotoğraflar
+Events	Olaylar
+Parking	Park
+Microphone	Mikrofon
+Date and time on the video	Videoda tarih ve saat
+Logo on the video	Videoda logo
+Flip the picture	Görüntüyü çevir
+Length of each file	Her dosyanın uzunluğu
+Video codec	Video kodeki
+Camera language	Kamera dili
+Resolution	Çözünürlük
+Wide dynamic range	Geniş dinamik aralık (WDR)
+Exposure	Pozlama
+Start-up sound	Açılış sesi
+Screen off after	Ekranı kapatma süresi
+Parking monitor	Park izleme
+Impact sensitivity	Darbe hassasiyeti
+Off	Kapalı
+On	Açık
+Wi-Fi	Wi-Fi
+Ethernet	Ethernet
+Hotspot	Hotspot
+Shows a Wi-Fi dashcam or an IP camera full-screen on the phone, with its buttons, settings and files.	Bir Wi-Fi araç kamerasını veya IP kamerayı telefonda tam ekran gösterir; düğmeleri, ayarları ve dosyalarıyla.

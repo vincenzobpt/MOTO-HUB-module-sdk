@@ -3,6 +3,7 @@
 // Part of MOTO-HUB. Free software under the GNU AGPL v3; see LICENSE.
 package io.motohub.android.dashcam.net
 
+import io.motohub.android.dashcam.ui.tr
 import java.io.IOException
 import java.net.DatagramPacket
 import java.net.InetAddress
@@ -138,7 +139,7 @@ object Onvif {
         val mediaPath = capabilities?.let { value(it, "Media") }?.let { value(it, "XAddr") }
             ?.let { runCatching { URI(it.trim()).rawPath }.getOrNull() }?.takeIf { it.isNotEmpty() } ?: path
         val profiles = call(http, mediaPath, "<trt:GetProfiles/>", login, offset)
-        val token = firstProfileToken(profiles) ?: throw IOException("The camera lists no ONVIF profile.")
+        val token = firstProfileToken(profiles) ?: throw IOException(tr("The camera lists no ONVIF profile."))
         val answer = call(
             http, mediaPath,
             "<trt:GetStreamUri><trt:StreamSetup><tt:Stream>RTP-Unicast</tt:Stream>" +
@@ -146,7 +147,7 @@ object Onvif {
                 "<trt:ProfileToken>${escape(token)}</trt:ProfileToken></trt:GetStreamUri>",
             login, offset
         )
-        val uri = value(answer, "Uri")?.let { unescape(it) } ?: throw IOException("The camera gave no stream address.")
+        val uri = value(answer, "Uri")?.let { unescape(it) } ?: throw IOException(tr("The camera gave no stream address."))
         return onHost(uri, http.host)
     }
 
@@ -187,9 +188,9 @@ object Onvif {
         if (response.code == 401 || text.contains("NotAuthorized") || text.contains("FailedAuthentication")) {
             throw LoginRequired(rejected = login != null)
         }
-        if (!text.contains("Envelope")) throw IOException("Not an ONVIF answer (HTTP ${response.code}).")
+        if (!text.contains("Envelope")) throw IOException(tr("Not an ONVIF answer (HTTP %1\$s).", response.code))
         if (Pattern.compile("<(?:[\\w-]+:)?Fault>", Pattern.CASE_INSENSITIVE).matcher(text).find()) {
-            throw IOException("The camera turned down an ONVIF request (HTTP ${response.code}).")
+            throw IOException(tr("The camera turned down an ONVIF request (HTTP %1\$s).", response.code))
         }
         return text
     }

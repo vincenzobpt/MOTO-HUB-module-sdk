@@ -1,0 +1,264 @@
+# Dashcam, pl-PL: English<TAB>translation, one per line
+The phone is connected to the motorcycle. Disconnect from it first: the phone has one Wi-Fi connection, and joining the camera would take it from the bike.	Telefon jest połączony z motocyklem. Najpierw go rozłącz: telefon ma tylko jedno połączenie Wi-Fi, a połączenie z kamerą odebrałoby je motocyklowi.
+Enter the camera's Wi-Fi name first.	Najpierw wpisz nazwę Wi-Fi kamery.
+Joining "%1$s"…	Łączenie z „%1$s”…
+The phone could not join "%1$s".	Telefon nie mógł połączyć się z „%1$s”.
+Looking for the camera…	Szukanie kamery…
+Studying the camera…	Badanie kamery…
+The phone joined "%1$s" but did not recognise the camera on it. It may run a firmware this module does not speak yet.	Telefon połączył się z „%1$s”, ale nie rozpoznał tam kamery. Może mieć oprogramowanie, którego ten moduł jeszcze nie obsługuje.
+Find the camera on the network first.	Najpierw znajdź kamerę w sieci.
+Looking for the camera at %1$s…	Szukanie kamery pod adresem %1$s…
+The camera did not answer at %1$s.	Kamera nie odpowiedziała pod adresem %1$s.
+The camera is not answering.	Kamera nie odpowiada.
+The camera's Wi-Fi went away. Is the camera still on?	Wi-Fi kamery zniknęło. Czy kamera jest nadal włączona?
+Not connected to the camera.	Brak połączenia z kamerą.
+Checking %1$s…	Sprawdzanie %1$s…
+%1$s is this phone's own address. The camera has another one on the same network: on a camera's own Wi-Fi it is usually %2$s.	%1$s to własny adres tego telefonu. Kamera ma inny w tej samej sieci: we własnym Wi-Fi kamery to zwykle %2$s.
+Nothing at %1$s shows a picture.	Nic pod adresem %1$s nie pokazuje obrazu.
+The camera did not do it.	Kamera tego nie wykonała.
+The camera gave this file a name that cannot be saved.	Kamera nadała temu plikowi nazwę, pod którą nie da się go zapisać.
+The camera would not send %1$s (HTTP %2$s).	Kamera nie wysłała %1$s (HTTP %2$s).
+The camera stopped sending %1$s at %2$s of %3$s bytes.	Kamera przestała wysyłać %1$s po %2$s z %3$s bajtów.
+%1$s could not be saved on the phone.	Nie udało się zapisać %1$s w telefonie.
+Saved %1$s	Zapisano: %1$s
+The download of %1$s failed.	Pobieranie %1$s nie powiodło się.
+The phone is connected to the motorcycle, and Android sends the app's connections there: a camera on the phone's network cannot be reached. Disconnect from the motorcycle first.	Telefon jest połączony z motocyklem, a Android kieruje tam połączenia aplikacji: kamera w sieci telefonu jest nieosiągalna. Najpierw rozłącz się z motocyklem.
+"%1$s" is not an address. Type it like %2$s, or %3$s.	„%1$s” to nie adres. Wpisz go tak: %2$s lub %3$s.
+There is no MJPEG video at %1$s.	Pod adresem %1$s nie ma wideo MJPEG.
+There is no H.264 or H.265 video at %1$s.	Pod adresem %1$s nie ma wideo H.264 ani H.265.
+Nothing at %1$s shows a picture this module can play. If the camera's manual gives a stream address (rtsp://… or http://…), type that instead.	Nic pod adresem %1$s nie pokazuje obrazu, który ten moduł potrafi odtworzyć. Jeśli instrukcja kamery podaje adres strumienia (rtsp://… lub http://…), wpisz go zamiast tego.
+This module no longer speaks to %1$s cameras.	Ten moduł nie obsługuje już kamer %1$s.
+The camera did not answer at %1$s. If it has a new address, find it again under Change.	Kamera nie odpowiedziała pod adresem %1$s. Jeśli ma nowy adres, znajdź ją ponownie w Zmień.
+The camera did not answer at %1$s. Is it on? If it has a new address, find it again under Change.	Kamera nie odpowiedziała pod adresem %1$s. Czy jest włączona? Jeśli ma nowy adres, znajdź ją ponownie w Zmień.
+This is a HidviCam (Hopeway) camera. Its video address is made by the HidviCam app from keys of its own, so no other app can open it: this module cannot show it.	To kamera HidviCam (Hopeway). Jej adres wideo tworzy aplikacja HidviCam z własnych kluczy, więc żadna inna aplikacja go nie otworzy: ten moduł nie może jej pokazać.
+The camera did not accept the user name and password.	Kamera nie przyjęła nazwy użytkownika i hasła.
+The camera asks for a user name and password.	Kamera prosi o nazwę użytkownika i hasło.
+MOTO-HUB is not allowed to join Wi-Fi networks. Allow "Nearby devices" for MOTO-HUB in Android's settings, then try again.	MOTO-HUB nie ma uprawnień do łączenia z sieciami Wi-Fi. Zezwól MOTO-HUB na „Urządzenia w pobliżu” w ustawieniach Androida i spróbuj ponownie.
+Android gave up after %1$s s - the connection was declined when Android asked, or the phone does not see the camera.	Android zrezygnował po %1$s s: połączenie zostało odrzucone, gdy Android pytał, albo telefon nie widzi kamery.
+Android found no way onto it in %1$s s - the password may be wrong.	Android nie znalazł sposobu na połączenie w %1$s s: hasło może być błędne.
+"%1$s" is in range.	„%1$s” jest w zasięgu.
+The phone's last Wi-Fi scan does not list "%1$s".	Ostatnie skanowanie Wi-Fi telefonu nie pokazuje „%1$s”.
+The phone could not join "%1$s": %2$s	Telefon nie mógł połączyć się z „%1$s”: %2$s
+Check that the camera is on and the name and password are right - or join "%1$s" in Android's Wi-Fi settings and try again.	Sprawdź, czy kamera jest włączona, a nazwa i hasło są poprawne, albo połącz się z „%1$s” w ustawieniach Wi-Fi Androida i spróbuj ponownie.
+The camera's Wi-Fi is not connected.	Wi-Fi kamery nie jest połączone.
+The camera lists no ONVIF profile.	Kamera nie podaje żadnego profilu ONVIF.
+The camera gave no stream address.	Kamera nie podała adresu strumienia.
+Not an ONVIF answer (HTTP %1$s).	To nie odpowiedź ONVIF (HTTP %1$s).
+The camera turned down an ONVIF request (HTTP %1$s).	Kamera odrzuciła żądanie ONVIF (HTTP %1$s).
+Dashcam	Dashcam
+Connect to a Wi-Fi dashcam or an IP camera and watch it full-screen.	Połącz się z wideorejestratorem Wi-Fi lub kamerą IP i oglądaj ją na pełnym ekranie.
+Dashcam live	Dashcam na żywo
+The camera's picture, full-screen.	Obraz kamery na pełnym ekranie.
+The phone is connected to the motorcycle, and Android sends the app's connections there: the camera on the phone's network cannot be reached. Use it with the dashboard on the phone, without the motorcycle.	Telefon jest połączony z motocyklem, a Android kieruje tam połączenia aplikacji: kamera w sieci telefonu jest nieosiągalna. Używaj jej z pulpitem w telefonie, bez motocykla.
+The phone is on the motorcycle's Wi-Fi, and it has only one: the camera needs it. Use the camera with the dashboard on the phone, without the motorcycle.	Telefon jest w Wi-Fi motocykla i ma tylko jedno: kamera go potrzebuje. Używaj kamery z pulpitem w telefonie, bez motocykla.
+The camera stopped answering. Is it still on, and close to the phone?	Kamera przestała odpowiadać. Czy jest nadal włączona i blisko telefonu?
+The camera did not answer. Check that it is on and on the same network as the phone (Modules > Dashcam).	Kamera nie odpowiedziała. Sprawdź, czy jest włączona i w tej samej sieci co telefon (Moduły > Dashcam).
+The camera did not answer. Check that it is on, and its Wi-Fi name and password in Modules > Dashcam.	Kamera nie odpowiedziała. Sprawdź, czy jest włączona, oraz jej nazwę Wi-Fi i hasło w Moduły > Dashcam.
+The dashcam's live picture; tap the panel for the camera's full view	Obraz na żywo z wideorejestratora; dotknij panelu, aby zobaczyć pełny widok kamery
+This camera cannot lock a clip.	Ta kamera nie potrafi zablokować klipu.
+The camera answered "%1$s" with something unreadable.	Kamera odpowiedziała na „%1$s” czymś nieczytelnym.
+This camera does not know "%1$s".	Ta kamera nie zna „%1$s”.
+The camera refused "%1$s": %2$s	Kamera odrzuciła „%1$s”: %2$s
+The camera refused "%1$s".	Kamera odrzuciła „%1$s”.
+The camera will not start recording, and it only sends its picture while it records. Check that its SD card is in and formatted.	Kamera nie zaczyna nagrywać, a obraz wysyła tylko podczas nagrywania. Sprawdź, czy karta SD jest włożona i sformatowana.
+The camera is recording but did not open its video stream. Switch it off and on, then try again.	Kamera nagrywa, ale nie otworzyła strumienia wideo. Wyłącz ją i włącz ponownie, potem spróbuj jeszcze raz.
+The camera refused %1$s (HTTP %2$s).	Kamera odrzuciła %1$s (HTTP %2$s).
+The camera answered command %1$s with something unreadable.	Kamera odpowiedziała na polecenie %1$s czymś nieczytelnym.
+The camera refused command %1$s (status %2$s).	Kamera odrzuciła polecenie %1$s (status %2$s).
+The camera's video port does not answer.	Port wideo kamery nie odpowiada.
+This camera shows its picture only: it has no buttons the phone can press.	Ta kamera pokazuje tylko obraz: nie ma przycisków, które telefon mógłby nacisnąć.
+Cameras	Kamery
+Add a camera	Dodaj kamerę
+Its own Wi-Fi, or on the phone's network	Własne Wi-Fi lub w sieci telefonu
+One camera at a time: picking another one leaves the one in use.	Jedna kamera naraz: wybranie innej odłącza używaną.
+Forget %1$s?	Zapomnieć %1$s?
+Its Wi-Fi or address, and its login, are forgotten. Files already saved on the phone stay.	Jej Wi-Fi lub adres oraz dane logowania zostaną zapomniane. Pliki już zapisane w telefonie zostaną.
+Forget	Zapomnij
+Phone's network · %1$s	Sieć telefonu · %1$s
+Own Wi-Fi · %1$s	Własne Wi-Fi · %1$s
+In use	W użyciu
+Cancel	Anuluj
+Back	Wstecz
+On this phone	Na tym telefonie
+Asking the camera…	Pytanie kamery…
+Nothing saved yet. Open a recording and choose Save to phone.	Nic jeszcze nie zapisano. Otwórz nagranie i wybierz Zapisz w telefonie.
+No files here.	Brak plików.
+RECORDING	NAGRYWANIE
+SAVING	ZAPISYWANIE
+SAVING %1$s%%	ZAPISYWANIE %1$s%%
+Being written	W trakcie zapisu
+No camera yet	Brak kamery
+%1$s firmware · %2$s	%1$s oprogramowanie · %2$s
+experimental	eksperymentalne
+Not connected	Brak połączenia
+Set up a Wi-Fi dashcam or an IP camera to see it here	Skonfiguruj wideorejestrator Wi-Fi lub kamerę IP, aby ją tu zobaczyć
+BATTERY	BATERIA
+SD CARD	KARTA SD
+None	Brak
+OK	OK
+Recording stopped	Nagrywanie zatrzymane
+Recording started	Nagrywanie rozpoczęte
+The phone is connected to the motorcycle, and Android sends the app's connections there. Disconnect from it in the Ride tab to reach a camera on the phone's network.	Telefon jest połączony z motocyklem, a Android kieruje tam połączenia aplikacji. Rozłącz go w karcie Jazda, aby dotrzeć do kamery w sieci telefonu.
+The phone is connected to the motorcycle. Disconnect from it in the Ride tab first: the phone has one Wi-Fi connection, and the camera needs it.	Telefon jest połączony z motocyklem. Najpierw rozłącz go w karcie Jazda: telefon ma tylko jedno połączenie Wi-Fi, a kamera go potrzebuje.
+Set up the camera	Skonfiguruj kamerę
+Open the live view	Otwórz podgląd na żywo
+Connecting…	Łączenie…
+Connect to the camera	Połącz z kamerą
+The camera	Kamera
+Camera settings	Ustawienia kamery
+Microphone, codec, length of each file	Mikrofon, kodek, długość każdego pliku
+Files on the card	Pliki na karcie
+Videos and photos on the camera	Filmy i zdjęcia w kamerze
+Saved on this phone	Zapisane w tym telefonie
+Nothing saved yet	Nic jeszcze nie zapisano
+1 file · %1$s	1 plik · %1$s
+%1$s files · %2$s	Pliki: %1$s · %2$s
+Connection	Połączenie
+On the phone's network · login %1$s	W sieci telefonu · login %1$s
+On the phone's network	W sieci telefonu
+%1$s · Wi-Fi held awake	%1$s · Wi-Fi utrzymywane w gotowości
+The camera's own Wi-Fi	Własne Wi-Fi kamery
+Change	Zmień
+Disconnect	Rozłącz
+%1$s set up · switch, add or forget	Skonfigurowane: %1$s · przełącz, dodaj lub zapomnij
+Add another camera	Dodaj kolejną kamerę
+The camera stays on its network and the phone keeps its own Wi-Fi and internet. Works when the phone is not connected to the motorcycle.	Kamera zostaje w swojej sieci, a telefon zachowuje własne Wi-Fi i internet. Działa, gdy telefon nie jest połączony z motocyklem.
+Works when the phone is not connected to the motorcycle - with the dashboard on the phone, for example. While you watch, the camera stops recording so the picture stays smooth; it records again when you close the live view.	Działa, gdy telefon nie jest połączony z motocyklem – na przykład z pulpitem w telefonie. Gdy oglądasz, kamera przestaje nagrywać, żeby obraz był płynny; nagrywa znowu, gdy zamkniesz podgląd na żywo.
+Connected	Połączono
+Connecting	Łączenie
+Offline	Offline
+ON	WŁ.
+OFF	WYŁ.
+Tap to stop	Dotknij, aby zatrzymać
+Tap to start	Dotknij, aby rozpocząć
+Camera connection	Połączenie kamery
+How does the camera connect?	Jak łączy się kamera?
+Its own Wi-Fi	Własne Wi-Fi
+The camera makes a Wi-Fi network and the phone joins it. Most battery dashcams work this way.	Kamera tworzy sieć Wi-Fi, a telefon się z nią łączy. Tak działa większość wideorejestratorów na baterię.
+The phone's network	Sieć telefonu
+The camera joins the same Wi-Fi as the phone, or the phone's hotspot, and has an address there. IP cameras and some dashcams.	Kamera łączy się z tym samym Wi-Fi co telefon lub z hotspotem telefonu i ma tam adres. Kamery IP i niektóre wideorejestratory.
+Not sure? The camera's app or manual says whether it makes a Wi-Fi of its own or joins one.	Nie masz pewności? Aplikacja lub instrukcja kamery mówi, czy tworzy własne Wi-Fi, czy łączy się z istniejącym.
+Find the camera	Znajdź kamerę
+Search again	Szukaj ponownie
+The camera must be on the same Wi-Fi as the phone, or connected to the phone's hotspot.	Kamera musi być w tym samym Wi-Fi co telefon lub połączona z hotspotem telefonu.
+Searching…	Szukanie…
+No camera found	Nie znaleziono kamery
+1 camera found	Znaleziono 1 kamerę
+%1$s cameras found	Znalezione kamery: %1$s
+The phone is on no Wi-Fi and its hotspot is off	Telefon nie jest w żadnym Wi-Fi, a jego hotspot jest wyłączony
+On the phone's %1$s	W telefonie: %1$s
+Enter the address yourself	Wpisz adres samodzielnie
+An IP address, or the stream address from the manual	Adres IP lub adres strumienia z instrukcji
+Not in the list? The router's or the hotspot's list of connected devices shows the camera's address.	Nie ma na liście? Lista podłączonych urządzeń routera lub hotspotu pokazuje adres kamery.
+Camera	Kamera
+Checking…	Sprawdzanie…
+Camera address	Adres kamery
+Type the camera's IP address - the router's or the hotspot's list of connected devices shows it - or the stream address from its manual. The module finds out the rest.	Wpisz adres IP kamery (pokazuje go lista podłączonych urządzeń routera lub hotspotu) albo adres strumienia z jej instrukcji. Resztę moduł ustali sam.
+Address	Adres
+Like %1$s, %2$s or %3$s	Na przykład %1$s, %2$s lub %3$s
+Check and connect	Sprawdź i połącz
+Camera login	Logowanie do kamery
+The camera asks for a user name and password. They are the camera's own - on its sticker, in its manual or set in its app - not the Wi-Fi password.	Kamera prosi o nazwę użytkownika i hasło. To dane samej kamery (z naklejki, z instrukcji lub ustawione w jej aplikacji), a nie hasło Wi-Fi.
+User name	Nazwa użytkownika
+Password	Hasło
+Sign in	Zaloguj się
+Asking %1$s what it offers…	Pytanie %1$s, co oferuje…
+Found it. Connecting…	Znaleziono. Łączenie…
+Connecting to the camera…	Łączenie z kamerą…
+Opening the video…	Otwieranie wideo…
+Live · %1$s fps	Na żywo · %1$s fps
+Live	Na żywo
+Recording	Nagrywanie
+Recording paused while you watch	Nagrywanie wstrzymane, gdy oglądasz
+No SD card	Brak karty SD
+Files	Pliki
+Stop rec	Zatrzymaj
+Record	Nagrywaj
+Photo taken	Zrobiono zdjęcie
+Settings	Ustawienia
+Lock clip	Zablokuj
+Clip locked	Klip zablokowany
+LIVE	NA ŻYWO
+Photo	Zdjęcie
+This file could not be played.	Nie można odtworzyć tego pliku.
+Reading the file from the camera…	Odczyt pliku z kamery…
+Loading…	Ładowanie…
+Save to the phone instead	Zamiast tego zapisz w telefonie
+Save to phone	Zapisz w telefonie
+Saving…	Zapisywanie…
+Saving %1$s%%	Zapisywanie %1$s%%
+Delete this file from the camera?	Usunąć ten plik z kamery?
+Delete this copy from the phone?	Usunąć tę kopię z telefonu?
+It is erased from the camera's card. A copy saved on this phone is kept.	Plik zostanie skasowany z karty kamery. Kopia zapisana w tym telefonie zostanie.
+The copy on this phone is removed. The camera's card is not touched.	Kopia w tym telefonie zostanie usunięta. Karta kamery pozostaje nietknięta.
+Delete	Usuń
+Deleted from the camera	Usunięto z kamery
+Deleted from the phone	Usunięto z telefonu
+Studying the camera… this takes up to half a minute.	Badanie kamery… to trwa do pół minuty.
+Help us add this camera	Pomóż nam dodać tę kamerę
+What the camera answers has been written down, with passwords and serial numbers left out. Send it, and support for it can be added.	Odpowiedzi kamery zostały zapisane, bez haseł i numerów seryjnych. Wyślij je, a będzie można dodać jej obsługę.
+Make and model (optional)	Marka i model (opcjonalnie)
+Send report	Wyślij raport
+Open Settings ▸ 8 Diagnostics ▸ 8.4 Send diagnostics now, and write the camera's make and model in the note.	Otwórz Ustawienia ▸ 8 Diagnostyka ▸ 8.4 Wyślij diagnostykę teraz i wpisz w notatce markę i model kamery.
+Sending the report…	Wysyłanie raportu…
+Report sent. Your Support ID is %1$s: write it on Discord with the camera's make and model.	Raport wysłany. Twój Support ID to %1$s: napisz go na Discordzie razem z marką i modelem kamery.
+The report could not leave the phone now; the app keeps trying for half an hour. Your Support ID is %1$s.	Raport nie mógł teraz opuścić telefonu; aplikacja będzie próbować przez pół godziny. Twój Support ID to %1$s.
+Try again	Spróbuj ponownie
+The camera did not list any settings.	Kamera nie podała żadnych ustawień.
+H.265 writes about half as much to the card. The picture comes back a few seconds after a change.	H.265 zapisuje na karcie mniej więcej o połowę mniej. Obraz wraca kilka sekund po zmianie.
+The card	Karta
+Format the SD card	Sformatuj kartę SD
+Format the SD card?	Sformatować kartę SD?
+Every video and photo on the camera is erased. Files saved on this phone are kept.	Wszystkie filmy i zdjęcia w kamerze zostaną skasowane. Pliki zapisane w tym telefonie zostaną.
+Erase everything	Skasuj wszystko
+Card formatted	Karta sformatowana
+Connect the camera	Połącz kamerę
+The camera makes its own Wi-Fi. Its name and password are on a sticker on the camera or in its manual.	Kamera tworzy własne Wi-Fi. Jego nazwa i hasło są na naklejce na kamerze lub w instrukcji.
+Wi-Fi name	Nazwa Wi-Fi
+Password (empty for an open network)	Hasło (puste dla sieci otwartej)
+Join the camera	Połącz z kamerą
+Join %1$s	Połącz z %1$s
+Ready	Gotowe
+The first time, Android asks whether MOTO-HUB may join this network: allow it. Not while the phone is connected to the motorcycle.	Za pierwszym razem Android zapyta, czy MOTO-HUB może połączyć się z tą siecią: zezwól. Nie wtedy, gdy telefon jest połączony z motocyklem.
+Connect	Połącz
+Hide	Ukryj
+Show	Pokaż
+Asking the camera for its picture…	Prośba o obraz z kamery…
+Reconnecting…	Ponowne łączenie…
+Stopped	Zatrzymano
+Waiting for the first picture…	Czekanie na pierwszy obraz…
+The camera refused its video (HTTP %1$s).	Kamera odmówiła wideo (HTTP %1$s).
+This phone cannot decode the camera's %1$s video.	Ten telefon nie potrafi zdekodować wideo %1$s z kamery.
+The camera closed the video connection.	Kamera zamknęła połączenie wideo.
+The camera's stream has no H.264 or H.265 video.	Strumień kamery nie zawiera wideo H.264 ani H.265.
+The camera refused %1$s (%2$s).	Kamera odrzuciła %1$s (%2$s).
+The camera refused SETUP over TCP (%1$s), then closed the connection asking for UDP.	Kamera odrzuciła SETUP przez TCP (%1$s), a potem zamknęła połączenie, prosząc o UDP.
+The camera refused SETUP over TCP (%1$s) and over UDP (%2$s).	Kamera odrzuciła SETUP przez TCP (%1$s) i przez UDP (%2$s).
+The camera stopped sending video over UDP.	Kamera przestała wysyłać wideo przez UDP.
+The camera closed the connection during %1$s.	Kamera zamknęła połączenie podczas %1$s.
+Picture and sound	Obraz i dźwięk
+Videos	Filmy
+Locked	Zablokowane
+Photos	Zdjęcia
+Events	Zdarzenia
+Parking	Parkowanie
+Microphone	Mikrofon
+Date and time on the video	Data i godzina na wideo
+Logo on the video	Logo na wideo
+Flip the picture	Odwróć obraz
+Length of each file	Długość każdego pliku
+Video codec	Kodek wideo
+Camera language	Język kamery
+Resolution	Rozdzielczość
+Wide dynamic range	Szeroki zakres dynamiki (WDR)
+Exposure	Ekspozycja
+Start-up sound	Dźwięk uruchomienia
+Screen off after	Wygaszanie ekranu po
+Parking monitor	Monitorowanie parkowania
+Impact sensitivity	Czułość na wstrząsy
+Off	Wył.
+On	Wł.
+Wi-Fi	Wi-Fi
+Ethernet	Ethernet
+Hotspot	Hotspot
+Shows a Wi-Fi dashcam or an IP camera full-screen on the phone, with its buttons, settings and files.	Pokazuje wideorejestrator Wi-Fi lub kamerę IP na pełnym ekranie telefonu, z jej przyciskami, ustawieniami i plikami.

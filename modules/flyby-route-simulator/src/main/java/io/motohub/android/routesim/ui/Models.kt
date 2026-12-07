@@ -303,7 +303,7 @@ internal class PlannerModel(val env: RsEnv) {
         scenic = true
         fitVersion++
         stopsChanged()
-        plan.note?.let { notice(it, false) }
+        plan.note?.let { notice(tr(it), false) }
     }
 
     fun select(index: Int) {

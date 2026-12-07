@@ -3,6 +3,7 @@
 // Part of MOTO-HUB. Free software under the GNU AGPL v3; see LICENSE.
 package io.motohub.android.dashcam.video
 
+import io.motohub.android.dashcam.ui.tr
 import java.io.ByteArrayOutputStream
 import java.io.EOFException
 import java.io.IOException
@@ -84,7 +85,7 @@ class MjpegReader(private val input: InputStream) {
 
     private fun read(): Int {
         val b = input.read()
-        if (b < 0) throw EOFException("The camera closed the video connection.")
+        if (b < 0) throw EOFException(tr("The camera closed the video connection."))
         return b
     }
 

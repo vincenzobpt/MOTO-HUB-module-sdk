@@ -1,0 +1,198 @@
+# Route Simulator, es-ES: English<TAB>translation, one per line
+Route Simulator	Route Simulator
+Plan a route and ride it virtually, to make a flyby of it	Planifica una ruta y recórrela virtualmente, para hacer un flyby de ella
+Simulate a ride	Simular una ruta
+Plan a route and generate a ride to make a flyby of	Planifica una ruta y genera un recorrido para hacer un flyby
+Plan a route on the map, choose when and how it is ridden, and the module rides it virtually: speeds that follow the real limits and the bends, lean, engine speed, stops in traffic. The result is saved in TRIPS, marked as simulated, ready for a flyby.	Planifica una ruta en el mapa, elige cuándo y cómo se recorre, y el módulo la recorre virtualmente: velocidades que siguen los límites reales y las curvas, inclinación, revoluciones del motor, paradas en el tráfico. El resultado se guarda en VIAJES, marcado como simulado, listo para un flyby.
+Right now	Ahora mismo
+Plan a ride	Planificar una ruta
+Choose a ready-made ride, or pick the places yourself	Elige una ruta ya preparada, o escoge tú los lugares
+Flyby	Flyby
+Saved plans	Planes guardados
+Needs	Requiere
+Tuned to your rides	Ajustado a tus rutas
+Learn from my rides	Aprender de mis rutas
+Make the riding styles follow the way you ride	Haz que los estilos de conducción sigan tu forma de conducir
+Yes	Sí
+No	No
+An internet connection, to plan the route	Una conexión a internet, para planificar la ruta
+Installed	Instalado
+Not installed	No instalado
+Checking…	Comprobando…
+Back	Atrás
+Cancel	Cancelar
+Close	Cerrar
+Plans	Planes
+Bigger map	Mapa más grande
+Smaller map	Mapa más pequeño
+Long-press the map to drop a pin: the first is the start, the last the destination, the ones between are places to pass through.	Mantén pulsado el mapa para poner un punto: el primero es la salida, el último el destino, los de en medio son lugares por los que pasar.
+Route	Ruta
+No places yet. Long-press the map or search below.	Aún no hay lugares. Mantén pulsado el mapa o busca abajo.
+Start	Salida
+Finish	Llegada
+Clear all	Borrar todo
+Add a place	Añadir un lugar
+Search a place, or paste lat, lon	Busca un lugar, o pega lat, lon
+Searching…	Buscando…
+Nothing found. Try another spelling.	No se ha encontrado nada. Prueba a escribirlo de otra forma.
+Type at least 3 letters.	Escribe al menos 3 letras.
+When	Cuándo
+Date	Fecha
+Start time	Hora de salida
+yyyy-mm-dd	aaaa-mm-dd
+hh:mm	hh:mm
+Any day is fine, in the past too. Flyby places the sun from it.	Vale cualquier día, también en el pasado. Flyby calcula con él la posición del sol.
+Riding style	Estilo de conducción
+Traffic	Tráfico
+Advanced	Avanzado
+Starts from the style above, with your learned numbers if there are any. Choosing another style puts these back.	Parte del estilo de arriba, con tus valores aprendidos si los hay. Elegir otro estilo restablece estos valores.
+Back to the style's values	Volver a los valores del estilo
+Generate	Generar
+Preview	Vista previa
+Generate and open in Flyby	Generar y abrir en Flyby
+Flyby is not installed, so the ride cannot be opened there.	Flyby no está instalado, así que la ruta no se puede abrir allí.
+Save this plan	Guardar este plan
+Add at least a start and a destination.	Añade al menos una salida y un destino.
+Planning the route…	Planificando la ruta…
+Riding it virtually…	Recorriéndola virtualmente…
+Saving to TRIPS…	Guardando en VIAJES…
+Opening Flyby…	Abriendo Flyby…
+No internet connection. The route is planned online, so connect and try again.	Sin conexión a internet. La ruta se planifica en línea, así que conéctate e inténtalo de nuevo.
+The routing service is busy. Wait a minute and try again.	El servicio de cálculo de rutas está ocupado. Espera un minuto e inténtalo de nuevo.
+The routing service needs a key. Set one in the NAV settings.	El servicio de cálculo de rutas necesita una clave. Configúrala en los ajustes de NAV.
+The route could not be planned.	No se pudo planificar la ruta.
+Open in Flyby	Abrir en Flyby
+Flyby could not be opened. Find the ride in TRIPS.	No se pudo abrir Flyby. Busca la ruta en VIAJES.
+The ride could not be saved.	No se pudo guardar la ruta.
+Regenerate	Regenerar
+Save to TRIPS	Guardar en VIAJES
+Saving…	Guardando…
+Saved to TRIPS	Guardado en VIAJES
+Drag across a chart to move along the ride.	Arrastra sobre un gráfico para moverte a lo largo de la ruta.
+Distance	Distancia
+Duration	Duración
+Average	Media
+Top speed	Velocidad máx
+No data	Sin datos
+Speed	Velocidad
+Altitude	Altitud
+Lean	Inclinación
+Engine	Motor
+Tune the simulated riding styles to the way you ride	Ajusta los estilos de conducción simulados a tu forma de conducir
+Calibrate	Calibrar
+Style: tuned to your rides	Estilo: ajustado a tus rutas
+Generic style	Estilo genérico
+Your riding style	Tu estilo de conducción
+Generic style. Nothing has been learned yet.	Estilo genérico. Todavía no se ha aprendido nada.
+The speed limits of your latest rides are looked up online. Without a connection that part stays generic.	Los límites de velocidad de tus últimas rutas se consultan en línea. Sin conexión, esa parte queda genérica.
+Back to generic style	Volver al estilo genérico
+Starting…	Iniciando…
+What was learned	Lo que se ha aprendido
+What is in use	Lo que está en uso
+Calm, Normal and Sporty now start from your numbers, each keeping its own character.	Tranquilo, Normal y Deportivo ahora parten de tus valores, cada uno con su propio carácter.
+Nothing was changed: the riding styles stay as they were.	No se ha cambiado nada: los estilos de conducción siguen como estaban.
+What was learned could not be stored, so the styles stay as they were.	Lo aprendido no se pudo guardar, así que los estilos siguen como estaban.
+Back to the generic style.	De vuelta al estilo genérico.
+The learned style could not be removed.	No se pudo eliminar el estilo aprendido.
+No saved plans yet. Plan a ride and choose Save this plan.	Aún no hay planes guardados. Planifica una ruta y elige Guardar este plan.
+Open	Abrir
+Delete	Eliminar
+Tap again to delete	Toca otra vez para eliminar
+Save as route in NAV	Guardar como ruta en NAV
+Saved among your routes in NAV	Guardada entre tus rutas en NAV
+The route could not be saved in NAV.	No se pudo guardar la ruta en NAV.
+Experiences	Experiencias
+Plan by hand	Planificar a mano
+Loading rides…	Cargando rutas…
+The ride catalogue is not available right now. You can still plan a ride by hand.	El catálogo de rutas no está disponible ahora mismo. Aun así, puedes planificar una ruta a mano.
+Offline: detours and ride generation are not available.	Sin conexión: los desvíos y la generación de rutas no están disponibles.
+Some detours could not be found. Try again.	No se encontraron algunos desvíos. Inténtalo de nuevo.
+Try again	Reintentar
+Other ideas	Otras ideas
+Finding detours…	Buscando desvíos…
+Detours unavailable	Desvíos no disponibles
+Detours were not added: the map service is slow. You can plan them by hand.	No se añadieron desvíos: el servicio de mapas va lento. Puedes planificarlos a mano.
+Filters	Filtros
+Reset filters	Restablecer filtros
+Time	Tiempo
+Region	Región
+Detours	Desvíos
+Any	Cualquiera
+Doesn't matter	Da igual
+All	Todas
+City	Ciudad
+Nature	Naturaleza
+Fast roads	Vías rápidas
+Bends	Curvas
+Tarmac	Asfalto
+Gravel	Tierra
+Scenery	Paisajes
+Culture	Cultura
+Any distance	Cualquier distancia
+Any time	Cualquier duración
+None	Ninguno
+Not much nature	Poca naturaleza
+Not much city	Poca ciudad
+Not many bends	Pocas curvas
+Too many bends	Demasiadas curvas
+Not much gravel	Poca tierra
+Too much gravel	Demasiada tierra
+Calm	Tranquilo
+Normal	Normal
+Sporty	Deportivo
+Below the limits, gentle on the throttle and the brakes	Por debajo de los límites, suave con el acelerador y los frenos
+About the limits, as most riders go	En torno a los límites, como va la mayoría de los moteros
+Above the limits, harder on the bends	Por encima de los límites, más fuerte en las curvas
+Light	Ligero
+Heavy	Denso
+An empty road	Una carretera vacía
+A few slowdowns and stops	Algunas retenciones y paradas
+Queues, lights, overtakes	Atascos, semáforos, adelantamientos
+Acceleration	Aceleración
+Braking	Frenada
+Cornering force	Fuerza en curva
+Speed against the limit	Velocidad frente al límite
+Maximum lean	Inclinación máxima
+Maximum engine speed	Revoluciones máximas
+Shift up at	Subir de marcha a
+Via %1$s	Etapa %1$s
+Pin at %1$s, %2$s	Punto en %1$s, %2$s
+Use %1$s, %2$s	Usar %1$s, %2$s
+The search did not work. Check the connection.	La búsqueda no ha funcionado. Comprueba la conexión.
+That route is longer than %1$s km. Shorten it, or split it in two rides.	Esa ruta supera los %1$s km. Acórtala, o divídela en dos rutas.
+Something went wrong.	Algo ha salido mal.
+Something went wrong: %1$s	Algo ha salido mal: %1$s
+Saved to TRIPS: %1$s	Guardado en VIAJES: %1$s
+Plan saved: %1$s	Plan guardado: %1$s
+1 place	1 lugar
+%1$s places	%1$s lugares
+None yet	Todavía ninguno
+1 plan	1 plan
+%1$s plans	%1$s planes
+Tuned to your rides, learned on %1$s	Ajustado a tus rutas, aprendido el %1$s
+Reads your recorded rides, not simulated ones, and works out how you accelerate, brake, corner and lean. It needs at least %1$s rides of %2$s km or more. Nothing is learned unless you ask.	Lee tus rutas grabadas, no las simuladas, y deduce cómo aceleras, frenas, tomas las curvas y te inclinas. Necesita al menos %1$s rutas de %2$s km o más. No se aprende nada a menos que lo pidas.
+max %1$s m	máx %1$s m
+%1$s km longer than your maximum	%1$s km más que tu máximo
+%1$s km shorter than your minimum	%1$s km menos que tu mínimo
+%1$s longer than your maximum	%1$s más que tu máximo
+%1$s shorter than your minimum	%1$s menos que tu mínimo
+Another region	Otra región
+Not in %1$s	Fuera de %1$s
++%1$s more	+%1$s más
+Up to %1$s	Hasta %1$s
+%1$s or more	%1$s o más
+Idea %1$s	Idea %1$s
+Filters · %1$s set	Filtros activos: %1$s
+Planning %1$s…	Planificando %1$s…
+Ride name: %1$s	Nombre de la ruta: %1$s
+New plan	Plan nuevo
+No internet connection. Detours and routes need one.	Sin conexión a internet. Los desvíos y las rutas la necesitan.
+The routing server is busy. Wait a minute and try again.	El servidor de cálculo de rutas está ocupado. Espera un minuto e inténtalo de nuevo.
+This route could not be planned right now.	No se pudo planificar esta ruta en este momento.
+Places worth a detour could not be looked up, so this is the plain route.	No se pudieron buscar lugares que merezcan un desvío, así que esta es la ruta sin desvíos.
+Only part of the road was searched for detours.	Solo se buscaron desvíos en una parte de la carretera.
+Nothing worth a detour was found near this road within your limits.	No se encontró nada que merezca un desvío cerca de esta carretera dentro de tus límites.
+This route is already longer than your limits, so no detours were added.	Esta ruta ya supera tus límites, así que no se añadieron desvíos.
+The detours would not fit your distance and time limits, so this is the plain route.	Los desvíos no cabrían en tus límites de distancia y tiempo, así que esta es la ruta sin desvíos.
+The route with detours could not be planned, so this is the plain route.	No se pudo planificar la ruta con desvíos, así que esta es la ruta sin desvíos.
+Plans a route and rides it virtually, producing a trip the app can play back.	Planifica una ruta y la recorre virtualmente, creando un viaje que la app puede reproducir.

@@ -14,6 +14,7 @@ import io.motohub.android.dashcam.protocol.CameraException
 import io.motohub.android.dashcam.protocol.CameraIdentity
 import io.motohub.android.dashcam.protocol.CameraProtocol
 import io.motohub.android.dashcam.protocol.StreamOnlyCamera
+import io.motohub.android.dashcam.ui.tr
 import io.motohub.android.dashcam.video.MjpegReader
 import io.motohub.android.dashcam.video.RtspClient
 import java.io.IOException
@@ -249,7 +250,7 @@ class LanSearch(private val networks: LocalNetworks, private val log: (String) -
      * wants a login, [CameraException] with a reason when nothing there shows a picture.
      */
     fun resolve(text: String, onvif: String?, login: Credentials?): Resolved {
-        val target = Target.parse(text) ?: throw CameraException("\"$text\" is not an address. Type it like 192.168.1.50, or rtsp://192.168.1.50/stream1.")
+        val target = Target.parse(text) ?: throw CameraException(tr("\"%1\$s\" is not an address. Type it like %2\$s, or %3\$s.", text, "192.168.1.50", "rtsp://192.168.1.50/stream1"))
         val host = target.host
         val bind = networks.bindFor(host)
         val auth = login ?: target.login
@@ -257,7 +258,7 @@ class LanSearch(private val networks: LocalNetworks, private val log: (String) -
         target.url?.let { url ->
             val mjpeg = isMjpeg(url)
             if (!tryUrl(url, bind, auth)) {
-                throw CameraException(if (mjpeg) "There is no MJPEG video at ${safe(url)}." else "There is no H.264 or H.265 video at ${safe(url)}.")
+                throw CameraException(if (mjpeg) tr("There is no MJPEG video at %1\$s.", safe(url)) else tr("There is no H.264 or H.265 video at %1\$s.", safe(url)))
             }
             return Resolved(host, StreamOnlyCamera(url, if (mjpeg) "MJPEG" else "RTSP"), streamIdentity("", url), url, null)
         }
@@ -316,8 +317,7 @@ class LanSearch(private val networks: LocalNetworks, private val log: (String) -
         }
         onvifLogin?.let { throw it }
         throw CameraException(
-            "Nothing at $host shows a picture this module can play. If the camera's manual gives a stream " +
-                "address (rtsp://… or http://…), type that instead."
+            tr("Nothing at %1\$s shows a picture this module can play. If the camera's manual gives a stream address (rtsp://… or http://…), type that instead.", host)
         )
     }
 
@@ -329,9 +329,9 @@ class LanSearch(private val networks: LocalNetworks, private val log: (String) -
         val bind = networks.bindFor(host)
         if (familyName.isNotEmpty()) {
             val proto = CameraProtocol.all.firstOrNull { it.family == familyName }
-                ?: throw CameraException("This module no longer speaks to $familyName cameras.")
+                ?: throw CameraException(tr("This module no longer speaks to %1\$s cameras.", familyName))
             val identity = detectFamily(CameraHttp(host, bind), listOf(proto))?.second
-                ?: throw CameraException("The camera did not answer at $host. If it has a new address, find it again under Change.")
+                ?: throw CameraException(tr("The camera did not answer at %1\$s. If it has a new address, find it again under Change.", host))
             return Resolved(host, proto, identity, "", null)
         }
         val family = if (onvif != null) "ONVIF" else if (isMjpeg(url)) "MJPEG" else "RTSP"
@@ -347,7 +347,7 @@ class LanSearch(private val networks: LocalNetworks, private val log: (String) -
                 }
             }
         }
-        throw CameraException("The camera did not answer at $host. Is it on? If it has a new address, find it again under Change.")
+        throw CameraException(tr("The camera did not answer at %1\$s. Is it on? If it has a new address, find it again under Change.", host))
     }
 
     private fun detectFamily(http: CameraHttp, families: List<CameraProtocol> = CameraProtocol.all): Pair<CameraProtocol, CameraIdentity>? {
@@ -498,8 +498,7 @@ class LanSearch(private val networks: LocalNetworks, private val log: (String) -
         fun lockedStream(server: String): String? = when {
             // HidviCam builds the address natively from the camera's id and the account's keys (seen in its APK, v2.5.32).
             server.contains("Hopeway", ignoreCase = true) ->
-                "This is a HidviCam (Hopeway) camera. Its video address is made by the HidviCam app from keys of " +
-                    "its own, so no other app can open it: this module cannot show it."
+                tr("This is a HidviCam (Hopeway) camera. Its video address is made by the HidviCam app from keys of its own, so no other app can open it: this module cannot show it.")
             else -> null
         }
 

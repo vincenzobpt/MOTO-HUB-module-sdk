@@ -4,6 +4,7 @@
 package io.motohub.android.dashcam.protocol
 
 import io.motohub.android.dashcam.net.CameraHttp
+import io.motohub.android.dashcam.ui.tr
 import java.io.IOException
 import java.net.URI
 
@@ -28,7 +29,7 @@ class StreamOnlyCamera(private val url: String, override val family: String) : C
 
     /** The stream's port still answering is all a camera like this can say about being there. */
     override fun heartbeat(http: CameraHttp) {
-        if (!http.reachable(streamPort)) throw IOException("The camera's video port does not answer.")
+        if (!http.reachable(streamPort)) throw IOException(tr("The camera's video port does not answer."))
     }
 
     override fun prepareLive(http: CameraHttp): String = url
@@ -43,5 +44,5 @@ class StreamOnlyCamera(private val url: String, override val family: String) : C
     override fun delete(http: CameraHttp, file: CameraFile) = unsupported()
     override fun formatCard(http: CameraHttp) = unsupported()
 
-    private fun unsupported(): Nothing = throw CameraException("This camera shows its picture only: it has no buttons the phone can press.")
+    private fun unsupported(): Nothing = throw CameraException(tr("This camera shows its picture only: it has no buttons the phone can press."))
 }

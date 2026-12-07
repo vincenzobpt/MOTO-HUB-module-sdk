@@ -1,0 +1,198 @@
+# Route Simulator, cs-CZ: English<TAB>translation, one per line
+Route Simulator	Route Simulator
+Plan a route and ride it virtually, to make a flyby of it	Naplánujte trasu a projeďte ji virtuálně, abyste z ní udělali flyby
+Simulate a ride	Simulovat jízdu
+Plan a route and generate a ride to make a flyby of	Naplánujte trasu a vygenerujte jízdu, ze které uděláte flyby
+Plan a route on the map, choose when and how it is ridden, and the module rides it virtually: speeds that follow the real limits and the bends, lean, engine speed, stops in traffic. The result is saved in TRIPS, marked as simulated, ready for a flyby.	Naplánujte trasu na mapě, zvolte, kdy a jak se pojede, a modul ji projede virtuálně: rychlosti podle skutečných limitů a zatáček, náklon, otáčky motoru, zastavení v provozu. Výsledek se uloží do sekce JÍZDY, označený jako simulovaný, připravený pro flyby.
+Right now	Právě teď
+Plan a ride	Naplánovat jízdu
+Choose a ready-made ride, or pick the places yourself	Vyberte hotovou jízdu, nebo si místa zvolte sami
+Flyby	Flyby
+Saved plans	Uložené plány
+Needs	Vyžaduje
+Tuned to your rides	Přizpůsobeno vašim jízdám
+Learn from my rides	Učit se z mých jízd
+Make the riding styles follow the way you ride	Přizpůsobit styly jízdy tomu, jak jezdíte
+Yes	Ano
+No	Ne
+An internet connection, to plan the route	Připojení k internetu pro plánování trasy
+Installed	Nainstalováno
+Not installed	Nenainstalováno
+Checking…	Kontrola…
+Back	Zpět
+Cancel	Zrušit
+Close	Zavřít
+Plans	Plány
+Bigger map	Větší mapa
+Smaller map	Menší mapa
+Long-press the map to drop a pin: the first is the start, the last the destination, the ones between are places to pass through.	Dlouhým stisknutím mapy vložíte špendlík: první je start, poslední cíl, ty mezi nimi jsou místa, kudy se projede.
+Route	Trasa
+No places yet. Long-press the map or search below.	Zatím žádná místa. Dlouze stiskněte mapu nebo hledejte níže.
+Start	Start
+Finish	Cíl
+Clear all	Vymazat vše
+Add a place	Přidat místo
+Search a place, or paste lat, lon	Hledejte místo, nebo vložte šířku, délku
+Searching…	Hledání…
+Nothing found. Try another spelling.	Nic nenalezeno. Zkuste jiný zápis.
+Type at least 3 letters.	Zadejte alespoň 3 písmena.
+When	Kdy
+Date	Datum
+Start time	Čas odjezdu
+yyyy-mm-dd	yyyy-mm-dd
+hh:mm	hh:mm
+Any day is fine, in the past too. Flyby places the sun from it.	Hodí se jakýkoli den, i v minulosti. Podle něj Flyby umístí slunce.
+Riding style	Styl jízdy
+Traffic	Provoz
+Advanced	Pokročilé
+Starts from the style above, with your learned numbers if there are any. Choosing another style puts these back.	Vychází ze stylu výše, s vašimi naučenými hodnotami, pokud nějaké jsou. Volba jiného stylu je vrátí zpět.
+Back to the style's values	Zpět na hodnoty stylu
+Generate	Generovat
+Preview	Náhled
+Generate and open in Flyby	Generovat a otevřít ve Flyby
+Flyby is not installed, so the ride cannot be opened there.	Flyby není nainstalováno, takže v něm jízdu nelze otevřít.
+Save this plan	Uložit tento plán
+Add at least a start and a destination.	Přidejte alespoň start a cíl.
+Planning the route…	Plánování trasy…
+Riding it virtually…	Virtuální průjezd…
+Saving to TRIPS…	Ukládání do JÍZD…
+Opening Flyby…	Otevírání Flyby…
+No internet connection. The route is planned online, so connect and try again.	Žádné připojení k internetu. Trasa se plánuje online, připojte se a zkuste to znovu.
+The routing service is busy. Wait a minute and try again.	Služba plánování tras je přetížená. Počkejte minutu a zkuste to znovu.
+The routing service needs a key. Set one in the NAV settings.	Služba plánování tras potřebuje klíč. Nastavte ho v nastavení NAV.
+The route could not be planned.	Trasu se nepodařilo naplánovat.
+Open in Flyby	Otevřít ve Flyby
+Flyby could not be opened. Find the ride in TRIPS.	Flyby se nepodařilo otevřít. Jízdu najdete v sekci JÍZDY.
+The ride could not be saved.	Jízdu se nepodařilo uložit.
+Regenerate	Znovu vygenerovat
+Save to TRIPS	Uložit do JÍZD
+Saving…	Ukládání…
+Saved to TRIPS	Uloženo do JÍZD
+Drag across a chart to move along the ride.	Tažením po grafu se posouváte po jízdě.
+Distance	Vzdálenost
+Duration	Trvání
+Average	Průměr
+Top speed	Nejvyšší rychlost
+No data	Žádná data
+Speed	Rychlost
+Altitude	Nadm. výška
+Lean	Náklon
+Engine	Motor
+Tune the simulated riding styles to the way you ride	Přizpůsobte simulované styly jízdy tomu, jak jezdíte
+Calibrate	Kalibrovat
+Style: tuned to your rides	Styl: přizpůsobený vašim jízdám
+Generic style	Obecný styl
+Your riding style	Váš styl jízdy
+Generic style. Nothing has been learned yet.	Obecný styl. Zatím nebylo nic naučeno.
+The speed limits of your latest rides are looked up online. Without a connection that part stays generic.	Rychlostní limity vašich posledních jízd se dohledávají online. Bez připojení zůstane tato část obecná.
+Back to generic style	Zpět na obecný styl
+Starting…	Spouštění…
+What was learned	Co bylo naučeno
+What is in use	Co se používá
+Calm, Normal and Sporty now start from your numbers, each keeping its own character.	Klidný, Normální a Sportovní nyní vycházejí z vašich hodnot a každý si zachovává svůj charakter.
+Nothing was changed: the riding styles stay as they were.	Nic se nezměnilo: styly jízdy zůstávají, jak byly.
+What was learned could not be stored, so the styles stay as they were.	Naučené hodnoty se nepodařilo uložit, takže styly zůstávají, jak byly.
+Back to the generic style.	Zpět na obecný styl.
+The learned style could not be removed.	Naučený styl se nepodařilo odstranit.
+No saved plans yet. Plan a ride and choose Save this plan.	Zatím žádné uložené plány. Naplánujte jízdu a zvolte Uložit tento plán.
+Open	Otevřít
+Delete	Smazat
+Tap again to delete	Klepněte znovu pro smazání
+Save as route in NAV	Uložit jako trasu v NAV
+Saved among your routes in NAV	Uloženo mezi vaše trasy v NAV
+The route could not be saved in NAV.	Trasu se nepodařilo uložit v NAV.
+Experiences	Zážitky
+Plan by hand	Plánovat ručně
+Loading rides…	Načítání jízd…
+The ride catalogue is not available right now. You can still plan a ride by hand.	Katalog jízd teď není dostupný. Jízdu můžete i tak naplánovat ručně.
+Offline: detours and ride generation are not available.	Offline: zajížďky a generování jízdy nejsou dostupné.
+Some detours could not be found. Try again.	Některé zajížďky se nepodařilo najít. Zkuste to znovu.
+Try again	Zkuste to znovu
+Other ideas	Další nápady
+Finding detours…	Hledání zajížděk…
+Detours unavailable	Zajížďky nedostupné
+Detours were not added: the map service is slow. You can plan them by hand.	Zajížďky nebyly přidány: mapová služba je pomalá. Můžete je naplánovat ručně.
+Filters	Filtry
+Reset filters	Zrušit filtry
+Time	Čas
+Region	Region
+Detours	Zajížďky
+Any	Libovolné
+Doesn't matter	Nezáleží
+All	Vše
+City	Město
+Nature	Příroda
+Fast roads	Rychlé silnice
+Bends	Zatáčky
+Tarmac	Asfalt
+Gravel	Štěrk
+Scenery	Výhledy
+Culture	Kultura
+Any distance	Jakákoli vzdálenost
+Any time	Jakýkoli čas
+None	Žádné
+Not much nature	Málo přírody
+Not much city	Málo města
+Not many bends	Málo zatáček
+Too many bends	Příliš mnoho zatáček
+Not much gravel	Málo štěrku
+Too much gravel	Příliš mnoho štěrku
+Calm	Klidný
+Normal	Normální
+Sporty	Sportovní
+Below the limits, gentle on the throttle and the brakes	Pod limity, jemně s plynem i brzdami
+About the limits, as most riders go	Kolem limitů, jako jezdí většina motorkářů
+Above the limits, harder on the bends	Nad limity, ostřeji v zatáčkách
+Light	Slabý
+Heavy	Hustý
+An empty road	Prázdná silnice
+A few slowdowns and stops	Pár zpomalení a zastavení
+Queues, lights, overtakes	Kolony, semafory, předjíždění
+Acceleration	Zrychlení
+Braking	Brzdění
+Cornering force	Síla v zatáčkách
+Speed against the limit	Rychlost vůči limitu
+Maximum lean	Maximální náklon
+Maximum engine speed	Maximální otáčky
+Shift up at	Řadit nahoru při
+Via %1$s	Přes %1$s
+Pin at %1$s, %2$s	Špendlík na %1$s, %2$s
+Use %1$s, %2$s	Použít %1$s, %2$s
+The search did not work. Check the connection.	Hledání nefungovalo. Zkontrolujte připojení.
+That route is longer than %1$s km. Shorten it, or split it in two rides.	Tato trasa je delší než %1$s km. Zkraťte ji, nebo ji rozdělte do dvou jízd.
+Something went wrong.	Něco se pokazilo.
+Something went wrong: %1$s	Něco se pokazilo: %1$s
+Saved to TRIPS: %1$s	Uloženo do JÍZD: %1$s
+Plan saved: %1$s	Plán uložen: %1$s
+1 place	1 místo
+%1$s places	Místa: %1$s
+None yet	Zatím žádné
+1 plan	1 plán
+%1$s plans	Plány: %1$s
+Tuned to your rides, learned on %1$s	Přizpůsobeno vašim jízdám, naučeno %1$s
+Reads your recorded rides, not simulated ones, and works out how you accelerate, brake, corner and lean. It needs at least %1$s rides of %2$s km or more. Nothing is learned unless you ask.	Čte vaše zaznamenané jízdy, ne simulované, a zjistí, jak zrychlujete, brzdíte, projíždíte zatáčky a nakláníte se. Potřebuje jízdy o délce %2$s km nebo více, alespoň v tomto počtu: %1$s. Nic se nenaučí, dokud o to nepožádáte.
+max %1$s m	max. %1$s m
+%1$s km longer than your maximum	o %1$s km delší než vaše maximum
+%1$s km shorter than your minimum	o %1$s km kratší než vaše minimum
+%1$s longer than your maximum	o %1$s delší než vaše maximum
+%1$s shorter than your minimum	o %1$s kratší než vaše minimum
+Another region	Jiný region
+Not in %1$s	Mimo region %1$s
++%1$s more	+%1$s další
+Up to %1$s	Až %1$s
+%1$s or more	%1$s nebo více
+Idea %1$s	Nápad %1$s
+Filters · %1$s set	Filtry · nastaveno: %1$s
+Planning %1$s…	Plánování: %1$s…
+Ride name: %1$s	Název jízdy: %1$s
+New plan	Nový plán
+No internet connection. Detours and routes need one.	Žádné připojení k internetu. Zajížďky a trasy ho potřebují.
+The routing server is busy. Wait a minute and try again.	Směrovací server je přetížený. Počkejte minutu a zkuste to znovu.
+This route could not be planned right now.	Tuto trasu teď nelze naplánovat.
+Places worth a detour could not be looked up, so this is the plain route.	Místa, která stojí za zajížďku, se nepodařilo dohledat, takže toto je obyčejná trasa.
+Only part of the road was searched for detours.	Zajížďky se hledaly jen na části silnice.
+Nothing worth a detour was found near this road within your limits.	Podél této silnice nebylo v rámci vašich limitů nalezeno nic, co by stálo za zajížďku.
+This route is already longer than your limits, so no detours were added.	Tato trasa je už delší než vaše limity, takže nebyly přidány žádné zajížďky.
+The detours would not fit your distance and time limits, so this is the plain route.	Zajížďky by se nevešly do vašich limitů vzdálenosti a času, takže toto je obyčejná trasa.
+The route with detours could not be planned, so this is the plain route.	Trasu se zajížďkami se nepodařilo naplánovat, takže toto je obyčejná trasa.
+Plans a route and rides it virtually, producing a trip the app can play back.	Naplánuje trasu a virtuálně ji projede; vznikne jízda, kterou aplikace umí přehrát.

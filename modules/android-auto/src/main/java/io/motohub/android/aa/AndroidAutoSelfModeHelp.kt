@@ -118,8 +118,8 @@ object AndroidAutoSelfModeHelp {
      *
      * Its server can get stuck: it accepts, sets up every channel and drops the socket a second
      * later, or stops answering the version request at all, and redialling never clears it.
-     * Field case (2026-11-18, POCO on Android Auto 18.0): 31 drops in a row, no frame;
-     * another rider had the same stuck server cleared by a restart. The old line, "start Android Auto
+     * Field case B33E-5EA8 (2026-11-18, POCO on Android Auto 18.0): 31 drops in a row, no frame;
+     * 68448B92 had the same stuck server cleared by a restart. The old line, "start Android Auto
      * again", sent the rider back into the same stuck server.
      */
     const val HEAD_UNIT_SERVER_STUCK_MESSAGE =

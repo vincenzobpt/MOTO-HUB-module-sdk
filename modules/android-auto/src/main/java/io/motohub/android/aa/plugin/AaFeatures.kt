@@ -13,6 +13,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import io.motohub.android.aa.AaReceiver
 import io.motohub.android.aa.AaSelfMode
+import io.motohub.android.aa.tr
 import io.motohub.android.module.ModuleFeature
 import io.motohub.android.module.ModuleFeaturePlacement
 import io.motohub.android.module.ModuleFeatures
@@ -39,7 +40,7 @@ internal class AaFeatures(private val host: MotoHubModuleHost) : ModuleFeatures 
         ModuleFeature(
             id = "android-auto-status",
             title = "Android Auto",
-            description = "What this module does, and whether it can run right now",
+            description = tr("What this module does, and whether it can run right now"),
             placement = ModuleFeaturePlacement.MODULES,
             screen = { onBack -> AboutScreen(onBack) }
         ),
@@ -48,8 +49,8 @@ internal class AaFeatures(private val host: MotoHubModuleHost) : ModuleFeatures 
         // listed in, which is why this placement exists.
         ModuleFeature(
             id = "android-auto-technical",
-            title = "Technical details",
-            description = "For diagnosing a session that will not start",
+            title = tr("Technical details"),
+            description = tr("For diagnosing a session that will not start"),
             placement = ModuleFeaturePlacement.NONE,
             screen = { onBack -> TechnicalScreen(onBack) }
         ),
@@ -59,8 +60,8 @@ internal class AaFeatures(private val host: MotoHubModuleHost) : ModuleFeatures 
         // placed there was unreachable. Reached from the About page instead.
         ModuleFeature(
             id = "android-auto-external",
-            title = "External head unit",
-            description = "Project MOTO-HUB onto a Carpuride-style display over wireless Android Auto",
+            title = tr("External head unit"),
+            description = tr("Project MOTO-HUB onto a Carpuride-style display over wireless Android Auto"),
             placement = ModuleFeaturePlacement.NONE,
             screen = { onBack -> ExternalHeadUnitScreen(onBack) }
         )
@@ -70,46 +71,46 @@ internal class AaFeatures(private val host: MotoHubModuleHost) : ModuleFeatures 
     private fun ExternalHeadUnitScreen(onBack: () -> Unit) {
         var notice by remember { mutableStateOf<String?>(null) }
 
-        host.ui.Screen("External head unit", onBack) {
+        host.ui.Screen(tr("External head unit"), onBack) {
             host.ui.Paragraph(
-                "Connects MOTO-HUB to an external head unit (Carpuride, Chigee or similar) over " +
+                tr("Connects MOTO-HUB to an external head unit (Carpuride, Chigee or similar) over " +
                     "wireless Android Auto: it pairs over Bluetooth, takes the head unit's Wi-Fi " +
                     "credentials, joins that network and runs the Android Auto handshake. Pair the " +
-                    "head unit in Android's Bluetooth settings first, then pick it below."
+                    "head unit in Android's Bluetooth settings first, then pick it below.")
             )
             host.ui.Paragraph(
-                "Accept the Wi-Fi prompt when it appears. If you use an always-on VPN, turn it off " +
-                    "first — it blocks the connection to the head unit's network."
+                tr("Accept the Wi-Fi prompt when it appears. If you use an always-on VPN, turn it off " +
+                    "first — it blocks the connection to the head unit's network.")
             )
 
-            host.ui.SectionLabel("PAIRED DEVICES")
+            host.ui.SectionLabel(tr("PAIRED DEVICES"))
             val adapter = host.context.getSystemService(BluetoothManager::class.java)?.adapter
             val bonded = try { adapter?.bondedDevices?.toList() ?: emptyList() } catch (_: SecurityException) { emptyList() }
             if (bonded.isEmpty()) {
-                host.ui.Fact("Bluetooth", "No paired devices — pair the head unit in Android settings first", technical = false)
+                host.ui.Fact("Bluetooth", tr("No paired devices — pair the head unit in Android settings first"), technical = false)
             }
             for (device in bonded) {
                 val name = deviceName(device)
                 host.ui.ActionRow(name, device.address) {
                     notice = if (ExtendRun.start(host, device)) null
-                    else "A run is still in progress. Stop it first, then try again."
+                    else tr("A run is still in progress. Stop it first, then try again.")
                 }
             }
 
-            host.ui.SectionLabel("RESULT")
-            notice?.let { host.ui.Fact("Note", it, technical = false) }
+            host.ui.SectionLabel(tr("RESULT"))
+            notice?.let { host.ui.Fact(tr("Note"), it, technical = false) }
             if (ExtendRun.running) {
-                host.ui.Fact("Status", "Running… it reconnects by itself if the link drops", technical = false)
-                host.ui.ActionRow("Stop", "End the run and stop reconnecting") { ExtendRun.stop() }
+                host.ui.Fact(tr("Status"), tr("Running… it reconnects by itself if the link drops"), technical = false)
+                host.ui.ActionRow(tr("Stop"), tr("End the run and stop reconnecting")) { ExtendRun.stop() }
             }
-            ExtendRun.result?.let { host.ui.Fact("Result", it, technical = false) }
-            if (ExtendRun.logText.isNotEmpty()) host.ui.Fact("Log", ExtendRun.logText, technical = true)
-            host.ui.Paragraph("The full log is also saved to diagnostics — send a report from Settings after a run.")
+            ExtendRun.result?.let { host.ui.Fact(tr("Result"), it, technical = false) }
+            if (ExtendRun.logText.isNotEmpty()) host.ui.Fact(tr("Log"), ExtendRun.logText, technical = true)
+            host.ui.Paragraph(tr("The full log is also saved to diagnostics — send a report from Settings after a run."))
 
-            host.ui.SectionLabel("IDENTITY")
+            host.ui.SectionLabel(tr("IDENTITY"))
             host.ui.Fact(
-                "Certificate",
-                if (ModuleIdentity.isAvailable()) "bundled" else "MISSING — build with -PincludeAndroidAutoIdentity=true",
+                tr("Certificate"),
+                if (ModuleIdentity.isAvailable()) tr("bundled") else "MISSING — build with -PincludeAndroidAutoIdentity=true",
                 technical = true
             )
         }
@@ -122,40 +123,40 @@ internal class AaFeatures(private val host: MotoHubModuleHost) : ModuleFeatures 
     private fun AboutScreen(onBack: () -> Unit) {
         host.ui.Screen("Android Auto", onBack) {
             host.ui.Paragraph(
-                "This module runs Google's Android Auto on the motorcycle's screen: its maps, its " +
+                tr("This module runs Google's Android Auto on the motorcycle's screen: its maps, its " +
                     "music, its messages, drawn by Android Auto itself and sent to the dashboard. " +
-                    "Start it from RIDE once the motorcycle is connected."
+                    "Start it from RIDE once the motorcycle is connected.")
             )
             host.ui.Paragraph(
-                "It is not part of MOTO-HUB. It was downloaded, checked against the signing key, and " +
-                    "loaded - and removing it takes Android Auto out of the app entirely."
+                tr("It is not part of MOTO-HUB. It was downloaded, checked against the signing key, and " +
+                    "loaded - and removing it takes Android Auto out of the app entirely.")
             )
 
-            host.ui.SectionLabel("RIGHT NOW")
+            host.ui.SectionLabel(tr("RIGHT NOW"))
             // Two facts, both in words a rider can act on: whether the app Android Auto needs is
             // even on this phone, and whether it has ever answered since MOTO-HUB started. Anything
             // more precise than that belongs behind the row below.
             host.ui.Fact(
-                "Google's Android Auto app",
-                AaSelfMode.lastGearheadVersion?.let { "installed, version $it" } ?: "not seen yet",
+                tr("Google's Android Auto app"),
+                AaSelfMode.lastGearheadVersion?.let { tr("installed, version %1\$s", it) } ?: tr("not seen yet"),
                 technical = false
             )
             host.ui.Fact(
-                "Has connected since MOTO-HUB started",
-                if (AaReceiver.hasAndroidAutoConnectedSinceStart()) "yes" else "not yet",
+                tr("Has connected since MOTO-HUB started"),
+                if (AaReceiver.hasAndroidAutoConnectedSinceStart()) tr("yes") else tr("not yet"),
                 technical = false
             )
 
                 host.ui.ActionRow(
-                    title = "Technical details",
-                    description = "Ports, identity, and where this module keeps its files"
+                    title = tr("Technical details"),
+                    description = tr("Ports, identity, and where this module keeps its files")
                 ) {
                     // The host opens it; this module never learns what is on screen or how to get there.
                     host.openFeature("android-auto-technical")
                 }
                 host.ui.ActionRow(
-                    title = "External head unit",
-                    description = "Show MOTO-HUB on a Carpuride, Chigee or similar display"
+                    title = tr("External head unit"),
+                    description = tr("Show MOTO-HUB on a Carpuride, Chigee or similar display")
                 ) {
                     host.openFeature("android-auto-external")
                 }
@@ -164,27 +165,27 @@ internal class AaFeatures(private val host: MotoHubModuleHost) : ModuleFeatures 
 
     @Composable
     private fun TechnicalScreen(onBack: () -> Unit) {
-        host.ui.Screen("Technical details", onBack) {
+        host.ui.Screen(tr("Technical details"), onBack) {
             host.ui.Paragraph(
-                "Nothing here can be changed, and nothing here needs to be. It is what to quote in a " +
-                    "support report when a session will not start."
+                tr("Nothing here can be changed, and nothing here needs to be. It is what to quote in a " +
+                    "support report when a session will not start.")
             )
 
-            host.ui.SectionLabel("LOCAL SOCKETS")
+            host.ui.SectionLabel(tr("LOCAL SOCKETS"))
             host.ui.Paragraph(
-                "Both are fixed and local to this phone. Only one session can hold them, which is why " +
-                    "starting a second one stops the first instead of failing to bind."
+                tr("Both are fixed and local to this phone. Only one session can hold them, which is why " +
+                    "starting a second one stops the first instead of failing to bind.")
             )
-            host.ui.Fact("Receiver", AaReceiver.listeningPort.toString(), technical = true)
-            host.ui.Fact("Head unit server", AaReceiver.HEAD_UNIT_SERVER_PORT.toString(), technical = true)
+            host.ui.Fact(tr("Receiver"), AaReceiver.listeningPort.toString(), technical = true)
+            host.ui.Fact(tr("Head unit server"), AaReceiver.HEAD_UNIT_SERVER_PORT.toString(), technical = true)
 
-            host.ui.SectionLabel("THIS MODULE")
+            host.ui.SectionLabel(tr("THIS MODULE"))
             host.ui.Fact(
-                "Head unit identity",
-                if (ModuleIdentity.isAvailable()) "carried by this module" else "missing",
+                tr("Head unit identity"),
+                if (ModuleIdentity.isAvailable()) tr("carried by this module") else tr("missing"),
                 technical = true
             )
-                host.ui.Fact("Files", host.storage.absolutePath, technical = true)
+                host.ui.Fact(tr("Files"), host.storage.absolutePath, technical = true)
         }
     }
 }

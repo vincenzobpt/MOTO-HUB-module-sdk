@@ -6,6 +6,7 @@ package io.motohub.android.dashcam.plugin
 
 import io.motohub.android.dashcam.DashcamController
 import io.motohub.android.dashcam.ui.DashcamApp
+import io.motohub.android.dashcam.ui.tr
 import io.motohub.android.module.ModuleFeature
 import io.motohub.android.module.ModuleFeaturePlacement
 import io.motohub.android.module.ModuleFeatures
@@ -26,7 +27,7 @@ private class DashcamModule(private val host: MotoHubModuleHost) : MotoHubModule
 
     override val manifest = ModuleManifest(
         id = "dashcam",
-        version = "0.6.1",
+        version = "0.6.3",
         contractVersion = 37,
         entryClass = "io.motohub.android.dashcam.plugin.DashcamEntry",
         displayName = "Dashcam",
@@ -47,15 +48,15 @@ private class DashcamModule(private val host: MotoHubModuleHost) : MotoHubModule
         override fun features(): List<ModuleFeature> = listOf(
             ModuleFeature(
                 id = DashcamModuleIds.ABOUT,
-                title = "Dashcam",
-                description = "Connect to a Wi-Fi dashcam or an IP camera and watch it full-screen.",
+                title = tr("Dashcam"),
+                description = tr("Connect to a Wi-Fi dashcam or an IP camera and watch it full-screen."),
                 placement = ModuleFeaturePlacement.MODULES,
                 screen = { onBack -> DashcamApp(host, controller, startLive = false, onExit = onBack) }
             ),
             ModuleFeature(
                 id = DashcamModuleIds.LIVE,
-                title = "Dashcam live",
-                description = "The camera's picture, full-screen.",
+                title = tr("Dashcam live"),
+                description = tr("The camera's picture, full-screen."),
                 placement = ModuleFeaturePlacement.NONE,
                 screen = { onBack -> DashcamApp(host, controller, startLive = true, onExit = onBack) }
             )

@@ -123,7 +123,7 @@ class AndroidAutoSelfModeHelpTest {
 
     @Test
     fun `a stuck head unit server is told to restart it, not to start Android Auto again`() {
-        // A rider's case: "start Android Auto again" sent the rider back into the same stuck server.
+        // B33E-5EA8: "start Android Auto again" sent the rider back into the same stuck server.
         val message = AndroidAutoSelfModeHelp.HEAD_UNIT_SERVER_STUCK_MESSAGE
         assertTrue(message.contains("\"Stop head unit server\""))
         assertTrue(message.contains("Force stop"))

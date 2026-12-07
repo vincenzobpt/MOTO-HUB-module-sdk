@@ -1,0 +1,264 @@
+# Dashcam, zh-CN: English<TAB>translation, one per line
+The phone is connected to the motorcycle. Disconnect from it first: the phone has one Wi-Fi connection, and joining the camera would take it from the bike.	手机已连接摩托车。请先断开：手机只有一个 Wi-Fi 连接，连接摄像头会把它从摩托车那里抢走。
+Enter the camera's Wi-Fi name first.	请先输入摄像头的 Wi-Fi 名称。
+Joining "%1$s"…	正在连接“%1$s”…
+The phone could not join "%1$s".	手机无法连接“%1$s”。
+Looking for the camera…	正在查找摄像头…
+Studying the camera…	正在分析摄像头…
+The phone joined "%1$s" but did not recognise the camera on it. It may run a firmware this module does not speak yet.	手机已连接“%1$s”，但没有识别出其中的摄像头。它可能运行着本模块尚不支持的固件。
+Find the camera on the network first.	请先在网络中找到摄像头。
+Looking for the camera at %1$s…	正在 %1$s 查找摄像头…
+The camera did not answer at %1$s.	摄像头在 %1$s 没有响应。
+The camera is not answering.	摄像头没有响应。
+The camera's Wi-Fi went away. Is the camera still on?	摄像头的 Wi-Fi 消失了。摄像头还开着吗？
+Not connected to the camera.	未连接摄像头。
+Checking %1$s…	正在检查 %1$s…
+%1$s is this phone's own address. The camera has another one on the same network: on a camera's own Wi-Fi it is usually %2$s.	%1$s 是这部手机自己的地址。摄像头在同一网络中有另一个地址：在摄像头自带的 Wi-Fi 上通常是 %2$s。
+Nothing at %1$s shows a picture.	%1$s 上没有任何画面。
+The camera did not do it.	摄像头没有执行。
+The camera gave this file a name that cannot be saved.	摄像头给这个文件起了一个无法保存的名称。
+The camera would not send %1$s (HTTP %2$s).	摄像头没有发送 %1$s（HTTP %2$s）。
+The camera stopped sending %1$s at %2$s of %3$s bytes.	摄像头在 %3$s 字节中的第 %2$s 字节处停止发送 %1$s。
+%1$s could not be saved on the phone.	无法将 %1$s 保存到手机。
+Saved %1$s	已保存 %1$s
+The download of %1$s failed.	%1$s 下载失败。
+The phone is connected to the motorcycle, and Android sends the app's connections there: a camera on the phone's network cannot be reached. Disconnect from the motorcycle first.	手机已连接摩托车，Android 会把应用的连接发往那里：无法访问手机网络中的摄像头。请先断开与摩托车的连接。
+"%1$s" is not an address. Type it like %2$s, or %3$s.	“%1$s”不是地址。请按 %2$s 或 %3$s 的格式输入。
+There is no MJPEG video at %1$s.	%1$s 上没有 MJPEG 视频。
+There is no H.264 or H.265 video at %1$s.	%1$s 上没有 H.264 或 H.265 视频。
+Nothing at %1$s shows a picture this module can play. If the camera's manual gives a stream address (rtsp://… or http://…), type that instead.	%1$s 上没有本模块可播放的画面。如果摄像头说明书给出了视频流地址（rtsp://… 或 http://…），请改为输入该地址。
+This module no longer speaks to %1$s cameras.	本模块不再支持 %1$s 摄像头。
+The camera did not answer at %1$s. If it has a new address, find it again under Change.	摄像头在 %1$s 没有响应。如果它有了新地址，请在“更改”中重新查找。
+The camera did not answer at %1$s. Is it on? If it has a new address, find it again under Change.	摄像头在 %1$s 没有响应。它开着吗？如果它有了新地址，请在“更改”中重新查找。
+This is a HidviCam (Hopeway) camera. Its video address is made by the HidviCam app from keys of its own, so no other app can open it: this module cannot show it.	这是一台 HidviCam（Hopeway）摄像头。它的视频地址由 HidviCam 应用用自己的密钥生成，其他应用都无法打开：本模块无法显示它。
+The camera did not accept the user name and password.	摄像头不接受该用户名和密码。
+The camera asks for a user name and password.	摄像头要求输入用户名和密码。
+MOTO-HUB is not allowed to join Wi-Fi networks. Allow "Nearby devices" for MOTO-HUB in Android's settings, then try again.	MOTO-HUB 没有连接 Wi-Fi 网络的权限。请在 Android 设置中为 MOTO-HUB 允许“附近的设备”，然后重试。
+Android gave up after %1$s s - the connection was declined when Android asked, or the phone does not see the camera.	Android 在 %1$s 秒后放弃：Android 询问时连接被拒绝，或手机看不到摄像头。
+Android found no way onto it in %1$s s - the password may be wrong.	Android 在 %1$s 秒内无法连接：密码可能有误。
+"%1$s" is in range.	“%1$s”在范围内。
+The phone's last Wi-Fi scan does not list "%1$s".	手机最近一次 Wi-Fi 扫描中没有“%1$s”。
+The phone could not join "%1$s": %2$s	手机无法连接“%1$s”：%2$s
+Check that the camera is on and the name and password are right - or join "%1$s" in Android's Wi-Fi settings and try again.	请检查摄像头是否开启、名称和密码是否正确，或在 Android 的 Wi-Fi 设置中连接“%1$s”后重试。
+The camera's Wi-Fi is not connected.	摄像头的 Wi-Fi 未连接。
+The camera lists no ONVIF profile.	摄像头没有列出任何 ONVIF 配置文件。
+The camera gave no stream address.	摄像头没有提供视频流地址。
+Not an ONVIF answer (HTTP %1$s).	不是 ONVIF 响应（HTTP %1$s）。
+The camera turned down an ONVIF request (HTTP %1$s).	摄像头拒绝了 ONVIF 请求（HTTP %1$s）。
+Dashcam	Dashcam
+Connect to a Wi-Fi dashcam or an IP camera and watch it full-screen.	连接 Wi-Fi 行车记录仪或 IP 摄像头，并全屏观看。
+Dashcam live	Dashcam 实时
+The camera's picture, full-screen.	摄像头画面，全屏显示。
+The phone is connected to the motorcycle, and Android sends the app's connections there: the camera on the phone's network cannot be reached. Use it with the dashboard on the phone, without the motorcycle.	手机已连接摩托车，Android 会把应用的连接发往那里：无法访问手机网络中的摄像头。请在不连接摩托车时，配合手机上的仪表盘使用。
+The phone is on the motorcycle's Wi-Fi, and it has only one: the camera needs it. Use the camera with the dashboard on the phone, without the motorcycle.	手机连接着摩托车的 Wi-Fi，而它只有一个：摄像头需要它。请在不连接摩托车时，配合手机上的仪表盘使用摄像头。
+The camera stopped answering. Is it still on, and close to the phone?	摄像头停止响应。它还开着并靠近手机吗？
+The camera did not answer. Check that it is on and on the same network as the phone (Modules > Dashcam).	摄像头没有响应。请检查它是否开启，并与手机在同一网络中（模块 > Dashcam）。
+The camera did not answer. Check that it is on, and its Wi-Fi name and password in Modules > Dashcam.	摄像头没有响应。请检查它是否开启，并在“模块 > Dashcam”中检查其 Wi-Fi 名称和密码。
+The dashcam's live picture; tap the panel for the camera's full view	行车记录仪的实时画面；点按面板可打开摄像头完整画面
+This camera cannot lock a clip.	此摄像头无法锁定片段。
+The camera answered "%1$s" with something unreadable.	摄像头对“%1$s”的回复无法读取。
+This camera does not know "%1$s".	此摄像头不认识“%1$s”。
+The camera refused "%1$s": %2$s	摄像头拒绝了“%1$s”：%2$s
+The camera refused "%1$s".	摄像头拒绝了“%1$s”。
+The camera will not start recording, and it only sends its picture while it records. Check that its SD card is in and formatted.	摄像头无法开始录制，而它只在录制时发送画面。请检查 SD 卡是否已插入并格式化。
+The camera is recording but did not open its video stream. Switch it off and on, then try again.	摄像头正在录制，但没有打开视频流。请关机再开机，然后重试。
+The camera refused %1$s (HTTP %2$s).	摄像头拒绝了 %1$s（HTTP %2$s）。
+The camera answered command %1$s with something unreadable.	摄像头对命令 %1$s 的回复无法读取。
+The camera refused command %1$s (status %2$s).	摄像头拒绝了命令 %1$s（状态 %2$s）。
+The camera's video port does not answer.	摄像头的视频端口没有响应。
+This camera shows its picture only: it has no buttons the phone can press.	此摄像头只显示画面：没有手机可以按的按钮。
+Cameras	摄像头
+Add a camera	添加摄像头
+Its own Wi-Fi, or on the phone's network	自带 Wi-Fi，或在手机网络中
+One camera at a time: picking another one leaves the one in use.	一次只能用一台摄像头：选择另一台会离开正在使用的那台。
+Forget %1$s?	忘记 %1$s？
+Its Wi-Fi or address, and its login, are forgotten. Files already saved on the phone stay.	它的 Wi-Fi 或地址以及登录信息将被忘记。已保存在手机上的文件会保留。
+Forget	忘记
+Phone's network · %1$s	手机网络 · %1$s
+Own Wi-Fi · %1$s	自带 Wi-Fi · %1$s
+In use	使用中
+Cancel	取消
+Back	返回
+On this phone	在这部手机上
+Asking the camera…	正在询问摄像头…
+Nothing saved yet. Open a recording and choose Save to phone.	还没有保存任何内容。打开一段录像并选择“保存到手机”。
+No files here.	这里没有文件。
+RECORDING	录制
+SAVING	保存中
+SAVING %1$s%%	保存中 %1$s%%
+Being written	正在写入
+No camera yet	还没有摄像头
+%1$s firmware · %2$s	%1$s 固件 · %2$s
+experimental	实验性
+Not connected	未连接
+Set up a Wi-Fi dashcam or an IP camera to see it here	设置 Wi-Fi 行车记录仪或 IP 摄像头，即可在此查看
+BATTERY	电量
+SD CARD	SD 卡
+None	无
+OK	OK
+Recording stopped	录制已停止
+Recording started	录制已开始
+The phone is connected to the motorcycle, and Android sends the app's connections there. Disconnect from it in the Ride tab to reach a camera on the phone's network.	手机已连接摩托车，Android 会把应用的连接发往那里。请在“骑行”标签页断开连接，以访问手机网络中的摄像头。
+The phone is connected to the motorcycle. Disconnect from it in the Ride tab first: the phone has one Wi-Fi connection, and the camera needs it.	手机已连接摩托车。请先在“骑行”标签页断开连接：手机只有一个 Wi-Fi 连接，而摄像头需要它。
+Set up the camera	设置摄像头
+Open the live view	打开实时画面
+Connecting…	正在连接…
+Connect to the camera	连接摄像头
+The camera	摄像头
+Camera settings	摄像头设置
+Microphone, codec, length of each file	麦克风、编码、每个文件的时长
+Files on the card	存储卡上的文件
+Videos and photos on the camera	摄像头上的视频和照片
+Saved on this phone	已保存到这部手机
+Nothing saved yet	还没有保存任何内容
+1 file · %1$s	1 个文件 · %1$s
+%1$s files · %2$s	%1$s 个文件 · %2$s
+Connection	连接
+On the phone's network · login %1$s	在手机网络中 · 登录名 %1$s
+On the phone's network	在手机网络中
+%1$s · Wi-Fi held awake	%1$s · Wi-Fi 保持唤醒
+The camera's own Wi-Fi	摄像头自带的 Wi-Fi
+Change	更改
+Disconnect	断开连接
+%1$s set up · switch, add or forget	已设置 %1$s 台 · 切换、添加或忘记
+Add another camera	再添加一台摄像头
+The camera stays on its network and the phone keeps its own Wi-Fi and internet. Works when the phone is not connected to the motorcycle.	摄像头留在自己的网络中，手机保留自己的 Wi-Fi 和互联网。在手机未连接摩托车时可用。
+Works when the phone is not connected to the motorcycle - with the dashboard on the phone, for example. While you watch, the camera stops recording so the picture stays smooth; it records again when you close the live view.	在手机未连接摩托车时可用，例如配合手机上的仪表盘使用。观看时，摄像头会停止录制以保持画面流畅；关闭实时画面后会重新开始录制。
+Connected	已连接
+Connecting	正在连接
+Offline	离线
+ON	开
+OFF	关
+Tap to stop	点按停止
+Tap to start	点按开始
+Camera connection	摄像头连接方式
+How does the camera connect?	摄像头如何连接？
+Its own Wi-Fi	自带 Wi-Fi
+The camera makes a Wi-Fi network and the phone joins it. Most battery dashcams work this way.	摄像头建立一个 Wi-Fi 网络，手机连接到它。大多数电池供电的行车记录仪都是这样工作的。
+The phone's network	手机网络
+The camera joins the same Wi-Fi as the phone, or the phone's hotspot, and has an address there. IP cameras and some dashcams.	摄像头连接到与手机相同的 Wi-Fi，或手机的热点，并在那里获得一个地址。IP 摄像头和部分行车记录仪。
+Not sure? The camera's app or manual says whether it makes a Wi-Fi of its own or joins one.	不确定？摄像头的应用或说明书会说明它是自建 Wi-Fi 还是连接到现有 Wi-Fi。
+Find the camera	查找摄像头
+Search again	重新搜索
+The camera must be on the same Wi-Fi as the phone, or connected to the phone's hotspot.	摄像头必须与手机在同一 Wi-Fi 中，或连接到手机的热点。
+Searching…	正在搜索…
+No camera found	未找到摄像头
+1 camera found	找到 1 台摄像头
+%1$s cameras found	找到 %1$s 台摄像头
+The phone is on no Wi-Fi and its hotspot is off	手机未连接任何 Wi-Fi，热点也已关闭
+On the phone's %1$s	手机上：%1$s
+Enter the address yourself	手动输入地址
+An IP address, or the stream address from the manual	IP 地址，或说明书中的视频流地址
+Not in the list? The router's or the hotspot's list of connected devices shows the camera's address.	不在列表中？路由器或热点的已连接设备列表会显示摄像头的地址。
+Camera	摄像头
+Checking…	正在检查…
+Camera address	摄像头地址
+Type the camera's IP address - the router's or the hotspot's list of connected devices shows it - or the stream address from its manual. The module finds out the rest.	输入摄像头的 IP 地址（路由器或热点的已连接设备列表会显示），或说明书中的视频流地址。其余由模块自动查明。
+Address	地址
+Like %1$s, %2$s or %3$s	例如 %1$s、%2$s 或 %3$s
+Check and connect	检查并连接
+Camera login	摄像头登录
+The camera asks for a user name and password. They are the camera's own - on its sticker, in its manual or set in its app - not the Wi-Fi password.	摄像头要求输入用户名和密码。这是摄像头自己的账号（在机身标签、说明书或其应用中设置），不是 Wi-Fi 密码。
+User name	用户名
+Password	密码
+Sign in	登录
+Asking %1$s what it offers…	正在询问 %1$s 提供哪些服务…
+Found it. Connecting…	已找到。正在连接…
+Connecting to the camera…	正在连接摄像头…
+Opening the video…	正在打开视频…
+Live · %1$s fps	实时 · %1$s fps
+Live	实时
+Recording	录制
+Recording paused while you watch	观看时录制已暂停
+No SD card	无 SD 卡
+Files	文件
+Stop rec	停止录制
+Record	录制
+Photo taken	已拍照
+Settings	设置
+Lock clip	锁定片段
+Clip locked	片段已锁定
+LIVE	实时
+Photo	拍照
+This file could not be played.	无法播放此文件。
+Reading the file from the camera…	正在从摄像头读取文件…
+Loading…	正在加载…
+Save to the phone instead	改为保存到手机
+Save to phone	保存到手机
+Saving…	正在保存…
+Saving %1$s%%	正在保存 %1$s%%
+Delete this file from the camera?	从摄像头删除此文件？
+Delete this copy from the phone?	从手机删除此副本？
+It is erased from the camera's card. A copy saved on this phone is kept.	文件将从摄像头的存储卡中删除。保存在这部手机上的副本会保留。
+The copy on this phone is removed. The camera's card is not touched.	这部手机上的副本将被删除。摄像头的存储卡不受影响。
+Delete	删除
+Deleted from the camera	已从摄像头删除
+Deleted from the phone	已从手机删除
+Studying the camera… this takes up to half a minute.	正在分析摄像头…最多需要半分钟。
+Help us add this camera	帮助我们添加这台摄像头
+What the camera answers has been written down, with passwords and serial numbers left out. Send it, and support for it can be added.	摄像头的回复已记录下来，密码和序列号已去除。发送给我们，就可以添加对它的支持。
+Make and model (optional)	品牌和型号（可选）
+Send report	发送报告
+Open Settings ▸ 8 Diagnostics ▸ 8.4 Send diagnostics now, and write the camera's make and model in the note.	打开“设置 ▸ 8 诊断 ▸ 8.4 立即发送诊断信息”，并在备注中写下摄像头的品牌和型号。
+Sending the report…	正在发送报告…
+Report sent. Your Support ID is %1$s: write it on Discord with the camera's make and model.	报告已发送。你的支持 ID 是 %1$s：请在 Discord 上连同摄像头的品牌和型号一起写出。
+The report could not leave the phone now; the app keeps trying for half an hour. Your Support ID is %1$s.	报告暂时无法从手机发出；应用会在半小时内继续尝试。你的支持 ID 是 %1$s。
+Try again	重试
+The camera did not list any settings.	摄像头没有列出任何设置。
+H.265 writes about half as much to the card. The picture comes back a few seconds after a change.	H.265 写入存储卡的数据量大约减半。更改后几秒钟画面会恢复。
+The card	存储卡
+Format the SD card	格式化 SD 卡
+Format the SD card?	格式化 SD 卡？
+Every video and photo on the camera is erased. Files saved on this phone are kept.	摄像头上的所有视频和照片都将被删除。保存在这部手机上的文件会保留。
+Erase everything	全部删除
+Card formatted	存储卡已格式化
+Connect the camera	连接摄像头
+The camera makes its own Wi-Fi. Its name and password are on a sticker on the camera or in its manual.	摄像头会建立自己的 Wi-Fi。名称和密码在摄像头的标签或说明书上。
+Wi-Fi name	Wi-Fi 名称
+Password (empty for an open network)	密码（开放网络留空）
+Join the camera	连接摄像头
+Join %1$s	连接 %1$s
+Ready	就绪
+The first time, Android asks whether MOTO-HUB may join this network: allow it. Not while the phone is connected to the motorcycle.	首次连接时，Android 会询问是否允许 MOTO-HUB 连接此网络：请允许。手机连接摩托车时不要这样做。
+Connect	连接
+Hide	隐藏
+Show	显示
+Asking the camera for its picture…	正在向摄像头请求画面…
+Reconnecting…	正在重新连接…
+Stopped	已停止
+Waiting for the first picture…	正在等待第一帧画面…
+The camera refused its video (HTTP %1$s).	摄像头拒绝提供视频（HTTP %1$s）。
+This phone cannot decode the camera's %1$s video.	这部手机无法解码摄像头的 %1$s 视频。
+The camera closed the video connection.	摄像头关闭了视频连接。
+The camera's stream has no H.264 or H.265 video.	摄像头的视频流中没有 H.264 或 H.265 视频。
+The camera refused %1$s (%2$s).	摄像头拒绝了 %1$s（%2$s）。
+The camera refused SETUP over TCP (%1$s), then closed the connection asking for UDP.	摄像头拒绝了 TCP 方式的 SETUP（%1$s），随后关闭连接并要求使用 UDP。
+The camera refused SETUP over TCP (%1$s) and over UDP (%2$s).	摄像头拒绝了 TCP（%1$s）和 UDP（%2$s）方式的 SETUP。
+The camera stopped sending video over UDP.	摄像头停止通过 UDP 发送视频。
+The camera closed the connection during %1$s.	摄像头在 %1$s 期间关闭了连接。
+Picture and sound	画面与声音
+Videos	视频
+Locked	已锁定
+Photos	照片
+Events	事件
+Parking	停车
+Microphone	麦克风
+Date and time on the video	视频上的日期和时间
+Logo on the video	视频上的标志
+Flip the picture	翻转画面
+Length of each file	每个文件的时长
+Video codec	视频编码
+Camera language	摄像头语言
+Resolution	分辨率
+Wide dynamic range	宽动态范围（WDR）
+Exposure	曝光
+Start-up sound	开机声音
+Screen off after	屏幕关闭时间
+Parking monitor	停车监控
+Impact sensitivity	碰撞灵敏度
+Off	关闭
+On	开启
+Wi-Fi	Wi-Fi
+Ethernet	以太网
+Hotspot	热点
+Shows a Wi-Fi dashcam or an IP camera full-screen on the phone, with its buttons, settings and files.	在手机上全屏显示 Wi-Fi 行车记录仪或 IP 摄像头，并提供其按钮、设置和文件。

@@ -1,0 +1,264 @@
+# Dashcam, cs-CZ: English<TAB>translation, one per line
+The phone is connected to the motorcycle. Disconnect from it first: the phone has one Wi-Fi connection, and joining the camera would take it from the bike.	Telefon je připojen k motocyklu. Nejprve ho odpojte: telefon má jen jedno připojení Wi-Fi a připojení ke kameře by ho motocyklu vzalo.
+Enter the camera's Wi-Fi name first.	Nejprve zadejte název Wi-Fi kamery.
+Joining "%1$s"…	Připojování k „%1$s“…
+The phone could not join "%1$s".	Telefon se nemohl připojit k „%1$s“.
+Looking for the camera…	Hledání kamery…
+Studying the camera…	Zkoumání kamery…
+The phone joined "%1$s" but did not recognise the camera on it. It may run a firmware this module does not speak yet.	Telefon se připojil k „%1$s“, ale kameru na ní nerozpoznal. Možná má firmware, kterému tento modul zatím nerozumí.
+Find the camera on the network first.	Nejprve najděte kameru v síti.
+Looking for the camera at %1$s…	Hledání kamery na %1$s…
+The camera did not answer at %1$s.	Kamera na %1$s neodpověděla.
+The camera is not answering.	Kamera neodpovídá.
+The camera's Wi-Fi went away. Is the camera still on?	Wi-Fi kamery zmizela. Je kamera stále zapnutá?
+Not connected to the camera.	Nepřipojeno ke kameře.
+Checking %1$s…	Kontrola %1$s…
+%1$s is this phone's own address. The camera has another one on the same network: on a camera's own Wi-Fi it is usually %2$s.	%1$s je vlastní adresa tohoto telefonu. Kamera má ve stejné síti jinou: na vlastní Wi-Fi kamery je to obvykle %2$s.
+Nothing at %1$s shows a picture.	Nic na %1$s nezobrazuje obraz.
+The camera did not do it.	Kamera to neprovedla.
+The camera gave this file a name that cannot be saved.	Kamera dala tomuto souboru název, pod kterým ho nelze uložit.
+The camera would not send %1$s (HTTP %2$s).	Kamera neodeslala %1$s (HTTP %2$s).
+The camera stopped sending %1$s at %2$s of %3$s bytes.	Kamera přestala posílat %1$s po %2$s z %3$s bajtů.
+%1$s could not be saved on the phone.	%1$s nelze uložit do telefonu.
+Saved %1$s	Uloženo: %1$s
+The download of %1$s failed.	Stahování %1$s selhalo.
+The phone is connected to the motorcycle, and Android sends the app's connections there: a camera on the phone's network cannot be reached. Disconnect from the motorcycle first.	Telefon je připojen k motocyklu a Android tam posílá připojení aplikace: kamera v síti telefonu není dosažitelná. Nejprve se od motocyklu odpojte.
+"%1$s" is not an address. Type it like %2$s, or %3$s.	„%1$s“ není adresa. Zadejte ji jako %2$s nebo %3$s.
+There is no MJPEG video at %1$s.	Na %1$s není žádné video MJPEG.
+There is no H.264 or H.265 video at %1$s.	Na %1$s není žádné video H.264 ani H.265.
+Nothing at %1$s shows a picture this module can play. If the camera's manual gives a stream address (rtsp://… or http://…), type that instead.	Nic na %1$s nezobrazuje obraz, který tento modul umí přehrát. Pokud návod ke kameře uvádí adresu streamu (rtsp://… nebo http://…), zadejte raději tu.
+This module no longer speaks to %1$s cameras.	Tento modul už s kamerami %1$s nekomunikuje.
+The camera did not answer at %1$s. If it has a new address, find it again under Change.	Kamera na %1$s neodpověděla. Pokud má novou adresu, najděte ji znovu přes Změnit.
+The camera did not answer at %1$s. Is it on? If it has a new address, find it again under Change.	Kamera na %1$s neodpověděla. Je zapnutá? Pokud má novou adresu, najděte ji znovu přes Změnit.
+This is a HidviCam (Hopeway) camera. Its video address is made by the HidviCam app from keys of its own, so no other app can open it: this module cannot show it.	Toto je kamera HidviCam (Hopeway). Její video adresu vytváří aplikace HidviCam z vlastních klíčů, takže ji žádná jiná aplikace neotevře: tento modul ji nemůže zobrazit.
+The camera did not accept the user name and password.	Kamera nepřijala uživatelské jméno a heslo.
+The camera asks for a user name and password.	Kamera žádá uživatelské jméno a heslo.
+MOTO-HUB is not allowed to join Wi-Fi networks. Allow "Nearby devices" for MOTO-HUB in Android's settings, then try again.	MOTO-HUB nemá povolení připojovat se k sítím Wi-Fi. Povolte pro MOTO-HUB „Zařízení v okolí“ v nastavení Androidu a zkuste to znovu.
+Android gave up after %1$s s - the connection was declined when Android asked, or the phone does not see the camera.	Android to po %1$s s vzdal: připojení bylo odmítnuto, když se Android ptal, nebo telefon kameru nevidí.
+Android found no way onto it in %1$s s - the password may be wrong.	Android se za %1$s s nedokázal připojit: heslo může být špatně.
+"%1$s" is in range.	„%1$s“ je v dosahu.
+The phone's last Wi-Fi scan does not list "%1$s".	Poslední vyhledávání Wi-Fi v telefonu „%1$s“ neuvádí.
+The phone could not join "%1$s": %2$s	Telefon se nemohl připojit k „%1$s“: %2$s
+Check that the camera is on and the name and password are right - or join "%1$s" in Android's Wi-Fi settings and try again.	Zkontrolujte, že je kamera zapnutá a název a heslo jsou správné – nebo se k „%1$s“ připojte v nastavení Wi-Fi Androidu a zkuste to znovu.
+The camera's Wi-Fi is not connected.	Wi-Fi kamery není připojena.
+The camera lists no ONVIF profile.	Kamera neuvádí žádný profil ONVIF.
+The camera gave no stream address.	Kamera neposkytla adresu streamu.
+Not an ONVIF answer (HTTP %1$s).	Nejde o odpověď ONVIF (HTTP %1$s).
+The camera turned down an ONVIF request (HTTP %1$s).	Kamera odmítla požadavek ONVIF (HTTP %1$s).
+Dashcam	Dashcam
+Connect to a Wi-Fi dashcam or an IP camera and watch it full-screen.	Připojte se k Wi-Fi palubní kameře nebo IP kameře a sledujte ji na celé obrazovce.
+Dashcam live	Dashcam živě
+The camera's picture, full-screen.	Obraz kamery na celé obrazovce.
+The phone is connected to the motorcycle, and Android sends the app's connections there: the camera on the phone's network cannot be reached. Use it with the dashboard on the phone, without the motorcycle.	Telefon je připojen k motocyklu a Android tam posílá připojení aplikace: kamera v síti telefonu není dosažitelná. Používejte ji s dashboardem v telefonu, bez motocyklu.
+The phone is on the motorcycle's Wi-Fi, and it has only one: the camera needs it. Use the camera with the dashboard on the phone, without the motorcycle.	Telefon je na Wi-Fi motocyklu a má jen jednu: kamera ji potřebuje. Používejte kameru s dashboardem v telefonu, bez motocyklu.
+The camera stopped answering. Is it still on, and close to the phone?	Kamera přestala odpovídat. Je stále zapnutá a blízko telefonu?
+The camera did not answer. Check that it is on and on the same network as the phone (Modules > Dashcam).	Kamera neodpověděla. Zkontrolujte, že je zapnutá a ve stejné síti jako telefon (Moduly > Dashcam).
+The camera did not answer. Check that it is on, and its Wi-Fi name and password in Modules > Dashcam.	Kamera neodpověděla. Zkontrolujte, že je zapnutá, a její název Wi-Fi a heslo v Moduly > Dashcam.
+The dashcam's live picture; tap the panel for the camera's full view	Živý obraz palubní kamery; klepněte na panel pro plný pohled kamery
+This camera cannot lock a clip.	Tato kamera neumí zamknout klip.
+The camera answered "%1$s" with something unreadable.	Kamera odpověděla na „%1$s“ něčím nečitelným.
+This camera does not know "%1$s".	Tato kamera nezná „%1$s“.
+The camera refused "%1$s": %2$s	Kamera odmítla „%1$s“: %2$s
+The camera refused "%1$s".	Kamera odmítla „%1$s“.
+The camera will not start recording, and it only sends its picture while it records. Check that its SD card is in and formatted.	Kamera nezačne nahrávat a obraz posílá jen během nahrávání. Zkontrolujte, že je SD karta vložená a naformátovaná.
+The camera is recording but did not open its video stream. Switch it off and on, then try again.	Kamera nahrává, ale neotevřela svůj video stream. Vypněte ji a zapněte a zkuste to znovu.
+The camera refused %1$s (HTTP %2$s).	Kamera odmítla %1$s (HTTP %2$s).
+The camera answered command %1$s with something unreadable.	Kamera odpověděla na příkaz %1$s něčím nečitelným.
+The camera refused command %1$s (status %2$s).	Kamera odmítla příkaz %1$s (stav %2$s).
+The camera's video port does not answer.	Video port kamery neodpovídá.
+This camera shows its picture only: it has no buttons the phone can press.	Tato kamera zobrazuje jen obraz: nemá žádná tlačítka, která by telefon mohl stisknout.
+Cameras	Kamery
+Add a camera	Přidat kameru
+Its own Wi-Fi, or on the phone's network	Vlastní Wi-Fi, nebo v síti telefonu
+One camera at a time: picking another one leaves the one in use.	Jedna kamera najednou: výběrem jiné se ta používaná opustí.
+Forget %1$s?	Zapomenout %1$s?
+Its Wi-Fi or address, and its login, are forgotten. Files already saved on the phone stay.	Její Wi-Fi nebo adresa a přihlášení se zapomenou. Soubory už uložené v telefonu zůstanou.
+Forget	Zapomenout
+Phone's network · %1$s	Síť telefonu · %1$s
+Own Wi-Fi · %1$s	Vlastní Wi-Fi · %1$s
+In use	Používá se
+Cancel	Zrušit
+Back	Zpět
+On this phone	V tomto telefonu
+Asking the camera…	Dotazování kamery…
+Nothing saved yet. Open a recording and choose Save to phone.	Zatím nic uloženo. Otevřete záznam a zvolte Uložit do telefonu.
+No files here.	Nejsou tu žádné soubory.
+RECORDING	NAHRÁVÁNÍ
+SAVING	UKLÁDÁNÍ
+SAVING %1$s%%	UKLÁDÁNÍ %1$s%%
+Being written	Zapisuje se
+No camera yet	Zatím žádná kamera
+%1$s firmware · %2$s	%1$s firmware · %2$s
+experimental	experimentální
+Not connected	Nepřipojeno
+Set up a Wi-Fi dashcam or an IP camera to see it here	Nastavte Wi-Fi palubní kameru nebo IP kameru, abyste ji tu viděli
+BATTERY	BATERIE
+SD CARD	SD KARTA
+None	Žádná
+OK	OK
+Recording stopped	Nahrávání zastaveno
+Recording started	Nahrávání spuštěno
+The phone is connected to the motorcycle, and Android sends the app's connections there. Disconnect from it in the Ride tab to reach a camera on the phone's network.	Telefon je připojen k motocyklu a Android tam posílá připojení aplikace. Odpojte ho na kartě Ride, abyste se dostali ke kameře v síti telefonu.
+The phone is connected to the motorcycle. Disconnect from it in the Ride tab first: the phone has one Wi-Fi connection, and the camera needs it.	Telefon je připojen k motocyklu. Nejprve ho odpojte na kartě Ride: telefon má jen jedno připojení Wi-Fi a kamera ho potřebuje.
+Set up the camera	Nastavit kameru
+Open the live view	Otevřít živý obraz
+Connecting…	Připojování…
+Connect to the camera	Připojit ke kameře
+The camera	Kamera
+Camera settings	Nastavení kamery
+Microphone, codec, length of each file	Mikrofon, kodek, délka každého souboru
+Files on the card	Soubory na kartě
+Videos and photos on the camera	Videa a fotky v kameře
+Saved on this phone	Uloženo v tomto telefonu
+Nothing saved yet	Zatím nic uloženo
+1 file · %1$s	1 soubor · %1$s
+%1$s files · %2$s	Soubory: %1$s · %2$s
+Connection	Připojení
+On the phone's network · login %1$s	V síti telefonu · přihlášení %1$s
+On the phone's network	V síti telefonu
+%1$s · Wi-Fi held awake	%1$s · Wi-Fi drženo v pohotovosti
+The camera's own Wi-Fi	Vlastní Wi-Fi kamery
+Change	Změnit
+Disconnect	Odpojit
+%1$s set up · switch, add or forget	Nastaveno: %1$s · přepnout, přidat nebo zapomenout
+Add another camera	Přidat další kameru
+The camera stays on its network and the phone keeps its own Wi-Fi and internet. Works when the phone is not connected to the motorcycle.	Kamera zůstává ve své síti a telefon si ponechá vlastní Wi-Fi a internet. Funguje, když telefon není připojen k motocyklu.
+Works when the phone is not connected to the motorcycle - with the dashboard on the phone, for example. While you watch, the camera stops recording so the picture stays smooth; it records again when you close the live view.	Funguje, když telefon není připojen k motocyklu – například s dashboardem v telefonu. Během sledování kamera přestane nahrávat, aby byl obraz plynulý; po zavření živého obrazu nahrává znovu.
+Connected	Připojeno
+Connecting	Připojování
+Offline	Offline
+ON	ZAP
+OFF	VYP
+Tap to stop	Klepnutím zastavíte
+Tap to start	Klepnutím spustíte
+Camera connection	Připojení kamery
+How does the camera connect?	Jak se kamera připojuje?
+Its own Wi-Fi	Vlastní Wi-Fi
+The camera makes a Wi-Fi network and the phone joins it. Most battery dashcams work this way.	Kamera vytvoří síť Wi-Fi a telefon se k ní připojí. Takto funguje většina palubních kamer na baterii.
+The phone's network	Síť telefonu
+The camera joins the same Wi-Fi as the phone, or the phone's hotspot, and has an address there. IP cameras and some dashcams.	Kamera se připojí ke stejné Wi-Fi jako telefon nebo k hotspotu telefonu a má tam adresu. IP kamery a některé palubní kamery.
+Not sure? The camera's app or manual says whether it makes a Wi-Fi of its own or joins one.	Nejste si jisti? Aplikace nebo návod kamery uvádí, zda vytváří vlastní Wi-Fi, nebo se k nějaké připojuje.
+Find the camera	Najít kameru
+Search again	Hledat znovu
+The camera must be on the same Wi-Fi as the phone, or connected to the phone's hotspot.	Kamera musí být na stejné Wi-Fi jako telefon, nebo připojená k hotspotu telefonu.
+Searching…	Hledání…
+No camera found	Nenalezena žádná kamera
+1 camera found	Nalezena 1 kamera
+%1$s cameras found	Nalezené kamery: %1$s
+The phone is on no Wi-Fi and its hotspot is off	Telefon není na žádné Wi-Fi a jeho hotspot je vypnutý
+On the phone's %1$s	V telefonu: %1$s
+Enter the address yourself	Zadat adresu ručně
+An IP address, or the stream address from the manual	IP adresa, nebo adresa streamu z návodu
+Not in the list? The router's or the hotspot's list of connected devices shows the camera's address.	Není v seznamu? Seznam připojených zařízení v routeru nebo hotspotu ukazuje adresu kamery.
+Camera	Kamera
+Checking…	Kontrola…
+Camera address	Adresa kamery
+Type the camera's IP address - the router's or the hotspot's list of connected devices shows it - or the stream address from its manual. The module finds out the rest.	Zadejte IP adresu kamery (ukazuje ji seznam připojených zařízení v routeru nebo hotspotu) nebo adresu streamu z jejího návodu. Zbytek modul zjistí sám.
+Address	Adresa
+Like %1$s, %2$s or %3$s	Například %1$s, %2$s nebo %3$s
+Check and connect	Zkontrolovat a připojit
+Camera login	Přihlášení ke kameře
+The camera asks for a user name and password. They are the camera's own - on its sticker, in its manual or set in its app - not the Wi-Fi password.	Kamera žádá uživatelské jméno a heslo. Jsou to údaje kamery (na její nálepce, v návodu nebo nastavené v její aplikaci), ne heslo k Wi-Fi.
+User name	Uživatelské jméno
+Password	Heslo
+Sign in	Přihlásit se
+Asking %1$s what it offers…	Dotaz na %1$s, co nabízí…
+Found it. Connecting…	Nalezeno. Připojování…
+Connecting to the camera…	Připojování ke kameře…
+Opening the video…	Otevírání videa…
+Live · %1$s fps	Živě · %1$s fps
+Live	Živě
+Recording	Nahrávání
+Recording paused while you watch	Nahrávání pozastaveno, dokud sledujete
+No SD card	Žádná SD karta
+Files	Soubory
+Stop rec	Zastavit
+Record	Nahrávat
+Photo taken	Fotka pořízena
+Settings	Nastavení
+Lock clip	Zamknout
+Clip locked	Klip zamčen
+LIVE	ŽIVĚ
+Photo	Fotka
+This file could not be played.	Tento soubor nelze přehrát.
+Reading the file from the camera…	Čtení souboru z kamery…
+Loading…	Načítání…
+Save to the phone instead	Raději uložit do telefonu
+Save to phone	Uložit do telefonu
+Saving…	Ukládání…
+Saving %1$s%%	Ukládání %1$s%%
+Delete this file from the camera?	Smazat tento soubor z kamery?
+Delete this copy from the phone?	Smazat tuto kopii z telefonu?
+It is erased from the camera's card. A copy saved on this phone is kept.	Soubor se smaže z karty kamery. Kopie uložená v tomto telefonu zůstane.
+The copy on this phone is removed. The camera's card is not touched.	Kopie v tomto telefonu se odstraní. Karty kamery se to nedotkne.
+Delete	Smazat
+Deleted from the camera	Smazáno z kamery
+Deleted from the phone	Smazáno z telefonu
+Studying the camera… this takes up to half a minute.	Zkoumání kamery… trvá to až půl minuty.
+Help us add this camera	Pomozte nám přidat tuto kameru
+What the camera answers has been written down, with passwords and serial numbers left out. Send it, and support for it can be added.	Odpovědi kamery byly zaznamenány, bez hesel a sériových čísel. Odešlete je a podporu bude možné přidat.
+Make and model (optional)	Značka a model (volitelné)
+Send report	Odeslat hlášení
+Open Settings ▸ 8 Diagnostics ▸ 8.4 Send diagnostics now, and write the camera's make and model in the note.	Otevřete Nastavení ▸ 8 Diagnostika ▸ 8.4 Odeslat diagnostiku nyní a do poznámky napište značku a model kamery.
+Sending the report…	Odesílání hlášení…
+Report sent. Your Support ID is %1$s: write it on Discord with the camera's make and model.	Hlášení odesláno. Vaše ID podpory je %1$s: napište ho na Discord se značkou a modelem kamery.
+The report could not leave the phone now; the app keeps trying for half an hour. Your Support ID is %1$s.	Hlášení teď nemohlo opustit telefon; aplikace to bude zkoušet ještě půl hodiny. Vaše ID podpory je %1$s.
+Try again	Zkuste to znovu
+The camera did not list any settings.	Kamera neuvedla žádná nastavení.
+H.265 writes about half as much to the card. The picture comes back a few seconds after a change.	H.265 zapisuje na kartu zhruba polovinu dat. Obraz se po změně vrátí za několik sekund.
+The card	Karta
+Format the SD card	Naformátovat SD kartu
+Format the SD card?	Naformátovat SD kartu?
+Every video and photo on the camera is erased. Files saved on this phone are kept.	Všechna videa a fotky v kameře se smažou. Soubory uložené v tomto telefonu zůstanou.
+Erase everything	Smazat vše
+Card formatted	Karta naformátována
+Connect the camera	Připojit kameru
+The camera makes its own Wi-Fi. Its name and password are on a sticker on the camera or in its manual.	Kamera vytváří vlastní Wi-Fi. Název a heslo jsou na nálepce na kameře nebo v návodu.
+Wi-Fi name	Název Wi-Fi
+Password (empty for an open network)	Heslo (prázdné pro otevřenou síť)
+Join the camera	Připojit se ke kameře
+Join %1$s	Připojit se k %1$s
+Ready	Připraveno
+The first time, Android asks whether MOTO-HUB may join this network: allow it. Not while the phone is connected to the motorcycle.	Poprvé se Android zeptá, zda se MOTO-HUB smí připojit k této síti: povolte to. Ne, když je telefon připojen k motocyklu.
+Connect	Připojit
+Hide	Skrýt
+Show	Zobrazit
+Asking the camera for its picture…	Žádost o obraz z kamery…
+Reconnecting…	Opětovné připojování…
+Stopped	Zastaveno
+Waiting for the first picture…	Čekání na první obraz…
+The camera refused its video (HTTP %1$s).	Kamera odmítla poslat video (HTTP %1$s).
+This phone cannot decode the camera's %1$s video.	Tento telefon neumí dekódovat video %1$s z kamery.
+The camera closed the video connection.	Kamera ukončila video spojení.
+The camera's stream has no H.264 or H.265 video.	Stream kamery neobsahuje video H.264 ani H.265.
+The camera refused %1$s (%2$s).	Kamera odmítla %1$s (%2$s).
+The camera refused SETUP over TCP (%1$s), then closed the connection asking for UDP.	Kamera odmítla SETUP přes TCP (%1$s) a pak ukončila spojení s žádostí o UDP.
+The camera refused SETUP over TCP (%1$s) and over UDP (%2$s).	Kamera odmítla SETUP přes TCP (%1$s) i přes UDP (%2$s).
+The camera stopped sending video over UDP.	Kamera přestala posílat video přes UDP.
+The camera closed the connection during %1$s.	Kamera ukončila spojení během %1$s.
+Picture and sound	Obraz a zvuk
+Videos	Videa
+Locked	Zamčené
+Photos	Fotky
+Events	Události
+Parking	Parkování
+Microphone	Mikrofon
+Date and time on the video	Datum a čas ve videu
+Logo on the video	Logo ve videu
+Flip the picture	Převrátit obraz
+Length of each file	Délka každého souboru
+Video codec	Video kodek
+Camera language	Jazyk kamery
+Resolution	Rozlišení
+Wide dynamic range	Široký dynamický rozsah (WDR)
+Exposure	Expozice
+Start-up sound	Zvuk při spuštění
+Screen off after	Vypnout obrazovku po
+Parking monitor	Parkovací hlídání
+Impact sensitivity	Citlivost na náraz
+Off	Vypnuto
+On	Zapnuto
+Wi-Fi	Wi-Fi
+Ethernet	Ethernet
+Hotspot	Hotspot
+Shows a Wi-Fi dashcam or an IP camera full-screen on the phone, with its buttons, settings and files.	Zobrazí Wi-Fi palubní kameru nebo IP kameru na celé obrazovce telefonu, s jejími tlačítky, nastavením a soubory.

@@ -1,0 +1,198 @@
+# Route Simulator, fr-FR: English<TAB>translation, one per line
+Route Simulator	Route Simulator
+Plan a route and ride it virtually, to make a flyby of it	Planifiez un itinéraire et parcourez-le virtuellement, pour en faire un flyby
+Simulate a ride	Simuler une balade
+Plan a route and generate a ride to make a flyby of	Planifiez un itinéraire et générez une sortie pour en faire un flyby
+Plan a route on the map, choose when and how it is ridden, and the module rides it virtually: speeds that follow the real limits and the bends, lean, engine speed, stops in traffic. The result is saved in TRIPS, marked as simulated, ready for a flyby.	Planifiez un itinéraire sur la carte, choisissez quand et comment il est parcouru, et le module le parcourt virtuellement : des vitesses qui suivent les vraies limitations et les virages, l'inclinaison, le régime moteur, les arrêts dans la circulation. Le résultat est enregistré dans SORTIES, marqué comme simulé, prêt pour un flyby.
+Right now	En ce moment
+Plan a ride	Planifier une sortie
+Choose a ready-made ride, or pick the places yourself	Choisissez une sortie toute prête, ou choisissez vous-même les lieux
+Flyby	Flyby
+Saved plans	Projets enregistrés
+Needs	Nécessite
+Tuned to your rides	Réglé sur vos sorties
+Learn from my rides	Apprendre de mes sorties
+Make the riding styles follow the way you ride	Adapter les styles de conduite à votre façon de rouler
+Yes	Oui
+No	Non
+An internet connection, to plan the route	Une connexion internet, pour planifier l'itinéraire
+Installed	Installé
+Not installed	Non installé
+Checking…	Vérification…
+Back	Retour
+Cancel	Annuler
+Close	Fermer
+Plans	Projets
+Bigger map	Agrandir la carte
+Smaller map	Réduire la carte
+Long-press the map to drop a pin: the first is the start, the last the destination, the ones between are places to pass through.	Appuyez longuement sur la carte pour poser un repère : le premier est le départ, le dernier la destination, ceux du milieu sont des lieux de passage.
+Route	Itinéraire
+No places yet. Long-press the map or search below.	Aucun lieu pour l'instant. Appuyez longuement sur la carte ou cherchez ci-dessous.
+Start	Départ
+Finish	Arrivée
+Clear all	Tout effacer
+Add a place	Ajouter un lieu
+Search a place, or paste lat, lon	Cherchez un lieu, ou collez lat, lon
+Searching…	Recherche…
+Nothing found. Try another spelling.	Aucun résultat. Essayez une autre orthographe.
+Type at least 3 letters.	Saisissez au moins 3 lettres.
+When	Quand
+Date	Date
+Start time	Heure de départ
+yyyy-mm-dd	aaaa-mm-jj
+hh:mm	hh:mm
+Any day is fine, in the past too. Flyby places the sun from it.	N'importe quel jour convient, même dans le passé. Flyby en déduit la position du soleil.
+Riding style	Style de conduite
+Traffic	Trafic
+Advanced	Avancé
+Starts from the style above, with your learned numbers if there are any. Choosing another style puts these back.	Part du style ci-dessus, avec vos valeurs apprises s'il y en a. Choisir un autre style rétablit ces valeurs.
+Back to the style's values	Revenir aux valeurs du style
+Generate	Générer
+Preview	Aperçu
+Generate and open in Flyby	Générer et ouvrir dans Flyby
+Flyby is not installed, so the ride cannot be opened there.	Flyby n'est pas installé, la sortie ne peut donc pas y être ouverte.
+Save this plan	Enregistrer ce projet
+Add at least a start and a destination.	Ajoutez au moins un départ et une destination.
+Planning the route…	Planification de l'itinéraire…
+Riding it virtually…	Parcours virtuel en cours…
+Saving to TRIPS…	Enregistrement dans SORTIES…
+Opening Flyby…	Ouverture de Flyby…
+No internet connection. The route is planned online, so connect and try again.	Pas de connexion internet. L'itinéraire est planifié en ligne : connectez-vous et réessayez.
+The routing service is busy. Wait a minute and try again.	Le service d'itinéraires est occupé. Patientez une minute et réessayez.
+The routing service needs a key. Set one in the NAV settings.	Le service d'itinéraires nécessite une clé. Définissez-en une dans les réglages NAV.
+The route could not be planned.	Impossible de planifier l'itinéraire.
+Open in Flyby	Ouvrir dans Flyby
+Flyby could not be opened. Find the ride in TRIPS.	Impossible d'ouvrir Flyby. Retrouvez la sortie dans SORTIES.
+The ride could not be saved.	Impossible d'enregistrer la sortie.
+Regenerate	Régénérer
+Save to TRIPS	Enregistrer dans SORTIES
+Saving…	Enregistrement…
+Saved to TRIPS	Enregistré dans SORTIES
+Drag across a chart to move along the ride.	Faites glisser sur un graphique pour vous déplacer le long de la sortie.
+Distance	Distance
+Duration	Durée
+Average	Moyenne
+Top speed	Vitesse maxi
+No data	Aucune donnée
+Speed	Vitesse
+Altitude	Altitude
+Lean	Inclinaison
+Engine	Moteur
+Tune the simulated riding styles to the way you ride	Adapter les styles de conduite simulés à votre façon de rouler
+Calibrate	Calibrer
+Style: tuned to your rides	Style : réglé sur vos sorties
+Generic style	Style générique
+Your riding style	Votre style de conduite
+Generic style. Nothing has been learned yet.	Style générique. Rien n'a encore été appris.
+The speed limits of your latest rides are looked up online. Without a connection that part stays generic.	Les limitations de vitesse de vos dernières sorties sont recherchées en ligne. Sans connexion, cette partie reste générique.
+Back to generic style	Revenir au style générique
+Starting…	Démarrage…
+What was learned	Ce qui a été appris
+What is in use	Ce qui est utilisé
+Calm, Normal and Sporty now start from your numbers, each keeping its own character.	Calme, Normal et Sportif partent désormais de vos valeurs, chacun gardant son propre caractère.
+Nothing was changed: the riding styles stay as they were.	Rien n'a changé : les styles de conduite restent tels quels.
+What was learned could not be stored, so the styles stay as they were.	Ce qui a été appris n'a pas pu être enregistré, les styles restent donc tels quels.
+Back to the generic style.	Retour au style générique.
+The learned style could not be removed.	Impossible de supprimer le style appris.
+No saved plans yet. Plan a ride and choose Save this plan.	Aucun projet enregistré pour l'instant. Planifiez une sortie et choisissez Enregistrer ce projet.
+Open	Ouvrir
+Delete	Supprimer
+Tap again to delete	Touchez à nouveau pour supprimer
+Save as route in NAV	Enregistrer comme itinéraire dans NAV
+Saved among your routes in NAV	Enregistré parmi vos itinéraires dans NAV
+The route could not be saved in NAV.	Impossible d'enregistrer l'itinéraire dans NAV.
+Experiences	Expériences
+Plan by hand	Planifier à la main
+Loading rides…	Chargement des sorties…
+The ride catalogue is not available right now. You can still plan a ride by hand.	Le catalogue des sorties n'est pas disponible pour le moment. Vous pouvez toujours planifier une sortie à la main.
+Offline: detours and ride generation are not available.	Hors ligne : les détours et la génération de sortie ne sont pas disponibles.
+Some detours could not be found. Try again.	Certains détours n'ont pas été trouvés. Réessayez.
+Try again	Réessayer
+Other ideas	Autres idées
+Finding detours…	Recherche de détours…
+Detours unavailable	Détours indisponibles
+Detours were not added: the map service is slow. You can plan them by hand.	Détours non ajoutés : le service de cartes est lent. Vous pouvez les planifier à la main.
+Filters	Filtres
+Reset filters	Réinitialiser les filtres
+Time	Temps
+Region	Région
+Detours	Détours
+Any	Indifférent
+Doesn't matter	Peu importe
+All	Toutes
+City	Ville
+Nature	Nature
+Fast roads	Routes rapides
+Bends	Virages
+Tarmac	Asphalte
+Gravel	Pistes
+Scenery	Paysages
+Culture	Culture
+Any distance	Toute distance
+Any time	Toute durée
+None	Aucun
+Not much nature	Peu de nature
+Not much city	Peu de ville
+Not many bends	Peu de virages
+Too many bends	Trop de virages
+Not much gravel	Peu de pistes
+Too much gravel	Trop de pistes
+Calm	Calme
+Normal	Normal
+Sporty	Sportif
+Below the limits, gentle on the throttle and the brakes	Sous les limitations, en douceur sur l'accélérateur et les freins
+About the limits, as most riders go	Autour des limitations, comme la plupart des motards
+Above the limits, harder on the bends	Au-dessus des limitations, plus appuyé dans les virages
+Light	Léger
+Heavy	Dense
+An empty road	Une route vide
+A few slowdowns and stops	Quelques ralentissements et arrêts
+Queues, lights, overtakes	Bouchons, feux, dépassements
+Acceleration	Accélération
+Braking	Freinage
+Cornering force	Force en virage
+Speed against the limit	Vitesse par rapport à la limitation
+Maximum lean	Inclinaison maximale
+Maximum engine speed	Régime maximal
+Shift up at	Passer le rapport à
+Via %1$s	Étape %1$s
+Pin at %1$s, %2$s	Repère à %1$s, %2$s
+Use %1$s, %2$s	Utiliser %1$s, %2$s
+The search did not work. Check the connection.	La recherche n'a pas fonctionné. Vérifiez la connexion.
+That route is longer than %1$s km. Shorten it, or split it in two rides.	Cet itinéraire dépasse %1$s km. Raccourcissez-le, ou divisez-le en deux sorties.
+Something went wrong.	Une erreur est survenue.
+Something went wrong: %1$s	Une erreur est survenue : %1$s
+Saved to TRIPS: %1$s	Enregistré dans SORTIES : %1$s
+Plan saved: %1$s	Projet enregistré : %1$s
+1 place	1 lieu
+%1$s places	%1$s lieux
+None yet	Aucun pour l'instant
+1 plan	1 projet
+%1$s plans	%1$s projets
+Tuned to your rides, learned on %1$s	Réglé sur vos sorties, appris le %1$s
+Reads your recorded rides, not simulated ones, and works out how you accelerate, brake, corner and lean. It needs at least %1$s rides of %2$s km or more. Nothing is learned unless you ask.	Lit vos sorties enregistrées, pas les simulées, et en déduit comment vous accélérez, freinez, prenez les virages et inclinez. Il faut au moins %1$s sorties de %2$s km ou plus. Rien n'est appris sans votre demande.
+max %1$s m	max %1$s m
+%1$s km longer than your maximum	%1$s km de plus que votre maximum
+%1$s km shorter than your minimum	%1$s km de moins que votre minimum
+%1$s longer than your maximum	%1$s de plus que votre maximum
+%1$s shorter than your minimum	%1$s de moins que votre minimum
+Another region	Une autre région
+Not in %1$s	Hors de %1$s
++%1$s more	+%1$s autres
+Up to %1$s	Jusqu'à %1$s
+%1$s or more	%1$s ou plus
+Idea %1$s	Idée %1$s
+Filters · %1$s set	Filtres actifs : %1$s
+Planning %1$s…	Planification de %1$s…
+Ride name: %1$s	Nom de la sortie : %1$s
+New plan	Nouveau projet
+No internet connection. Detours and routes need one.	Pas de connexion internet. Les détours et les itinéraires en ont besoin.
+The routing server is busy. Wait a minute and try again.	Le serveur d'itinéraires est occupé. Patientez une minute et réessayez.
+This route could not be planned right now.	Impossible de planifier cet itinéraire pour le moment.
+Places worth a detour could not be looked up, so this is the plain route.	Les lieux qui valent un détour n'ont pas pu être recherchés : voici l'itinéraire simple.
+Only part of the road was searched for detours.	Seule une partie de la route a été explorée pour les détours.
+Nothing worth a detour was found near this road within your limits.	Aucun lieu valant un détour n'a été trouvé près de cette route dans vos limites.
+This route is already longer than your limits, so no detours were added.	Cet itinéraire dépasse déjà vos limites, aucun détour n'a donc été ajouté.
+The detours would not fit your distance and time limits, so this is the plain route.	Les détours ne tiendraient pas dans vos limites de distance et de temps : voici l'itinéraire simple.
+The route with detours could not be planned, so this is the plain route.	L'itinéraire avec détours n'a pas pu être planifié : voici l'itinéraire simple.
+Plans a route and rides it virtually, producing a trip the app can play back.	Planifie un itinéraire et le parcourt virtuellement, en créant une sortie que l'application peut rejouer.

@@ -1,0 +1,62 @@
+# Android Auto module, th-TH: English<TAB>translation, one per line
+What this module does, and whether it can run right now	โมดูลนี้ทำอะไร และตอนนี้ทำงานได้หรือไม่
+Technical details	รายละเอียดทางเทคนิค
+For diagnosing a session that will not start	สำหรับวินิจฉัยเซสชันที่เริ่มไม่ได้
+External head unit	เฮดยูนิตภายนอก
+Project MOTO-HUB onto a Carpuride-style display over wireless Android Auto	ฉาย MOTO-HUB ไปยังจอแบบ Carpuride ผ่าน Android Auto ไร้สาย
+Connects MOTO-HUB to an external head unit (Carpuride, Chigee or similar) over wireless Android Auto: it pairs over Bluetooth, takes the head unit's Wi-Fi credentials, joins that network and runs the Android Auto handshake. Pair the head unit in Android's Bluetooth settings first, then pick it below.	เชื่อมต่อ MOTO-HUB กับเฮดยูนิตภายนอก (Carpuride, Chigee หรือที่คล้ายกัน) ผ่าน Android Auto ไร้สาย: จับคู่ผ่าน Bluetooth รับข้อมูล Wi-Fi ของเฮดยูนิต เข้าร่วมเครือข่ายนั้น แล้วทำแฮนด์เชคของ Android Auto จับคู่เฮดยูนิตในการตั้งค่า Bluetooth ของ Android ก่อน แล้วเลือกจากด้านล่าง
+Accept the Wi-Fi prompt when it appears. If you use an always-on VPN, turn it off first — it blocks the connection to the head unit's network.	กดยอมรับข้อความ Wi-Fi เมื่อปรากฏ ถ้าคุณใช้ VPN แบบเปิดตลอด ให้ปิดก่อน เพราะจะบล็อกการเชื่อมต่อกับเครือข่ายของเฮดยูนิต
+PAIRED DEVICES	อุปกรณ์ที่จับคู่แล้ว
+No paired devices — pair the head unit in Android settings first	ไม่มีอุปกรณ์ที่จับคู่ไว้ — จับคู่เฮดยูนิตในการตั้งค่า Android ก่อน
+A run is still in progress. Stop it first, then try again.	ยังมีการเชื่อมต่อที่กำลังทำงานอยู่ หยุดก่อนแล้วลองอีกครั้ง
+RESULT	ผลลัพธ์
+Note	หมายเหตุ
+Status	สถานะ
+Running… it reconnects by itself if the link drops	กำลังทำงาน… จะเชื่อมต่อใหม่เองถ้าลิงก์หลุด
+Stop	หยุด
+End the run and stop reconnecting	จบการเชื่อมต่อและหยุดเชื่อมต่อใหม่
+Result	ผลลัพธ์
+Log	บันทึก
+The full log is also saved to diagnostics — send a report from Settings after a run.	บันทึกฉบับเต็มจะถูกเก็บในการวินิจฉัยด้วย — หลังเชื่อมต่อแล้วให้ส่งรายงานจากการตั้งค่า
+IDENTITY	ข้อมูลระบุตัวตน
+Certificate	ใบรับรอง
+bundled	รวมมาแล้ว
+This module runs Google's Android Auto on the motorcycle's screen: its maps, its music, its messages, drawn by Android Auto itself and sent to the dashboard. Start it from RIDE once the motorcycle is connected.	โมดูลนี้เรียกใช้ Android Auto ของ Google บนหน้าจอรถจักรยานยนต์: แผนที่ เพลง และข้อความ วาดโดย Android Auto เองแล้วส่งไปที่แดชบอร์ด เริ่มจาก การขี่ เมื่อรถจักรยานยนต์เชื่อมต่อแล้ว
+It is not part of MOTO-HUB. It was downloaded, checked against the signing key, and loaded - and removing it takes Android Auto out of the app entirely.	โมดูลนี้ไม่ได้เป็นส่วนหนึ่งของ MOTO-HUB มันถูกดาวน์โหลด ตรวจสอบกับกุญแจลงนาม แล้วโหลดเข้ามา — การลบออกจะทำให้ Android Auto หายไปจากแอปทั้งหมด
+RIGHT NOW	ตอนนี้
+Google's Android Auto app	แอป Android Auto ของ Google
+installed, version %1$s	ติดตั้งแล้ว เวอร์ชัน %1$s
+not seen yet	ยังไม่พบ
+Has connected since MOTO-HUB started	เชื่อมต่อแล้วตั้งแต่ MOTO-HUB เริ่มทำงาน
+yes	ใช่
+not yet	ยังไม่
+Ports, identity, and where this module keeps its files	พอร์ต ข้อมูลระบุตัวตน และที่ที่โมดูลนี้เก็บไฟล์
+Show MOTO-HUB on a Carpuride, Chigee or similar display	แสดง MOTO-HUB บนจอ Carpuride, Chigee หรือที่คล้ายกัน
+Nothing here can be changed, and nothing here needs to be. It is what to quote in a support report when a session will not start.	ที่นี่เปลี่ยนอะไรไม่ได้ และไม่จำเป็นต้องเปลี่ยน เป็นข้อมูลที่ควรระบุในรายงานถึงฝ่ายสนับสนุนเมื่อเซสชันเริ่มไม่ได้
+LOCAL SOCKETS	ซ็อกเก็ตภายในเครื่อง
+Both are fixed and local to this phone. Only one session can hold them, which is why starting a second one stops the first instead of failing to bind.	ทั้งสองค่าตายตัวและอยู่ภายในโทรศัพท์เครื่องนี้ ใช้ได้ครั้งละหนึ่งเซสชันเท่านั้น การเริ่มเซสชันที่สองจึงหยุดเซสชันแรกแทนที่จะผูกพอร์ตไม่สำเร็จ
+Receiver	ตัวรับ
+Head unit server	เซิร์ฟเวอร์เฮดยูนิต
+THIS MODULE	โมดูลนี้
+Head unit identity	ข้อมูลระบุตัวตนของเฮดยูนิต
+carried by this module	มากับโมดูลนี้
+missing	ไม่มี
+Files	ไฟล์
+Ride Dashboard on the head unit	Ride Dashboard บนเฮดยูนิต
+Android Auto %1$s may not support wireless projection…	Android Auto %1$s อาจไม่รองรับการฉายภาพแบบไร้สาย…
+Asking Android Auto to project…	กำลังขอให้ Android Auto ฉายภาพ…
+Android Auto is starting up…	Android Auto กำลังเริ่มทำงาน…
+Asking Android Auto to start (%1$s/%2$s)…	กำลังขอให้ Android Auto เริ่มทำงาน (%1$s/%2$s)…
+Waiting for Android Auto to answer (%1$s/%2$s)…	กำลังรอคำตอบจาก Android Auto (%1$s/%2$s)…
+Confirm the bike in Android Auto…	ยืนยันรถใน Android Auto…
+Start "head unit server"	เริ่ม "head unit server"
+Enable "Add new cars to Android Auto"	เปิด "Add new cars to Android Auto"
+the three-dot menu at the top right of Android Auto's own settings	เมนูสามจุดที่มุมขวาบนของการตั้งค่า Android Auto
+Android Auto, then Developer settings	Android Auto แล้วจึงเปิด "Developer settings"
+Unlock Android Auto's developer options first: open its settings, scroll to the bottom and tap "Version" ten times.	ปลดล็อกตัวเลือกนักพัฒนาของ Android Auto ก่อน: เปิดการตั้งค่า เลื่อนลงล่างสุด แล้วแตะ "Version" สิบครั้ง
+Runs Android Auto on the motorcycle's screen.	เปิด Android Auto บนหน้าจอรถ
+Google Android Auto never connected to MOTO-HUB. Newer Android Auto releases removed the way apps ask it to project, so start it from Android Auto itself. Open the Android Auto app's settings, scroll to the bottom and tap "Version" ten times to unlock its developer options. Then, on that same settings screen, open the three-dot menu at the top right and choose "Start head unit server" - the menu is on Android Auto's normal settings screen, not inside Developer settings. Leave MOTO-HUB running: it connects on its own within a couple of seconds, and you can leave the server running for next time.	Google Android Auto ไม่เคยเชื่อมต่อกับ MOTO-HUB เลย Android Auto รุ่นใหม่ได้ตัดวิธีที่แอปใช้ขอให้ฉายภาพออกไปแล้ว จึงต้องเริ่มจากใน Android Auto เอง เปิดการตั้งค่าของแอป Android Auto เลื่อนลงล่างสุด แล้วแตะ "Version" สิบครั้งเพื่อปลดล็อกตัวเลือกนักพัฒนา จากนั้นในหน้าการตั้งค่าเดียวกัน ให้เปิดเมนูสามจุดที่มุมขวาบนแล้วเลือก "Start head unit server" เมนูนี้อยู่ในหน้าการตั้งค่าปกติของ Android Auto ไม่ได้อยู่ใน "Developer settings" เปิด MOTO-HUB ทิ้งไว้ แอปจะเชื่อมต่อเองภายในไม่กี่วินาที และคุณเปิดเซิร์ฟเวอร์ทิ้งไว้สำหรับครั้งหน้าได้
+Google Android Auto took MOTO-HUB's request and then ignored it. That is what it does with a head unit it has not been told to trust. Open the Android Auto app's settings, scroll to the bottom and tap "Version" ten times to unlock its developer options, open Developer settings and turn on "Add new cars to Android Auto" (older builds call it "Unknown sources"), then start Android Auto from MOTO-HUB again. If it still does nothing, go back to the Android Auto settings screen and use the three-dot menu at the top right: "Start head unit server".	Google Android Auto รับคำขอของ MOTO-HUB แล้วก็เพิกเฉย นี่คือสิ่งที่มันทำกับเฮดยูนิตที่ยังไม่ได้รับอนุญาตให้เชื่อถือ เปิดการตั้งค่าของแอป Android Auto เลื่อนลงล่างสุด แล้วแตะ "Version" สิบครั้งเพื่อปลดล็อกตัวเลือกนักพัฒนา เปิด "Developer settings" แล้วเปิด "Add new cars to Android Auto" (รุ่นเก่าเรียกว่า "Unknown sources") จากนั้นเริ่ม Android Auto จาก MOTO-HUB อีกครั้ง ถ้ายังไม่มีอะไรเกิดขึ้น ให้กลับไปที่หน้าการตั้งค่าของ Android Auto แล้วใช้เมนูสามจุดที่มุมขวาบน: "Start head unit server"
+Google Android Auto took MOTO-HUB's request and then ignored it, which is all this release does with it: Android Auto 17.3 and newer removed the way an app can ask it to project. Start it from Android Auto instead. Open the Android Auto app's settings, scroll to the bottom and tap "Version" ten times to unlock its developer options, then open the three-dot menu at the top right of that same settings screen and choose "Start head unit server". Leave MOTO-HUB running: it connects on its own within a couple of seconds. While you are in there, "Add new cars to Android Auto" in Developer settings should be on too.	Google Android Auto รับคำขอของ MOTO-HUB แล้วก็เพิกเฉย ซึ่งเป็นทั้งหมดที่รุ่นนี้ทำ: Android Auto 17.3 ขึ้นไปได้ตัดวิธีที่แอปใช้ขอให้ฉายภาพออกไปแล้ว ให้เริ่มจากใน Android Auto แทน เปิดการตั้งค่าของแอป Android Auto เลื่อนลงล่างสุด แล้วแตะ "Version" สิบครั้งเพื่อปลดล็อกตัวเลือกนักพัฒนา จากนั้นเปิดเมนูสามจุดที่มุมขวาบนของหน้าการตั้งค่าเดียวกันแล้วเลือก "Start head unit server" เปิด MOTO-HUB ทิ้งไว้ แอปจะเชื่อมต่อเองภายในไม่กี่วินาที ระหว่างที่อยู่ตรงนั้น ควรเปิด "Add new cars to Android Auto" ใน "Developer settings" ไว้ด้วย
+Android Auto connected but never sent the picture: its head unit server is stuck. Open the Android Auto app's settings, open the three-dot menu at the top right and choose "Stop head unit server", then "Start head unit server" again. If it still shows nothing, force-stop Android Auto (phone Settings, Apps, Android Auto, Force stop) and start the head unit server once more. Keep the phone unlocked and accept anything Android Auto asks on the phone. Leave MOTO-HUB running: it reconnects on its own.	Android Auto เชื่อมต่อแล้วแต่ไม่เคยส่งภาพมา: head unit server ของมันค้างอยู่ เปิดการตั้งค่าของแอป Android Auto เปิดเมนูสามจุดที่มุมขวาบนแล้วเลือก "Stop head unit server" จากนั้นเลือก "Start head unit server" อีกครั้ง ถ้ายังไม่มีอะไรแสดง ให้บังคับหยุด Android Auto (ในโทรศัพท์: การตั้งค่า, แอป, Android Auto, บังคับหยุด) แล้วเริ่ม head unit server อีกครั้ง ปลดล็อกโทรศัพท์ไว้และยอมรับทุกอย่างที่ Android Auto ถามบนโทรศัพท์ เปิด MOTO-HUB ทิ้งไว้ แอปจะเชื่อมต่อใหม่เอง
+Android Auto connected without delivering video. The session was closed; start Android Auto again.	Android Auto เชื่อมต่อแล้วแต่ไม่ได้ส่งวิดีโอ เซสชันถูกปิดแล้ว ให้เริ่ม Android Auto อีกครั้ง

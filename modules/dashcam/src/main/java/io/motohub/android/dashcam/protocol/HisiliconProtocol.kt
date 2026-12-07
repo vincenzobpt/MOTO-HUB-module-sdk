@@ -4,6 +4,7 @@
 package io.motohub.android.dashcam.protocol
 
 import io.motohub.android.dashcam.net.CameraHttp
+import io.motohub.android.dashcam.ui.tr
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
@@ -27,7 +28,7 @@ object HisiliconProtocol : CameraProtocol {
 
     private fun cgi(http: CameraHttp, name: String, args: String = ""): Map<String, String> {
         val response = http.get("/cgi-bin/hisnet/$name.cgi?$args")
-        if (!response.ok) throw CameraException("The camera refused $name (HTTP ${response.code}).")
+        if (!response.ok) throw CameraException(tr("The camera refused %1\$s (HTTP %2\$s).", name, response.code))
         return Answers.assignments(response.text)
     }
 

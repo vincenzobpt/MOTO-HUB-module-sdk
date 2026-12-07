@@ -12,6 +12,7 @@ import android.view.Surface
 import io.motohub.android.dashcam.net.CameraHttp
 import io.motohub.android.dashcam.net.Credentials
 import io.motohub.android.dashcam.net.LoginRequired
+import io.motohub.android.dashcam.ui.tr
 import java.io.Closeable
 import java.io.IOException
 import java.net.DatagramSocket
@@ -114,11 +115,11 @@ class LivePlayer(
         while (isCurrent(mine)) {
             pictured = false
             try {
-                _state.value = _state.value.copy(status = if (attempt == 0) "Asking the camera for its picture…" else "Reconnecting…", playing = false)
+                _state.value = _state.value.copy(status = if (attempt == 0) tr("Asking the camera for its picture…") else tr("Reconnecting…"), playing = false)
                 val url = prepare(misses)
                 lastUrl = url
                 if (!isCurrent(mine)) break
-                _state.value = _state.value.copy(status = "Opening the video…")
+                _state.value = _state.value.copy(status = tr("Opening the video…"))
                 if (url.startsWith("http", ignoreCase = true)) {
                     playMjpeg(url, mine)
                 } else {
@@ -141,14 +142,14 @@ class LivePlayer(
                 if (pictured) misses = 0 else if (isCurrent(mine)) misses++
             }
         }
-        if (generation == mine || !running) _state.value = _state.value.copy(status = "Stopped", playing = false, fps = 0)
+        if (generation == mine || !running) _state.value = _state.value.copy(status = tr("Stopped"), playing = false, fps = 0)
     }
 
     private fun play(rtsp: RtspClient, mine: Int) {
         val track = rtsp.start()
         log("live: ${track.codec} from ${track.control}, transport \"${rtsp.transport}\", video on channel ${rtsp.videoChannel}, " +
             "SDP parameter sets: sps=${track.sps != null} pps=${track.pps != null} vps=${track.vps != null}")
-        _state.value = _state.value.copy(status = "Waiting for the first picture…", codec = track.codec)
+        _state.value = _state.value.copy(status = tr("Waiting for the first picture…"), codec = track.codec)
         val decoder = Decoder(track.codec)
         // Pictures go to the decoder as they arrive; when they reach the screen is decided on the
         // way out, by their timestamps (see Decoder.drain).
@@ -215,9 +216,9 @@ class LivePlayer(
         client = stream
         stream.use { s ->
             if (s.code == 401) throw LoginRequired(rejected = login != null)
-            if (s.code !in 200..299) throw IOException("The camera refused its video (HTTP ${s.code}).")
+            if (s.code !in 200..299) throw IOException(tr("The camera refused its video (HTTP %1\$s).", s.code))
             log("live: MJPEG from ${u.host}${u.rawPath.orEmpty()}, ${s.headers["content-type"].orEmpty()}")
-            _state.value = _state.value.copy(status = "Waiting for the first picture…", codec = null)
+            _state.value = _state.value.copy(status = tr("Waiting for the first picture…"), codec = null)
             val reader = MjpegReader(s.body)
             val whole = Rect()
             var windowStart = SystemClock.elapsedRealtime()
@@ -353,7 +354,7 @@ class LivePlayer(
                 log("live: decoder ${created.name}")
             } catch (e: Exception) {
                 log("live: the phone could not start a ${codec.name} decoder: ${e.message}")
-                _state.value = _state.value.copy(status = "This phone cannot decode the camera's ${codec.name} video.")
+                _state.value = _state.value.copy(status = tr("This phone cannot decode the camera's %1\$s video.", codec.name))
                 mediaCodec = null
             }
         }

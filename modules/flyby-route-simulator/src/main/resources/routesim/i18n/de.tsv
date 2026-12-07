@@ -1,0 +1,198 @@
+# Route Simulator, de-DE: English<TAB>translation, one per line
+Route Simulator	Route Simulator
+Plan a route and ride it virtually, to make a flyby of it	Plane eine Route und fahre sie virtuell ab, um einen Flyby davon zu machen
+Simulate a ride	Fahrt simulieren
+Plan a route and generate a ride to make a flyby of	Plane eine Route und erzeuge daraus eine Fahrt für einen Flyby
+Plan a route on the map, choose when and how it is ridden, and the module rides it virtually: speeds that follow the real limits and the bends, lean, engine speed, stops in traffic. The result is saved in TRIPS, marked as simulated, ready for a flyby.	Plane eine Route auf der Karte, wähle, wann und wie sie gefahren wird, und das Modul fährt sie virtuell ab: Tempo nach den echten Limits und den Kurven, Schräglage, Drehzahl, Stopps im Verkehr. Das Ergebnis wird in TOUREN gespeichert, als simuliert markiert und bereit für einen Flyby.
+Right now	Jetzt
+Plan a ride	Eine Fahrt planen
+Choose a ready-made ride, or pick the places yourself	Wähle eine fertige Fahrt oder such dir die Orte selbst aus
+Flyby	Flyby
+Saved plans	Gespeicherte Pläne
+Needs	Benötigt
+Tuned to your rides	Auf deine Fahrten abgestimmt
+Learn from my rides	Aus meinen Fahrten lernen
+Make the riding styles follow the way you ride	Die Fahrstile an deine Fahrweise anpassen
+Yes	Ja
+No	Nein
+An internet connection, to plan the route	Eine Internetverbindung, um die Route zu planen
+Installed	Installiert
+Not installed	Nicht installiert
+Checking…	Wird geprüft…
+Back	Zurück
+Cancel	Abbrechen
+Close	Schließen
+Plans	Pläne
+Bigger map	Größere Karte
+Smaller map	Kleinere Karte
+Long-press the map to drop a pin: the first is the start, the last the destination, the ones between are places to pass through.	Halte die Karte gedrückt, um einen Punkt zu setzen: Der erste ist der Start, der letzte das Ziel, die dazwischen sind Orte, über die die Route führt.
+Route	Route
+No places yet. Long-press the map or search below.	Noch keine Orte. Halte die Karte gedrückt oder suche unten.
+Start	Start
+Finish	Ziel
+Clear all	Alle löschen
+Add a place	Ort hinzufügen
+Search a place, or paste lat, lon	Ort suchen oder lat, lon einfügen
+Searching…	Suche…
+Nothing found. Try another spelling.	Nichts gefunden. Versuche eine andere Schreibweise.
+Type at least 3 letters.	Gib mindestens 3 Buchstaben ein.
+When	Wann
+Date	Datum
+Start time	Startzeit
+yyyy-mm-dd	JJJJ-MM-TT
+hh:mm	hh:mm
+Any day is fine, in the past too. Flyby places the sun from it.	Jeder Tag geht, auch in der Vergangenheit. Flyby berechnet daraus den Sonnenstand.
+Riding style	Fahrstil
+Traffic	Verkehr
+Advanced	Erweitert
+Starts from the style above, with your learned numbers if there are any. Choosing another style puts these back.	Geht vom Stil oben aus, mit deinen gelernten Werten, falls es welche gibt. Wählst du einen anderen Stil, werden diese zurückgesetzt.
+Back to the style's values	Zurück zu den Werten des Stils
+Generate	Erzeugen
+Preview	Vorschau
+Generate and open in Flyby	Erzeugen und in Flyby öffnen
+Flyby is not installed, so the ride cannot be opened there.	Flyby ist nicht installiert, daher kann die Fahrt dort nicht geöffnet werden.
+Save this plan	Diesen Plan speichern
+Add at least a start and a destination.	Füge mindestens einen Start und ein Ziel hinzu.
+Planning the route…	Route wird geplant…
+Riding it virtually…	Wird virtuell gefahren…
+Saving to TRIPS…	Wird in TOUREN gespeichert…
+Opening Flyby…	Flyby wird geöffnet…
+No internet connection. The route is planned online, so connect and try again.	Keine Internetverbindung. Die Route wird online geplant, also verbinde dich und versuche es erneut.
+The routing service is busy. Wait a minute and try again.	Der Routing-Dienst ist ausgelastet. Warte eine Minute und versuche es erneut.
+The routing service needs a key. Set one in the NAV settings.	Der Routing-Dienst braucht einen Schlüssel. Richte einen in den NAV-Einstellungen ein.
+The route could not be planned.	Die Route konnte nicht geplant werden.
+Open in Flyby	In Flyby öffnen
+Flyby could not be opened. Find the ride in TRIPS.	Flyby konnte nicht geöffnet werden. Du findest die Fahrt in TOUREN.
+The ride could not be saved.	Die Fahrt konnte nicht gespeichert werden.
+Regenerate	Neu erzeugen
+Save to TRIPS	In TOUREN speichern
+Saving…	Wird gespeichert…
+Saved to TRIPS	In TOUREN gespeichert
+Drag across a chart to move along the ride.	Zieh über ein Diagramm, um dich entlang der Fahrt zu bewegen.
+Distance	Distanz
+Duration	Dauer
+Average	Schnitt
+Top speed	Höchsttempo
+No data	Keine Daten
+Speed	Tempo
+Altitude	Höhe
+Lean	Schräglage
+Engine	Drehzahl
+Tune the simulated riding styles to the way you ride	Stimme die simulierten Fahrstile auf deine Fahrweise ab
+Calibrate	Kalibrieren
+Style: tuned to your rides	Stil: auf deine Fahrten abgestimmt
+Generic style	Allgemeiner Stil
+Your riding style	Dein Fahrstil
+Generic style. Nothing has been learned yet.	Allgemeiner Stil. Es wurde noch nichts gelernt.
+The speed limits of your latest rides are looked up online. Without a connection that part stays generic.	Die Tempolimits deiner letzten Fahrten werden online nachgeschlagen. Ohne Verbindung bleibt dieser Teil allgemein.
+Back to generic style	Zurück zum allgemeinen Stil
+Starting…	Wird gestartet…
+What was learned	Was gelernt wurde
+What is in use	Was verwendet wird
+Calm, Normal and Sporty now start from your numbers, each keeping its own character.	Ruhig, Normal und Sportlich gehen jetzt von deinen Werten aus, jeder mit seinem eigenen Charakter.
+Nothing was changed: the riding styles stay as they were.	Nichts wurde geändert: Die Fahrstile bleiben, wie sie waren.
+What was learned could not be stored, so the styles stay as they were.	Das Gelernte konnte nicht gespeichert werden, daher bleiben die Stile, wie sie waren.
+Back to the generic style.	Zurück zum allgemeinen Stil.
+The learned style could not be removed.	Der gelernte Stil konnte nicht entfernt werden.
+No saved plans yet. Plan a ride and choose Save this plan.	Noch keine gespeicherten Pläne. Plane eine Fahrt und wähle Diesen Plan speichern.
+Open	Öffnen
+Delete	Löschen
+Tap again to delete	Zum Löschen erneut tippen
+Save as route in NAV	Als Route in NAV speichern
+Saved among your routes in NAV	Bei deinen Routen in NAV gespeichert
+The route could not be saved in NAV.	Die Route konnte nicht in NAV gespeichert werden.
+Experiences	Erlebnisse
+Plan by hand	Selbst planen
+Loading rides…	Fahrten werden geladen…
+The ride catalogue is not available right now. You can still plan a ride by hand.	Der Fahrtenkatalog ist gerade nicht verfügbar. Du kannst trotzdem selbst eine Fahrt planen.
+Offline: detours and ride generation are not available.	Offline: Umwege und das Erzeugen von Fahrten sind nicht verfügbar.
+Some detours could not be found. Try again.	Einige Umwege wurden nicht gefunden. Versuche es erneut.
+Try again	Erneut versuchen
+Other ideas	Andere Ideen
+Finding detours…	Umwege werden gesucht…
+Detours unavailable	Umwege nicht verfügbar
+Detours were not added: the map service is slow. You can plan them by hand.	Umwege wurden nicht hinzugefügt: Der Kartendienst ist langsam. Du kannst sie selbst planen.
+Filters	Filter
+Reset filters	Filter zurücksetzen
+Time	Zeit
+Region	Region
+Detours	Umwege
+Any	Beliebig
+Doesn't matter	Egal
+All	Alle
+City	Stadt
+Nature	Natur
+Fast roads	Schnelle Straßen
+Bends	Kurven
+Tarmac	Asphalt
+Gravel	Schotter
+Scenery	Landschaft
+Culture	Kultur
+Any distance	Jede Distanz
+Any time	Jede Zeit
+None	Keine
+Not much nature	Wenig Natur
+Not much city	Wenig Stadt
+Not many bends	Wenig Kurven
+Too many bends	Zu viele Kurven
+Not much gravel	Wenig Schotter
+Too much gravel	Zu viel Schotter
+Calm	Ruhig
+Normal	Normal
+Sporty	Sportlich
+Below the limits, gentle on the throttle and the brakes	Unter den Limits, sanft mit Gas und Bremsen
+About the limits, as most riders go	Um die Limits, wie die meisten fahren
+Above the limits, harder on the bends	Über den Limits, härter in den Kurven
+Light	Wenig
+Heavy	Dicht
+An empty road	Eine leere Straße
+A few slowdowns and stops	Ein paar Verlangsamungen und Stopps
+Queues, lights, overtakes	Staus, Ampeln, Überholmanöver
+Acceleration	Beschleunigung
+Braking	Bremsen
+Cornering force	Kurvenkraft
+Speed against the limit	Tempo im Verhältnis zum Limit
+Maximum lean	Maximale Schräglage
+Maximum engine speed	Maximale Drehzahl
+Shift up at	Hochschalten bei
+Via %1$s	Über %1$s
+Pin at %1$s, %2$s	Punkt bei %1$s, %2$s
+Use %1$s, %2$s	%1$s, %2$s verwenden
+The search did not work. Check the connection.	Die Suche hat nicht geklappt. Prüfe die Verbindung.
+That route is longer than %1$s km. Shorten it, or split it in two rides.	Diese Route ist länger als %1$s km. Kürze sie oder teile sie in zwei Fahrten auf.
+Something went wrong.	Etwas ist schiefgelaufen.
+Something went wrong: %1$s	Etwas ist schiefgelaufen: %1$s
+Saved to TRIPS: %1$s	In TOUREN gespeichert: %1$s
+Plan saved: %1$s	Plan gespeichert: %1$s
+1 place	1 Ort
+%1$s places	%1$s Orte
+None yet	Noch keine
+1 plan	1 Plan
+%1$s plans	%1$s Pläne
+Tuned to your rides, learned on %1$s	Auf deine Fahrten abgestimmt, gelernt am %1$s
+Reads your recorded rides, not simulated ones, and works out how you accelerate, brake, corner and lean. It needs at least %1$s rides of %2$s km or more. Nothing is learned unless you ask.	Liest deine aufgezeichneten Fahrten, keine simulierten, und ermittelt, wie du beschleunigst, bremst, Kurven fährst und dich in Schräglage legst. Es braucht mindestens %1$s Fahrten von %2$s km oder mehr. Gelernt wird nur, wenn du es willst.
+max %1$s m	max. %1$s m
+%1$s km longer than your maximum	%1$s km länger als dein Maximum
+%1$s km shorter than your minimum	%1$s km kürzer als dein Minimum
+%1$s longer than your maximum	%1$s länger als dein Maximum
+%1$s shorter than your minimum	%1$s kürzer als dein Minimum
+Another region	Andere Region
+Not in %1$s	Nicht in %1$s
++%1$s more	+%1$s weitere
+Up to %1$s	Bis %1$s
+%1$s or more	%1$s oder mehr
+Idea %1$s	Idee %1$s
+Filters · %1$s set	Filter · %1$s gesetzt
+Planning %1$s…	%1$s wird geplant…
+Ride name: %1$s	Name der Fahrt: %1$s
+New plan	Neuer Plan
+No internet connection. Detours and routes need one.	Keine Internetverbindung. Umwege und Routen brauchen eine.
+The routing server is busy. Wait a minute and try again.	Der Routing-Server ist ausgelastet. Warte eine Minute und versuche es erneut.
+This route could not be planned right now.	Diese Route kann gerade nicht geplant werden.
+Places worth a detour could not be looked up, so this is the plain route.	Orte, die einen Umweg wert sind, konnten nicht gesucht werden, daher ist das die einfache Route.
+Only part of the road was searched for detours.	Nur ein Teil der Strecke wurde nach Umwegen durchsucht.
+Nothing worth a detour was found near this road within your limits.	In der Nähe dieser Strecke wurde innerhalb deiner Grenzen nichts gefunden, was einen Umweg wert ist.
+This route is already longer than your limits, so no detours were added.	Diese Route ist schon länger als deine Grenzen, daher wurden keine Umwege hinzugefügt.
+The detours would not fit your distance and time limits, so this is the plain route.	Die Umwege würden nicht in deine Distanz- und Zeitgrenzen passen, daher ist das die einfache Route.
+The route with detours could not be planned, so this is the plain route.	Die Route mit Umwegen konnte nicht geplant werden, daher ist das die einfache Route.
+Plans a route and rides it virtually, producing a trip the app can play back.	Plant eine Route und fährt sie virtuell ab: daraus entsteht eine Tour, die die App abspielen kann.

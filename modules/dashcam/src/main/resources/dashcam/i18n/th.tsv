@@ -1,0 +1,264 @@
+# Dashcam, th-TH: English<TAB>translation, one per line
+The phone is connected to the motorcycle. Disconnect from it first: the phone has one Wi-Fi connection, and joining the camera would take it from the bike.	โทรศัพท์เชื่อมต่อกับมอเตอร์ไซค์อยู่ ตัดการเชื่อมต่อก่อน: โทรศัพท์มีการเชื่อมต่อ Wi-Fi ได้เพียงหนึ่งเดียว และการเชื่อมต่อกล้องจะดึงมันไปจากมอเตอร์ไซค์
+Enter the camera's Wi-Fi name first.	ใส่ชื่อ Wi-Fi ของกล้องก่อน
+Joining "%1$s"…	กำลังเชื่อมต่อ "%1$s"…
+The phone could not join "%1$s".	โทรศัพท์เชื่อมต่อ "%1$s" ไม่ได้
+Looking for the camera…	กำลังค้นหากล้อง…
+Studying the camera…	กำลังตรวจสอบกล้อง…
+The phone joined "%1$s" but did not recognise the camera on it. It may run a firmware this module does not speak yet.	โทรศัพท์เชื่อมต่อ "%1$s" แล้ว แต่ไม่รู้จักกล้องในเครือข่ายนั้น กล้องอาจใช้เฟิร์มแวร์ที่โมดูลนี้ยังไม่รองรับ
+Find the camera on the network first.	ค้นหากล้องในเครือข่ายก่อน
+Looking for the camera at %1$s…	กำลังค้นหากล้องที่ %1$s…
+The camera did not answer at %1$s.	กล้องไม่ตอบสนองที่ %1$s
+The camera is not answering.	กล้องไม่ตอบสนอง
+The camera's Wi-Fi went away. Is the camera still on?	Wi-Fi ของกล้องหายไป กล้องยังเปิดอยู่หรือไม่?
+Not connected to the camera.	ไม่ได้เชื่อมต่อกับกล้อง
+Checking %1$s…	กำลังตรวจสอบ %1$s…
+%1$s is this phone's own address. The camera has another one on the same network: on a camera's own Wi-Fi it is usually %2$s.	%1$s คือที่อยู่ของโทรศัพท์เครื่องนี้ กล้องมีที่อยู่อื่นในเครือข่ายเดียวกัน: ใน Wi-Fi ของกล้องเองมักจะเป็น %2$s
+Nothing at %1$s shows a picture.	ไม่มีอะไรที่ %1$s แสดงภาพ
+The camera did not do it.	กล้องไม่ได้ทำตามคำสั่ง
+The camera gave this file a name that cannot be saved.	กล้องตั้งชื่อไฟล์นี้เป็นชื่อที่บันทึกไม่ได้
+The camera would not send %1$s (HTTP %2$s).	กล้องไม่ส่ง %1$s (HTTP %2$s)
+The camera stopped sending %1$s at %2$s of %3$s bytes.	กล้องหยุดส่ง %1$s ที่ %2$s จาก %3$s ไบต์
+%1$s could not be saved on the phone.	บันทึก %1$s ลงโทรศัพท์ไม่ได้
+Saved %1$s	บันทึก %1$s แล้ว
+The download of %1$s failed.	ดาวน์โหลด %1$s ไม่สำเร็จ
+The phone is connected to the motorcycle, and Android sends the app's connections there: a camera on the phone's network cannot be reached. Disconnect from the motorcycle first.	โทรศัพท์เชื่อมต่อกับมอเตอร์ไซค์อยู่ และ Android ส่งการเชื่อมต่อของแอปไปที่นั่น: เข้าถึงกล้องในเครือข่ายของโทรศัพท์ไม่ได้ ตัดการเชื่อมต่อจากมอเตอร์ไซค์ก่อน
+"%1$s" is not an address. Type it like %2$s, or %3$s.	"%1$s" ไม่ใช่ที่อยู่ พิมพ์แบบ %2$s หรือ %3$s
+There is no MJPEG video at %1$s.	ไม่มีวิดีโอ MJPEG ที่ %1$s
+There is no H.264 or H.265 video at %1$s.	ไม่มีวิดีโอ H.264 หรือ H.265 ที่ %1$s
+Nothing at %1$s shows a picture this module can play. If the camera's manual gives a stream address (rtsp://… or http://…), type that instead.	ไม่มีอะไรที่ %1$s แสดงภาพที่โมดูลนี้เล่นได้ ถ้าคู่มือกล้องระบุที่อยู่สตรีม (rtsp://… หรือ http://…) ให้พิมพ์ที่อยู่นั้นแทน
+This module no longer speaks to %1$s cameras.	โมดูลนี้ไม่รองรับกล้อง %1$s อีกต่อไป
+The camera did not answer at %1$s. If it has a new address, find it again under Change.	กล้องไม่ตอบสนองที่ %1$s ถ้ากล้องมีที่อยู่ใหม่ ให้ค้นหาอีกครั้งที่ เปลี่ยน
+The camera did not answer at %1$s. Is it on? If it has a new address, find it again under Change.	กล้องไม่ตอบสนองที่ %1$s กล้องเปิดอยู่หรือไม่? ถ้ากล้องมีที่อยู่ใหม่ ให้ค้นหาอีกครั้งที่ เปลี่ยน
+This is a HidviCam (Hopeway) camera. Its video address is made by the HidviCam app from keys of its own, so no other app can open it: this module cannot show it.	นี่คือกล้อง HidviCam (Hopeway) ที่อยู่วิดีโอของกล้องถูกสร้างโดยแอป HidviCam จากคีย์ของแอปเอง แอปอื่นจึงเปิดไม่ได้: โมดูลนี้แสดงกล้องนี้ไม่ได้
+The camera did not accept the user name and password.	กล้องไม่ยอมรับชื่อผู้ใช้และรหัสผ่าน
+The camera asks for a user name and password.	กล้องขอชื่อผู้ใช้และรหัสผ่าน
+MOTO-HUB is not allowed to join Wi-Fi networks. Allow "Nearby devices" for MOTO-HUB in Android's settings, then try again.	MOTO-HUB ไม่ได้รับอนุญาตให้เชื่อมต่อเครือข่าย Wi-Fi อนุญาต "อุปกรณ์ที่อยู่ใกล้เคียง" ให้ MOTO-HUB ในการตั้งค่าของ Android แล้วลองอีกครั้ง
+Android gave up after %1$s s - the connection was declined when Android asked, or the phone does not see the camera.	Android เลิกพยายามหลัง %1$s วินาที: การเชื่อมต่อถูกปฏิเสธเมื่อ Android ถาม หรือโทรศัพท์มองไม่เห็นกล้อง
+Android found no way onto it in %1$s s - the password may be wrong.	Android หาทางเชื่อมต่อไม่ได้ใน %1$s วินาที: รหัสผ่านอาจไม่ถูกต้อง
+"%1$s" is in range.	"%1$s" อยู่ในระยะ
+The phone's last Wi-Fi scan does not list "%1$s".	การสแกน Wi-Fi ล่าสุดของโทรศัพท์ไม่พบ "%1$s"
+The phone could not join "%1$s": %2$s	โทรศัพท์เชื่อมต่อ "%1$s" ไม่ได้: %2$s
+Check that the camera is on and the name and password are right - or join "%1$s" in Android's Wi-Fi settings and try again.	ตรวจสอบว่ากล้องเปิดอยู่ และชื่อกับรหัสผ่านถูกต้อง หรือเชื่อมต่อ "%1$s" ในการตั้งค่า Wi-Fi ของ Android แล้วลองอีกครั้ง
+The camera's Wi-Fi is not connected.	Wi-Fi ของกล้องไม่ได้เชื่อมต่อ
+The camera lists no ONVIF profile.	กล้องไม่มีโปรไฟล์ ONVIF
+The camera gave no stream address.	กล้องไม่ได้ให้ที่อยู่สตรีม
+Not an ONVIF answer (HTTP %1$s).	ไม่ใช่การตอบกลับแบบ ONVIF (HTTP %1$s)
+The camera turned down an ONVIF request (HTTP %1$s).	กล้องปฏิเสธคำขอ ONVIF (HTTP %1$s)
+Dashcam	Dashcam
+Connect to a Wi-Fi dashcam or an IP camera and watch it full-screen.	เชื่อมต่อกล้องติดรถ Wi-Fi หรือกล้อง IP แล้วดูแบบเต็มจอ
+Dashcam live	Dashcam สด
+The camera's picture, full-screen.	ภาพจากกล้องแบบเต็มจอ
+The phone is connected to the motorcycle, and Android sends the app's connections there: the camera on the phone's network cannot be reached. Use it with the dashboard on the phone, without the motorcycle.	โทรศัพท์เชื่อมต่อกับมอเตอร์ไซค์อยู่ และ Android ส่งการเชื่อมต่อของแอปไปที่นั่น: เข้าถึงกล้องในเครือข่ายของโทรศัพท์ไม่ได้ ใช้กล้องกับแดชบอร์ดบนโทรศัพท์ โดยไม่ต่อกับมอเตอร์ไซค์
+The phone is on the motorcycle's Wi-Fi, and it has only one: the camera needs it. Use the camera with the dashboard on the phone, without the motorcycle.	โทรศัพท์อยู่บน Wi-Fi ของมอเตอร์ไซค์ และมีได้เพียงหนึ่งเดียว: กล้องต้องใช้มัน ใช้กล้องกับแดชบอร์ดบนโทรศัพท์ โดยไม่ต่อกับมอเตอร์ไซค์
+The camera stopped answering. Is it still on, and close to the phone?	กล้องหยุดตอบสนอง กล้องยังเปิดอยู่และอยู่ใกล้โทรศัพท์หรือไม่?
+The camera did not answer. Check that it is on and on the same network as the phone (Modules > Dashcam).	กล้องไม่ตอบสนอง ตรวจสอบว่ากล้องเปิดอยู่และอยู่ในเครือข่ายเดียวกับโทรศัพท์ (โมดูล > Dashcam)
+The camera did not answer. Check that it is on, and its Wi-Fi name and password in Modules > Dashcam.	กล้องไม่ตอบสนอง ตรวจสอบว่ากล้องเปิดอยู่ และตรวจชื่อ Wi-Fi กับรหัสผ่านใน โมดูล > Dashcam
+The dashcam's live picture; tap the panel for the camera's full view	ภาพสดจากกล้องติดรถ แตะแผงเพื่อดูภาพเต็มของกล้อง
+This camera cannot lock a clip.	กล้องนี้ล็อกคลิปไม่ได้
+The camera answered "%1$s" with something unreadable.	กล้องตอบ "%1$s" ด้วยข้อมูลที่อ่านไม่ได้
+This camera does not know "%1$s".	กล้องนี้ไม่รู้จัก "%1$s"
+The camera refused "%1$s": %2$s	กล้องปฏิเสธ "%1$s": %2$s
+The camera refused "%1$s".	กล้องปฏิเสธ "%1$s"
+The camera will not start recording, and it only sends its picture while it records. Check that its SD card is in and formatted.	กล้องไม่เริ่มบันทึก และส่งภาพเฉพาะตอนบันทึกเท่านั้น ตรวจสอบว่าใส่การ์ด SD และฟอร์แมตแล้ว
+The camera is recording but did not open its video stream. Switch it off and on, then try again.	กล้องกำลังบันทึกแต่ไม่ได้เปิดสตรีมวิดีโอ ปิดแล้วเปิดกล้องใหม่ แล้วลองอีกครั้ง
+The camera refused %1$s (HTTP %2$s).	กล้องปฏิเสธ %1$s (HTTP %2$s)
+The camera answered command %1$s with something unreadable.	กล้องตอบคำสั่ง %1$s ด้วยข้อมูลที่อ่านไม่ได้
+The camera refused command %1$s (status %2$s).	กล้องปฏิเสธคำสั่ง %1$s (สถานะ %2$s)
+The camera's video port does not answer.	พอร์ตวิดีโอของกล้องไม่ตอบสนอง
+This camera shows its picture only: it has no buttons the phone can press.	กล้องนี้แสดงได้เฉพาะภาพ: ไม่มีปุ่มที่โทรศัพท์กดได้
+Cameras	กล้อง
+Add a camera	เพิ่มกล้อง
+Its own Wi-Fi, or on the phone's network	Wi-Fi ของกล้องเอง หรือในเครือข่ายของโทรศัพท์
+One camera at a time: picking another one leaves the one in use.	ใช้ได้ทีละกล้อง: การเลือกกล้องอื่นจะออกจากกล้องที่ใช้อยู่
+Forget %1$s?	ลืม %1$s?
+Its Wi-Fi or address, and its login, are forgotten. Files already saved on the phone stay.	Wi-Fi หรือที่อยู่ และข้อมูลล็อกอินของกล้องจะถูกลืม ไฟล์ที่บันทึกในโทรศัพท์แล้วยังอยู่
+Forget	ลืม
+Phone's network · %1$s	เครือข่ายของโทรศัพท์ · %1$s
+Own Wi-Fi · %1$s	Wi-Fi ของกล้องเอง · %1$s
+In use	กำลังใช้
+Cancel	ยกเลิก
+Back	ย้อนกลับ
+On this phone	ในโทรศัพท์เครื่องนี้
+Asking the camera…	กำลังถามกล้อง…
+Nothing saved yet. Open a recording and choose Save to phone.	ยังไม่มีอะไรบันทึกไว้ เปิดวิดีโอที่บันทึกแล้วเลือก บันทึกลงโทรศัพท์
+No files here.	ไม่มีไฟล์ที่นี่
+RECORDING	การบันทึก
+SAVING	กำลังดาวน์โหลด
+SAVING %1$s%%	กำลังดาวน์โหลด %1$s%%
+Being written	กำลังเขียน
+No camera yet	ยังไม่มีกล้อง
+%1$s firmware · %2$s	%1$s เฟิร์มแวร์ · %2$s
+experimental	ทดลอง
+Not connected	ไม่ได้เชื่อมต่อ
+Set up a Wi-Fi dashcam or an IP camera to see it here	ตั้งค่ากล้องติดรถ Wi-Fi หรือกล้อง IP เพื่อดูที่นี่
+BATTERY	แบตเตอรี่
+SD CARD	การ์ด SD
+None	ไม่มี
+OK	OK
+Recording stopped	หยุดบันทึกแล้ว
+Recording started	เริ่มบันทึกแล้ว
+The phone is connected to the motorcycle, and Android sends the app's connections there. Disconnect from it in the Ride tab to reach a camera on the phone's network.	โทรศัพท์เชื่อมต่อกับมอเตอร์ไซค์อยู่ และ Android ส่งการเชื่อมต่อของแอปไปที่นั่น ตัดการเชื่อมต่อในแท็บการขี่เพื่อเข้าถึงกล้องในเครือข่ายของโทรศัพท์
+The phone is connected to the motorcycle. Disconnect from it in the Ride tab first: the phone has one Wi-Fi connection, and the camera needs it.	โทรศัพท์เชื่อมต่อกับมอเตอร์ไซค์อยู่ ตัดการเชื่อมต่อในแท็บการขี่ก่อน: โทรศัพท์มีการเชื่อมต่อ Wi-Fi ได้เพียงหนึ่งเดียว และกล้องต้องใช้มัน
+Set up the camera	ตั้งค่ากล้อง
+Open the live view	เปิดภาพสด
+Connecting…	กำลังเชื่อมต่อ…
+Connect to the camera	เชื่อมต่อกล้อง
+The camera	กล้อง
+Camera settings	การตั้งค่ากล้อง
+Microphone, codec, length of each file	ไมโครโฟน, โคเดก, ความยาวของแต่ละไฟล์
+Files on the card	ไฟล์ในการ์ด
+Videos and photos on the camera	วิดีโอและรูปภาพในกล้อง
+Saved on this phone	บันทึกในโทรศัพท์เครื่องนี้
+Nothing saved yet	ยังไม่มีอะไรบันทึกไว้
+1 file · %1$s	1 ไฟล์ · %1$s
+%1$s files · %2$s	%1$s ไฟล์ · %2$s
+Connection	การเชื่อมต่อ
+On the phone's network · login %1$s	ในเครือข่ายของโทรศัพท์ · ล็อกอิน %1$s
+On the phone's network	ในเครือข่ายของโทรศัพท์
+%1$s · Wi-Fi held awake	%1$s · Wi-Fi ไม่เข้าโหมดประหยัดพลังงาน
+The camera's own Wi-Fi	Wi-Fi ของกล้องเอง
+Change	เปลี่ยน
+Disconnect	ตัดการเชื่อมต่อ
+%1$s set up · switch, add or forget	ตั้งค่าแล้ว %1$s ตัว · สลับ เพิ่ม หรือลืม
+Add another camera	เพิ่มกล้องอีกตัว
+The camera stays on its network and the phone keeps its own Wi-Fi and internet. Works when the phone is not connected to the motorcycle.	กล้องอยู่ในเครือข่ายของตัวเอง และโทรศัพท์ยังใช้ Wi-Fi และอินเทอร์เน็ตของตัวเองได้ ใช้ได้เมื่อโทรศัพท์ไม่ได้เชื่อมต่อกับมอเตอร์ไซค์
+Works when the phone is not connected to the motorcycle - with the dashboard on the phone, for example. While you watch, the camera stops recording so the picture stays smooth; it records again when you close the live view.	ใช้ได้เมื่อโทรศัพท์ไม่ได้เชื่อมต่อกับมอเตอร์ไซค์ เช่น ใช้กับแดชบอร์ดบนโทรศัพท์ ระหว่างที่คุณดู กล้องจะหยุดบันทึกเพื่อให้ภาพลื่นไหล และจะบันทึกต่อเมื่อคุณปิดภาพสด
+Connected	เชื่อมต่อแล้ว
+Connecting	กำลังเชื่อมต่อ
+Offline	ออฟไลน์
+ON	เปิด
+OFF	ปิด
+Tap to stop	แตะเพื่อหยุด
+Tap to start	แตะเพื่อเริ่ม
+Camera connection	การเชื่อมต่อกล้อง
+How does the camera connect?	กล้องเชื่อมต่ออย่างไร?
+Its own Wi-Fi	Wi-Fi ของกล้องเอง
+The camera makes a Wi-Fi network and the phone joins it. Most battery dashcams work this way.	กล้องสร้างเครือข่าย Wi-Fi และโทรศัพท์เชื่อมต่อเข้าไป กล้องติดรถแบบใช้แบตเตอรี่ส่วนใหญ่ทำงานแบบนี้
+The phone's network	เครือข่ายของโทรศัพท์
+The camera joins the same Wi-Fi as the phone, or the phone's hotspot, and has an address there. IP cameras and some dashcams.	กล้องเชื่อมต่อ Wi-Fi เดียวกับโทรศัพท์ หรือฮอตสปอตของโทรศัพท์ และมีที่อยู่ในเครือข่ายนั้น กล้อง IP และกล้องติดรถบางรุ่น
+Not sure? The camera's app or manual says whether it makes a Wi-Fi of its own or joins one.	ไม่แน่ใจ? แอปหรือคู่มือของกล้องจะบอกว่ากล้องสร้าง Wi-Fi ของตัวเอง หรือเชื่อมต่อกับ Wi-Fi ที่มีอยู่
+Find the camera	ค้นหากล้อง
+Search again	ค้นหาอีกครั้ง
+The camera must be on the same Wi-Fi as the phone, or connected to the phone's hotspot.	กล้องต้องอยู่ใน Wi-Fi เดียวกับโทรศัพท์ หรือเชื่อมต่อกับฮอตสปอตของโทรศัพท์
+Searching…	กำลังค้นหา…
+No camera found	ไม่พบกล้อง
+1 camera found	พบกล้อง 1 ตัว
+%1$s cameras found	พบกล้อง %1$s ตัว
+The phone is on no Wi-Fi and its hotspot is off	โทรศัพท์ไม่ได้อยู่บน Wi-Fi ใด และฮอตสปอตปิดอยู่
+On the phone's %1$s	บนโทรศัพท์: %1$s
+Enter the address yourself	ใส่ที่อยู่เอง
+An IP address, or the stream address from the manual	ที่อยู่ IP หรือที่อยู่สตรีมจากคู่มือ
+Not in the list? The router's or the hotspot's list of connected devices shows the camera's address.	ไม่อยู่ในรายการ? รายการอุปกรณ์ที่เชื่อมต่อของเราเตอร์หรือฮอตสปอตจะแสดงที่อยู่ของกล้อง
+Camera	กล้อง
+Checking…	กำลังตรวจสอบ…
+Camera address	ที่อยู่กล้อง
+Type the camera's IP address - the router's or the hotspot's list of connected devices shows it - or the stream address from its manual. The module finds out the rest.	พิมพ์ที่อยู่ IP ของกล้อง (ดูได้จากรายการอุปกรณ์ที่เชื่อมต่อของเราเตอร์หรือฮอตสปอต) หรือที่อยู่สตรีมจากคู่มือ โมดูลจะหาส่วนที่เหลือเอง
+Address	ที่อยู่
+Like %1$s, %2$s or %3$s	เช่น %1$s, %2$s หรือ %3$s
+Check and connect	ตรวจสอบและเชื่อมต่อ
+Camera login	ล็อกอินกล้อง
+The camera asks for a user name and password. They are the camera's own - on its sticker, in its manual or set in its app - not the Wi-Fi password.	กล้องขอชื่อผู้ใช้และรหัสผ่าน ซึ่งเป็นของกล้องเอง (บนสติกเกอร์ ในคู่มือ หรือที่ตั้งไว้ในแอปของกล้อง) ไม่ใช่รหัสผ่าน Wi-Fi
+User name	ชื่อผู้ใช้
+Password	รหัสผ่าน
+Sign in	ลงชื่อเข้าใช้
+Asking %1$s what it offers…	กำลังถาม %1$s ว่ามีอะไรให้บ้าง…
+Found it. Connecting…	พบแล้ว กำลังเชื่อมต่อ…
+Connecting to the camera…	กำลังเชื่อมต่อกล้อง…
+Opening the video…	กำลังเปิดวิดีโอ…
+Live · %1$s fps	สด · %1$s fps
+Live	สด
+Recording	การบันทึก
+Recording paused while you watch	หยุดบันทึกชั่วคราวระหว่างที่คุณดู
+No SD card	ไม่มีการ์ด SD
+Files	ไฟล์
+Stop rec	หยุด
+Record	บันทึก
+Photo taken	ถ่ายภาพแล้ว
+Settings	การตั้งค่า
+Lock clip	ล็อกคลิป
+Clip locked	ล็อกคลิปแล้ว
+LIVE	สด
+Photo	ถ่ายภาพ
+This file could not be played.	เล่นไฟล์นี้ไม่ได้
+Reading the file from the camera…	กำลังอ่านไฟล์จากกล้อง…
+Loading…	กำลังโหลด…
+Save to the phone instead	บันทึกลงโทรศัพท์แทน
+Save to phone	บันทึกลงโทรศัพท์
+Saving…	กำลังดาวน์โหลด…
+Saving %1$s%%	กำลังดาวน์โหลด %1$s%%
+Delete this file from the camera?	ลบไฟล์นี้ออกจากกล้อง?
+Delete this copy from the phone?	ลบสำเนานี้ออกจากโทรศัพท์?
+It is erased from the camera's card. A copy saved on this phone is kept.	ไฟล์จะถูกลบจากการ์ดของกล้อง สำเนาที่บันทึกในโทรศัพท์เครื่องนี้ยังอยู่
+The copy on this phone is removed. The camera's card is not touched.	สำเนาในโทรศัพท์เครื่องนี้จะถูกลบ การ์ดของกล้องไม่ถูกแตะต้อง
+Delete	ลบ
+Deleted from the camera	ลบออกจากกล้องแล้ว
+Deleted from the phone	ลบออกจากโทรศัพท์แล้ว
+Studying the camera… this takes up to half a minute.	กำลังตรวจสอบกล้อง… ใช้เวลาไม่เกินครึ่งนาที
+Help us add this camera	ช่วยเราเพิ่มกล้องนี้
+What the camera answers has been written down, with passwords and serial numbers left out. Send it, and support for it can be added.	คำตอบของกล้องถูกบันทึกไว้แล้ว โดยตัดรหัสผ่านและหมายเลขซีเรียลออก ส่งมาให้เรา แล้วจะเพิ่มการรองรับได้
+Make and model (optional)	ยี่ห้อและรุ่น (ไม่บังคับ)
+Send report	ส่งรายงาน
+Open Settings ▸ 8 Diagnostics ▸ 8.4 Send diagnostics now, and write the camera's make and model in the note.	เปิด การตั้งค่า ▸ 8 การวินิจฉัย ▸ 8.4 ส่งข้อมูลวินิจฉัยเดี๋ยวนี้ แล้วเขียนยี่ห้อและรุ่นของกล้องในบันทึก
+Sending the report…	กำลังส่งรายงาน…
+Report sent. Your Support ID is %1$s: write it on Discord with the camera's make and model.	ส่งรายงานแล้ว Support ID ของคุณคือ %1$s: เขียนไว้ใน Discord พร้อมยี่ห้อและรุ่นของกล้อง
+The report could not leave the phone now; the app keeps trying for half an hour. Your Support ID is %1$s.	ตอนนี้ยังส่งรายงานออกจากโทรศัพท์ไม่ได้ แอปจะลองต่อไปอีกครึ่งชั่วโมง Support ID ของคุณคือ %1$s
+Try again	ลองอีกครั้ง
+The camera did not list any settings.	กล้องไม่ได้แสดงการตั้งค่าใดเลย
+H.265 writes about half as much to the card. The picture comes back a few seconds after a change.	H.265 เขียนลงการ์ดประมาณครึ่งหนึ่ง ภาพจะกลับมาภายในไม่กี่วินาทีหลังการเปลี่ยนแปลง
+The card	การ์ด
+Format the SD card	ฟอร์แมตการ์ด SD
+Format the SD card?	ฟอร์แมตการ์ด SD?
+Every video and photo on the camera is erased. Files saved on this phone are kept.	วิดีโอและรูปภาพทั้งหมดในกล้องจะถูกลบ ไฟล์ที่บันทึกในโทรศัพท์เครื่องนี้ยังอยู่
+Erase everything	ลบทั้งหมด
+Card formatted	ฟอร์แมตการ์ดแล้ว
+Connect the camera	เชื่อมต่อกล้อง
+The camera makes its own Wi-Fi. Its name and password are on a sticker on the camera or in its manual.	กล้องสร้าง Wi-Fi ของตัวเอง ชื่อและรหัสผ่านอยู่บนสติกเกอร์ที่กล้องหรือในคู่มือ
+Wi-Fi name	ชื่อ Wi-Fi
+Password (empty for an open network)	รหัสผ่าน (เว้นว่างสำหรับเครือข่ายเปิด)
+Join the camera	เชื่อมต่อกล้อง
+Join %1$s	เชื่อมต่อ %1$s
+Ready	พร้อม
+The first time, Android asks whether MOTO-HUB may join this network: allow it. Not while the phone is connected to the motorcycle.	ครั้งแรก Android จะถามว่า MOTO-HUB เชื่อมต่อเครือข่ายนี้ได้หรือไม่: ให้อนุญาต แต่ไม่ใช่ตอนที่โทรศัพท์เชื่อมต่อกับมอเตอร์ไซค์
+Connect	เชื่อมต่อ
+Hide	ซ่อน
+Show	แสดง
+Asking the camera for its picture…	กำลังขอภาพจากกล้อง…
+Reconnecting…	กำลังเชื่อมต่อใหม่…
+Stopped	หยุดแล้ว
+Waiting for the first picture…	กำลังรอภาพแรก…
+The camera refused its video (HTTP %1$s).	กล้องปฏิเสธการส่งวิดีโอ (HTTP %1$s)
+This phone cannot decode the camera's %1$s video.	โทรศัพท์นี้ถอดรหัสวิดีโอ %1$s ของกล้องไม่ได้
+The camera closed the video connection.	กล้องปิดการเชื่อมต่อวิดีโอ
+The camera's stream has no H.264 or H.265 video.	สตรีมของกล้องไม่มีวิดีโอ H.264 หรือ H.265
+The camera refused %1$s (%2$s).	กล้องปฏิเสธ %1$s (%2$s)
+The camera refused SETUP over TCP (%1$s), then closed the connection asking for UDP.	กล้องปฏิเสธ SETUP ผ่าน TCP (%1$s) แล้วปิดการเชื่อมต่อเพื่อขอใช้ UDP
+The camera refused SETUP over TCP (%1$s) and over UDP (%2$s).	กล้องปฏิเสธ SETUP ผ่าน TCP (%1$s) และผ่าน UDP (%2$s)
+The camera stopped sending video over UDP.	กล้องหยุดส่งวิดีโอผ่าน UDP
+The camera closed the connection during %1$s.	กล้องปิดการเชื่อมต่อระหว่าง %1$s
+Picture and sound	ภาพและเสียง
+Videos	วิดีโอ
+Locked	ล็อกไว้
+Photos	รูปภาพ
+Events	เหตุการณ์
+Parking	จอดรถ
+Microphone	ไมโครโฟน
+Date and time on the video	วันที่และเวลาบนวิดีโอ
+Logo on the video	โลโก้บนวิดีโอ
+Flip the picture	พลิกภาพ
+Length of each file	ความยาวของแต่ละไฟล์
+Video codec	โคเดกวิดีโอ
+Camera language	ภาษาของกล้อง
+Resolution	ความละเอียด
+Wide dynamic range	ช่วงไดนามิกกว้าง (WDR)
+Exposure	การรับแสง
+Start-up sound	เสียงเปิดเครื่อง
+Screen off after	ปิดหน้าจอหลังจาก
+Parking monitor	เฝ้าระวังขณะจอด
+Impact sensitivity	ความไวต่อแรงกระแทก
+Off	ปิด
+On	เปิด
+Wi-Fi	Wi-Fi
+Ethernet	อีเทอร์เน็ต
+Hotspot	ฮอตสปอต
+Shows a Wi-Fi dashcam or an IP camera full-screen on the phone, with its buttons, settings and files.	แสดงกล้องติดรถ Wi-Fi หรือกล้อง IP แบบเต็มจอบนโทรศัพท์ พร้อมปุ่ม การตั้งค่า และไฟล์ของกล้อง

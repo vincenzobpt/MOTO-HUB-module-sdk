@@ -83,7 +83,7 @@ class AaReceiver(
         /**
          * Whether that connection came through Android Auto's head unit server on :5277, the one
          * path whose stuck state the rider can clear by hand (stop and start the server, or
-         * force-stop Android Auto). 2026-11-18: AA 18.0 set up every channel 31 times
+         * force-stop Android Auto). B33E-5EA8, 2026-11-18: AA 18.0 set up every channel 31 times
          * and never started the video, then stopped answering the version request at all.
          */
         @Volatile
