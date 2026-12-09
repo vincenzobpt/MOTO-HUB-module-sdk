@@ -34,6 +34,24 @@ interface ModuleAiProvider {
     ): String
 
     /**
+     * [complete], telling the rider what it is doing while it works (contract 56): [onStep] gets
+     * each step in words ("Searching Wikipedia…", "Writing…"), [onSource] each page the answer was
+     * written from, with its address, so the app can link it. Both may be called from any thread.
+     * Plain function types on purpose: a module built for 56 still loads on an older app, which
+     * simply never calls this. Optional: the default is [complete] with no steps and no sources.
+     */
+    fun completeShowingWork(
+        system: String,
+        user: String,
+        maxTokens: Int,
+        temperature: Double,
+        json: Boolean,
+        timeoutMillis: Int,
+        onStep: (String) -> Unit,
+        onSource: (title: String, url: String) -> Unit
+    ): String = complete(system, user, maxTokens, temperature, json, timeoutMillis)
+
+    /**
      * Loads what answers, for a question that is on its way: the app calls it when the rider says
      * "Hey Motohub" (contract 55), so the seconds they spend talking are not taken from the answer's. Blocking,
      * off the main thread; nothing when the models are already in, and never what would make that

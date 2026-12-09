@@ -248,8 +248,11 @@ object MotoHubModuleContract {
      *    ModuleVoiceBrain.carryOut, which runs the module's own actions (ModuleVoiceActions.BRAIN_PREFIX:
      *    a few steps in the apps, one confirmation); ModuleAiProvider.warmUp, called when the rider says
      *    "Hey Motohub". Calls with defaults only; the minimum stays at 3.
+     * 56: AI on the phone shows its work. ModuleAiProvider.completeShowingWork: the steps in words
+     *    while it answers and the pages the answer was written from, with their address. A call
+     *    with a default only; the minimum stays at 3.
      */
-    const val CONTRACT_VERSION = 55
+    const val CONTRACT_VERSION = 56
 
     /**
      * The oldest contract this app can still run.
