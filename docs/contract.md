@@ -132,7 +132,7 @@ These all come from real failures on real motorcycles.
 
 ## Versioning
 
-`MotoHubModuleContract.CONTRACT_VERSION` (currently **56**) is bumped whenever anything in
+`MotoHubModuleContract.CONTRACT_VERSION` (currently **58**) is bumped whenever anything in
 `io.motohub.android.module` changes shape. The contract **only grows by appending**: new
 capabilities, and new members on interfaces the *app* implements. An older module simply does
 not answer a capability it predates, and never calls a host member it does not know.
@@ -201,5 +201,7 @@ the KDoc of `MotoHubModuleContract`.
 | 54 | `ModuleAiProvider` (a language model a module runs on the phone, which the rider can pick in the app's AI settings to answer in place of an online provider); new type only | 0.1.84 |
 | 55 | `ModuleVoiceHost.weather` and `messages`, `ModuleVoiceActions.MESSAGE_REPLY`, `ModuleVoiceBrain.carryOut` with `ModuleVoiceActions.BRAIN_PREFIX`, `ModuleAiProvider.warmUp` (voice control does more: the forecast at a place, the rider's latest messages, a module's own actions in a few steps); calls with defaults only | 0.1.84 |
 | 56 | `ModuleAiProvider.completeShowingWork` (AI on the phone shows its work: the steps in words while it answers, and the pages the answer was written from, with their address); a call with a default only | 0.1.89 |
+| 57 | `ModulePhoneCamera` (an optional interface the host implements, reached with `as?`): the phone's lenses, clips recorded into the gallery with sound, and whether recording goes on with the app off screen (Shizuku); `ModulePhoneLens`, `ModulePhoneCameraRequest`, `ModulePhoneCameraState`, `ModulePhoneCameraListener` | 0.1.91 |
+| 58 | `ModuleRideVideo`, a capability: the ride recorder's "Start + video" starts and stops the module's filming with the ride, and the ride's page opens the module's feature on it | 0.1.91 |
 
 This repository tags every contract release as `contract-<n>`.

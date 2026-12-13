@@ -251,8 +251,14 @@ object MotoHubModuleContract {
      * 56: AI on the phone shows its work. ModuleAiProvider.completeShowingWork: the steps in words
      *    while it answers and the pages the answer was written from, with their address. A call
      *    with a default only; the minimum stays at 3.
+     * 57: the phone's cameras record the ride. ModulePhoneCamera, an optional interface the host
+     *    implements (reached with `as?`): the lenses, clips into the gallery, and whether recording
+     *    goes on with the app off screen (Shizuku). New types only; the minimum stays at 3.
+     * 58: video recorded with a ride. ModuleRideVideo, a new capability: the ride recorder's
+     *    "Start + video" starts and stops the module's filming with the ride, and the ride's page
+     *    opens the module's feature on it. New type only; the minimum stays at 3.
      */
-    const val CONTRACT_VERSION = 56
+    const val CONTRACT_VERSION = 58
 
     /**
      * The oldest contract this app can still run.
