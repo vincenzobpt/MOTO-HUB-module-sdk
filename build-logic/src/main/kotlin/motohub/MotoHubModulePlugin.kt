@@ -82,12 +82,13 @@ class MotoHubModulePlugin : Plugin<Project> {
                 if (module.contractVersion.get() < 1) {
                     throw GradleException("motohubModule.contractVersion must be set.")
                 }
-                // This SDK builds with Kotlin 2.4. An app below contract 37 lends an older runtime,
-                // and the module would fail there on its first coroutine; 37 makes those apps refuse it.
-                if (module.contractVersion.get() < 37) {
+                // This SDK builds with Kotlin 2.4 (contract 37) and Compose 1.11 (contract 42). An app below
+                // 42 lends an older Compose, and a module fails on its first screen there (NoSuchMethodError,
+                // seen with a module declaring 37 on app 0.1.64); 42 makes those apps refuse it.
+                if (module.contractVersion.get() < 42) {
                     throw GradleException(
                         "motohubModule.contractVersion = ${module.contractVersion.get()}: a module built " +
-                            "with this SDK (Kotlin 2.4) must declare 37 or later. See docs/contract.md."
+                            "with this SDK (Kotlin 2.4, Compose 1.11) must declare 42 or later. See docs/contract.md."
                     )
                 }
                 output.get().asFile.apply { parentFile.mkdirs() }.writeText(

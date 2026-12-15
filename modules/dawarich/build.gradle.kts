@@ -13,7 +13,7 @@ motohubModule {
     version = "0.6.3"
     entryClass = "io.motohub.dawarich.DawarichEntry"
     // RIDE_ACTION (contract 14), host.rides.track and the live pill (ModuleLiveStatus, contract 27).
-    contractVersion = 37
+    contractVersion = 42
     displayName = "Dawarich"
     description = "Sends your position to your own Dawarich server while you ride."
 }

@@ -13,7 +13,7 @@ motohubModule {
     version = "0.3.5"
     entryClass = "io.motohub.immich.ImmichEntry"
     // ModuleMapLayer (30); photo pins and navigateTo (31).
-    contractVersion = 37
+    contractVersion = 42
     displayName = "Immich"
     description = "Shows the photos of your own Immich server on the NAV map."
 }

@@ -21,7 +21,7 @@ motohubModule {
     entryClass = "io.motohub.paddock.PaddockEntry"
     // Native libraries (39). Map pins that move (refreshSeconds, 44) are read by an app at 44 or
     // later and ignored before it: the module still runs, the pins move when the map moves.
-    contractVersion = 39
+    contractVersion = 42
     displayName = "Paddock"
     description = "Ride together, privately: a QR to open a room, everyone on the NAV map. No account."
 }

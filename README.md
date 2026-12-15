@@ -107,8 +107,9 @@ control that reads the weather and messages and runs a module's own actions) ADV
 contract 56 (`ModuleAiProvider.completeShowingWork`: AI on the phone shows its work) ADV-SOLO 0.1.89,
 and contracts 57 and 58 (`ModulePhoneCamera`, the phone's cameras record the ride, and `ModuleRideVideo`,
 video started and stopped with a ride) ADV-SOLO 0.1.91.
-This SDK builds with Kotlin 2.4, so a module built here declares **37 or later**; a
-module built with Kotlin 2.0 that uses none of the newer calls can keep declaring 10 and run on
+This SDK builds with Kotlin 2.4 and Compose 1.11, so a module built here declares **42 or later**
+(contract 42 is the app that lends Compose 1.11: on an older app a Compose call fails with
+`NoSuchMethodError`); a module built with Kotlin 2.0 that uses none of the newer calls can keep declaring 10 and run on
 0.1.25 and later. See [docs/contract.md](docs/contract.md#versioning).
 
 ## Community

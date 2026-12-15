@@ -147,8 +147,10 @@ So **compile against the newest `module-api`, and declare the highest contract w
 actually use**. A module that declares 10 installs on every app that speaks 10 or more, even when
 it was compiled against 23. Declaring more than you use only turns away riders on older apps;
 declaring less lets an older app load your module and fail with `AbstractMethodError` at the
-first call it does not have. One floor sits under all of this: this SDK builds with Kotlin 2.4,
-so a module built here declares **37 or later** (the plugin refuses less), as the example does.
+first call it does not have. One floor sits under all of this: this SDK builds with Kotlin 2.4 (contract 37) and Compose 1.11
+(contract 42), so a module built here declares **42 or later** (the plugin refuses less), as the
+example does. An app below 42 lends Compose 1.7, and the module fails there with `NoSuchMethodError`
+on its first screen.
 Every member added after contract 10 names its contract in its KDoc, and the full history is in
 the KDoc of `MotoHubModuleContract`.
 

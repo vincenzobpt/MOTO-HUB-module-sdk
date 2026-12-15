@@ -29,7 +29,7 @@ private class PaddockModule(private val host: MotoHubModuleHost) : MotoHubModule
     override val manifest = ModuleManifest(
         id = "paddock",
         version = "0.5.34",
-        contractVersion = 39,
+        contractVersion = 42,
         entryClass = "io.motohub.paddock.PaddockEntry",
         displayName = "Paddock",
         description = "Ride together, privately: a QR to join a room, everyone on the NAV map. No account."
