@@ -33,8 +33,8 @@ class RouteSimulatorEntry : MotoHubModuleEntry {
 /** The manifest the module states about itself; the build compares it with the module package. */
 internal val routeSimulatorManifest = ModuleManifest(
     id = "flyby-route-simulator",
-    version = "0.1.5",
-    contractVersion = 37,
+    version = "0.1.6",
+    contractVersion = 42,
     entryClass = "io.motohub.android.routesim.plugin.RouteSimulatorEntry",
     displayName = "Flyby Route Simulator",
     description = "Plans a route and rides it virtually, producing a trip the app can play back."

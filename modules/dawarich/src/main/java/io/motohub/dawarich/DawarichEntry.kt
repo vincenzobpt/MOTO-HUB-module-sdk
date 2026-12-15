@@ -59,7 +59,7 @@ private class DawarichModule(private val host: MotoHubModuleHost) : MotoHubModul
     // Must agree with motohubModule { } in build.gradle.kts.
     override val manifest = ModuleManifest(
         id = "dawarich",
-        version = "0.6.0",
+        version = "0.6.4",
         contractVersion = 42,
         entryClass = "io.motohub.dawarich.DawarichEntry",
         displayName = "Dawarich",

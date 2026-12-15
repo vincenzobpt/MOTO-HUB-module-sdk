@@ -27,8 +27,8 @@ private class DashcamModule(private val host: MotoHubModuleHost) : MotoHubModule
 
     override val manifest = ModuleManifest(
         id = "dashcam",
-        version = "0.6.3",
-        contractVersion = 37,
+        version = "0.6.4",
+        contractVersion = 42,
         entryClass = "io.motohub.android.dashcam.plugin.DashcamEntry",
         displayName = "Dashcam",
         description = "Shows a Wi-Fi dashcam or an IP camera on the phone - full-screen or in the dashboard's map panel - with its buttons, settings and files."

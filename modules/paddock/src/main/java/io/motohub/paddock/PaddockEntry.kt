@@ -28,7 +28,7 @@ private class PaddockModule(private val host: MotoHubModuleHost) : MotoHubModule
     // Must agree with motohubModule { } in build.gradle.kts.
     override val manifest = ModuleManifest(
         id = "paddock",
-        version = "0.5.34",
+        version = "0.5.35",
         contractVersion = 42,
         entryClass = "io.motohub.paddock.PaddockEntry",
         displayName = "Paddock",

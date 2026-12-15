@@ -10,7 +10,7 @@ plugins {
 
 motohubModule {
     id = "tomtom"
-    version = "0.1.6"
+    version = "0.1.7"
     entryClass = "io.motohub.tomtom.TomTomEntry"
     // Tiles, places, search and drive times in the NAV, and the NAV_PANEL placement (32).
     contractVersion = 42
